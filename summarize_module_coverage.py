@@ -50,7 +50,7 @@ def read_flows(path):
 
 
 sheet = openpyxl.load_workbook(ROOT / "Paper2LCI_benchmark_corpus.xlsx").active
-papers = [r[0] for r in sheet.iter_rows(min_row=2, values_only=True) if r[3] == "cradle-to-grave"]
+papers = [r[0] for r in sheet.iter_rows(min_row=2, values_only=True) if str(r[3]).strip() == "cradle-to-grave"]
 flows = {p: list(read_flows(ROOT / "result_package" / p / "refined_tables.md")) for p in papers}
 
 print(f"Cradle-to-grave papers: {len(papers)}")
