@@ -1,0 +1,8 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Water | Figure 1: System boundaries of the present study., input arrow labeled "Water" pointing to the "Cotton Ginning" box. The Preliminary Table lists "Water for ginning" but reports no quantity. | A3 | 0.439 | kg | Figure 1: System boundaries of the present study., input arrow to "Cotton Ginning" box: "0.439 kg" |
+| Cotton T-shirt | Figure 1: System boundaries of the present study., arrow from "Cotton T-shirt confection" box to "Warehouse/sales center" box. This represents the finished product (functional unit) leaving the factory. | A3 | 0.104 | kg | Figure 1: System boundaries of the present study., flow from "Cotton T-shirt confection" to "Warehouse/sales center": "0.104 kg" |
+| Hand-washing | Section 2.2.3.2, paragraph 3: "For cotton T-shirts, it was considered that 89% are machine-washed, 6% are hand-washed, and 5% are dry-cleaned (Quantis, 2021)." | B2 | 6 | % of washes | Section 2.2.3.2, paragraph 3: "...6% are hand-washed..." |
+| Dry-cleaning | Section 2.2.3.2, paragraph 3: "For cotton T-shirts, it was considered that 89% are machine-washed, 6% are hand-washed, and 5% are dry-cleaned (Quantis, 2021)." | B2 | 5 | % of washes | Section 2.2.3.2, paragraph 3: "...and 5% are dry-cleaned (Quantis, 2021)." |

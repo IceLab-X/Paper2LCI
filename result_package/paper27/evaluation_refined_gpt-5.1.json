@@ -1,0 +1,377 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Perovskite'",
+      "issue": "The active-layer material 'Perovskite' used in M1A/M1B (Figure 1) does not appear as a flow in any extracted table row (only precursors like methylammonium iodide and PbCl2 are listed).",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | ACTIVE LAYER block for M1A/M1B | snippet: 'Perovskite'",
+      "suggested_fix": "Add a Product-Stage row representing the perovskite active layer (e.g. as a component or aggregated process) with appropriate module (A1–A3) and evidence referencing Figure 1 and the perovskite recipe description in Section 1.1/1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PMMA'",
+      "issue": "The PMMA active/buffer layer in M1B is not represented as a flow; only its precursor 'polymethyl methacrylate, beads' appears. The component itself is listed in Figure 1 and text.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | ACTIVE LAYER block for M1B | snippet: 'PMMA Perovskite'",
+      "suggested_fix": "Add a row for the PMMA layer (e.g. component-level flow) with module A1–A3 and evidence from Figure 1 and Section 1.1/1.4 describing the PMMA buffer layer."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hafnium oxide (active layer)'",
+      "issue": "The hafnium oxide active layer as a device component (M2A/M2B) is not explicitly represented; only the material flow 'M05 - Hafnium oxide' is included. The active layer is a distinct component in Figure 1.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | ACTIVE LAYER block for M2A/M2B | snippet: 'Hafnium Oxide'",
+      "suggested_fix": "Add a component-level flow for the HfO2 active layer (e.g. M2 active layer) with module A1–A3, citing Figure 1 and Table 2 (M2.3-Hafnium oxide film) as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium oxide'",
+      "issue": "The Al2O3 layers in the M3C trilayer active stack are not represented as separate flows; only TMA and related utilities are listed. Figure 1 and Table 3 show Al2O3 as part of the active layer.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | ACTIVE LAYER block for M3C | snippet: 'Al2O3 Hafnium Oxide Al2O3'",
+      "suggested_fix": "Add flows for the Al2O3 layers (e.g. M3.4 and M3.6 active-layer components) with module A1–A3, referencing Figure 1 and Table 3 rows 'M3.4-Al2O3 Layer' and 'M3.6 -Al203 Layer'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fluorine-doped tin oxide'",
+      "issue": "The FTO bottom electrode material is not explicitly listed as a flow; only its constituent materials (fluorine, tin, flat glass) and the component label 'M1.1- FTO' appear. The material FTO is named in Figure 1 and Nomenclature.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | BOTTOM ELECTRODE block for M1A/M1B | snippet: 'FTO Substrate'",
+      "suggested_fix": "Add a flow for the FTO substrate (e.g. as a component or aggregated process) with module A1–A3, citing Figure 1 and Table 1 row 'M1.1- FTO' as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silicon wafer'",
+      "issue": "The generic silicon wafer bottom electrode (for M2/M3) is not represented as a flow; only the Ecoinvent processes 'Doped - single-Si wafer production' and 'single-Si wafer production' are listed. Figure 1 shows 'Si doped Wafer' and 'Si Wafer' as components.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | BOTTOM ELECTRODE blocks for M2A/M2B/M3C | snippets: 'Si doped Wafer', 'Si Wafer'",
+      "suggested_fix": "Add component-level flows for the Si doped wafer and Si wafer bottom electrodes with module A1–A3, referencing Figure 1 and Tables 2–3 substrate rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Titanium nitride'",
+      "issue": "The TiN bottom electrode material is not explicitly listed as a flow; only its precursor Titanium Isopropoxide and utilities are included. Figure 1 and Nomenclature list TiN as a material.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | BOTTOM ELECTRODE block for M3C | snippet: 'TiN'",
+      "suggested_fix": "Add a flow for the TiN layer (e.g. M3.3 TiN layer as material/component) with module A1–A3, citing Figure 1 and Table 3 section 'M3.3- TiN Layer'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Perovskite (MAPI)'",
+      "issue": "The specific perovskite composition MAPI (CH3NH3PbI3) is described in text but not represented as a distinct flow; only its precursors are listed.",
+      "paper_locator": "Section 1.1 Memristors | snippet: 'a hybrid perovskite (methyl-ammonium lead iodide, CH3NH3PbI3, or MAPI)'",
+      "suggested_fix": "Add a flow for the MAPI perovskite material (e.g. as an intermediate or active-layer material) with module A1–A3, referencing Section 1.1 and Table 1 perovskite layer rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Graphene oxide'",
+      "issue": "Graphene oxide (GO) is defined in the Nomenclature and used in the alternative-materials assessment (Table 6, electrode materials) but does not appear in the extracted tables.",
+      "paper_locator": "Nomenclature section | snippet: 'GO Graphene Oxide' and Table 6 | row 'Graphene' under Function 'Electrode'",
+      "suggested_fix": "Add flows for GO/graphene where used in the LCI (e.g. as an electrode material in the alternative-materials analysis), with module A1 and evidence from Table 6 and the GO production reference [51]."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Indium tin oxide'",
+      "issue": "ITO is defined in Nomenclature and appears in Table 6 as an electrode material but is not present in the extracted LCI tables.",
+      "paper_locator": "Nomenclature section | snippet: 'ITO Indium Tin Oxide' and Table 6 | row 'ITO' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for ITO electrode material (per kg basis from Table 6 or any device-specific use if present elsewhere), citing Table 6 and associated text in Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium oxide (Al2O3)'",
+      "issue": "Al2O3 is defined in Nomenclature and used both as active-layer material (Table 6) and in the M3 trilayer, but there is no explicit material flow named 'Al2O3' or 'Aluminium oxide' in the extracted tables (only TMA precursor).",
+      "paper_locator": "Nomenclature section | snippet: 'Al2O3 Aluminum Oxide' and Table 6 | row 'AlOx' under Function 'Active layer'",
+      "suggested_fix": "Add explicit flows for Al2O3 material (e.g. per kg in Table 6 context and per mm² in M3 LCI) with module A1, referencing Table 3 Al2O3 layers and Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hafnium dioxide (HfO2)'",
+      "issue": "HfO2 is defined in Nomenclature and appears in Table 6 as an active-layer material, but the extracted tables only include 'Hafnium oxide' via M05 and not the dioxide naming used in text and Table 6.",
+      "paper_locator": "Nomenclature section | snippet: 'HfO2 Hafnium Dioxide' and Table 6 | row 'HfO' under Function 'Active layer'",
+      "suggested_fix": "Ensure a flow explicitly labeled as HfO2 (or clearly mapped alias) exists for the active-layer material, with module A1, and cross-reference M05 - Hafnium oxide and Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methylammonium lead iodide'",
+      "issue": "The compound Methylammonium Lead Iodide (MAPI) is defined in Nomenclature but not present as a distinct flow; only its precursors are listed.",
+      "paper_locator": "Nomenclature section | snippet: 'MAPI or CH3NH3PbI3 Methylammonium Lead Iodide'",
+      "suggested_fix": "Add a flow for Methylammonium Lead Iodide (MAPI) as an intermediate or active-layer material with module A1, referencing Nomenclature and Section 1.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polymethylmethacrylate'",
+      "issue": "PMMA is defined in Nomenclature as PolymethylMethacrylate, but the extracted tables only include 'polymethyl methacrylate, beads' and not the polymer as a distinct material or component.",
+      "paper_locator": "Nomenclature section | snippet: 'PMMA PolymethylMethacrylate'",
+      "suggested_fix": "Add a flow for PMMA polymer (e.g. as active/buffer layer material) with module A1–A3, referencing Nomenclature and the M1B device description in Section 1.1/1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fluorine-doped tin oxide (FTO)'",
+      "issue": "The material name 'FTO Fluorine-doped Tin Oxide' from Nomenclature is not used as a flow; only the component label M1.1- FTO and its precursors appear.",
+      "paper_locator": "Nomenclature section | snippet: 'FTO Fluorine-doped Tin Oxide'",
+      "suggested_fix": "Add a flow explicitly named FTO (with aliases to the existing M1.1 FTO component) under module A1–A3, citing Nomenclature and Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold (electrode material)'",
+      "issue": "Gold as an electrode material (per kg basis) used in the alternative-materials analysis (Table 6, Figure 10–11) is not represented as a separate flow; only mg-scale device flows are present.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | TOP ELECTRODE blocks for M1A and M2A | snippet: 'Gold' and Table 6 | electrode row 'Ag Au'",
+      "suggested_fix": "Add a generic A1 flow for gold electrode material per kg (for Table 6 context) with evidence from Table 6 and Figures 10–11, in addition to the device-specific mg flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silver (electrode material)'",
+      "issue": "Silver as a generic electrode material per kg (Table 6, Figures 10–11) is not represented; only device-specific mg flows are included.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | TOP ELECTRODE blocks for M1B and M2B | snippet: 'Silver' and Table 6 | electrode row 'Ag Au' (Ag)",
+      "suggested_fix": "Add an A1 flow for silver electrode material per kg for the alternative-materials analysis, citing Table 6 and Figures 10–11."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Platinum (electrode material)'",
+      "issue": "Platinum as a generic electrode material per kg (Table 6, Figures 10–11) is not represented; only the 0.30 mg device flow is present.",
+      "paper_locator": "Figure 1: Architecture and composition of the five analysed memristors | TOP ELECTRODE block for M3C | snippet: 'Platinum' and Table 6 | electrode row 'Pt'",
+      "suggested_fix": "Add an A1 flow for platinum electrode material per kg for the alternative-materials analysis, referencing Table 6 and Figures 10–11."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='AlOx'",
+      "issue": "The generic active-layer material 'AlOx' from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 Materials used as active layer and electrode for memristor production | row 'AlOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for AlOx active-layer material per kg with evidence from Table 6 and the surrounding discussion in Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CuOx'",
+      "issue": "The active-layer material CuOx from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'CuOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for CuOx active-layer material per kg, citing Table 6 and Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='MoS2'",
+      "issue": "The active-layer material MoS2 from Table 6 and Figures 8–9 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'MoS2(*)' under Function 'Active layer' and Figure 8 | bar labeled 'MoS2'",
+      "suggested_fix": "Add an A1 flow for MoS2 active-layer material per kg with evidence from Table 6 and Figure 8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='NiOx'",
+      "issue": "The active-layer material NiOx from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'NiOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for NiOx active-layer material per kg, citing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Perovskite (generic active layer material)'",
+      "issue": "The generic 'Perovskite' active-layer material from Table 6 is not present as a flow; only device-specific perovskite is implied via precursors.",
+      "paper_locator": "Table 6 | row 'Perovskite' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for generic perovskite active-layer material per kg, referencing Table 6 and Figure 8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='SiOx'",
+      "issue": "The active-layer material SiOx from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'SiOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for SiOx active-layer material per kg, citing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='SnOx'",
+      "issue": "The active-layer material SnOx from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'SnOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for SnOx active-layer material per kg, referencing Table 6 and Figure 9."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='TaOx'",
+      "issue": "The active-layer material TaOx from Table 6 and Figure 9 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'TaOx(*)' under Function 'Active layer' and Figure 9 | bar labeled 'TaOx'",
+      "suggested_fix": "Add an A1 flow for TaOx active-layer material per kg, citing Table 6 and Figure 9."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='TiO2'",
+      "issue": "The active-layer material TiO2 from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'TiO2' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for TiO2 active-layer material per kg, referencing Table 6 and Figure 8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='WOx'",
+      "issue": "The active-layer material WOx from Table 6 and Figure 9 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'WOx(*)' under Function 'Active layer' and Figure 9 | bar labeled 'W - Tungsten' (proxy)",
+      "suggested_fix": "Add an A1 flow for WOx active-layer material per kg, citing Table 6 and Figure 9."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='ZnOx'",
+      "issue": "The active-layer material ZnOx from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'ZnOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for ZnOx active-layer material per kg, referencing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='ZrOx'",
+      "issue": "The active-layer material ZrOx from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'ZrOx' under Function 'Active layer'",
+      "suggested_fix": "Add an A1 flow for ZrOx active-layer material per kg, citing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper'",
+      "issue": "Copper as an electrode material from Table 6 and Figures 10–11 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'Cu' under Function 'Electrode' and Figure 10 | bar labeled 'Copper'",
+      "suggested_fix": "Add an A1 flow for copper electrode material per kg, referencing Table 6 and Figure 10."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Graphene'",
+      "issue": "Graphene as an electrode material from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'Graphene' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for graphene electrode material per kg, citing Table 6 and the GO production reference [51]."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electrode oxide'",
+      "issue": "The generic 'Electrode oxide' material from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'Electrode oxide' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for electrode oxide material per kg, referencing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='ITO (electrode material)'",
+      "issue": "ITO as an electrode material from Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Table 6 | row 'ITO' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for ITO electrode material per kg, citing Table 6 and Figures 10–11."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tantalum'",
+      "issue": "Tantalum as an electrode material from Figure 10–11 and Table 6 is not present in the extracted tables.",
+      "paper_locator": "Figure 10: Comparison between total environmental impacts of 1 kg of electrode layer materials | bar labeled 'Tantalum' and Table 6 | electrode row 'TaN(*)' (Ta as base metal)",
+      "suggested_fix": "Add an A1 flow for tantalum electrode material per kg, referencing Figure 10–11 and Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Titanium'",
+      "issue": "Titanium as an electrode material from Figure 10–11 and Table 6 is not represented in the extracted tables.",
+      "paper_locator": "Figure 10 | bar labeled 'Titanium' and Table 6 | electrode row 'TiN' (Ti as base metal)",
+      "suggested_fix": "Add an A1 flow for titanium electrode material per kg, citing Figure 10–11 and Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='TaN'",
+      "issue": "The electrode material TaN from Table 6 is not present in the extracted tables.",
+      "paper_locator": "Table 6 | row 'TaN(*)' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for TaN electrode material per kg, referencing Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='TiN (electrode material)'",
+      "issue": "TiN as an electrode material from Table 6 is not explicitly represented as a material flow; only the TiN layer component is implied via precursors.",
+      "paper_locator": "Table 6 | row 'TiN' under Function 'Electrode'",
+      "suggested_fix": "Add an A1 flow for TiN electrode material per kg, citing Table 6 and the TiN layer description in Table 3."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='acetone' (second row, 145.2 mg)",
+      "issue": "The second 'acetone' row (145.2 mg) appears to correspond to ethanol (derived from density 0.784 g/cm³) rather than acetone; Table 1 splits 'decarbonised market for acetone,' and 'liquid' into two lines, where the latter is ethanol in a 1:1 ethanol–isopropanol mix.",
+      "paper_locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | rows 'decarbonised market for acetone,' and 'a liquid' | snippet: 'mixed 1:1 ethanol-isopropanol' in Section 1.4",
+      "suggested_fix": "Rename the 145.2 mg flow from 'acetone' to 'ethanol' (or 'ethanol, without water, in 99.7% solution' if mapped to Ecoinvent) and adjust aliases accordingly; keep quantity 145.2 mg as derived from the 1:1 mixture."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='ammonia, anhydrous, liquid'",
+      "issue": "Quantity and unit are left blank in the extracted table, although Table 3 provides a unit (mg) and indicates that the amount is estimated from [37]; omitting the estimate reduces numerical completeness.",
+      "paper_locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | row 'market for ammonia, anhydrous, liquid' | snippet: 'amount estimated from [37]','mg'",
+      "suggested_fix": "Include an estimated quantity for ammonia based on the referenced source [37] or, if not computable, explicitly mark the quantity as 'not reported' and avoid implying a complete LCI for this flow."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='nitrogen, liquid' (TiN layer, M3.3)",
+      "issue": "Quantity and unit are blank for nitrogen in the TiN layer, whereas Table 3 indicates nitrogen is used with an amount estimated from [37]; leaving it empty without an estimate may understate inputs.",
+      "paper_locator": "Table 3 | row 'market for nitrogen, liquid' under 'M3.3- TiN Layer' | snippet: 'amount estimated from [37]'",
+      "suggested_fix": "Either compute and report an estimated nitrogen quantity (with clear 'estimated from [37]' note) or explicitly state 'quantity not reported' to avoid implying completeness."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='electricity, medium voltage' (M3.3 TiN layer, 3.125 kWh)",
+      "issue": "The 3.125 kWh value is calculated from equipment power and time but is not marked as an estimate; Table 3 does not provide a numeric value. Presenting it as a precise inventory value without labeling it as estimated may mislead users.",
+      "paper_locator": "Table 3 | TiN layer section | row 'medium voltage' | snippet: 'Plasma-enhanced atomic layer deposition (PEALD), 2500 W,75 min,estimated from [37]'",
+      "suggested_fix": "Retain the 3.125 kWh value but explicitly label it as '~3.13 kWh (estimated from equipment rating and duration in Table 3, PEALD 2500 W, 75 min)' in the Quantity or Evidence field."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='water, deionised' (DMI production, 4.72, unit missing)",
+      "issue": "Several Table 4 flows (e.g., water deionised 4.72, EDTA 0.83, HCl 1.43) are extracted without units, even though Table 4 is clearly per 1 g and uses implicit 'g' units; omitting units reduces correctness.",
+      "paper_locator": "Table 4 Inventory to produce 1 g of the materials required | rows under 'M01 -DMI1,3-dimethyl-2-imidazolidinone' | snippet: '1.00' (g) in header, other rows without explicit unit",
+      "suggested_fix": "Assign 'g' as the unit for these quantities, consistent with the table heading '1.00' g and other rows that explicitly show 'g' (e.g., sodium nitrate 0.62 g)."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='tetrahydrofuran' (41.46, unit missing)",
+      "issue": "The tetrahydrofuran quantity 41.46 is extracted without a unit, though Table 4 context indicates grams; missing unit undermines numerical correctness.",
+      "paper_locator": "Table 4 | row 'market for tetrahydrofuran' | snippet: '41.46' with no unit, within a block where other reagents are in g",
+      "suggested_fix": "Set the unit to 'g' for tetrahydrofuran 41.46, consistent with neighboring rows and the per-gram basis of the table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='epoxy resin, liquid' (0.2, unit missing)",
+      "issue": "Epoxy resin quantity 0.20 is extracted without a unit, though Table 4 context suggests grams.",
+      "paper_locator": "Table 4 | row 'market for epoxy resin, liquid' | snippet: '0.20' with no unit, under 'M04 - MICROPOSIT S1818 1.00 g'",
+      "suggested_fix": "Assign 'g' as the unit for epoxy resin 0.20, consistent with the 1 g basis of MICROPOSIT S1818."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='electricity, medium voltage' (DMI production, 0.02 kWh)",
+      "issue": "The unit 'g kWh' in Table 4 is corrected to 'kWh' in the extraction without being flagged as an assumption; while the correction is reasonable, it should be documented as a typo fix rather than silently changed.",
+      "paper_locator": "Table 4 | row 'market for electricity,medium voltage' under 'M03-DNQ diazonaphthoquinones' | snippet: '0.02 g kWh'",
+      "suggested_fix": "Keep the unit as 'kWh' but note in the Evidence field that the source shows 'g kWh' and this is interpreted as a typographical error corrected to 'kWh'."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Hellmanex solution'",
+      "issue": "The flow name 'Hellmanex solution' does not appear verbatim in Table 1; the table uses 'production market for water, decarbonised' with a note 'Proxy for HellmanexTM'. The extraction renames the flow without clearly preserving the original Ecoinvent proxy name, which may hinder direct lookup.",
+      "paper_locator": "Table 1 | M1.3 - Substrate Cleaning | row 'production market for water,' | snippet: 'Proxy for HellmanexTM'",
+      "suggested_fix": "Use the original flow name 'production market for water, decarbonised' as the primary name and add 'Hellmanex solution (proxy)' as a description or alias; keep the note in the Evidence field for traceability."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='ethanol' (derived from 1:1 mix)",
+      "issue": "The ethanol quantity is derived from a 1:1 ethanol–isopropanol mixture described in text, but the extraction does not mark this as an estimate or provide a precise textual locator beyond a general section reference.",
+      "paper_locator": "Section 1.4 Life cycle inventory | paragraph describing substrate cleaning | snippet: 'mixed 1:1 ethanol-isopropanol and dried with nitrogen' plus Table 1 isopropanol row",
+      "suggested_fix": "In the Evidence field, explicitly state the calculation: 'Quantity derived from 1:1 ethanol–isopropanol mix in Section 1.4 and isopropanol mass 145.60 mg in Table 1; ethanol assumed equal mass' and mark the value as estimated ('~145.6 mg')."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Inert gas'",
+      "issue": "The generic 'Inert gas' flow is created from a qualitative statement about fabrication in inert atmosphere; no specific gas, quantity, or dataset is given, making it hard to map to a concrete LCI flow.",
+      "paper_locator": "Section 1.4 | snippet: 'The fabrication of the devices is carried out in inert atmosphere, inside a glovebox.'",
+      "suggested_fix": "Either (i) specify the inert gas (e.g., nitrogen or argon) if the paper or references clarify it, or (ii) drop this as a quantitative flow and instead document it qualitatively in the narrative, to avoid an unquantified, non-dataset-specific entry."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='nitrogen' (substrate cleaning, M1.3)",
+      "issue": "The 'nitrogen' flow for drying is added with no quantity and only a broad text reference; without a dataset name or quantitative basis, it is difficult to verify or use.",
+      "paper_locator": "Section 1.4 | substrate cleaning description | snippet: 'and dried with nitrogen.'",
+      "suggested_fix": "Either estimate a nitrogen consumption based on typical lab drying practice (and label it as an estimate with rationale) or omit the quantitative flow and keep nitrogen drying as a qualitative process description."
+    }
+  ],
+  "notes": "Groundedness score is 5 because every extracted flow concept is attested somewhere in the paper (tables, figures, or text). Coverage is reduced mainly because many materials from Table 6 and some component-level materials from Figure 1/Nomenclature are not represented as flows. Module assignments are consistent with the cradle-to-gate boundary (A1–A3 only). Accuracy is generally good but several units are missing or inferred, and a few values are estimated without being clearly labeled as such. Traceability is mostly strong where table row/column references are given, but weaker for flows derived from narrative text (ethanol, nitrogen, inert gas) and for cases where the flow name diverges from the table wording (Hellmanex proxy).",
+  "metadata": {
+    "paper_name": "paper27",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper27/refined_tables.md",
+    "paper_md_path": "outputs/paper27/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 170594,
+    "response_length": 27602,
+    "images_count": 12,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper27/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 96
+  }
+}

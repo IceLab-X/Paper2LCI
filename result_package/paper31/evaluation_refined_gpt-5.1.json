@@ -1,0 +1,265 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude protein in feed'",
+      "issue": "Crude protein (%) for all six concentrates in Table 1 is not represented anywhere in the extracted tables, so this reported composition flow is missing.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Rows under 'Composition' section: 'Crude protein (%)' | all concentrate columns",
+      "suggested_fix": "Add separate A1–A3 rows for 'Crude protein in feed' (or per concentrate if desired), with quantities derived from Table 1 percentages and concentrate masses from Tables 2 and 3, and document the calculation in Quantification Evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude cellulose in feed'",
+      "issue": "Crude cellulose (%) values reported in Table 1 are not included in the extracted inventory, so this composition flow is missing.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Row: 'Crude cellulose (%)' | snippet: '2.1 4.5 9.4 6.7 – –'",
+      "suggested_fix": "Add an A1–A3 flow (or flows per concentrate) for 'Crude cellulose in feed', using Table 1 percentages and concentrate amounts from Tables 2 and 3 to compute kg per FU."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude fibre in feed'",
+      "issue": "Crude fibre (%) for the fattening concentrates is reported in Table 1 but not represented in the extracted tables.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Row: 'Crude fibre (%)' | snippet: '– – – – 3.6 3.7'",
+      "suggested_fix": "Include an A1–A3 flow for 'Crude fibre in feed' (at least aggregated for the two finisher concentrates), with quantities calculated from Table 1 and Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude fat in feed'",
+      "issue": "Crude fat (%) composition is given in Table 1 but no corresponding flow appears in the extracted LCI tables.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Row: 'Crude fat (%)' | snippet: '8.8 7.1 4.0 7.2 4.5 4.8'",
+      "suggested_fix": "Add one or more A1–A3 flows for 'Crude fat in feed', with kg per FU derived from the reported percentages and concentrate masses."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude ash in feed'",
+      "issue": "Crude ash (%) is reported for all concentrates in Table 1 but is absent from the extracted inventory.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Row: 'Crude ash (%)' | snippet: '6.0 6.0 5.6 6.5 4.2 4.2'",
+      "suggested_fix": "Introduce an A1–A3 flow for 'Crude ash in feed' (possibly per concentrate), with quantities computed from Table 1 and Tables 2–3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lysine in feed'",
+      "issue": "Lysine (%) composition is provided in Table 1 but no lysine-related flow is present in the extracted tables.",
+      "paper_locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) | Row: 'Lysine (%)' | snippet: '1.5 1.2 0.6 0.8 1.1 1.0'",
+      "suggested_fix": "Add an A1–A3 flow for 'Lysine in feed', with mass per FU calculated from the lysine percentages and concentrate quantities."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Italian maize'",
+      "issue": "The alternative ingredient option 'Italian maize' discussed in the sensitivity scenario is not represented as a distinct flow in the extracted tables.",
+      "paper_locator": "Section 3.4.1 heading 'Environmental burdens of concentrate feed mixtures taking into account Italian maize and wheat as concentrate feed ingredients' | snippet: 'Italian maize and wheat as ingredients in concentrate feed formulations'",
+      "suggested_fix": "Add a scenario-specific A1–A3 flow such as 'Italian maize (scenario B)' with appropriate quantity or clearly state that the current LCI table set only covers the base scenario and exclude scenario B flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Italian wheat'",
+      "issue": "'Italian wheat' as an alternative ingredient in Scenario B is not included in the extracted inventory.",
+      "paper_locator": "Section 3.4.1 heading and text | snippet: 'Italian maize and wheat as ingredients in concentrate feed formulations' and discussion of Italian wheat fertiliser rates",
+      "suggested_fix": "Include an A1–A3 flow for 'Italian wheat (scenario B)' with quantity per FU, or explicitly scope the extracted tables to Scenario A only and omit scenario B flows from the frozen list mapping."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Urea fertiliser'",
+      "issue": "Urea is mentioned as an avoided mineral fertiliser but there is no explicit flow for urea fertiliser production or avoidance in the extracted tables.",
+      "paper_locator": "Section 2.5.2.1 Emissions calculation | snippet: 'avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)'",
+      "suggested_fix": "Add Module D flows for 'Urea fertiliser (avoided production)' with quantities consistent with N from manure credits, or document why this is aggregated into existing 'N from manure' flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Triple superphosphate fertiliser'",
+      "issue": "Triple superphosphate is listed among avoided mineral fertilisers but no corresponding avoided-production flow appears in the extracted tables.",
+      "paper_locator": "Section 2.5.2.1 Emissions calculation | snippet: 'avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)'",
+      "suggested_fix": "Introduce a Module D flow for 'Triple superphosphate fertiliser (avoided production)' or clarify that its effect is fully embedded in the P-from-manure credits and cannot be separated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Potassium sulphate fertiliser'",
+      "issue": "Potassium sulphate is also cited as an avoided mineral fertiliser but is not represented as a separate flow in the extracted inventory.",
+      "paper_locator": "Section 2.5.2.1 Emissions calculation | snippet: 'avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)'",
+      "suggested_fix": "Add a Module D flow for 'Potassium sulphate fertiliser (avoided production)' linked to K-from-manure credits, or state explicitly that this is aggregated and cannot be disaggregated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vaccines'",
+      "issue": "Figure 1 shows 'VACCINES & ANTIBIOTICS' as an input, but the extracted tables only include a combined 'Vaccines & Antibiotics' flow; the frozen list expects 'Vaccines' as a distinct flow.",
+      "paper_locator": "Figure 1: system diagram | top-right input box | label 'VACCINES & ANTIBIOTICS'",
+      "suggested_fix": "Either split the existing 'Vaccines & Antibiotics' row into two separate flows ('Vaccines' and 'Antibiotics') or document that the paper does not provide disaggregated quantities and keep a single combined flow, updating the mapping accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Antibiotics'",
+      "issue": "As above, 'Antibiotics' is part of the 'VACCINES & ANTIBIOTICS' input in Figure 1 but is not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Figure 1: system diagram | top-right input box | label 'VACCINES & ANTIBIOTICS'",
+      "suggested_fix": "Add a separate A1–A3 flow for 'Antibiotics' (even with unknown quantity) or clarify that vaccines and antibiotics are aggregated into a single flow and adjust the frozen list mapping."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fossil fuels'",
+      "issue": "The system diagram lists 'Fossil Fuels' as a background input, but there is no explicit fossil-fuels flow in the extracted tables beyond specific carriers like fuel oil.",
+      "paper_locator": "Figure 1: system diagram | top-left input box | label 'Fossil Fuels'",
+      "suggested_fix": "Add an A1–A3 flow 'Fossil fuels (upstream energy for feed production)' if the paper quantifies it elsewhere, or justify that this is represented only implicitly via background datasets and cannot be extracted as a separate LCI flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Agrochemicals'",
+      "issue": "'Agrochemicals' appear as a background input in Figure 1 but are not represented as a distinct flow in the extracted inventory.",
+      "paper_locator": "Figure 1: system diagram | top-left input box | label 'Agrochemicals'",
+      "suggested_fix": "Include an A1–A3 flow for 'Agrochemicals for crop cultivation' if any quantitative information is available, or state that these are fully embedded in background datasets and not separable."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Seeds'",
+      "issue": "Seeds are shown as a background input in Figure 1 but do not appear as a separate flow in the extracted tables.",
+      "paper_locator": "Figure 1: system diagram | top-left input box | label 'Seeds'",
+      "suggested_fix": "Add an A1–A3 flow for 'Seeds for feed crops' if the paper provides any inventory data, or clarify that seed use is only represented implicitly in background datasets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity from grid'",
+      "issue": "Figure 1 includes 'ELECTRICITY (FROM GRID)' as a background input to concentrate production and farms, but the extracted tables only list on-farm electricity uses (illumination, ventilation, electricity) and no explicit grid electricity supply flow.",
+      "paper_locator": "Figure 1: system diagram | top-center input box | label 'ELECTRICITY (FROM GRID)'",
+      "suggested_fix": "Add an A1–A3 flow 'Electricity from grid' representing the upstream electricity supply to on-farm uses, or document that this is already captured implicitly and cannot be separated as a distinct flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat production energy'",
+      "issue": "'HEAT PRODUCTION' is shown as a background energy input in Figure 1 but is not represented as a separate flow distinct from on-farm 'Heat' consumption.",
+      "paper_locator": "Figure 1: system diagram | top-center input box | label 'HEAT PRODUCTION'",
+      "suggested_fix": "Clarify whether 'Heat' in Table 2 already includes upstream heat production; if not, add an A1–A3 flow for 'Heat production energy' linked to background datasets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fossil fuels production energy'",
+      "issue": "The system diagram lists 'FOSSIL FUELS PRODUCTION' as a background input, but no corresponding flow is present in the extracted tables.",
+      "paper_locator": "Figure 1: system diagram | top-center input box | label 'FOSSIL FUELS PRODUCTION'",
+      "suggested_fix": "If the LCI distinguishes upstream fossil fuel production from direct fuel use, add an A1–A3 flow for 'Fossil fuels production energy'; otherwise, note that this is embedded in background datasets and cannot be extracted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Other feed ingredients'",
+      "issue": "'OTHER INGREDIENTS' appear in Figure 1 as part of the feed ingredient set, but there is no explicit flow for them in the extracted tables.",
+      "paper_locator": "Figure 1: system diagram | background feed inputs | label 'OTHER INGREDIENTS'",
+      "suggested_fix": "Add an aggregated A1–A3 flow 'Other feed ingredients' with quantity if the paper provides any residual percentage or mass, or state that these are negligible/unspecified and cannot be quantified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Manure applied as organic fertiliser'",
+      "issue": "Figure 1 shows 'Manure Storage & Application' and 'AVOIDED MINERAL FERTILISATION', but the extracted tables only include manure mass and nutrient content, not an explicit flow for manure application as organic fertiliser.",
+      "paper_locator": "Figure 1: system diagram | right side boxes | labels 'MANURE Storage & Application' and 'AVOIDED MINERAL FERTILISATION'",
+      "suggested_fix": "Add an A1–A3 or C-stage flow (depending on boundary interpretation) for 'Manure applied as organic fertiliser', linked to the manure mass and nutrient credits."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air'",
+      "issue": "The frozen list includes a generic 'Emissions to air' flow from Figure 1, but the extracted tables only list specific species (CH4, N2O, NH3) and not the aggregate category.",
+      "paper_locator": "Figure 1: system diagram | bottom-right arrows | label 'EMISSIONS & DISCHARGES (Air, Water, Soil)'",
+      "suggested_fix": "Either add a high-level informational flow 'Emissions to air (aggregate)' referencing the detailed species, or adjust the mapping so that the generic category is considered covered by the specific emission flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water'",
+      "issue": "Similarly, the generic 'Emissions to water' category from Figure 1 is not explicitly represented as a flow; only NO3 and PO4 are listed.",
+      "paper_locator": "Figure 1: system diagram | bottom-right arrows | label 'EMISSIONS & DISCHARGES (Air, Water, Soil)'",
+      "suggested_fix": "Add an informational flow 'Emissions to water (aggregate)' or document that the category is decomposed into specific species and treat it as covered accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to soil'",
+      "issue": "The generic 'Emissions to soil' from Figure 1 is not present as a separate flow in the extracted tables.",
+      "paper_locator": "Figure 1: system diagram | bottom-right arrows | label 'EMISSIONS & DISCHARGES (Air, Water, Soil)'",
+      "suggested_fix": "Include a generic 'Emissions to soil' flow (even without quantity) or clarify that soil emissions are fully represented via specific species and that no aggregate flow is needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate'",
+      "issue": "Scenario C defines an 'Alternative second finisher concentrate' formulation in Table 10, but the extracted tables do not include a corresponding flow for this alternative concentrate.",
+      "paper_locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B/C) | row header 'Alternative second finisher concentrate'",
+      "suggested_fix": "Add an A1–A3 flow 'Alternative second finisher concentrate (Scenario C)' with the same total mass as the standard second finisher concentrate, or clearly state that the extracted LCI only covers the base scenario and excludes scenario C."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate wheat'",
+      "issue": "Wheat (%) in the alternative second finisher concentrate (Table 10) is not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B/C) | Row: 'Wheat (%)' | value '30.8'",
+      "suggested_fix": "Add an A1–A3 flow 'Wheat (alternative second finisher concentrate)' with kg per FU derived from 30.8% of the alternative concentrate mass."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate maize'",
+      "issue": "Maize (%) in the alternative second finisher concentrate is missing from the extracted inventory.",
+      "paper_locator": "Table 10 | Row: 'Maize (%)' | value '20.9'",
+      "suggested_fix": "Include an A1–A3 flow 'Maize (alternative second finisher concentrate)' with quantity based on 20.9% of the alternative concentrate mass."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate barley'",
+      "issue": "Barley (%) in the alternative second finisher concentrate (13.2%) is not present in the extracted tables.",
+      "paper_locator": "Table 10 | Row: 'Barley (%)' | value '13.2'",
+      "suggested_fix": "Add an A1–A3 flow 'Barley (alternative second finisher concentrate)' with mass calculated from Table 10 and the alternative concentrate total."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate peas'",
+      "issue": "Peas (%) in the alternative second finisher concentrate (22.0%) are not represented as a separate flow.",
+      "paper_locator": "Table 10 | Row: 'Peas (%)' | value '22.0'",
+      "suggested_fix": "Add an A1–A3 flow 'Peas (alternative second finisher concentrate)' with kg per FU based on 22.0% of the alternative concentrate mass."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate animal fats'",
+      "issue": "Animal fats (%) in the alternative second finisher concentrate (2.2%) are not included in the extracted tables.",
+      "paper_locator": "Table 10 | Row: 'Animal fats (%)' | value '2.2'",
+      "suggested_fix": "Introduce an A1–A3 flow 'Animal fats (alternative second finisher concentrate)' with quantity derived from Table 10."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate rapeseed'",
+      "issue": "Rapeseed (%) in the alternative second finisher concentrate (6.2%) is missing from the extracted inventory.",
+      "paper_locator": "Table 10 | Row: 'Rapeseed (%)' | value '6.2'",
+      "suggested_fix": "Add an A1–A3 flow 'Rapeseed (alternative second finisher concentrate)' with mass calculated from the alternative concentrate total."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate DDGS'",
+      "issue": "DDGSa (%) in the alternative second finisher concentrate (2.6%) is not represented in the extracted tables.",
+      "paper_locator": "Table 10 | Row: 'DDGSa(%)' | value '2.6'",
+      "suggested_fix": "Include an A1–A3 flow 'DDGS (alternative second finisher concentrate)' with kg per FU based on 2.6% of the alternative concentrate mass."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate organic compounds'",
+      "issue": "'Organic compounds' in the alternative second finisher concentrate (1.3%) are not present as a flow in the extracted inventory.",
+      "paper_locator": "Table 10 | Row: 'Organic compounds' | value '1.3'",
+      "suggested_fix": "Add an A1–A3 flow 'Organic compounds (alternative second finisher concentrate)' with quantity derived from Table 10."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Alternative second finisher concentrate inorganic compounds'",
+      "issue": "'Inorganic compounds' in the alternative second finisher concentrate (0.8%) are not represented in the extracted tables.",
+      "paper_locator": "Table 10 | Row: 'Inorganic compounds' | value '0.8'",
+      "suggested_fix": "Introduce an A1–A3 flow 'Inorganic compounds (alternative second finisher concentrate)' with mass calculated from the alternative concentrate total."
+    }
+  ],
+  "notes": "Scoring rationale:\n- Groundedness: 5. All extracted flows correspond to concepts clearly present in tables, text, or Figure 1 (e.g., potassium in manure and K from manure are explicitly implied by discussion of K in manure and potassium sulphate fertiliser). No fabricated concepts were found.\n- Coverage: 4. Of 94 frozen-list flows, most are covered (all main ingredients, concentrates, energy/water, manure nutrients, emissions, and avoided fertiliser/application flows). Missing items are mainly higher-level categories (generic emissions, background inputs) and scenario-specific alternative concentrate and Italian maize/wheat flows, plus composition parameters (crude protein, etc.). This is a noticeable but still moderate fraction.\n- Consistency: 4. Module assignments are generally sound: farm inputs/outputs and feed ingredients in A1–A3, transport between farms and from feed company in A2, and avoided fertiliser production/application in D. One potentially debatable choice is assigning manure application land use to A1–A3 rather than C-stage, but the paper treats manure management within the system boundary, so this is acceptable. No systematic misclassification across stages was observed.\n- Accuracy: 5. Spot checks of numeric values and derived quantities (e.g., wheat, maize, barley, soy meal masses; transport kg·km; pig mortality; all emissions and avoided emissions) match the paper’s tables and described calculations. Units are consistent, and where units are inferred (e.g., N2O 68 g in Table 3), the inference is well justified by comparison to analogous rows.\n- Traceability: 4. Most rows provide precise table/row references and, for calculated flows, clear formulas referencing specific tables and sections. A few qualitative or not-reported flows (e.g., NOx, potassium in manure, agricultural soil for manure application) rely on more general section references without exact numeric anchors, which slightly reduces traceability but remains acceptable.",
+  "metadata": {
+    "paper_name": "paper31",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper31/refined_tables.md",
+    "paper_md_path": "outputs/paper31/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 180151,
+    "response_length": 21144,
+    "images_count": 2,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper31/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 94
+  }
+}

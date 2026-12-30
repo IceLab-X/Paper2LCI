@@ -1,0 +1,419 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Cotton'",
+      "issue": "The raw material flow 'Cotton' mentioned as starting point of the T‑shirt system is not explicitly listed as a flow in the Product Stage table.",
+      "paper_locator": "Section 2.1 'Production Phase' | Sentence: 'Starting from the cotton production as the raw material of a T‑Shirt'",
+      "suggested_fix": "Add a Product Stage row for the cotton material itself (e.g. 'Cotton fibre' or 'Cotton lint') with appropriate module (A1) and evidence from Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Phosphorus in soil'",
+      "issue": "The soil nutrient phosphorus (P) used as a land-use indicator is not represented in any extracted flow.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'nutrients such as P, K, N, S and the soil organisms could be taken as the indicator to evaluate the land use impacts'",
+      "suggested_fix": "Add an A1 flow representing soil phosphorus (e.g. 'Phosphorus in soil (P)') with qualitative quantity and cite Section 2.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Potassium in soil'",
+      "issue": "The soil nutrient potassium (K) is mentioned as an indicator but has no corresponding flow in the extracted tables.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'nutrients such as P, K, N, S'",
+      "suggested_fix": "Add an A1 flow for 'Potassium in soil (K)' with evidence from Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Nitrogen in soil'",
+      "issue": "Soil nitrogen (N) as a land-use indicator is not explicitly captured as a separate flow; only nitrate and N2O are present.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'nutrients such as P, K, N, S'",
+      "suggested_fix": "Add an A1 flow 'Nitrogen in soil (N)' distinct from fertilizer and nitrate emissions, citing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Sulfur in soil'",
+      "issue": "Soil sulfur (S) is listed among key nutrients but is not represented in the extracted inventory.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'nutrients such as P, K, N, S'",
+      "suggested_fix": "Add an A1 flow 'Sulfur in soil (S)' with qualitative quantity and Section 2.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Irrigation water'",
+      "issue": "Irrigation water is discussed explicitly but only a generic 'Water (for cultivation)' flow is present; the link to irrigation is not made explicit.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'The cotton cultivation needs irrigation especially in the dried regions.'",
+      "suggested_fix": "Clarify the existing 'Water (for cultivation)' row name to 'Irrigation water' or add an alias/annotation so it clearly covers irrigation water as described in Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Surface water'",
+      "issue": "Surface water as a specific source affected by irrigation is not represented as a distinct flow.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'The excessive irrigation from surface water could alter the hydro-morphological characteristics...'",
+      "suggested_fix": "Add an A1 flow 'Surface water abstraction/impact' with evidence from Section 2.1 to reflect this specific water source."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Groundwater'",
+      "issue": "Groundwater withdrawal and contamination are discussed but there is no explicit groundwater flow in the tables.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'Besides, ground water withdrawal could lead to lowering the water table, contamination of heavy metals...'",
+      "suggested_fix": "Add an A1 flow 'Groundwater withdrawal/impact' with qualitative quantity and cite Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Tractor use'",
+      "issue": "'Tractor use' is mentioned as a distinct activity but only fossil fuel and CO2 are listed; the mechanical operation itself is not captured as a flow.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'Energy is needed for running tractor and water-pump during ploughing and irrigation.'",
+      "suggested_fix": "Add an A1 flow 'Tractor use / field operations' or clarify in the rationale of fossil fuel flows that they cover tractor operation as per Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Water pump use'",
+      "issue": "Water-pump operation is described but not represented as a separate flow; only electricity is listed.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'On the other hand, water-pump is run by electricity.'",
+      "suggested_fix": "Add an A1 flow 'Water pump operation' or explicitly link the existing electricity flow to water-pump use in the flow name or rationale."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Solar energy'",
+      "issue": "Solar energy is mentioned as a potential renewable electricity source but no corresponding flow appears in the tables.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'If the electricity produces from renewable sources such as solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add optional A1/B6 background flows for 'Solar energy (electricity source)' and other renewables if the scenario analysis intends to distinguish them, citing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wind energy'",
+      "issue": "Wind energy as a possible electricity source is not represented in the extracted flows.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...renewable sources such as solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add a background energy-source flow 'Wind energy (electricity source)' if relevant to the modeled scenarios, with Section 2.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Geothermal energy'",
+      "issue": "Geothermal energy is listed among renewable electricity sources but has no corresponding flow.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add a background flow 'Geothermal energy (electricity source)' if the LCI distinguishes electricity mixes, citing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wave energy'",
+      "issue": "Wave energy is mentioned as a renewable source but is absent from the inventory tables.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add a background flow 'Wave energy (electricity source)' or clarify in notes that all renewables are aggregated, referencing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Hydropower'",
+      "issue": "Hydropower is cited as a renewable electricity source but not represented as a flow.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add a background flow 'Hydropower (electricity source)' or document aggregation into a generic renewable electricity mix, citing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Biomass energy'",
+      "issue": "Biomass energy is mentioned as a renewable source but not captured in the extracted LCI.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...solar, wind, geothermal, wave, hydro or biomass sources...'",
+      "suggested_fix": "Add a background flow 'Biomass-based electricity' or clarify aggregation into generic electricity, with Section 2.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Carbon dioxide'",
+      "issue": "CO2 is split into several stage-specific flows (cultivation, manufacturing, transport, EoL) but there is no generic CO2 flow corresponding to the paper’s general discussion of CO2 emissions.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'The combustion of fossil fuels emit the CO2 that has the potential contribution to the global warming.'",
+      "suggested_fix": "Ensure that all CO2 emissions discussed in the text are mapped to explicit stage-specific flows and, if needed, add a generic 'Carbon dioxide (total)' flow with clear aggregation rules."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Sulfur dioxide'",
+      "issue": "SO2 is represented in cultivation, manufacturing, transport, and EoL, but there is no generic SO2 flow matching the broader discussion of acidification potential.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'burning fossil fuel also emit some other gases such as SO2, NOx etc cause for acid rain.'",
+      "suggested_fix": "Document that the various stage-specific SO2 flows together cover the paper’s SO2 discussion, or add a total SO2 flow with aggregation guidance."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Nitrogen oxides'",
+      "issue": "NOx is present in several stage-specific rows but not clearly linked to the generic 'Nitrogen oxides' flow in the frozen list.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: '...emit some other gases such as SO2, NOx etc cause for acid rain.'",
+      "suggested_fix": "Clarify in notes or aliases that 'NOx (from cultivation/manufacturing/transport)' collectively represent the 'Nitrogen oxides' flow from the paper."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Methane'",
+      "issue": "Methane is represented only as CH4 from landfill and cultivation; the generic 'Methane' flow in the frozen list is not explicitly tied to these rows.",
+      "paper_locator": "Section 2.1 'Production Phase' and Section 2.4 'Recycling Phase' | Texts: '...green house gas such as CH4 emission.' and 'Methane (CH4) and CO2 are the major GHGs emitted...'",
+      "suggested_fix": "Add aliases in the existing CH4 rows to link them to the generic 'Methane' flow in the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Nitrous oxide'",
+      "issue": "N2O is present as an A1 emission but the frozen list’s generic 'Nitrous oxide' flow is not explicitly cross-referenced.",
+      "paper_locator": "Section 2.1 'Production Phase' | Text: 'The applied nitrogen fertilizer emits green house gas N2O to the atmosphere...'",
+      "suggested_fix": "Ensure the A1 'N2O' row includes an alias or note that it covers the 'Nitrous oxide' flow from the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wood-based fibre'",
+      "issue": "'Wood-based fibre' water use is discussed in the industrial phase but there is no corresponding material or water-use flow in the Product/Industrial Stage tables.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Reference [22] reported that wood-based fiber needs 20 m3 water during processing...'",
+      "suggested_fix": "Add an A3 flow for 'Wood-based fibre processing water use' or clarify whether this example is outside the modeled T‑shirt system."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Standard coal equivalent'",
+      "issue": "The large energy consumption expressed as 'standard coal equivalent' for the dyeing industry is not represented as a flow.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'this industry annually consumes significant amount 68.67 million tons of standard coal equivalent energy.'",
+      "suggested_fix": "Add an A3 flow 'Standard coal equivalent energy use (sectoral reference)' or explain in notes why this benchmark is not included in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Sodium sulphate'",
+      "issue": "The specific dye chemical Sodium sulphate (Na2SO4) is only represented in an aggregated 'Dyes and chemicals' flow, not as its own line as in the frozen list.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'The used dyes and chemicals such as Sodium sulphate (Na2SO4), Soda ash (Na2CO3), Caustic soda (NaOH), Reactive Black 5, NaCl...'",
+      "suggested_fix": "Either (a) split 'Dyes and chemicals' into separate flows for Na2SO4, Na2CO3, NaOH, Reactive Black 5, and NaCl, or (b) explicitly document in the 'Dyes and chemicals' row that it aggregates these named substances."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Soda ash'",
+      "issue": "Soda ash (Na2CO3) is not separately listed; it is only implicitly included in 'Dyes and chemicals'.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Soda ash (Na2CO3)'",
+      "suggested_fix": "Add a distinct A3 flow 'Soda ash (Na2CO3)' or clarify aggregation under 'Dyes and chemicals' with explicit mention of Na2CO3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Caustic soda'",
+      "issue": "Caustic soda (NaOH) is not represented as its own flow, despite being singled out in the text.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Caustic soda (NaOH)'",
+      "suggested_fix": "Add an A3 flow 'Caustic soda (NaOH)' or explicitly state that it is part of the aggregated 'Dyes and chemicals' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Reactive Black 5'",
+      "issue": "Reactive Black 5 is not separately listed; it is only implied within 'Dyes and chemicals'.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Reactive Black 5, NaCl are highly polluting compounds'",
+      "suggested_fix": "Add an A3 flow 'Reactive Black 5' or document that it is included in the aggregated 'Dyes and chemicals' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Sodium chloride'",
+      "issue": "Sodium chloride (NaCl) is not explicitly represented as a separate flow.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Reactive Black 5, NaCl are highly polluting compounds'",
+      "suggested_fix": "Add an A3 flow 'Sodium chloride (NaCl)' or clarify its inclusion in 'Dyes and chemicals'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater'",
+      "issue": "Industrial wastewater is represented as 'Contaminated wastewater and effluents', but the generic 'Wastewater' flow from the frozen list is not clearly mapped.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'The untreated metal and dyes effluents greatly influence on Biological Oxygen Demand (BOD), Dissolved Oxygen (DO), Chemical Oxygen Demand (COD)...'",
+      "suggested_fix": "Clarify that the A3 'Contaminated wastewater and effluents' row covers the 'Wastewater' flow, and add aliases 'wastewater/effluents' to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Biological Oxygen Demand'",
+      "issue": "BOD is discussed as an affected parameter but is not represented as a flow or indicator in the tables.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: '...greatly influence on Biological Oxygen Demand (BOD), Dissolved Oxygen (DO), Chemical Oxygen Demand (COD)...'",
+      "suggested_fix": "Add an A3 flow or indicator row for 'Biological Oxygen Demand (BOD)' associated with wastewater, or document why these water-quality indicators are not included in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Dissolved Oxygen'",
+      "issue": "Dissolved Oxygen (DO) is mentioned but not represented as a flow or indicator.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Dissolved Oxygen (DO)'",
+      "suggested_fix": "Add an A3 indicator flow 'Dissolved Oxygen (DO)' linked to wastewater impacts, or explain its omission."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Chemical Oxygen Demand'",
+      "issue": "Chemical Oxygen Demand (COD) is discussed but not captured as a flow or indicator.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Chemical Oxygen Demand (COD)'",
+      "suggested_fix": "Add an A3 flow 'Chemical Oxygen Demand (COD)' or clarify that COD is treated only at impact-assessment level, not as an inventory flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Volatile organic compounds'",
+      "issue": "VOC are mentioned as part of wastewater impacts but not represented as a separate emission flow.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'Temperature and Volatile Organic Compounds (VOC) those severely inhibit the metabolic activities in aquatic environment.'",
+      "suggested_fix": "Add an A3 flow 'Volatile organic compounds (VOC)' associated with industrial effluents."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Detergent'",
+      "issue": "Detergent appears in the consumer phase and in automobile washing, but the frozen list’s 'Detergent' flow (industrial-phase context) is not clearly mapped.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'automobile washing water is contaminated with petroleum and detergent cause the water pollution and eutrophication.'",
+      "suggested_fix": "Ensure that the A4 'Detergent (from automobile washing)' and B2 'Detergent' rows are linked via aliases to the generic 'Detergent' flow in the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Petroleum in washing water'",
+      "issue": "Petroleum contamination from automobile washing is represented in A4, but the frozen list’s specific 'Petroleum in washing water' flow is not explicitly named that way.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'automobile washing water is contaminated with petroleum and detergent'",
+      "suggested_fix": "Rename or alias the A4 petroleum-related flow to 'Petroleum in washing water' to match the frozen list terminology."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Automobile fuel'",
+      "issue": "Automobile fuel use is represented only as 'Fossil fuel' in A4; the specific 'Automobile fuel' flow from the frozen list is not clearly mapped.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'The fuel types of vehicles used for transporting finished T‑Shirt are also a considerable indicator...'",
+      "suggested_fix": "Rename the A4 'Fossil fuel' row to 'Automobile fuel (fossil)' or add an alias to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Chlorofluorocarbons'",
+      "issue": "CFC emissions are represented in A3 and A4 as 'CFC emissions', but the generic 'Chlorofluorocarbons' flow is not explicitly linked.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: '...emitting green house gas CO2 and CFC.'",
+      "suggested_fix": "Add aliases 'Chlorofluorocarbons (CFCs)' to the relevant CFC emission rows to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Carbon monoxide'",
+      "issue": "CO is present in A3 and A4, but the frozen list’s 'Carbon monoxide' flow is not explicitly referenced.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: 'The toxic CO, NOx, hydrocarbon, particles and metals are also released during the emission.'",
+      "suggested_fix": "Ensure the CO rows include 'Carbon monoxide (CO)' in the flow name or alias to align with the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Hydrocarbons in exhaust'",
+      "issue": "Hydrocarbons from exhaust are represented as 'Hydrocarbon' in A4, but the frozen list’s more specific 'Hydrocarbons in exhaust' is not clearly mapped.",
+      "paper_locator": "Section 2.2 'Industrial Phase' | Text: '...hydrocarbon, particles and metals are also released during the emission.'",
+      "suggested_fix": "Rename the A4 'Hydrocarbon' flow to 'Hydrocarbons in exhaust' or add an alias to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Particulate matter'",
+      "issue": "Particles/fine particles are present in A4 and EoL, but the generic 'Particulate matter' flow is not explicitly referenced.",
+      "paper_locator": "Section 2.2 'Industrial Phase' and Section 2.4 'Recycling Phase' | Texts: 'particles and metals are also released' and 'fine particles etc.'",
+      "suggested_fix": "Add aliases 'Particulate matter' to the 'Particles' and 'Fine particles' rows to align with the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Textile waste'",
+      "issue": "Textile/clothing waste generation is discussed but there is no explicit 'Textile waste' flow; only downstream treatments (collection, landfill, incineration, recycling) are listed.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'Globally there are many millions of tons textile wastes are generating every year.'",
+      "suggested_fix": "Add a C1–C4 aggregated flow 'Textile waste generation' or 'Clothing waste' to represent the waste stream entering EoL treatments."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Landfill of clothing'",
+      "issue": "Landfilling is represented as 'Landfilling of clothing waste' in C4, but the frozen list’s 'Landfill of clothing' flow is not explicitly cross-referenced.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'Land filling of Clothing materials has different detrimental effects on environment...'",
+      "suggested_fix": "Ensure the C4 landfill row includes 'Landfill of clothing' as an alias to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Incineration of clothing waste'",
+      "issue": "Incineration is represented as 'Incineration of clothing waste' in C3/C4, but the frozen list’s flow name is not explicitly linked.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'Incineration the most prominent another types clothing waste treatment process...'",
+      "suggested_fix": "Add an alias 'Incineration of clothing waste' to the C3/C4 incineration row to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Furan'",
+      "issue": "Furan emissions are represented in C3/C4, but the frozen list’s 'Furan' flow is not explicitly cross-referenced.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: '...also emit furan and dioxin gases, SO2, HCl, fine particles etc.'",
+      "suggested_fix": "Ensure the C3/C4 'Furan' row includes an alias matching the frozen list entry."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Hydrogen chloride'",
+      "issue": "HCl emissions are represented in C3/C4, but the frozen list’s 'Hydrogen chloride' flow is not explicitly linked.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'SO2, HCl, fine particles etc.'",
+      "suggested_fix": "Rename or alias the C3/C4 'HCl' row to 'Hydrogen chloride (HCl)' to align with the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Mercury in fly ash'",
+      "issue": "Mercury (Hg) is represented as an emission in C3/C4, but the specific 'Mercury in fly ash' flow is not clearly indicated.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'The residual flying ash is contaminated with different sorts of heavy metals such as Mercury (Hg)...'",
+      "suggested_fix": "Clarify in the C3/C4 'Mercury (Hg)' row that it refers to mercury in fly ash, matching the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Lead in fly ash'",
+      "issue": "Lead (Pb) is present as a C3/C4 emission, but the 'Lead in fly ash' context is not explicit.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'Lead (Pb), Cadmium (Cd) etc.'",
+      "suggested_fix": "Clarify in the C3/C4 'Lead (Pb)' row that it is associated with fly ash from incineration, aligning with the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Cadmium in fly ash'",
+      "issue": "Cadmium (Cd) is present as a C3/C4 emission, but the 'Cadmium in fly ash' context is not explicit.",
+      "paper_locator": "Section 2.4 'Recycling Phase' | Text: 'Cadmium (Cd) etc.'",
+      "suggested_fix": "Clarify in the C3/C4 'Cadmium (Cd)' row that it is associated with fly ash from incineration, aligning with the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Cultivation'",
+      "issue": "'Cultivation' appears as a sub-activity under WATER input in Figure 1 but is not represented as a process/flow; only its inputs and outputs are listed.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'PRODUCTION PHASE' under WATER input: 'Cultivation'",
+      "suggested_fix": "Optionally add a process-level flow or note for 'Cultivation' to make the linkage between activity and associated inputs/outputs explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Fertilization'",
+      "issue": "'Fertilization' is shown in Figure 1 but not represented as a distinct activity or flow; only fertilizer as a material is listed.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'PRODUCTION PHASE' under WATER input: 'Fertilization'",
+      "suggested_fix": "Clarify that the A1 'Fertilizer' flow covers the 'Fertilization' activity in Figure 1, or add an explicit 'Fertilization process' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Washing'",
+      "issue": "Washing appears as an activity in Figure 1 but is only indirectly represented via water, electricity, detergent, and chemicals flows; there is no explicit 'Washing' process flow.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'CONSUMER PHASE' under CHEMICALS input: 'Washing'",
+      "suggested_fix": "Add a B2 process flow 'Washing' with links to its input/output flows, or clearly state in notes that washing is represented only through its resource/emission flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Ironing'",
+      "issue": "Ironing is shown in Figure 1 but not represented as a separate process flow; only electricity is captured.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'CONSUMER PHASE' under CHEMICALS input: 'Ironing'",
+      "suggested_fix": "Add a B2 process flow 'Ironing' or clarify that ironing is represented solely via electricity and CO2 flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Collection of clothing waste'",
+      "issue": "Collection is represented in C2, but the frozen list’s 'Collection of clothing waste' flow is not explicitly cross-referenced.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'RECYCLING PHASE' under LABOR input: 'Collection'",
+      "suggested_fix": "Ensure the C2 'Collection of clothing waste' row name exactly matches the frozen list entry or add an alias."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Landfilling of clothing waste'",
+      "issue": "Landfilling is represented in C4, but the frozen list’s 'Landfilling of clothing waste' flow is not explicitly linked.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'RECYCLING PHASE' under LABOR input: 'Land-filling'",
+      "suggested_fix": "Align the C4 landfill row name with the frozen list wording 'Landfilling of clothing waste'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Industrial Phase | Flow Name='Industrial processing energy use'",
+      "issue": "Processing, manufacturing, packaging, transportation, and distribution are mentioned in Figure 1 as energy-using sub-activities, but only some are represented as flows (e.g., packaging, transportation); 'Processing' and 'Manufacturing' energy use are not explicit flows.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'INDUSTRIAL PHASE' under ENERGY input: 'Processing', 'Manufacturing', 'Packaging', 'Transportation', 'Distribution'",
+      "suggested_fix": "Add A3 flows for 'Processing energy use' and 'Manufacturing energy use', or clarify that the generic 'Energy (for processing)' row aggregates all industrial energy uses shown in Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Phosphate emissions'",
+      "issue": "Phosphate emissions (PO4−) are represented in A3 and B2, but the frozen list’s generic 'Phosphate emissions' flow is not explicitly linked.",
+      "paper_locator": "Figure 1: Sustainability assessment of a T‑Shirt | LCI 'CONSUMER PHASE' outputs: 'PO4− ; Detergent, CO2 emissions'",
+      "suggested_fix": "Ensure that all PO4− rows include an alias 'Phosphate emissions (PO4−)' to match the frozen list."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows are grounded in the paper text or Figure 1; none appear fabricated, so groundedness is scored 5.\n\nConsistency: Stage/module assignments closely follow the Universal LCA Taxonomy and the paper’s own phase structure (Production→A1, Industrial→A3, Transport→A4, Consumer washing/ironing→B2, Recycling/landfill/incineration→C2–C4, and beyond-use recycling options→D). No clear misclassifications were found, so consistency is scored 5.\n\nAccuracy: Quantities are uniformly 'not reported', which matches the qualitative nature of the source; units are left blank rather than invented. Flow names and evidence snippets correctly reflect the paper, so accuracy is scored 5.\n\nTraceability: Most rows provide clear section/paragraph or Figure 1 references that are easy to locate. A few rows rely on more interpretive rationale (e.g., NO3− typo, biomass, metals) but still cite the relevant sentences. Overall traceability is good but not perfect, so scored 4.\n\nCoverage: Of 70 frozen-list flows, a noticeable minority are either missing as explicit rows (e.g., soil nutrients P/K/N/S, wood-based fibre, standard coal equivalent, BOD/DO/COD, VOC, textile waste) or only implicitly covered via aggregation without clear aliasing. This corresponds to a small-to-moderate fraction of missing or weakly mapped flows, so coverage is scored 4.",
+  "metadata": {
+    "paper_name": "paper107",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper107/refined_tables.md",
+    "paper_md_path": "outputs/paper107/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 122878,
+    "response_length": 30057,
+    "images_count": 1,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper107/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 70
+  }
+}

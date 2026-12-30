@@ -1,0 +1,12 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Ammonia | Table 1, row "Ammonia Production Unit", column "Final Product (s)", cell text: "Ammonia *" | A1-A3 | 147.5 | Ktonnes | Table 1, row "Ammonia Production Unit", column "Maximum Annual Production the Last 15 Years (in Ktonnes)", cell text: "147.5" |
+| Nitric Acid | Table 1, row "Nitric Acid and Nitrate Fertilizers Production Unit", column "Final Product (s)", cell text: "Nitric Acid *" | A1-A3 | 224.7 | Ktonnes | Table 1, row "Nitric Acid and Nitrate Fertilizers Production Unit", column "Maximum Annual Production the Last 15 Years (in Ktonnes)", cell text: "224.7" |
+| Solution of Ammonium Nitrate | Table 1, row "Nitric Acid and Nitrate Fertilizers Production Unit", column "Final Product (s)", cell text: "Solution of Ammonium Nitrate *" | A1-A3 | 273.7 | Ktonnes | Table 1, row "Nitric Acid and Nitrate Fertilizers Production Unit", column "Maximum Annual Production the Last 15 Years (in Ktonnes)", cell text: "273.7" |
+| Sulfuric Acid | Table 1, row "Sulfuric Acid Production Unit", column "Final Product (s)", cell text: "Sulfuric Acid *" | A1-A3 | 373.0 | Ktonnes | Table 1, row "Sulfuric Acid Production Unit", column "Maximum Annual Production the Last 15 Years (in Ktonnes)", cell text: "373.0" |
+| Phosphoric Acid | Table 1, row "Phosphoric Acid Production Unit", column "Final Product (s)", cell text: "Phosphoric Acid *" | A1-A3 | 65.6 | Ktonnes | Table 1, row "Phosphoric Acid Production Unit", column "Maximum Annual Production the Last 15 Years (in Ktonnes)", cell text: "65.6" |
+| Transportation of first raw materials | Figure 3: Boundaries of the life cycle assessment (LCA) study., input box on the left: "First Raw Material Extraction & Transportation" | A2 | | | `not reported` |
+| CO2 | Section 4, paragraph 1: "...climate change, associated with GHG emissions, was proven to have significant importance, mostly because of the CO2 emissions (mainly from fossil fuels used in ammonia production and in the reaction of phosphorite with sulfuric acid [6])..." | A1-A3 | | | `not reported` |
+| N2O | Section 4, paragraph 1: "...and N2O emissions, derived during the production of nitric acid, which is used in nitrate fertilizers and ammonium nitrate production [11,29]." | A1-A3 | | | `not reported` |

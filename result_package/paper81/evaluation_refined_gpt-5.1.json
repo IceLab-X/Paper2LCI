@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Module='D' | Flow Name='fly ash from hard coal furnace'",
+      "issue": "The avoided-product flow is correctly grounded in the text, but the quantification fields are left blank and the evidence is given only as a narrative reference to Section 2 without any numeric value or modelling detail. This makes the entry non-reproducible as an LCI flow.",
+      "paper_locator": "Section 2, Methods: paragraph 'In the LCA model with system expansion approach, it is assumed that fly ash from the analysed WtE technologies substitutes the fly ash from hard coal furnace...'",
+      "suggested_fix": "Either (a) add the quantitative substitution amount and unit used in the LCA model, with a precise locator (e.g., supplementary data or model description), or (b) explicitly mark the flow as qualitative-only and remove the empty quantity/unit fields to avoid implying a missing numeric value."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Module='D' | Flow Name='gravel'",
+      "issue": "The substitution of gravel by slag is mentioned in the text, but the extracted row has no quantity or unit and cites only a general sentence. Without a numeric reference or pointer to a dataset, the flow cannot be verified or used quantitatively.",
+      "paper_locator": "Section 2, Methods: paragraph '...the slag substitutes the gravel in construction activities [45]...'",
+      "suggested_fix": "Provide the quantitative substitution ratio (e.g., kg slag per kg gravel) and unit as implemented in the LCA model, with a clear reference (table/appendix or dataset description). If such data are not available in the paper, flag the row as qualitative and omit numeric fields."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Module='D' | Flow Name='metals from virgin raw materials'",
+      "issue": "The avoided production of primary metals is described textually, but the extracted row lacks any numeric quantity or unit and only references a narrative sentence. This prevents reproducible checking of the substitution credit.",
+      "paper_locator": "Section 2, Methods: paragraph '...and secondary lead and zinc substitute the same metals from virgin raw materials.'",
+      "suggested_fix": "Include the quantitative amount of primary metals assumed to be substituted (e.g., kg lead and kg zinc per functional unit) with units and a precise data source reference, or clearly mark the row as qualitative-only and remove empty numeric fields to avoid implying missing data."
+    }
+  ],
+  "notes": "Coverage is perfect: all 34 flows from the frozen list appear in the extracted C3 table (often twice, for incineration and gasification). No hallucinated flows were found; even the Module D avoided products are explicitly described in Section 2 and Figures 1–2. Quantities and units for all Table 1-based flows match exactly, including zeros, so Accuracy is high.Traceability is generally strong for Table 1-derived rows but weaker for Module D, where no quantitative evidence is provided.",
+  "metadata": {
+    "paper_name": "paper81",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper81/refined_tables.md",
+    "paper_md_path": "outputs/paper81/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 112486,
+    "response_length": 7985,
+    "images_count": 7,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper81/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 34
+  }
+}

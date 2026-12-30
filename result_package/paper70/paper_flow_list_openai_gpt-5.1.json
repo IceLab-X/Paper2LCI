@@ -1,0 +1,230 @@
+{
+  "total_flows": 32,
+  "flows": [
+    {
+      "flow_name": "Cassava root",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Cassava root\" | Col: \"Unit\" / \"Volume\" | Snippet: \"Cassava root – kg – 3.421\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch & (b) Corn Starch | Row: \"Tap water\" | Col: \"Unit\" / \"Volume\" | Snippet: \"Tap water – kg – 14.75\" and \"Tap water – kg – 0.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Sulfur\" | Col: \"Volume\" | Snippet: \"Sulfur – kg – 0.00005\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (a) Cassava Starch and (e) Polyvinyl Acetate | Row: \"Hydrogen peroxide\" | Col: \"Volume\" | Snippet: \"Hydrogen peroxide – kg – 0.00001\" and \"Hydrogen peroxide – kg – 0.03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Phosphoric acid\" | Col: \"Volume\" | Snippet: \"Phosphoric acid – kg – 0.00001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydrogen sulfate",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Sodium hydrogen sulfate\" | Col: \"Volume\" | Snippet: \"Sodium hydrogen sulfate – kg – 0.00006\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soda ash, dense",
+      "aliases": [
+        "Soda ash,dense"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Soda ash,dense\" | Col: \"Volume\" | Snippet: \"Soda ash,dense – kg – 0.00031\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petrol, unleaded",
+      "aliases": [
+        "Petrol,unleaded"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Petrol,unleaded\" | Col: \"Volume\" | Snippet: \"Petrol,unleaded – kg – 0.00004\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (a) Cassava Starch and (b) Corn Starch | Rows: \"Diesel\" | Col: \"Unit\" / \"Volume\" | Snippet: \"Diesel – kg – 0.00264\" and \"Diesel – MJ – 1.78\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy fuel oil",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Heavy fuel oil\" | Col: \"Volume\" | Snippet: \"Heavy fuel oil – kg – 0.01033\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Biogas\" | Col: \"Volume\" | Snippet: \"Biogas – m3 – 0.04185\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity,medium voltage"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (a) Cassava Starch, (b) Corn Starch, (c) Wheat Starch / CMC, and (e) Polyvinyl Acetate | Rows: \"Electricity,medium voltage\" | Col: \"Volume\" | Snippet: examples include \"0.17116 kWh\", \"0.45 kWh\", \"2.3 kWh\", \"1.47 kWh\", \"3.61 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, fossil",
+      "aliases": [
+        "Carbon dioxide,fossil"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (a) Cassava Starch and (e) Polyvinyl Acetate | Row: \"Carbon dioxide,fossil\" | Col: \"Volume\" | Snippet: \"0.095493 kg\" and \"1.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater, average",
+      "aliases": [
+        "Wastewater,average"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (a) Cassava Starch | Row: \"Wastewater,average\" | Col: \"Volume\" | Snippet: \"Wastewater,average – L – 14.75\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Maize starch and gluten slurry",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (b) Corn Starch | Row: \"Maize starch and gluten slurry\" | Col: \"Volume\" | Snippet: \"Maize starch and gluten slurry – kg – 3.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (b) Corn Starch, (c) Wheat Starch / CMC, and (e) Polyvinyl Acetate | Row label: \"Wastewater\" | Col: \"Volume\" | Snippet: \"Wastewater – L – 2.68\", \"3.32\", and \"12.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biowaste",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (b) Corn Starch | Row: \"Biowaste\" | Col: \"Volume\" | Snippet: \"Biowaste – kg – 0.01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wheat grain",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) Wheat Starch | Row: \"Wheat grain\" | Col: \"Volume\" | Snippet: \"Wheat grain – kg – 1.85\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, district, or industrial",
+      "aliases": [
+        "Heat,district,or industrial"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtables (c) Wheat Starch and CMC section | Row: \"Heat,district,or industrial\" | Col: \"Volume\" | Snippet: \"7 MJ\" and \"25.112 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Sodium hydroxide\" | Col: \"Volume\" | Snippet: \"Sodium hydroxide – kg – 0.31\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chloroacetic acid",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Chloroacetic acid\" | Col: \"Volume\" | Snippet: \"Chloroacetic acid – kg – 0.33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Hydrochloric acid\" | Col: \"Volume\" | Snippet: \"Hydrochloric acid – kg – 0.022\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical organics",
+      "aliases": [
+        "Chemical Organics"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Chemical Organics\" | Col: \"Unit\" / \"Volume\" | Snippet: \"Chemical Organics – P – 4E-10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfate pulp, bleached",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Sulfate pulp, bleached\" | Col: \"Volume\" | Snippet: \"Sulfate pulp, bleached – kg – 0.4275\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfate pulp, unbleached",
+      "aliases": [
+        "Sulfate pulp,unbleached"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Sulfate pulp,unbleached\" | Col: \"Volume\" | Snippet: \"Sulfate pulp,unbleached – kg – 0.0225\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NMVOC, non-methane volatile organic compounds",
+      "aliases": [
+        "NMVOC, non-methane volatile organic compounds"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"NMVOC, non-methane volatile organic compounds\" | Col: \"Volume\" | Snippet: \"kg – 0.0001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates, >10 μm",
+      "aliases": [
+        "Particulates,>10 μm"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (c) CMC section | Row: \"Particulates,>10 μm\" | Col: \"Volume\" | Snippet: \"kg – 0.0003\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Vinyl acetate",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (e) Polyvinyl Acetate | Row: \"Vinyl acetate\" | Col: \"Volume\" | Snippet: \"Vinyl acetate – kg – 0.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-ionic surfactant",
+      "aliases": [
+        "Non-ionic surfactant"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (e) Polyvinyl Acetate | Row: \"Non-ionic surfactant\" | Col: \"Volume\" | Snippet: \"Non-ionic surfactant – kg – 0.02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "VOC, volatile organic compounds",
+      "aliases": [
+        "VOC,volatile organic compounds"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (e) Polyvinyl Acetate | Row: \"VOC,volatile organic compounds\" | Col: \"Volume\" | Snippet: \"VOC,volatile organic compounds – kg – 0.02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Spent solvent mixture",
+      "aliases": [],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (e) Polyvinyl Acetate | Row: \"Spent solvent mixture\" | Col: \"Volume\" | Snippet: \"Spent solvent mixture – kg – 0.075\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hazardous waste, for incineration",
+      "aliases": [
+        "Hazardous waste,for incineration"
+      ],
+      "locator": "Table 1. LIFE CYCLE INVENTORY DATA FOR 1 KG OF BINDER PRODUCTION | Subtable (e) Polyvinyl Acetate | Row: \"Hazardous waste,for incineration\" | Col: \"Volume\" | Snippet: \"Hazardous waste,for incineration – kg – 0.02\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper70/paper.md",
+    "generated_at": "2026-03-07T01:00:50.311352",
+    "cache_path": "outputs/paper70/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

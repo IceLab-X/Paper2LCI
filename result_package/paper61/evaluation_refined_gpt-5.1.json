@@ -1,0 +1,293 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steam, purchased'",
+      "issue": "The purchased steam input reported in the paper LCI (0.33 GJ) is not present as a standalone flow in the extracted tables; only downstream allocations of total steam are listed.",
+      "paper_locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: 'Steam (purchased)' | Col: 'Amount'",
+      "suggested_fix": "Add a row in the Product Stage table for 'Steam (purchased)' with quantity 0.33 GJ and appropriate A1–A3 assignment, in addition to any allocated sub‑process splits."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steam, produced'",
+      "issue": "The produced steam input (1.73 GJ) is reported in the paper but not represented as a separate flow in the extracted tables; only its distribution by sub‑process is included.",
+      "paper_locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: 'Steam (produced)' | Col: 'Amount'",
+      "suggested_fix": "Include a Product Stage row for 'Steam (produced)' with 1.73 GJ (A1–A3), clearly linked to Table 3, in addition to the split steam flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Drinking water'",
+      "issue": "Total drinking water input (0.88 m) from Table 3 is not listed as a single aggregate flow; only its distribution across sub‑processes is present.",
+      "paper_locator": "Table 3 ... | Row: 'Drinking water' | Col: 'Amount' | Snippet: '0.88 m'",
+      "suggested_fix": "Add a Product Stage row for total 'Drinking water' (0.88 m, interpreted as m3) referencing Table 3, while keeping the allocated sub‑process rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Desalinated water'",
+      "issue": "The total desalinated water input (0.13 m) is reported in Table 3 but appears only via allocated sub‑process flows in the extracted table set.",
+      "paper_locator": "Table 3 ... | Row: 'Desalinated water' | Col: 'Amount' | Snippet: '0.13 m'",
+      "suggested_fix": "Insert a Product Stage row for 'Desalinated water' with quantity 0.13 m (m3) and A1–A3 assignment, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Compressed air'",
+      "issue": "Total compressed air input (33.94 m) from Table 3 is not represented as a single flow; only its distribution by sub‑process is included.",
+      "paper_locator": "Table 3 ... | Row: 'Compressed air' | Col: 'Amount' | Snippet: '33.94 m'",
+      "suggested_fix": "Add a Product Stage row for 'Compressed air' with 33.94 m (m3) referencing Table 3, in addition to the split flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen, gaseous'",
+      "issue": "The overall nitrogen gaseous input (3.62 m3) is reported in Table 3 but only some allocated sub‑process nitrogen flows are extracted; there is no aggregate nitrogen input row.",
+      "paper_locator": "Table 3 ... | Row: 'Nitrogen gaseous' | Col: 'Amount' | Snippet: '3.62 m3'",
+      "suggested_fix": "Create a Product Stage row for 'Nitrogen (gaseous)' with 3.62 m3 (A1–A3) referencing Table 3, alongside the allocated nitrogen flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, purchased for gas purification'",
+      "issue": "Scenario‑specific electricity inputs for gas purification (Scenarios 1–4) are present, but there is no generic flow corresponding to the frozen‑list item 'Electricity, purchased for gas purification'. Coverage requires at least one row clearly mapped to that paper row.",
+      "paper_locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Gas purification Input | Row: 'Electricity (purchased)'",
+      "suggested_fix": "Either (a) add an explicit row named 'Electricity, purchased for gas purification (Scenario 1–4)' that references the Table 5 row, or (b) annotate one of the existing scenario‑specific electricity rows as covering the Table 5 base flow in the evidence field."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Process water for gas purification'",
+      "issue": "Scenario‑specific process water inputs for gas purification are extracted, but none is explicitly linked to the frozen‑list flow 'Process water for gas purification' from Table 5.",
+      "paper_locator": "Table5 ... | Row group: Gas purification Input | Row: 'Process water'",
+      "suggested_fix": "Add a row (or clarify an existing one) explicitly labelled as 'Process water for gas purification' and reference the Table 5 row as its evidence to ensure clear coverage of the frozen‑list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water to wastewater treatment from gas purification'",
+      "issue": "The internal flow 'Water to wastewater treatment' from gas purification is present for each scenario, but none is explicitly mapped to the frozen‑list flow name; coverage requires a clear correspondence.",
+      "paper_locator": "Table5 ... | Row group: Gas purification Output | Row: 'Water to wastewater treatment'",
+      "suggested_fix": "Ensure at least one of the existing 'Water to wastewater treatment (from Gas purification, Scenario X)' rows is documented as representing the frozen‑list flow, e.g. by adding the alias in the Flow Name or evidence field."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen oxides from coking process'",
+      "issue": "NOx emissions from the coking process across scenarios are extracted, but there is no row explicitly tied to the frozen‑list flow 'Nitrogen oxides from coking process' from Table 5.",
+      "paper_locator": "Table5 ... | Row group: Coking process Main emissions | Row: 'NOx'",
+      "suggested_fix": "Add or relabel one NOx scenario row to clearly indicate it corresponds to 'Nitrogen oxides from coking process' (e.g. include that phrase in the Flow Name or evidence) and reference Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulphur oxides from coking process'",
+      "issue": "SOx emissions from the coking process are present by scenario, but none is explicitly mapped to the frozen‑list flow 'Sulphur oxides from coking process'.",
+      "paper_locator": "Table5 ... | Row group: Coking process Main emissions | Row: 'SOx'",
+      "suggested_fix": "Add or adjust a SOx scenario row so that it clearly represents 'Sulphur oxides from coking process', with Table 5 cited as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coal'",
+      "issue": "The process‑level input 'Coal' shown in Figure 1 and Figure 2 is not present as a separate flow; only 'Coal blend' is listed. The frozen list treats 'Coal' as a distinct flow that should be represented.",
+      "paper_locator": "Figure 1: Processflow diagram | Anchor: leftmost input label 'Coal' feeding Wagon tippler",
+      "suggested_fix": "Add a Product Stage row for 'Coal' (qualitative or with quantity if derivable) referencing Figure 1/Figure 2, or clarify in evidence that 'Coal blend' is intended to cover this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Raw coke oven gas'",
+      "issue": "Raw COG is shown as a distinct internal stream in Figure 1 but is not represented as a flow in the extracted tables; only purified COG and COG for heating/trading are listed.",
+      "paper_locator": "Figure 1: Processflow diagram | Streams labelled 'Raw COG' between Coke Oven Battery, Exhausters, Pre-coolers, Electric Tar Separators, Separators",
+      "suggested_fix": "Include an internal Product Stage flow 'Raw coke oven gas' (qualitative if necessary) with evidence pointing to Figure 1 to cover this frozen‑list item."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sludge'",
+      "issue": "'Sludge' from wastewater treatment to loading and storage is shown in Figure 2 and mentioned in text, but the extracted tables only include 'Sludge' as recycled input without explicitly tying it to the frozen‑list flow.",
+      "paper_locator": "Figure 2: System boundary of the process | Stream from Wastewater Treatment to Loading and Storage labelled 'Sludge'",
+      "suggested_fix": "Ensure the existing 'Sludge' row is explicitly documented as representing the Figure 2 sludge stream (e.g. by adding the figure reference in the evidence field) so that it clearly covers the frozen‑list flow."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity (produced)'",
+      "issue": "The module assignment rationale describes 'Electricity (produced)' as an energy input, but in Table 3 it is listed under 'Input' with positive amount 0.11 GJ, while physically it is an on‑site co‑product from dry quenching. The quantity itself (0.11 GJ) matches Table 3, but the conceptual direction (input vs output) is ambiguous.",
+      "paper_locator": "Table 3 ... | Row group: Input | Row: 'Electricity (produced)' | Amount 0.11 GJ; Section 2 Process description, paragraph on dry quenching: 'The absorbed heat ... is converted into electricity and low-pressure steam by a steam turbine. The produced electricity covers 30–40% of the plant's electricity demand.'",
+      "suggested_fix": "Clarify in the flow description whether 0.11 GJ is net imported electricity or internally generated electricity credited to the system; if it is produced on‑site, represent it as an output (or negative input) and adjust the rationale accordingly."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='BOD5 (biochemical oxygen demand, 5-day)'",
+      "issue": "The quantity 1.77 is correctly taken from Table 3, but the unit is left blank in the extracted table, even though the emissions‑to‑water section uses mass units (g or mg).",
+      "paper_locator": "Table 3 ... | Row group: Emissions to water | Row: 'BOD5 (biochemical oxygen demand, 5-day)' | Amount 1.77 | Uni column blank",
+      "suggested_fix": "Infer and document the most plausible unit (likely g) based on consistency with other water emissions, and explicitly note in the evidence that the unit was missing in the source and has been assumed."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater'",
+      "issue": "The unit is changed from 'm' in Table 3 to 'm3' in the extracted table based on contextual reasoning. While this is likely correct, it is an interpretation rather than a direct transcription.",
+      "paper_locator": "Table 3 ... | Row: 'Wastewater' | Amount 0.59 | Uni: 'm' (truncated)",
+      "suggested_fix": "Retain the corrected unit 'm3' but explicitly flag it as an assumption (e.g. 'interpreted as m3; source shows \"m\"') so that users are aware of the adjustment."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Process water (for Gas purification, Scenario 2)'",
+      "issue": "The unit is changed from 'm' in Table 5 to 'm3' in the extracted table. This is reasonable but not explicitly stated in the paper.",
+      "paper_locator": "Table5 ... | Row: 'Process water' | Scenario 2 value 1.36 | Unit column: 'm'",
+      "suggested_fix": "Keep 'm3' but annotate in the evidence that the original unit is 'm' and has been interpreted as cubic metres for consistency with Table 3."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Process water (for Gas purification, Scenario 3)'",
+      "issue": "Same as Scenario 2: unit changed from 'm' to 'm3' without explicit confirmation in the paper.",
+      "paper_locator": "Table5 ... | Row: 'Process water' | Scenario 3 value 1.01 | Unit: 'm'",
+      "suggested_fix": "Document the unit correction as an assumption in the evidence field to maintain transparency."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Process water (for Gas purification, Scenario 4)'",
+      "issue": "Unit changed from 'm' in Table 5 to 'm3' in the extracted table; this is inferred rather than directly stated.",
+      "paper_locator": "Table5 ... | Row: 'Process water' | Scenario 4 value 0.01 | Unit: 'm'",
+      "suggested_fix": "Explicitly note in the evidence that 'm' has been interpreted as 'm3' for consistency with other water flows."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water to wastewater treatment (from Gas purification, Scenario 1)'",
+      "issue": "The unit is corrected from 'm' in Table 5 to 'm3' in the extracted table; again this is an inference.",
+      "paper_locator": "Table5 ... | Row: 'Water to wastewater treatment' | Scenario 1 value 0.60 | Unit: 'm'",
+      "suggested_fix": "Clarify in the evidence that the unit has been standardised to 'm3' based on context, and that the source table shows 'm'."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water to wastewater treatment (from Gas purification, Scenario 2)'",
+      "issue": "Same inferred unit correction from 'm' to 'm3' as for Scenario 1.",
+      "paper_locator": "Table5 ... | Row: 'Water to wastewater treatment' | Scenario 2 value 0.91 | Unit: 'm'",
+      "suggested_fix": "Mark the unit as an interpreted 'm3' and reference the original 'm' notation in Table 5."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water to wastewater treatment (from Gas purification, Scenario 3)'",
+      "issue": "Unit changed from 'm' to 'm3' without explicit statement in the paper.",
+      "paper_locator": "Table5 ... | Row: 'Water to wastewater treatment' | Scenario 3 value 0.37 | Unit: 'm'",
+      "suggested_fix": "Indicate in the evidence that the unit has been normalised to 'm3' based on consistency with other water flows."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water to wastewater treatment (from Gas purification, Scenario 4)'",
+      "issue": "Unit corrected from 'm' to 'm3' by interpretation.",
+      "paper_locator": "Table5 ... | Row: 'Water to wastewater treatment' | Scenario 4 value 0.14 | Unit: 'm'",
+      "suggested_fix": "Document the unit correction as an assumption in the evidence field."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Sludge'",
+      "issue": "The flow is supported by text and Figure 2, but the quantification is left blank with 'not reported'. While this is honest, the evidence field does not give a precise locator (e.g. section and figure) for easy verification.",
+      "paper_locator": "Section 3.1 'Loading and storage': 'sludge from the wastewater treatment plant is mixed with the coal blend.'; Figure 2: System boundary of the process, stream labelled 'Sludge' from Wastewater Treatment to Loading and Storage",
+      "suggested_fix": "Augment the Quantification Evidence with explicit references to Section 3.1 and Figure 2, including the quoted snippet, to make the qualitative nature and location of this flow fully traceable."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Coal tar residue'",
+      "issue": "The flow is qualitative with 'not reported' quantity, but the evidence only cites a text snippet without clear section heading or additional anchors, making it slightly harder to locate.",
+      "paper_locator": "Section 3.1 'Loading and storage': 'The residues from the tar separation (coal tar residue and coal tar pitch residue) are also blended into the coal blend.'",
+      "suggested_fix": "Include the full section heading and page/paragraph context in the evidence field, and note explicitly that no quantity is provided in the paper."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Coal tar pitch residue'",
+      "issue": "Same as 'Coal tar residue': qualitative flow with minimal locator detail.",
+      "paper_locator": "Section 3.1 'Loading and storage': sentence mentioning 'coal tar pitch residue' blended into the coal blend",
+      "suggested_fix": "Expand the evidence to include section heading and the exact sentence, clarifying that the flow is unquantified in the source."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Coke dust'",
+      "issue": "The evidence notes that coke dust is mixed back into the coal blend and that its quantity is not specially accounted for, but the locator could be more precise for reproducibility.",
+      "paper_locator": "Section 3.1 'Coke quenching and screening': 'The coke dust generated during coke classification is separated and mixed back into the coal blend. As the quantity of coke dust is minor ... it is not specially accounted for in the analysis.'",
+      "suggested_fix": "Quote the full sentence and section heading in the evidence field and explicitly state that the paper does not provide a numeric value."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Residual polymerised oil'",
+      "issue": "The flow is supported by text but the evidence field only paraphrases; it lacks explicit section and sentence anchors.",
+      "paper_locator": "Section 3.1 'Light oil recovery': 'The residual polymerised oil is fed into the tar recovery process.'",
+      "suggested_fix": "Update the evidence to cite Section 3.1 'Light oil recovery' and include the exact sentence, clarifying that no quantity is reported."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Vapour'",
+      "issue": "The evidence refers generically to Figure 1 but does not specify which label or stream is used, which makes verification slower.",
+      "paper_locator": "Figure 1: Processflow diagram | Stream from 'Washing Liquids Regeneration' to 'Closed Claus Plant' labelled 'Vapour'",
+      "suggested_fix": "In the evidence field, explicitly mention 'Figure 1, stream labelled \"Vapour\" from Washing Liquids Regeneration to Closed Claus Plant' to pinpoint the source."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Reaction gases'",
+      "issue": "Similar to 'Vapour', the evidence cites Figure 1 without clearly identifying the specific stream and labels.",
+      "paper_locator": "Figure 1: Processflow diagram | Stream from 'Closed Claus Plant' to 'H2S and NH3 Scrubbers' labelled 'Reaction gases'",
+      "suggested_fix": "Clarify the figure reference in the evidence field by naming the connected units and the 'Reaction gases' label."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='excess air'",
+      "issue": "'Excess air' is mentioned in the coking process description, but the evidence field does not give a precise section heading or quote, and no quantity is provided.",
+      "paper_locator": "Section 3.1 'Coking process': 'The cleaned coke oven gas is used in excess air to heat the coke oven batteries, which causes emissions (e.g. NOx, SO2, CO2, particulate).'",
+      "suggested_fix": "Update the evidence to include the section heading and quoted sentence, and explicitly state that the paper does not quantify the amount of excess air."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='stripped water'",
+      "issue": "The evidence cites Section 2.1 but does not specify that 'stripped water' is the bottom product of the stripping column, nor does it give the exact sentence, which slightly reduces reproducibility.",
+      "paper_locator": "Section 2.1 'Gas purification process and model': 'In the scrubbers, three kinds of washing liquids are used: stripped water (the bottom product of the stripping column), de-acidified water ... and coal water ...'",
+      "suggested_fix": "Include the full quoted sentence and section heading in the evidence field to make the qualitative identification unambiguous."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='de-acidified water'",
+      "issue": "Same as 'stripped water': qualitative flow with only a high‑level reference to Section 2.1, making it less immediately verifiable.",
+      "paper_locator": "Section 2.1 'Gas purification process and model': same sentence listing 'de-acidified water' as a washing liquid",
+      "suggested_fix": "Add the exact sentence and section heading to the evidence field, noting that no quantity is reported."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='coal water'",
+      "issue": "The evidence paraphrases the description of coal water but does not provide the exact text or clear locator, which slightly hampers traceability.",
+      "paper_locator": "Section 2.1 'Gas purification process and model': '... and coal water (formed from the moisture content of the coal blend and separated from COG with the help of separators). This is used as a washing liquid in the scrubbers ...'",
+      "suggested_fix": "Quote the relevant sentence and section heading in the evidence field and state explicitly that the flow is unquantified."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Dust from separators'",
+      "issue": "The evidence mentions Section 3.1 'Loading and storage' but does not quote the sentence or provide additional anchors, making it slightly less precise.",
+      "paper_locator": "Section 3.1 'Loading and storage': 'The dust removed in the separators is added to the coal blend.'",
+      "suggested_fix": "Include the exact sentence and section heading in the evidence field, clarifying that no quantity is given in the paper."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "A2 | Flow Name='Heavy fuel oil (transport)'",
+      "issue": "The flow is qualitative with 'not reported' quantity, and the evidence only paraphrases that 'Electricity and heavy fuel oil are consumed during these two kinds of transportation' without giving the full citation.",
+      "paper_locator": "Section 3.1 'Transportation': final sentence 'Electricity and heavy fuel oil are consumed during these two kinds of transportation.'",
+      "suggested_fix": "Update the evidence to include the section heading and quoted sentence, and explicitly state that the paper does not provide a numeric value for heavy fuel oil consumption."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "A2 | Flow Name='Electricity (transport)'",
+      "issue": "Same as 'Heavy fuel oil (transport)': qualitative flow with minimal locator detail.",
+      "paper_locator": "Section 3.1 'Transportation': same sentence mentioning electricity consumption during transportation",
+      "suggested_fix": "Add the exact sentence and section heading to the evidence field and note that the quantity is not reported in the paper."
+    }
+  ],
+  "notes": "Overall, the extracted LCI table set is rich and closely aligned with the paper, with many calculated sub‑process allocations that are well documented. Coverage is strong but not perfect because several aggregate flows from the frozen list (notably total steam, water, compressed air, nitrogen, and some Table 5 items) are only represented via decomposed or scenario‑specific rows without an explicit mapping back to the original flow names. Module assignments are consistent with the cradle‑to‑gate boundary and the Universal LCA Taxonomy. Most numeric values match the paper; the main accuracy issues are unit normalisations and one missing unit. Traceability is generally good, especially where tables are cited, but qualitative/internal flows derived from text and figures would benefit from more precise locators and explicit statements that quantities are not reported.",
+  "metadata": {
+    "paper_name": "paper61",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper61/refined_tables.md",
+    "paper_md_path": "outputs/paper61/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 168359,
+    "response_length": 22886,
+    "images_count": 12,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper61/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 47
+  }
+}

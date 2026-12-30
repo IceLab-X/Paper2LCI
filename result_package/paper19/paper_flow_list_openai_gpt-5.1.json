@@ -1,0 +1,394 @@
+{
+  "total_flows": 45,
+  "flows": [
+    {
+      "flow_name": "Electrolyte",
+      "aliases": [
+        "Electrolyte 85.1%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: large pie-slice label | Snippet: \"Electrolyte 85.1%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tank",
+      "aliases": [
+        "Tank 10.2%",
+        "Electrolyte tank"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: pie-slice and stacked bar labels | Snippet: \"Tank 10.2%\" and \"Electrolyte tank\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Periphery",
+      "aliases": [
+        "Periphery 1.6%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Periphery, 1.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Stack frame",
+      "aliases": [
+        "Stack frame 0.4%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Stack frame, 0.4%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cell frame and gasket",
+      "aliases": [
+        "Cell frame & gasket 0.2%",
+        "Gasket & frame"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Cell frame & gasket, 0.2%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Current collector",
+      "aliases": [
+        "Current collector 0.6%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Current collector, 0.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Bipolar plate",
+      "aliases": [
+        "Bipolar plate 1.7%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Bipolar plate, 1.7%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrode",
+      "aliases": [
+        "Electrode 0.1%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Electrode, 0.1%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Membrane",
+      "aliases": [
+        "Membrane 0.05%"
+      ],
+      "locator": "Figure 1: Composition (in wt %) of a VRFB module with an energy capacity of 8.3 MWh and a rated power of 1 MW | Anchor: stacked bar right side | Snippet: \"Membrane, 0.05%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pumps",
+      "aliases": [
+        "Pumps"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend top-right | Snippet: \"Pumps\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Heat exchanger",
+      "aliases": [
+        "Heat exchanger"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend top-right | Snippet: \"Heat exchanger\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Inverter and battery management system",
+      "aliases": [
+        "Inverter & BMS",
+        "Inverter & BMS (process control system; PCS)",
+        "inverter and battery management system"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend top-right | Snippet: \"Inverter & BMS\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pipes",
+      "aliases": [
+        "Pipes"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend top-right | Snippet: \"Pipes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gasket",
+      "aliases": [
+        "Gasket & cell frame",
+        "gaskets"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend mid-right | Snippet: \"Gasket & cell frame\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Stack frame (power components)",
+      "aliases": [
+        "Stack frame"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend mid-right | Snippet: \"Stack frame\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrolyte production acid",
+      "aliases": [
+        "Acid"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, electrolyte production section | Snippet: \"Acid\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity demand",
+        "electricity consumption",
+        "electricity input required for rebalancing the electrolyte"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, V2O5 production and iron production sections | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Process heat",
+      "aliases": [
+        "heat",
+        "process heat"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, V2O5 production from cast iron | Snippet: \"heat\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid oxygen",
+      "aliases": [
+        "Oxygen, liquid"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, both V2O5 and iron production sections | Snippet: \"Oxygen, liquid\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Quicklime",
+      "aliases": [
+        "Quicklime",
+        "Lime"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, iron production section | Snippet: \"Lime\" and \"Quicklime\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Magnetite ore mining",
+      "aliases": [
+        "Magnetite mining",
+        "mining of the magnetite ore"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, iron production section | Snippet: \"Magnetite mining\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Direct emissions from iron and steelmaking",
+      "aliases": [
+        "Dir. emission & other",
+        "direct CO2 emissions from the iron- and steelmaking processes"
+      ],
+      "locator": "Figure 3: Breakdown of environmental impacts from VRFB manufacturing to battery components and upstream processes without the use of recycled materials | Anchor: legend lower-right, both V2O5 and iron production sections | Snippet: \"Dir. emission & other\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrolyte volume",
+      "aliases": [
+        "electrolyte volume of 202 m3"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"The considered 8.3 MWh system requires an electrolyte volume of 202 m3\" | Extra anchor: \"tank capacity of 300 m3\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electrolyte tank",
+      "aliases": [
+        "tanks made of glass fiber",
+        "electrolyte tank"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"The electrolyte is stored in tanks made of glass fiber\" | Extra anchor: \"at least one for the positive and one for the negative side\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Centrifugal pumps",
+      "aliases": [
+        "centrifugal pumps",
+        "Pump"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"Each electrolyte circuit requires two centrifugal pumps\" | Extra anchor: \"pipes with a length of 30 m\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Pipes",
+      "aliases": [
+        "pipes with a length of 30 m",
+        "another 5 m of pipes per stack"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"pipes with a length of 30 m from the tanks to the cells ... plus another 5 m of pipes per stack\" | Extra anchor: \"Each electrolyte circuit requires\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cables",
+      "aliases": [
+        "14 m of cable per stack",
+        "cables"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"an average of 14 m of cable is required per stack\" | Extra anchor: \"According to the stack geometry\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Battery management system",
+      "aliases": [
+        "battery management system",
+        "process control system; PCS"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"The peripheral components comprise one heat exchanger, the inverter, and battery management system (also process control system; PCS).\" | Extra anchor: \"peripheral components\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Vanadium pentoxide",
+      "aliases": [
+        "vanadium pentoxide (V2O5)",
+        "V2O5"
+      ],
+      "locator": "Section 2.2. VRFB Model (Manufacturing Phase) | Snippet: \"the vanadium pentoxide (V2O5) for the electrolyte is assumed to be produced in South Africa\" | Extra anchor: \"produced in South Africa\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Titanomagnetite ore",
+      "aliases": [
+        "titanomagnetite ores"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"vanadium obtained from titanomagnetite ores, the principal source of industrial V2O5\" | Extra anchor: \"ore is processed in a first step\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Vanadium containing pig iron",
+      "aliases": [
+        "vanadium containing pig iron"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"The ore is processed in a first step to produce vanadium containing pig iron\" | Extra anchor: \"electric arc furnace\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "steel",
+        "steel parts"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"processed in an electric arc furnace to steel and a vanadium bearing slag\" | Extra anchor: \"vanadium bearing slag\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Vanadium bearing slag",
+      "aliases": [
+        "vanadium bearing slag",
+        "slag with an elevated vanadium content of around 25%"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"a vanadium bearing slag (as a byproduct of steel manufacturing). From this slag with an elevated vanadium content of around 25%, vanadium pentoxide can be extracted\" | Extra anchor: \"acid leaching processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium sulfate",
+      "aliases": [
+        "ammonium sulfate"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"subsequent leaching with ammonium sulfate and sulfuric acid\" | Extra anchor: \"acid leaching processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "sulfuric acid"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"subsequent leaching with ammonium sulfate and sulfuric acid\" | Extra anchor: \"ammonium polyvanadate\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium polyvanadate",
+      "aliases": [
+        "ammonium polyvanadate"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"The resulting ammonium polyvanadate is then converted into high-purity vanadium pentoxide via roasting\" | Extra anchor: \"residual slag is landfilled\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Residual slag to landfill",
+      "aliases": [
+        "residual slag is landfilled"
+      ],
+      "locator": "Section 2.3. Vanadium Production (Upstream Processes) | Snippet: \"while the residual slag is landfilled\" | Extra anchor: \"ammonium polyvanadate is then converted\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glass fiber",
+      "aliases": [
+        "glass fiber"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"glass fiber and polyester resin contributing 7% and 3%, respectively\" | Extra anchor: \"electrolyte tank\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyester resin",
+      "aliases": [
+        "polyester resin"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"glass fiber and polyester resin contributing 7% and 3%, respectively\" | Extra anchor: \"electrolyte tank\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "copper required for the current collector",
+        "copper required for the current collectors and electronics"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"current collector (21%) and the inverters (5%) show important contributions ... mainly due to the required copper\" | Extra anchor: \"HTP impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Stainless steel",
+      "aliases": [
+        "stainless steel production"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"precious metal mining for electronics, and stainless steel production\" | Extra anchor: \"periphery components like cables, electronics, and heat exchangers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfur dioxide emissions",
+      "aliases": [
+        "SO2 emissions",
+        "direct emissions from the V2O5 production (53%)"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"roasting of the vanadium bearing slag prior to acid leaching causes significant SO2 emissions\" | Extra anchor: \"direct emissions from the V2O5 production (53%)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dinitrogen monoxide emissions",
+      "aliases": [
+        "dinitrogen monoxide emitted during the sPEEK membrane production"
+      ],
+      "locator": "Section 4.2. Membrane Materials | Snippet: \"12% stem from the dinitrogen monoxide emitted during the sPEEK membrane production\" | Extra anchor: \"sPEEK-based VRFB stack\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tetrafluoroethylene",
+      "aliases": [
+        "tetrafluoroethylene in the production of the Nafion membrane"
+      ],
+      "locator": "Section 4.2. Membrane Materials | Snippet: \"influence of the tetrafluoroethylene in the production of the Nafion membrane\" | Extra anchor: \"great contribution to the GWP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hexafluoroethane",
+      "aliases": [
+        "hexafluoroethane required for Nafion and FKM synthesis",
+        "hexafluoroethane required for the Nafion synthesis process"
+      ],
+      "locator": "Section 3.1. Battery Manufacturing (Cradle-to-Gate) | Snippet: \"hexafluoroethane required for Nafion and FKM synthesis\" | Extra anchor: \"relevant contributions stem from\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper19/paper.md",
+    "generated_at": "2026-02-07T22:07:04.262883",
+    "cache_path": "outputs/paper19/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

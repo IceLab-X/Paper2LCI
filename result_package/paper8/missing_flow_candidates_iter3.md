@@ -1,0 +1,8 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Seedling | Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA., diagram element: "Seedling" box shown as an input to "Forest Management". | A1 | | | not reported |
+| Hog fuel | Section 2.6, paragraph 2: "Mass allocation was applied in this study, in which approximately 17% of hog fuel was produced in total." This flow appears to be the sum of co-products from Table 3. | A3 | 96.76 | odkg | Derived from Table 3, co-product rows: `19.45 (Shavings) + 5.25 (Finger Joint Waste) + 72.06 (CNC Waste and End Cuts) = 96.76`. Evidence for each term: Table 3, row "Shavings", column "Amount", value "19.45"; Table 3, row "Finger Joint Waste", column "Amount", value "5.25"; Table 3, row "CNC Waste and End Cuts", column "Amount", value "72.06". Unit from Table 3, column "Unit". |
+| Water (output) | Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA., diagram element: "Output" box, text: "Emissions to air, water and land: residue, water, ash, GHGs, etc." | A1-A3 | | | not reported |
+| Ash | Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA., diagram element: "Output" box, text: "Emissions to air, water and land: residue, water, ash, GHGs, etc." | A1-A3 | | | not reported |

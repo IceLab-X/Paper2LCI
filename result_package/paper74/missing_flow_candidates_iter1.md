@@ -1,0 +1,16 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Diesel | Table 1, row "Inputs Diesel" (first entry), column "Values", cell text: "0.2109 kg" | A1 | 0.2109 | kg | Table 1, row "Inputs Diesel" (first entry), column "Values", cell text: "0.2109 kg" |
+| Electricity (for Sugarcane bagasse production) | Table 1, row "Electricity", column "Details", cell text: "Sugarcane bagasse production" | A1 | 98.2 | MJ | Table 1, row "Electricity", column "Values", cell text: "98.2MJ" |
+| alkali and alkaline earth metal impurities | Section 3.1, paragraph 3: "This may be due to the release of potential poisonous alkali and alkaline earth metal impurities as well as petrochemical sources which are present on the fuel systems" | A2/A4 | | | not reported |
+| petrochemical sources | Section 3.1, paragraph 3: "This may be due to the release of potential poisonous alkali and alkaline earth metal impurities as well as petrochemical sources which are present on the fuel systems" | A2/A4 | | | not reported |
+| dioxins | Section 3.2, paragraph 4: "Further, there is also a high possibility of release of dioxins if the wet and chemical treatments involved chlorine during production of fibers" | A1 | | | not reported |
+| Energy (for Spinning) | Figure 4: Energy impact of sugarcane bagasse biocomposites prepared via various processes involved in production., bar chart, bar "Spinning" | A1 | ~0.5 | MJ | Figure 4: Energy impact of sugarcane bagasse biocomposites prepared via various processes involved in production., bar chart, bar "Spinning". Value estimated as ~0.5 MJ based on visual comparison to the Y-axis scale. |
+| hydrocarbons (from pyrolysis) | Section 3.2, paragraph 4: "release of hydrocarbons and other chemicals like nitrogen, phosphorus which may be released from sugarcane bagasse during pyrolysis." | C3 | | | not reported |
+| nitrogen (from pyrolysis) | Section 3.2, paragraph 4: "release of hydrocarbons and other chemicals like nitrogen, phosphorus which may be released from sugarcane bagasse during pyrolysis." | C3 | | | not reported |
+| phosphorus (from pyrolysis) | Section 3.2, paragraph 4: "release of hydrocarbons and other chemicals like nitrogen, phosphorus which may be released from sugarcane bagasse during pyrolysis." | C3 | | | not reported |
+| COx (from pyrolysis) | Section 3.2, paragraph 4: "Due to release of COx and NOx through pyrolysis, there would be repercussions in terms of acidification, toxicity as well as eutrophication" | C3 | | | not reported |
+| NOx (from pyrolysis) | Section 3.2, paragraph 4: "Due to release of COx and NOx through pyrolysis, there would be repercussions in terms of acidification, toxicity as well as eutrophication" | C3 | | | not reported |
+| Total Energy Consumption | Section 3.2, paragraph 1: "It is evident that the sugarcane bagasse based biocomposites consumed a sum of ~178 MJ" | Unclear | ~178 | MJ | Section 3.2, paragraph 1: "It is evident that the sugarcane bagasse based biocomposites consumed a sum of ~178 MJ" |

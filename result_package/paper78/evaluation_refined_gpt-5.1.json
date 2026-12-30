@@ -1,0 +1,132 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water, organic chlorine compounds'",
+      "issue": "The paper explicitly reports 50.3 g of organic chlorine compounds emitted to water as a proxy for unreacted sucralose-6-acetate, but the extracted tables only list this as a generic 'Sucralose-6-acetate' emission and do not include a distinct flow for emissions to water of organic chlorine compounds.",
+      "paper_locator": "Section 3.2 Production steps, Sucralose synthesis paragraph 1 + snippet: '...50.3 g organic chlorine compounds (as a proxy for unreacted sucralose-6-acetate)... emitted to water'",
+      "suggested_fix": "Add a separate A3 emission flow named 'Emissions to water, organic chlorine compounds' (or equivalent) with quantity 50.3 g, unit g, and evidence pointing to Section 3.2.4 paragraph 1 and Table 1 row 'Sucralose-6-acetate' outputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water, unspecified organic compounds'",
+      "issue": "The inventory description states that 44.66 g sucrose-6-acetate is modelled as an 'unspecified organic compound' emitted to water, but the extracted tables only include a generic 'Sucrose-6-acetate' emission and do not represent this as an unspecified organic compound emission to water.",
+      "paper_locator": "Section 3.2 Production steps, Sucralose-6-acetate synthesis paragraph 2 + snippet: '44.66 g sucrose-6-acetate (modelled as an \"unspecified organic compound\") ... emitted to water'",
+      "suggested_fix": "Add an A3 emission flow named 'Emissions to water, unspecified organic compounds' (or similar) with quantity 44.66 g, unit g, and evidence referencing Section 3.2.2 paragraph 2 and Table 1 row 'Sucrose-6-acetate' outputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water, phosphorus containing compounds, unspecified'",
+      "issue": "The paper models 8.71 kg trisodium phosphite as 'phosphorus containing compounds, unspecified' emitted to water, but the extracted tables only list 'Trisodium phosphite' as a reaction product and do not include the corresponding unspecified phosphorus-compound emission flow.",
+      "paper_locator": "Section 3.2 Production steps, Sucralose-6-acetate synthesis paragraph 2 + snippet: '8.71 kg trisodium phosphite (from neutralization reactions and modelled as \"phosphorus containing compounds, unspecified\") ... emitted to water'",
+      "suggested_fix": "Add an A3 emission flow named 'Emissions to water, phosphorus containing compounds, unspecified' with quantity 8.71 kg, unit kg, and evidence pointing to Section 3.2.2 paragraph 2 and Table 1 row 'Trisodium phosphite' outputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hazardous waste'",
+      "issue": "Scenario modelling describes side-products being modelled as hazardous waste treatment with a net mass of 1.20 kg, but the extracted tables do not include any hazardous waste flow for this treatment.",
+      "paper_locator": "Section 3.1 Assumptions, Yield subsection + snippet: 'Side-product disposal was modelled using a hazardous waste disposal process' and 'Side-products are modelled as hazardous waste treatment with a net mass of 1.20 kg'",
+      "suggested_fix": "Add an A3 (or A1–A3 if aggregated) flow named 'Hazardous waste' or 'Hazardous waste treatment' with quantity 1.20 kg, unit kg, and evidence referencing Section 3.1 Yield discussion and the scenario description in Section 5.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sugar from sugarcane, USA'",
+      "issue": "The comparison table for impacts includes a specific flow 'Sugar from sugarcane' representing cradle-to-gate sugar production in the USA, but the extracted LCI tables only include process sugar as a reagent and do not represent this background sugar-from-sugarcane flow.",
+      "paper_locator": "Table 3 Absolute numerical impact data supporting Fig. 2 | right-hand column header 'Sugar from sugarcane'",
+      "suggested_fix": "Add a background A1 flow named 'Sugar from sugarcane, USA' (or 'Sugar from sugarcane') with unit kg and a note that it represents the cradle-to-gate sugar production dataset used in Table 3; link evidence to Table 3 right-hand column."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Global sugar mix'",
+      "issue": "The results section defines a 'global sugar mix' (80% cane, 20% beet) used for comparative impact assessment, but the extracted tables do not include any flow representing this global sugar mix.",
+      "paper_locator": "Section 4.1 Sweetness equivalence of sucralose + snippet: 'a global sugar mix (red) of 80% sugar from cane, and 20% sugar from beet' and Figure 4 caption",
+      "suggested_fix": "Add a comparative/background flow named 'Global sugar mix' with unit kg (per 1 kg sugar equivalent), with evidence referencing Section 4.1 and Figure 4; clarify in notes that it is a comparison reference, not part of the sucralose foreground process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sugar from beet'",
+      "issue": "The composition of the global sugar mix explicitly includes '20% sugar from beet', but the extracted tables do not contain a corresponding 'Sugar from beet' flow.",
+      "paper_locator": "Section 4.1 Sweetness equivalence of sucralose + snippet: '20% sugar from beet'",
+      "suggested_fix": "Add a background A1 flow named 'Sugar from beet' with unit kg, linked to the global sugar mix comparison; cite Section 4.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sorbitol'",
+      "issue": "The discussion of functional use of sucralose introduces sorbitol as a bulking agent with LCA data, but the extracted tables do not include any sorbitol flow even as a comparative or scenario item.",
+      "paper_locator": "Section 5.3 Functional use of sucralose + snippet: 'One such bulking agent is sorbitol' and subsequent GWP values per kg sorbitol",
+      "suggested_fix": "Add a comparative/background flow named 'Sorbitol' with unit kg and a note that it is used in functional-use scenarios; reference Section 5.3 for evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glucose'",
+      "issue": "The same section cites sorbitol production from glucose and references LCAs of sorbitol production from glucose, but the extracted tables do not include a 'Glucose' flow.",
+      "paper_locator": "Section 5.3 Functional use of sucralose + snippet: 'sorbitol production from glucose'",
+      "suggested_fix": "Add a background flow named 'Glucose' with unit kg, indicating it is the precursor for sorbitol in the functional-use discussion; link to Section 5.3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sugarcane crop'",
+      "issue": "The results section attributes main impacts from sugar production to 'growing the sugarcane crop', but the extracted tables do not include a distinct 'Sugarcane crop' or equivalent agricultural-stage flow.",
+      "paper_locator": "Section 4 Results + snippet: 'The main impact from sugar production is associated with growing the sugarcane crop (MEu, LU and WC).'",
+      "suggested_fix": "Add an A1 background flow named 'Sugarcane crop' (or 'Sugarcane cultivation') with unit kg or m²a-crop-eq as appropriate, referencing Section 4 and the sugarcane cultivation contribution discussed there."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diesel fuel for transport'",
+      "issue": "Scenario modelling explicitly links several impact categories to increased diesel combustion from longer shipping distances, but the extracted tables only list generic transport t.km and do not include a 'Diesel fuel for transport' flow.",
+      "paper_locator": "Section 5.2 Scenario modelling + snippet: 'Four impact categories ... show larger increases due to their connection with increased diesel combustion from longer shipping distances'",
+      "suggested_fix": "Add a background A2/A4 transport-energy flow named 'Diesel fuel for transport' (or 'Diesel combustion for transport') with unit MJ or kg, and evidence referencing Section 5.2 and the ship/road t.km discussion."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Organic chemical factory construction'",
+      "issue": "Uncertainty analysis identifies construction of organic chemical factories for sodium bicarbonate production as a major contributor to HCT, but the extracted tables only include a generic 'Sucralose factory' proxy and do not represent the separate 'organic chemical factory construction' for sodium bicarbonate.",
+      "paper_locator": "Section 5.1 Uncertainty modelling + snippet: 'the majority appears to be from construction of organic chemical factories for sodium bicarbonate production'",
+      "suggested_fix": "Add a background A1/A3 capital flow named 'Organic chemical factory construction' (for sodium bicarbonate production) with unit 'unit' or kg, referencing Section 5.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium bicarbonate production'",
+      "issue": "The same uncertainty section refers to 'sodium bicarbonate production' as a process driving impacts, but the extracted tables only list sodium bicarbonate as a reagent mass and do not include a separate production-process flow.",
+      "paper_locator": "Section 5.1 Uncertainty modelling + snippet: 'organic chemical factories for sodium bicarbonate production'",
+      "suggested_fix": "Add a background A1 flow named 'Sodium bicarbonate production' with unit kg, linked to the reagent mass and Section 5.1 discussion."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, US mix'",
+      "issue": "Uncertainty analysis attributes IR impacts to electricity production, with majority consumption from PCl3 production, but the extracted tables only have a generic 'Electricity' flow and do not specify the 'Electricity, US mix' dataset used.",
+      "paper_locator": "Section 5.1 Uncertainty modelling + snippet: 'impact arises from electricity production, and majority electricity consumption is from PCl3 production'",
+      "suggested_fix": "Add a background A1/A3 flow named 'Electricity, US mix' (or 'Electricity production') with unit kWh, referencing Section 5.1 and clarifying that it is the grid mix used for foreground electricity and PCl3 production."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ship transport, chemicals'",
+      "issue": "Scenario 2 in Section 5.2 quantifies a net increase in mass.distance from 27.94 t.km by road to 685.32 t.km by ship when sourcing chemicals from China, but the extracted tables only include road-based 'Transport, Chemicals' entries and do not represent 'Ship transport, chemicals'.",
+      "paper_locator": "Section 5.2 Scenario modelling + snippet: 'net increase in mass.distance from 27.94 t.km by road ... to 685.32 t.km by ship'",
+      "suggested_fix": "Add a scenario/background transport flow named 'Ship transport, chemicals' with unit t.km, quantity 685.32 t.km (for the scenario), and evidence referencing Section 5.2."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows correspond to substances, energy, or processes explicitly mentioned in Table 1, Table 2, or Sections 2–3 of the paper (e.g., sugar, acetic acid, DMF, DCC, transport, electricity, heat, sucralose factory, activated carbon reactivation, methyl acetate recovery). No fabricated or conceptually absent flows were found, so groundedness is scored 5.\n\nCoverage: Of the 41 frozen-list flows, 15 are clearly covered (Sugar/Sugar from cane, Acetic acid, DMF, DCC, Water, Acetone, Transport sugar, Transport chemicals, Sucrose-6-acetate, PCl3, Sodium bicarbonate, DCM, Activated carbon, CO2, Sodium chloride, Methanol, Potassium hydroxide, Methyl acetate, Trisodium phosphite, Electricity, Heat, Sucralose factory, Sucralose, and the various transport-chemicals rows). The remaining 14 listed in the critique (various emission proxies, background sugar variants, agricultural and energy background processes, hazardous waste, sorbitol/glucose, ship transport) are not represented anywhere in the extracted tables, giving noticeable but not extreme gaps; hence Coverage=3.\n\nConsistency: Stage assignments are generally well aligned with the Universal LCA Taxonomy and the paper’s cradle-to-gate scope. Raw material and facilitator inputs are placed in A1, inbound transport in A2, manufacturing energy, intermediate consumption, emissions, and capital proxy in A3. Although one could argue that some facilitators used on-site might be grouped into A3 rather than A1, the paper treats them as purchased chemicals, so the chosen mapping is defensible. No clear cross-boundary or module-D misclassifications were observed, so Consistency=4.\n\nAccuracy: Quantities and units in the extracted table match Table 1 and the narrative in Section 3.2 very closely (e.g., 899.1 g sugar, 156.5 g acetic acid, 4.20 kg PCl3, 14.84 kg sodium bicarbonate, 7.77 kg CO2, 8.71 kg trisodium phosphite, 1.00 kWh electricity, 2.00 kWh heat). The derived 184.14 g methyl acetate recovery is correctly calculated from the 1.86 g unrecovered and 99% recovery rate in Table 2. No mismatches in magnitude, units, or totals were found on spot-check, so Accuracy=5.\n\nTraceability: Each row includes a precise locator (Table 1 row/section, Table 2 row, or specific section/paragraph in 3.2 or 3.1) that allows straightforward verification. Module rationales quote or paraphrase the relevant text (e.g., emissions to water, functional unit definition, proxy factory description). There are no vague or incorrect references, so Traceability=5.",
+  "metadata": {
+    "paper_name": "paper78",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper78/refined_tables.md",
+    "paper_md_path": "outputs/paper78/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 155509,
+    "response_length": 13593,
+    "images_count": 7,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper78/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 41
+  }
+}

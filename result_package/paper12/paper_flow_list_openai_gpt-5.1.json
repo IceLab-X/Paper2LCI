@@ -1,0 +1,423 @@
+{
+  "total_flows": 51,
+  "flows": [
+    {
+      "flow_name": "Layered oxide cathode active material",
+      "aliases": [
+        "layered oxide",
+        "layered oxide cathode"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: central beige box on left branch | Snippet: \"Layered oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hard carbon anode active material",
+      "aliases": [
+        "Hard carbon",
+        "hard carbon active material",
+        "HC"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: central beige box on right branch | Snippet: \"Hard carbon\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium carbonate",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: top-left input box | Snippet: \"Sodium carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Manganese oxide",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-side input box under sodium carbonate | Snippet: \"Manganese oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Titanium dioxide",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-side input box under manganese oxide | Snippet: \"Titanium dioxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Seawater brine",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: upper-left box feeding magnesium hydroxide | Snippet: \"Seawater brine\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrated lime",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: box next to seawater brine | Snippet: \"Hydrated lime\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Magnesium hydroxide",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: diamond-shaped box below seawater brine/hydrated lime | Snippet: \"Magnesium hydroxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium hydrogen carbonate",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: top-center box above nickel carbonate branch | Snippet: \"Sodium hydrogen carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel sulfate",
+      "aliases": [
+        "nickel sulphate"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: top-center-right box | Snippet: \"Nickel sulfate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel carbonate",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: box between magnesium hydroxide and layered oxide | Snippet: \"Nickel carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sugar",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: top-right box above hard carbon branch | Snippet: \"Sugar\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solvent NMP",
+      "aliases": [
+        "Solvent NMP",
+        "NMP"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left column box feeding cathode mixing | Snippet: \"Solvent NMP\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left column box under Solvent NMP | Snippet: \"Carbon black\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binder PVdF",
+      "aliases": [
+        "Binder PVdF",
+        "PVdF binder",
+        "PVdF"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left column box under Carbon black | Snippet: \"Binder PVdF\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminum foil",
+      "aliases": [
+        "Aluminium foil",
+        "aluminium collector foil",
+        "collector foil (aluminium)"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left column box under Binder PVdF | Snippet: \"Aluminum foil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solvent water",
+      "aliases": [
+        "Solvent water",
+        "water-based solvent"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right column box feeding hard carbon mixing | Snippet: \"Solvent water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binder SBR/CMC",
+      "aliases": [
+        "Binder SBR/CMC",
+        "SBR/CMC binder",
+        "SBR",
+        "CMC"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right column box under Carbon black | Snippet: \"Binder SBR/CMC\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Separator",
+      "aliases": [
+        "separator",
+        "polyethylene/polypropylene porous sheet"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-middle box feeding battery cell assembly | Snippet: \"Separator\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Steel for cell casing",
+      "aliases": [
+        "Steel (cell casing)",
+        "cell casing steel"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-middle box under Separator | Snippet: \"Steel (cell casing)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nylon for cell casing",
+      "aliases": [
+        "Nylon (cell casing)"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-middle box under Steel (cell casing) | Snippet: \"Nylon (cell casing)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Steel for pack casing",
+      "aliases": [
+        "Steel (pack casing)",
+        "pack casing steel"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-lower box under Nylon (cell casing) | Snippet: \"Steel (pack casing)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery management system",
+      "aliases": [
+        "BMS",
+        "BMS / electronics"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: left-lower box under Steel (pack casing) | Snippet: \"BMS\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Dimethyl carbonate",
+      "aliases": [
+        "Dimethyl carbonate",
+        "DMC"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right-lower column box feeding NaPF6 mixing | Snippet: \"Dimethyl carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ethylene carbonate",
+      "aliases": [
+        "Ethylene carbonate",
+        "EC"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right-lower column box under Dimethyl carbonate | Snippet: \"Ethylene carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right-lower column box under Ethylene carbonate | Snippet: \"Hydrogen fluoride\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium fluoride",
+      "aliases": [],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: right-lower column box under Hydrogen fluoride | Snippet: \"Sodium fluoride\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphorus pentachloride",
+      "aliases": [
+        "PCl5 (phosphorus pentachloride)",
+        "PCl5"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: bottom-right box | Snippet: \"PCl5 (phosphorus pentachloride)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium hexafluorophosphate",
+      "aliases": [
+        "NaPF6",
+        "sodium hexafluorophosphate salt"
+      ],
+      "locator": "Figure 1: Flow diagram of the production process for the assessed Na-ion battery | Anchor: central beige box in electrolyte branch | Snippet: \"NaPF6\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrolyte",
+      "aliases": [
+        "electrolyte",
+        "Electrolyte and separator"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: orange pie segment | Snippet: \"Electrolyte; 14.0%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery cell container",
+      "aliases": [
+        "18650 cell container",
+        "cell casing"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: large grey segment | Snippet: \"18650 Cell container; 23.0%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cell sealings",
+      "aliases": [
+        "Cell sealings"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: small grey slice | Snippet: \"Cell sealings; 0.5%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Housing",
+      "aliases": [
+        "Housing / packaging",
+        "Housing; 23.5%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: outer label at top-left | Snippet: \"Housing; 23.5%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Anode",
+      "aliases": [
+        "Anode; 25.7%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: top-right label | Snippet: \"Anode; 25.7%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cathode",
+      "aliases": [
+        "Cathode; 34.7%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: bottom-right label | Snippet: \"Cathode; 34.7%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Active material in anode",
+      "aliases": [
+        "Active material; 20.6%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: light-blue segment | Snippet: \"Active material; 20.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Active material in cathode",
+      "aliases": [
+        "Active material; 29.7%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: pink segment | Snippet: \"Active material; 29.7%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Conductive carbon in anode",
+      "aliases": [
+        "Conductive carbon; 0.7%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: thin dark-blue slice near anode | Snippet: \"Conductive carbon; 0.7%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Conductive carbon in cathode",
+      "aliases": [
+        "Conductive carbon; 0.6%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: thin dark-red slice near cathode | Snippet: \"Conductive carbon; 0.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binder in anode",
+      "aliases": [
+        "Binder; 0.9%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: small blue slice | Snippet: \"Binder; 0.9%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binder in cathode",
+      "aliases": [
+        "Binder; 1.3%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: small red slice | Snippet: \"Binder; 1.3%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Collector foil in anode",
+      "aliases": [
+        "Collector foil; 3.6%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: blue slice near anode | Snippet: \"Collector foil; 3.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Collector foil in cathode",
+      "aliases": [
+        "Collector foil; 3.2%"
+      ],
+      "locator": "Figure 2: Composition (in wt%) of a single Na-ion battery cell | Anchor: red slice near cathode | Snippet: \"Collector foil; 3.2%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity for cell and pack manufacturing",
+      "aliases": [
+        "electricity consumed during cell and battery pack manufacturing",
+        "Electricity"
+      ],
+      "locator": "Heading: \"GWP\" subsection in Results and sensitivity analysis | Snippet: \"The electricity consumed during cell and battery pack manufacturing... responsible for a major share (21% of the total GWP)\" | Extra anchor: \"Electricity\" legend in Figure 3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat for cell and pack manufacturing",
+      "aliases": [
+        "heat demand during cell and pack manufacturing",
+        "Heat"
+      ],
+      "locator": "Heading: \"FDP\" subsection in Results and sensitivity analysis | Snippet: \"energy demand during cell and pack manufacturing (heat: 15%, electricity: 22%)\" | Extra anchor: \"Heat\" legend in Figure 3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrogen for inert atmosphere",
+      "aliases": [
+        "nitrogen required for maintaining an inert atmosphere"
+      ],
+      "locator": "Heading: \"GWP\" subsection in Results and sensitivity analysis | Snippet: \"The nitrogen required for maintaining an inert atmosphere in the hard carbon production process\" | Extra anchor: \"3% of the total\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gold for electronic components",
+      "aliases": [
+        "gold required for integrated circuits"
+      ],
+      "locator": "Heading: \"FEP\" subsection in Results and sensitivity analysis | Snippet: \"especially the production of the gold required for integrated circuits is relevant (18% of the total)\" | Extra anchor: \"electronic components of the BMS\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic waste as hard carbon precursor",
+      "aliases": [
+        "organic waste",
+        "organic waste materials"
+      ],
+      "locator": "Heading: \"Influence of anode hard carbon precursors\" | Snippet: \"organic waste is used as a generic representative for organic residues like nutshells or fruit peels/wastes\" | Extra anchor: \"processing organic waste materials shows noteworthy improvement potential\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Starch as hard carbon precursor",
+      "aliases": [
+        "starch"
+      ],
+      "locator": "Heading: \"Influence of anode hard carbon precursors\" | Snippet: \"different possible HC precursors are screened: starch, cellulose, organic waste and petroleum coke instead of sugar\" | Extra anchor: \"starch or cellulose instead of sugar\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cellulose as hard carbon precursor",
+      "aliases": [
+        "cellulose"
+      ],
+      "locator": "Heading: \"Influence of anode hard carbon precursors\" | Snippet: \"different possible HC precursors are screened: starch, cellulose, organic waste and petroleum coke instead of sugar\" | Extra anchor: \"cellulose gives significantly better results\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Petroleum coke as hard carbon precursor",
+      "aliases": [
+        "petroleum coke",
+        "Petr. coke"
+      ],
+      "locator": "Heading: \"Influence of anode hard carbon precursors\" | Snippet: \"petroleum coke as a fossil precursor\" | Extra anchor: \"a demand of 1.14 kg of coke is estimated per kg of HC\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper12/paper.md",
+    "generated_at": "2026-02-07T21:28:00.872486",
+    "cache_path": "outputs/paper12/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

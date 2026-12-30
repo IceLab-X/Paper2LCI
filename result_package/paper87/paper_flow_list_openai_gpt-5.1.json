@@ -1,0 +1,568 @@
+{
+  "total_flows": 67,
+  "flows": [
+    {
+      "flow_name": "Manure",
+      "aliases": [
+        "Manure"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Manure Waste maize silage\" | Col: \"Component\" | Snippet: \"Manure\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste maize silage",
+      "aliases": [
+        "Waste maize silage"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Manure Waste maize silage\" | Col: \"Component\" | Snippet: \"Waste maize silage\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fodder beet",
+      "aliases": [
+        "Fodder beet"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Fodder beet\" | Col: \"Component\" | Snippet: \"Fodder beet\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cheese whey",
+      "aliases": [
+        "Cheese whey"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Cheese whey\" | Col: \"Component\" | Snippet: \"Cheese whey\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Electricity\" | Col: \"Component\" | Snippet: \"Electricity 4054.96 kJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete",
+      "aliases": [
+        "Concrete"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Concrete Reinforced steel\" | Col: \"Component\" | Snippet: \"Concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Reinforced steel",
+      "aliases": [
+        "Reinforced steel"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Concrete Reinforced steel\" | Col: \"Component\" | Snippet: \"Reinforced steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium steel",
+      "aliases": [
+        "Chromium steel"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Chromium steel\" | Col: \"Component\" | Snippet: \"Chromium steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Copper\" | Col: \"Component\" | Snippet: \"Copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Laminated timber",
+      "aliases": [
+        "Laminated timber"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Laminated timber\" | Col: \"Component\" | Snippet: \"Laminated timber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High-density polyethylene",
+      "aliases": [
+        "High-density polyethylene"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"High-density polyethylene\" | Col: \"Component\" | Snippet: \"High-density polyethylene\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High-impact polystyrene",
+      "aliases": [
+        "High-impact polystyrene"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"High-impact polystyrene\" | Col: \"Component\" | Snippet: \"High-impact polystyrene\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinyl chloride",
+      "aliases": [
+        "Polyvinyl chloride"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Polyvinyl chloride\" | Col: \"Component\" | Snippet: \"Polyvinyl chloride\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Synthetic rubber",
+      "aliases": [
+        "Synthetic rubber"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Synthetic rubber\" | Col: \"Component\" | Snippet: \"Synthetic rubber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [
+        "BG (Biogas)",
+        "BG"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"BG (Biogas)\" | Col: \"Component\" | Snippet: \"BG (Biogas) 7.18 Nm3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Digestate",
+      "aliases": [
+        "Digestate"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Digestate\" | Col: \"Component\" | Snippet: \"Digestate 42.82 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer",
+      "aliases": [
+        "Fertilizer, as N",
+        "N fertilizer"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Fertilizer, as N\" | Col: \"Component\" | Snippet: \"Fertilizer, as N\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus fertilizer",
+      "aliases": [
+        "Fertilizer, as P"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Fertilizer, as P\" | Col: \"Component\" | Snippet: \"Fertilizer, as P\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium fertilizer",
+      "aliases": [
+        "Fertilizer,as K"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"Fertilizer,as K\" | Col: \"Component\" | Snippet: \"Fertilizer,as K\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, biogenic",
+      "aliases": [
+        "CO2, biogenic",
+        "carbon dioxide (biogenic)",
+        "Carbon dioxide, biogenic"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"CO2, biogenic CH4, biogenic\" | Col: \"Component\" | Snippet: \"CO2, biogenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane, biogenic",
+      "aliases": [
+        "CH4, biogenic",
+        "Methane",
+        "biogenic CH4"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"CO2, biogenic CH4, biogenic\" | Col: \"Component\" | Snippet: \"CH4, biogenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "NH3",
+        "ammonia"
+      ],
+      "locator": "Table 2. Main inventory data for the production of biogas [44] | Row: \"NH3\" | Col: \"Component\" | Snippet: \"NH3 40.45 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water",
+        "water"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Water\" | Col: \"Component\" | Snippet: \"Water 7.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [
+        "Air"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Air\" | Col: \"Component\" | Snippet: \"Air 19.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Steel\" (Construction) | Col: \"Component\" | Snippet: \"Steel 72.81 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "Aluminum"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Aluminum\" (Construction) | Col: \"Component\" | Snippet: \"Aluminum 0.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Iron\" (Construction) | Col: \"Component\" | Snippet: \"Iron 0.89 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High alloy steel",
+      "aliases": [
+        "Steel high alloy"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Steel high alloy\" | Col: \"Component\" | Snippet: \"Steel high alloy 2.78 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alumina",
+      "aliases": [
+        "Alumina"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Alumina\" | Col: \"Component\" | Snippet: \"Alumina 0.96 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [
+        "Cast iron",
+        "Cost iron"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Cast iron\" | Col: \"Component\" | Snippet: \"Cast iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low alloy steel",
+      "aliases": [
+        "Steel low alloy"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Steel low alloy\" | Col: \"Component\" | Snippet: \"Steel low alloy 0.64 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"Nickel\" | Col: \"Component\" | Snippet: \"Nickel 0.15 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "H2",
+        "Hydrogen",
+        "H2 by gasification"
+      ],
+      "locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row: \"H2\" | Col: \"Component\" | Snippet: \"H2 1.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rice husk",
+      "aliases": [
+        "Rice husk"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Rice husk\" | Col: \"Component\" | Snippet: \"Rice husk 1.54 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Diesel\" | Col: \"Component\" | Snippet: \"Diesel 2.6 ×10-5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "De-ionized water",
+      "aliases": [
+        "De-ionized water",
+        "Water, de-ionized"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"De-ionized water\" | Col: \"Component\" | Snippet: \"De-ionized water 0.209 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc oxide",
+      "aliases": [
+        "Zinc oxide",
+        "ZnO"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Zinc oxide\" | Col: \"Component\" | Snippet: \"Zinc oxide 1.61 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper foam",
+      "aliases": [
+        "Cu foam"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Cu foam\" | Col: \"Component\" | Snippet: \"Cu foam 2.97 × 10-7 P\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat and power cogeneration unit",
+      "aliases": [
+        "Heat and power cogeneration unit",
+        "Heat and power cogeneration"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Heat and power cogeneration unit\" | Col: \"Component\" | Snippet: \"Heat and power cogeneration unit 4.21 × 10-8 P\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium-voltage",
+      "aliases": [
+        "Electricity, medium-voltage"
+      ],
+      "locator": "Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process | Anchor: legend | Snippet: \"Electricity, medium-voltage\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, high-voltage",
+      "aliases": [
+        "Electricity, high-voltage"
+      ],
+      "locator": "Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process | Anchor: legend | Snippet: \"Electricity, high-voltage\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Olivine",
+      "aliases": [
+        "Olivine"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Olivine\" (Input from Nature) | Col: \"Component\" | Snippet: \"Olivine 2.7 × 10-5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, avoided",
+      "aliases": [
+        "Electricity (avoided product)",
+        "Avoided electricity"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Electricity\" under \"Avoided Product\" | Col: \"Component\" | Snippet: \"Electricity 0.26 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen oxide"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Nitrogen oxide\" | Col: \"Component\" | Snippet: \"Nitrogen oxide 1×10-9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "Methane"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Methane\" | Col: \"Component\" | Snippet: \"Methane 1.7 × 10-8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "Sulfur dioxide"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Sulfur dioxide\" | Col: \"Component\" | Snippet: \"Sulfur dioxide 2 ×10-6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Wastewater\" | Col: \"Component\" | Snippet: \"Wastewater 0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ash",
+      "aliases": [
+        "Ash"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Ash\" | Col: \"Component\" | Snippet: \"Ash 1.6 ×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Insulation",
+      "aliases": [
+        "Insulation"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Insulation\" | Col: \"Component\" | Snippet: \"Insulation 0.5 × 10-7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen sulfide",
+      "aliases": [
+        "Hydrogen sulfide"
+      ],
+      "locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row: \"Hydrogen sulfide\" | Col: \"Component\" | Snippet: \"Hydrogen sulfide 5 ×10-5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass",
+      "aliases": [
+        "Biomass"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: left-hand label | Snippet: \"Biomass\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Producer gas",
+      "aliases": [
+        "Producer Gas"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: stream label | Snippet: \"Producer Gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Flue gas",
+      "aliases": [
+        "Flue Gas"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: stream label | Snippet: \"Flue Gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "RME scrubber liquid",
+      "aliases": [
+        "RME Scrubber"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: unit label | Snippet: \"RME Scrubber\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vent gas",
+      "aliases": [
+        "Vent Gas"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: stream label | Snippet: \"Vent Gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "PSA tailgas",
+      "aliases": [
+        "PSA Tailgas"
+      ],
+      "locator": "Figure 2: Biomass steam gasification plant design [24] | Anchor: stream label | Snippet: \"PSA Tailgas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [
+        "Biogas"
+      ],
+      "locator": "Figure 1: A detailed flowsheet of the H2 production process from biogas reforming [21] | Anchor: stream label | Snippet: \"Biogas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "CO",
+        "carbon monoxide"
+      ],
+      "locator": "Section 1. Introduction, paragraph describing WGS | Snippet: \"carbon monoxide (CO) combines with water (H2O) over a catalyst to produce hydrogen (H2) and carbon dioxide (CO2)\" | Extra anchor: \"Water-gas shift (WGS) reactor\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "H2O",
+        "water (H2O)"
+      ],
+      "locator": "Section 1. Introduction, paragraph describing WGS | Snippet: \"CO combines with water (H2O) over a catalyst\" | Extra anchor: \"water-gas shift (WGS)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "carbon dioxide"
+      ],
+      "locator": "Section 1. Introduction, paragraph describing WGS | Snippet: \"produce hydrogen (H2) and carbon dioxide (CO2)\" | Extra anchor: \"water-gas shift (WGS) reactor\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Solid carbon (graphite)",
+      "aliases": [
+        "C (graphite)",
+        "solid carbon (graphite)"
+      ],
+      "locator": "Section 1. Introduction, carbon formation reactions | Snippet: \"solid carbon (graphite)\" | Extra anchor: \"Boudouard reaction\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic waste",
+      "aliases": [
+        "organic waste"
+      ],
+      "locator": "Section 1. Introduction, paragraph on biogas | Snippet: \"Biogas, a byproduct of the anaerobic digestion of organic waste\" | Extra anchor: \"food waste, animal manure, sewage sludge, and crop residues\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Food waste",
+      "aliases": [
+        "food waste"
+      ],
+      "locator": "Section 1. Introduction, paragraph on biogas | Snippet: \"such as food waste, animal manure, sewage sludge, and crop residues\" | Extra anchor: \"anaerobic digestion (AD)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Animal manure",
+      "aliases": [
+        "animal manure"
+      ],
+      "locator": "Section 1. Introduction, paragraph on biogas | Snippet: \"food waste, animal manure, sewage sludge\" | Extra anchor: \"AD process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sewage sludge",
+      "aliases": [
+        "sewage sludge"
+      ],
+      "locator": "Section 1. Introduction, paragraph on biogas | Snippet: \"animal manure, sewage sludge, and crop residues\" | Extra anchor: \"anaerobic digestion (AD)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Crop residues",
+      "aliases": [
+        "crop residues",
+        "agricultural residues"
+      ],
+      "locator": "Section 1. Introduction, paragraph on biogas | Snippet: \"sewage sludge, and crop residues\" | Extra anchor: \"AD process is considered beneficial\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Digestate",
+      "aliases": [
+        "digestate"
+      ],
+      "locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: \"open-air lagoon storage of digestate is a notable source of emissions\" | Extra anchor: \"4.465 kg of methane (CH4) and 0.115 kg of ammonia (NH3) per tonne\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper87/paper.md",
+    "generated_at": "2026-03-07T01:26:09.914754",
+    "cache_path": "outputs/paper87/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

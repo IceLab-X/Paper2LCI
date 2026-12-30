@@ -1,0 +1,222 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Silicon wafer",
+      "aliases": [
+        "Silicon Wafer"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"Silicon Wafer\" | Col: \"Input\" / \"Amount\" / \"Unit\" | Snippet: \"Silicon Wafer 1.38 cm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Good die out",
+      "aliases": [
+        "good die out"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"good die out\" | Col: \"Output\" / \"Amount\" / \"Unit\" | Snippet: \"good die out 1 cm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"Electricity\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Electricity 1.27 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gas",
+      "aliases": [],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"Gas\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Gas 0.16 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen, high purity",
+      "aliases": [
+        "N2 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"N2 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"N2 (high purity) 6,06E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen, high purity",
+      "aliases": [
+        "O2 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"O2 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"O2 (high purity) 4.13E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Argon, high purity",
+      "aliases": [
+        "Ar (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"Ar (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Ar (high purity) 2.34E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen, high purity",
+      "aliases": [
+        "H2 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"H2 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"H2 (high purity) 6.34E-05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid, high purity",
+      "aliases": [
+        "sulfuric acid (highpurity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"sulfuric acid (highpurity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"sulfuric acid (highpurity) 7.33E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid, high purity",
+      "aliases": [
+        "phosphoric acid (highpurity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"phosphoric acid (highpurity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"phosphoric acid (highpurity) 3.32E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide, high purity",
+      "aliases": [
+        "H2O2 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"H2O2 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"H2O2 (high purity) 2.04E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Isopropyl alcohol, high purity",
+      "aliases": [
+        "(C3H8O)/ isopropylalcohol (IPA) (highpurity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"(C3H8O)/ isopropylalcohol (IPA) (highpurity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"isopropylalcohol (IPA) (highpurity) 2.78E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium hydroxide, high purity",
+      "aliases": [
+        "ammonium hydroxide(high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"ammonium hydroxide(high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"ammonium hydroxide(high purity) 1.09E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrofluoric acid, high purity",
+      "aliases": [
+        "fluorhydric acid (highpurity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"fluorhydric acid (highpurity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"fluorhydric acid (highpurity) 5.53E-04 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide for wastewater treatment",
+      "aliases": [
+        "NaOH (for wastewatertreatment)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"NaOH (for wastewatertreatment)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"NaOH (for wastewatertreatment) 2.04E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"Water\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Water 7.88E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon tetrafluoride, high purity",
+      "aliases": [
+        "CF4 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"CF4 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"CF4 (high purity) 5.94E-05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hexafluoroethane, high purity",
+      "aliases": [
+        "C2F6 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"C2F6 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"C2F6 (high purity) 6.89E-05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trifluoromethane",
+      "aliases": [
+        "HFC-23(Trifluormethan)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"HFC-23(Trifluormethan)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"HFC-23(Trifluormethan) 4.21E-09 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perfluoroethane",
+      "aliases": [
+        "Perfluorethane (CF6)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"Perfluorethane (CF6)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Perfluorethane (CF6) 9.92E-11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tetrafluoromethane",
+      "aliases": [
+        "Tetrafluormethane(CF4)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"Tetrafluormethane(CF4)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Tetrafluormethane(CF4) 4.81E-11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perfluoropropane",
+      "aliases": [
+        "Perfluorpropane（C3F8)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"Perfluorpropane（C3F8)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Perfluorpropane（C3F8) 2.40E-07 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur hexafluoride",
+      "aliases": [
+        "SF6"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"SF6\" | Col: \"Amount\" / \"Unit\" | Snippet: \"SF6 4.83E-05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen trifluoride",
+      "aliases": [
+        "Nitrogentrifluoride(NF3)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row under Output: \"Nitrogentrifluoride(NF3)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"Nitrogentrifluoride(NF3) 8.76E-06 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trifluoromethane",
+      "aliases": [
+        "CHF3"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"CHF3\" | Col: \"Amount\" / \"Unit\" | Snippet: \"CHF3 5.66E-06 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen trifluoride, high purity",
+      "aliases": [
+        "NF3 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"NF3 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"NF3 (high purity) 3.02E-04 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur hexafluoride, high purity",
+      "aliases": [
+        "SF6 (high purity)"
+      ],
+      "locator": "Table 2: Direct energy and material inputs and output of front-end process referring to 1 cm² good die out | Row: \"SF6 (high purity)\" | Col: \"Amount\" / \"Unit\" | Snippet: \"SF6 (high purity) 8.96E-06 kg\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper54/paper.md",
+    "generated_at": "2026-03-07T00:45:16.113901",
+    "cache_path": "outputs/paper54/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

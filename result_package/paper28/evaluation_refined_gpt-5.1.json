@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 31 frozen-list flows are present in the extracted tables, either directly (e.g., Oxygen, Minerals, Fossil fuels, Biomass, Land use, Water used, Air emissions, Land emissions, Water effluents, Sewage water, Recovered matter, Waste) or via clearly evidenced component/ingredient/transport mappings (e.g., Tuna, Tomato, Onion, Peppers, Oil, Spices, HDPE tray, OPA/PE film, cardboard boxes, natural gas, water, electricity, air/road/sea transport, PP tray, plastic waste, sewage). Quantities and units that are reported in Table 1 are transcribed correctly, and all such numeric entries have precise table locators. Stage/module assignments follow the Universal LCA Taxonomy and respect the paper’s four-phase structure; aggregated phases (e.g., Distribution and disposal; Use and elimination) are either mapped to combined modules (A4–A5) or left unassigned when they span multiple universal stages, which is appropriate. No flows appear fabricated beyond what is explicitly or implicitly described in the text or Figure 1, so groundedness score is maximal. Because there are no identifiable issues against the paper, the critique_list is empty and all dimension scores are 5, yielding a total of 100 by the specified weighting formula.",
+  "metadata": {
+    "paper_name": "paper28",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper28/refined_tables.md",
+    "paper_md_path": "outputs/paper28/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 109115,
+    "response_length": 1369,
+    "images_count": 1,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper28/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 31
+  }
+}

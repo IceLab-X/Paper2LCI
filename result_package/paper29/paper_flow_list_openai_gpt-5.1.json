@@ -1,0 +1,538 @@
+{
+  "total_flows": 68,
+  "flows": [
+    {
+      "flow_name": "Cathode ray tube assembly",
+      "aliases": [
+        "Cathode ray tubeAssay",
+        "CRT Assembly"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Component\" | Snippet: \"Cathode ray tubeAssay\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed circuit board assembly",
+      "aliases": [
+        "PCB Assay",
+        "PCB Assembly",
+        "printed circuit board assembly"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Component\" | Snippet: \"PCB Assay\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cabinet assembly",
+      "aliases": [
+        "Cabinet Assay",
+        "Cabinet Assembly"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cabinet Assay\" | Col: \"Component\" | Snippet: \"Cabinet Assay\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging box",
+      "aliases": [
+        "Packaging Box"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Box\" | Col: \"Component\" | Snippet: \"Packaging Box\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging material",
+      "aliases": [
+        "Packaging Material"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Material\" | Col: \"Component\" | Snippet: \"Packaging Material\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Shield assembly",
+      "aliases": [
+        "Shield Assay",
+        "Shield Assembly"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Shield Assay\" | Col: \"Component\" | Snippet: \"Shield Assay\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other monitor components",
+      "aliases": [
+        "Others"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Others\" | Col: \"Component\" | Snippet: \"Others*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"Glass/Steel/ CwPVC/SnRubber/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Stainlesssteel",
+        "steel wire"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"Glass/Steel/ CwPVC/SnRubber/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVC",
+      "aliases": [
+        "CwPVC",
+        "PVC"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"Glass/Steel/ CwPVC/SnRubber/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tin",
+      "aliases": [
+        "Sn"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"CwPVC/SnRubber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rubber",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"SnRubber/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cathode ray tubeAssay\" | Col: \"Material\" | Snippet: \"Rubber/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Al"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Al/Rubber/ Steel/Paper/PP/Cu/PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "PP"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Paper/PP/Cu/PVC/Sn/Ag/Pb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Cu"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"PP/Cu/PVC/Sn/Ag/Pb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [
+        "Ag",
+        "Silver"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Sn/Ag/Pb/Phenol\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [
+        "Pb"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Sn/Ag/Pb/Phenol\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phenol resin",
+      "aliases": [
+        "Phenol"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Pb/Phenol/Ba/Ti\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Barium",
+      "aliases": [
+        "Ba"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Phenol/Ba/Ti/Polyester\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium",
+      "aliases": [
+        "Ti"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Ba/Ti/Polyester/Epoxy\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyester",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Ti/Polyester/Epoxy\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy resin",
+      "aliases": [
+        "Epoxy"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Polyester/Epoxy/PP/Polyamide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyamide",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Epoxy/PP/Polyamide/ Bronze\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bronze",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Polyamide/ Bronze/ Nyion 66\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon 66",
+      "aliases": [
+        "Nyion 66",
+        "Nylon66"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Bronze/ Nyion 66/Crystal\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystal",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Nyion 66/Crystal/Silver\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Molybdenum",
+      "aliases": [
+        "Mo"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Silver/Mo/Mn/Ni/Si2O3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese",
+      "aliases": [
+        "Mn"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Mo/Mn/Ni/Si2O3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [
+        "Ni"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Mn/Ni/Si2O3/Brass\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica",
+      "aliases": [
+        "Si2O3"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Ni/Si2O3/Brass/Ceramic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Brass",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Si2O3/Brass/Ceramic/PBT\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ceramic material",
+      "aliases": [
+        "Ceramic"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Brass/Ceramic/PBT\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polybutylene terephthalate",
+      "aliases": [
+        "PBT"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"PCB Assay\" | Col: \"Material\" | Snippet: \"Ceramic/PBT\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile-butadiene-styrene",
+      "aliases": [
+        "ABS"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cabinet Assay\" | Col: \"Material\" | Snippet: \"ABS/Steel/Rubber/PC-ABS/PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polycarbonate-ABS blend",
+      "aliases": [
+        "PC-ABS",
+        "PC/ABS"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Cabinet Assay\" | Col: \"Material\" | Snippet: \"Rubber/PC-ABS/PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated box",
+      "aliases": [
+        "Corrugated box"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Box\" | Col: \"Material\" | Snippet: \"Corrugated box\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low density polyethylene",
+      "aliases": [
+        "LDPE"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Material\" | Col: \"Material\" | Snippet: \"LDPE/HDPE/EPS/Sponge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High density polyethylene",
+      "aliases": [
+        "HDPE"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Material\" | Col: \"Material\" | Snippet: \"LDPE/HDPE/EPS/Sponge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Expanded polystyrene",
+      "aliases": [
+        "EPS",
+        "expanded polystyrene"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Material\" | Col: \"Material\" | Snippet: \"LDPE/HDPE/EPS/Sponge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sponge",
+      "aliases": [],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Packaging Material\" | Col: \"Material\" | Snippet: \"EPS/Sponge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polybutylene",
+      "aliases": [
+        "PB"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Others\"\" | Col: \"Material\" | Snippet: \"Cu/PVC/PBT/PB/Paper/PET\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "PET"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Others\"\" | Col: \"Material\" | Snippet: \"Paper/PET/Acryl/PE/Paper/Stainlesssteel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylic resin",
+      "aliases": [
+        "Acryl"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Others\"\" | Col: \"Material\" | Snippet: \"PET/Acryl/PE/Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "PE",
+        "polyethylene (PE) bags"
+      ],
+      "locator": "Table 1: Components and materials used in the computer color monitor in this study | Row: \"Others\"\" | Col: \"Material\" | Snippet: \"Acryl/PE/Paper/Stainlesssteel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor | Anchor: x-axis category | Snippet: \"Coal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [],
+      "locator": "Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor | Anchor: x-axis category | Snippet: \"Crude oil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor | Anchor: x-axis category | Snippet: \"Natural gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Iron ore",
+      "aliases": [],
+      "locator": "Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor | Anchor: x-axis category | Snippet: \"Iron ore\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tin ore",
+      "aliases": [
+        "Sn"
+      ],
+      "locator": "Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor | Anchor: x-axis category | Snippet: \"Sn\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "CO"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"CO\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "carbon dioxide"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"CO2\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"CH4\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Non-methane hydrocarbons",
+      "aliases": [
+        "CxHy except CH4",
+        "hydrocarbon"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"CxHy except CH4\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"NOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfur oxides",
+      "aliases": [
+        "SOx",
+        "SOx was the most common environmental burden"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"SOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand",
+      "aliases": [
+        "BOD"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"BOD\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"COD\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "solid waste"
+      ],
+      "locator": "Figure 2: Environmental emissions in Iife cycle of the computer color monito | Anchor: x-axis category | Snippet: \"Solid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "power consumption",
+        "electricity consumption"
+      ],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"The power consumption rate for both modes is collected from company testing records.\" | Extra anchor: \"monitor is operated for 8 hours a day\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Halon 1301",
+      "aliases": [],
+      "locator": "Heading: 2.2Results from impact assessment | Snippet: \"The main contributor to the depletion of the stratospheric ozone layer is Halon 1301.\" | Extra anchor: \"ozone layer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oil emissions to water",
+      "aliases": [
+        "oil emissons to water"
+      ],
+      "locator": "Heading: 2.2Results from impact assessment | Snippet: \"oil emissons to water is the most important environmental burden in the ecotoxicity category.\" | Extra anchor: \"ecotoxicity\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrofluoric acid",
+      "aliases": [],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"The broken glass is then rinsed by hydrofluoric acid and water\" | Extra anchor: \"cathode ray tube is broken\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"rinsed by hydrofluoric acid and water to remove fluorescent substances\" | Extra anchor: \"broken glass\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Heading: 2.3Results of weighting | Snippet: \"cleaning process, where steam is used as a cleaning agent.\" | Extra anchor: \"printed circuit board assembly process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Power cord",
+      "aliases": [
+        "power cord"
+      ],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"cathode ray tube (CRT), printed circuit board (PCB),cabinet,and power cord are assumed to be manually separated\" | Extra anchor: \"waste management of a color television set\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electrical cable",
+      "aliases": [
+        "electrical cable"
+      ],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"Other components such as electrical cable,cable clamp,etc.are incinerated or landfilled.\" | Extra anchor: \"waste management\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cable clamp",
+      "aliases": [
+        "cable clamp"
+      ],
+      "locator": "Heading: 1.4 Allocation and scenario | Snippet: \"electrical cable,cable clamp,etc.are incinerated or landfilled.\" | Extra anchor: \"Other components\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper29/paper.md",
+    "generated_at": "2026-03-01T13:13:25.068774",
+    "cache_path": "outputs/paper29/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

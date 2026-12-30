@@ -1,0 +1,325 @@
+{
+  "total_flows": 41,
+  "flows": [
+    {
+      "flow_name": "Sugar from cane",
+      "aliases": [
+        "Sugar",
+        "sugar from cane"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"Sugar\" | Snippet: \"Sugar 899.1 g ... Reagent (source material)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"Acetic acid\" | Snippet: \"Acetic acid 156.5 g ... Reagent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N,N-dimethylformamide",
+      "aliases": [
+        "DMF",
+        "formamide (a proxy for DMF)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"DMF\" | Snippet: \"DMF 12.41 g ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N,N-dicyclohexylcarbodiimide",
+      "aliases": [
+        "DCC"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"DCC\" | Snippet: \"DCC 285.7 mg ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "decarbonized water"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Multiple sections | Rows: \"Water\" | Snippet: \"Water 285.7 g ... Facilitator & reaction product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"Acetone\" | Snippet: \"Acetone 730.9 g ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, sugar",
+      "aliases": [
+        "Transport (Sugar transport)",
+        "sugar transport"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucrose-6-acetate synthesis | Row: \"Transport\" | Snippet: \"Transport 202.6 kg.km ... Sugar transport\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, chemicals",
+      "aliases": [
+        "Transport (Chemicals transport)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Sections: Sucrose-6-acetate synthesis / Sucralose-6-acetate synthesis / Sucralose-6-acetate purification / Sucralose synthesis | Rows: \"Transport\" | Snippet: \"Chemicals transport\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sucrose-6-acetate",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"Sucrose-6-acetate\" | Snippet: \"Sucrose-6-acetate 918.7 g ... Reagent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus trichloride",
+      "aliases": [
+        "PCl3",
+        "PCl3"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"PCl3\" | Snippet: \"PCl3 4.20 kg ... Reagent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [
+        "NaHCO3"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"Sodium bicarbonate\" | Snippet: \"Sodium bicarbonate 14.84 kg ... Reagent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trichloroacetonitrile",
+      "aliases": [
+        "TCA"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"TCA\" | Snippet: \"TCA 480.9 g ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dichloromethane",
+      "aliases": [
+        "DCM"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"DCM\" | Snippet: \"DCM 1.13 kg ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Activated carbon",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Activated carbon\" | Snippet: \"Activated carbon 128.0 g ... Facilitator and reactivation proc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"CO2\" | Snippet: \"CO2 ... 7.77 kg ... Reaction product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose-6-acetate synthesis | Row: \"Sodium chloride\" | Snippet: \"Sodium chloride ... 4.96 kg ... Reaction product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Sections: Sucralose-6-acetate purification and Sucralose synthesis | Rows: \"Methanol\" | Snippet: \"Methanol 5.94 g ... Facilitator\" and \"Methanol 595.5 g ... Reagent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "KOH",
+        "potassium compounds (as proxy for potassium hydroxide)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Potassium hydroxide\" | Snippet: \"Potassium hydroxide 4.88 g ... Facilitator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methyl acetate",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Methyl acetate\" | Snippet: \"Methyl acetate ... 1.86 g ... Reaction product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trisodium phosphite",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Trisodium phosphite\" | Snippet: \"Trisodium phosphite ... 8.71 kg ... Reaction product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (process energy)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Electricity\" | Snippet: \"Electricity 1.00 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat (process energy)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Heat\" | Snippet: \"Heat 2.00 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sucralose factory infrastructure",
+      "aliases": [
+        "Sucralose factory",
+        "organic chemical factory (Facilitator)"
+      ],
+      "locator": "Table 1 Inventory data for production of 1 kg sucralose and preceding interim materials as used in baseline study | Section: Sucralose synthesis | Row: \"Sucralose factory\" | Snippet: \"Sucralose factory 4.00×10-10 ... Proxy process: organic chemical factory\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sucrose",
+      "aliases": [],
+      "locator": "Table 2 Recovery rates applied to reagents, catalysts, and products of sucralose synthesis | Section: Main products | Row: \"Sucrose\" | Snippet: \"Sucrose 90.33%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sucralose-6-acetate",
+      "aliases": [],
+      "locator": "Table 2 Recovery rates applied to reagents, catalysts, and products of sucralose synthesis | Section: Main products | Row: \"Sucralose-6-acetate\" | Snippet: \"Sucralose-6-acetate 90.33%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sucralose",
+      "aliases": [
+        "purified sucralose",
+        "sucralose product"
+      ],
+      "locator": "Figure 1: Production process for sucralose showing main types of inputs and outputs | Anchor: right-hand output box | Snippet: \"Purified sucralose\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water, organic chlorine compounds",
+      "aliases": [
+        "organic chlorine compounds (proxy for unreacted sucralose-6-acetate)",
+        "chlorine containing organic compounds"
+      ],
+      "locator": "Section 3.2 Production steps | Snippet: \"50.3 g organic chlorine compounds (as a proxy for unreacted sucralose-6-acetate)\" and \"emission of 10% (100 g) of chlorine containing organic compounds to water\" | Extra anchor: \"emitted to water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Emissions to water, unspecified organic compounds",
+      "aliases": [
+        "unspecified organic compound"
+      ],
+      "locator": "Section 3.2 Production steps | Snippet: \"44.66 g sucrose-6-acetate (modelled as an 'unspecified organic compound')\" | Extra anchor: \"emitted to water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Emissions to water, phosphorus containing compounds, unspecified",
+      "aliases": [
+        "phosphorus containing compounds, unspecified"
+      ],
+      "locator": "Section 3.2 Production steps | Snippet: \"8.71 kg trisodium phosphite (from neutralization reactions and modelled as 'phosphorus containing compounds, unspecified')\" | Extra anchor: \"emitted to water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hazardous waste",
+      "aliases": [
+        "hazardous materials",
+        "hazardous waste treatment"
+      ],
+      "locator": "Section 3.1 Assumptions | Snippet: \"Side-product disposal was modelled using a hazardous waste disposal process\" and \"Side-products are modelled as hazardous waste treatment with a net mass of 1.20 kg\" | Extra anchor: \"hazardous\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sugar from sugarcane, USA",
+      "aliases": [
+        "sugar from sugarcane",
+        "US cane sugar"
+      ],
+      "locator": "Table 3 Absolute numerical impact data supporting that shown in Fig.2 | Row: \"Sugar from sugarcane\" | Snippet: \"Sugar from sugarcane\" in right-hand column header",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Global sugar mix",
+      "aliases": [
+        "global mix of sugar",
+        "global sugar mix"
+      ],
+      "locator": "Section 4.1 Sweetness equivalence of sucralose | Snippet: \"a global sugar mix (red) of 80% sugar from cane, and 20% sugar from beet\" | Extra anchor: \"Fig. 4\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sugar from beet",
+      "aliases": [
+        "sugar from beet"
+      ],
+      "locator": "Section 4.1 Sweetness equivalence of sucralose | Snippet: \"20% sugar from beet\" | Extra anchor: \"global sugar mix\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sorbitol",
+      "aliases": [],
+      "locator": "Section 5.3 Functional use of sucralose | Snippet: \"One such bulking agent is sorbitol\" | Extra anchor: \"sorbitol production from glucose\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glucose",
+      "aliases": [],
+      "locator": "Section 5.3 Functional use of sucralose | Snippet: \"sorbitol production from glucose\" | Extra anchor: \"Environmental Impacts Evaluation of Sorbitol Production from Glucose\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sugarcane crop",
+      "aliases": [
+        "sugarcane"
+      ],
+      "locator": "Section 4 Results | Snippet: \"growing the sugarcane crop (MEu, LU and WC)\" | Extra anchor: \"main impact from sugar production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diesel fuel for transport",
+      "aliases": [
+        "diesel combustion from longer shipping distances"
+      ],
+      "locator": "Section 5.2 Scenario modelling | Snippet: \"Four impact categories ... show larger increases due to their connection with increased diesel combustion from longer shipping distances\" | Extra anchor: \"sourcing chemicals from China\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic chemical factory construction",
+      "aliases": [
+        "construction of organic chemical factories"
+      ],
+      "locator": "Section 5.1 Uncertainty modelling | Snippet: \"majority appears to be from construction of organic chemical factories for sodium bicarbonate production\" | Extra anchor: \"uncertainty in those construction processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium bicarbonate production",
+      "aliases": [],
+      "locator": "Section 5.1 Uncertainty modelling | Snippet: \"organic chemical factories for sodium bicarbonate production\" | Extra anchor: \"HCT, impacts arise\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, US mix",
+      "aliases": [
+        "electricity production"
+      ],
+      "locator": "Section 5.1 Uncertainty modelling | Snippet: \"impact arises from electricity production, and majority electricity consumption is from PCl3 production\" | Extra anchor: \"IR from electricity processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ship transport, chemicals",
+      "aliases": [
+        "t.km by ship"
+      ],
+      "locator": "Section 5.2 Scenario modelling | Snippet: \"net increase in mass.distance from 27.94 t.km by road ... to 685.32 t.km by ship\" | Extra anchor: \"sourcing chemicals from China\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper78/paper.md",
+    "generated_at": "2026-03-07T01:13:09.946113",
+    "cache_path": "outputs/paper78/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

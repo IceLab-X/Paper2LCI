@@ -1,0 +1,404 @@
+{
+  "total_flows": 48,
+  "flows": [
+    {
+      "flow_name": "Carbon black",
+      "aliases": [
+        "Carbon Black"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Carbon Black\" (under Positive electrode) | Col: \"Quantity (kg)\" | Snippet: \"4.33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carboxymethyl cellulose",
+      "aliases": [
+        "CMC"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"CMC\" (under Positive electrode) | Col: \"Quantity (kg)\" | Snippet: \"0.87\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NMC532",
+      "aliases": [
+        "NMC532"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"NMC532\" | Col: \"Quantity (kg)\" | Snippet: \"77.98\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVDF latex",
+      "aliases": [
+        "PVDF Latex"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"PVDF Latex\" | Col: \"Quantity (kg)\" | Snippet: \"3.47\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Deionized water",
+      "aliases": [
+        "Deionized water",
+        "DI water"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Deionized water\" (under Positive electrode) | Col: \"Quantity (kg)\" | Snippet: \"160.89\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "Aluminum"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Aluminum\" (under Positive electrode) | Col: \"Quantity (kg)\" | Snippet: \"10.71\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Graphite",
+      "aliases": [
+        "Graphite"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Graphite\" | Col: \"Quantity (kg)\" | Snippet: \"34.93\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Styrene-butadiene rubber",
+      "aliases": [
+        "SBR"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"SBR\" | Col: \"Quantity (kg)\" | Snippet: \"1.52\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Copper\" (under Negative electrode) | Col: \"Quantity (kg)\" | Snippet: \"50.33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "PP"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"PP\" (under Separator) | Col: \"Quantity (kg)\" | Snippet: \"3.32\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "PE"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"PE\" (under Separator) | Col: \"Quantity (kg)\" | Snippet: \"1.66\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium hexafluorophosphate",
+      "aliases": [
+        "LiPF6"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"LiPF6\" | Col: \"Quantity (kg)\" | Snippet: \"4.35\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene carbonate",
+      "aliases": [
+        "EC"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"EC\" | Col: \"Quantity (kg)\" | Snippet: \"9.56\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diethyl carbonate",
+      "aliases": [
+        "DEC"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"DEC\" | Col: \"Quantity (kg)\" | Snippet: \"22.31\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon",
+      "aliases": [
+        "Nylon"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Nylon\" | Col: \"Quantity (kg)\" | Snippet: \"0.05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "PETP"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"PETP\" | Col: \"Quantity (kg)\" | Snippet: \"0.06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed wiring board",
+      "aliases": [
+        "Printed wiring board"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Printed wiring board\" | Col: \"Quantity (kg)\" | Snippet: \"0.73\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile butadiene styrene",
+      "aliases": [
+        "ABS"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"ABS\" | Col: \"Quantity (kg)\" | Snippet: \"3.43\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polymer (unspecified)",
+      "aliases": [
+        "Polymer"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Polymer\" | Col: \"Quantity (kg)\" | Snippet: \"1.04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery management system",
+      "aliases": [
+        "BMS"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"BMS\" (under BMS section) | Col: \"Quantity (kg)\" | Snippet: \"3.01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene glycol",
+      "aliases": [
+        "Ethylene glycol"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Ethylene glycol\" | Col: \"Quantity (kg)\" | Snippet: \"0.63\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Row: \"Steel\" (under Cooling system) | Col: \"Quantity (kg)\" | Snippet: \"0.30\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N-methyl-2-pyrrolidone",
+      "aliases": [
+        "NMP",
+        "N-methyl-2-pyrrolidone"
+      ],
+      "locator": "Section 3.1 Life cycle inventory of the water-based LIB pack | Snippet: \"it requires 70.35 kg of NMP to manufacture a same-weight NMP-based battery pack\" | Extra anchor: \"70.35 kg of NMP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, grid mix",
+      "aliases": [
+        "grid electric energy",
+        "electricity consumption",
+        "U.S. electric grid mix energy"
+      ],
+      "locator": "Section 2.3.3 Inventory analysis of battery use | Snippet: \"The emissions are calculated by the average value of the U.S. electric grid mix energy\" | Extra anchor: \"E_use is the total grid electric energy consumed\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Primary energy",
+      "aliases": [
+        "primary energy demand",
+        "MJ primary energy/km"
+      ],
+      "locator": "Figure 2: Primary energy consumption of water-based battery pack through allife cycle stages. | Anchor: left bar y-axis label \"MJ Primary Energy/km\" | Snippet: \"Primary energy consumption in all water-based battery materials\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Mixing energy",
+      "aliases": [
+        "Mixing"
+      ],
+      "locator": "Figure 2: Primary energy consumption of water-based battery pack through allife cycle stages. | Anchor: upper-right pie chart legend | Snippet: \"Mixing\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Coating energy",
+      "aliases": [
+        "Coating"
+      ],
+      "locator": "Figure 2: Primary energy consumption of water-based battery pack through allife cycle stages. | Anchor: upper-right pie chart legend | Snippet: \"Coating\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Drying energy",
+      "aliases": [
+        "Drying"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Drying\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calendaring energy",
+      "aliases": [
+        "Calendaring"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Calendaring\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Notching energy",
+      "aliases": [
+        "Notching"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Notching\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Stacking energy",
+      "aliases": [
+        "Stacking"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Stacking\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Welding, electrolyte filling and wetting energy",
+      "aliases": [
+        "Welding, electrolyte filling and wetting"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Welding, electrolyte filling and wetting\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Final cutting, degassing, sealing and pouch forming energy",
+      "aliases": [
+        "Final cutting, degassing, sealing and pouch formating"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Final cutting, degassing, sealing and pouch formating\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Dry room conditioning energy",
+      "aliases": [
+        "Dry room conditioning"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Dry room conditioning\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery pack assembly energy",
+      "aliases": [
+        "Battery pack assembly"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery manufacturing steps | Anchor: upper-right pie chart legend | Snippet: \"Battery pack assembly\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "NMC cathode",
+      "aliases": [
+        "NMC",
+        "Cathode"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"NMC\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Graphite anode",
+      "aliases": [
+        "Graphite",
+        "Anode"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Graphite\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binder",
+      "aliases": [
+        "Binder"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Binder\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solvent",
+      "aliases": [
+        "Solvent"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Solvent\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper current collector",
+      "aliases": [
+        "Copper current collector"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Copper current collector\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminum current collector",
+      "aliases": [
+        "Aluminum current collector"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Aluminum current collector\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrolyte",
+      "aliases": [
+        "Electrolyte"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Electrolyte\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Separator",
+      "aliases": [
+        "Separator"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Separator\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Multilayer pouch",
+      "aliases": [
+        "Multilayer pouch"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Multilayer pouch\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Terminals",
+      "aliases": [
+        "Terminals"
+      ],
+      "locator": "Figure 2: Primary energy consumption in all water-based battery materials | Anchor: lower-right pie chart legend | Snippet: \"Terminals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cooling system",
+      "aliases": [
+        "Cooling system",
+        "Cooling"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Section: \"Cooling system\" | Row: \"Ethylene glycol\" | Snippet: \"Cooling system\" heading",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Module packaging",
+      "aliases": [
+        "Module packaging"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Section heading: \"Module packaging\" | Snippet: \"Module packaging\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pack packaging",
+      "aliases": [
+        "Pack packaging"
+      ],
+      "locator": "Table 1 Material inputs inventory of the proposed water-based LIB pack. | Section heading: \"Pack packaging\" | Snippet: \"Pack packaging\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper99/paper.md",
+    "generated_at": "2026-03-07T01:37:41.780645",
+    "cache_path": "outputs/paper99/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

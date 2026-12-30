@@ -1,0 +1,806 @@
+{
+  "total_flows": 94,
+  "flows": [
+    {
+      "flow_name": "Galvanised steel",
+      "aliases": [
+        "Galvanised steel",
+        "Galvanised steel plate"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Rows: 'Galvanised steel' under Absorbing collector, Water tank, Support; Figure 4 'Galvanised steel plate' input | Snippet: 'Galvanised steel 33.9' / 'Galvanised steel 49.6' / 'Galvanised steel 27' / 'Galvanised steel plate (34.23 kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass",
+      "aliases": [
+        "Glass"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector section | Row: 'Glass' | Snippet: 'Glass 10.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector and Water tank and Other parts sections | Rows: 'Copper' | Snippet: 'Copper 8.2', 'Copper 3.8', 'Copper 0.46'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Stainless steel",
+      "aliases": [
+        "Stainless steel"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector, Water tank, Support sections | Rows: 'Stainless steel' | Snippet: 'Stainless steel 6.1', 'Stainless steel 21.0', 'Stainless steel 0.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rigid polyurethane foam",
+      "aliases": [
+        "Rigid PUR"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector and Water tank sections | Rows: 'Rigid PUR' | Snippet: 'Rigid PUR 4.2', 'Rigid PUR 4.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector section | Row: 'Aluminium' | Snippet: 'Aluminium 4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal fluid",
+      "aliases": [
+        "Thermal fluid",
+        "Thermal fuid"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector and Water tank sections | Rows: 'Thermal fluid' and 'Thermal fuid' | Snippet: 'Thermal fluid 0.9', 'Thermal fuid 5.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy dust",
+      "aliases": [
+        "Epoxy dust",
+        "Epoxy powders"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Water tank section | Row: 'Epoxy dust' | Snippet: 'Epoxy dust 0.7'; Text section 3.3.3 Surface coating | Snippet: 'The production process includes the application of epoxy powders.'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Water tank section | Row: 'Steel' | Snippet: 'Steel 0.4'; Figure 5 Water tank manufacture | multiple boxes labelled 'Steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Welding rod",
+      "aliases": [
+        "Welding rod",
+        "Weld. rod"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector and Water tank sections | Rows: 'Welding rod' | Snippet: 'Welding rod 0.1', 'Welding rod 0.2'; Figure 3 Collector manufacture | Boxes 'Welding' with 'Weld. rod'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Brass",
+      "aliases": [
+        "Brass"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector and Water tank sections | Rows: 'Brass' | Snippet: 'Brass 0.04', 'Brass 0.1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium",
+      "aliases": [
+        "Magnesium",
+        "Magnesium anode"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Water tank section | Row: 'Magnesium' | Snippet: 'Magnesium 0.2'; Text section 2.2 Technical peculiarities | Snippet: 'The water tank encloses a magnesium anode (to reduce the corrosion)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flexible polyurethane foam",
+      "aliases": [
+        "Flexible PUR"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector section | Row: 'Flexible PUR' | Snippet: 'Flexible PUR 0.01'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVC",
+      "aliases": [
+        "PVC"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Absorbing collector section | Row: 'PVC' | Snippet: 'PVC 0.01'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard",
+      "aliases": [
+        "Cardboard",
+        "Card- board"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Other parts section | Row: 'Card- board' | Snippet: 'Card- board 3.0'; Figure 3 and Figure 5 Packaging boxes | Snippet: 'Cardboard'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low density polyethylene",
+      "aliases": [
+        "LDPE",
+        "low density polyethylene"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Other parts section | Row: 'LDPE' | Snippet: 'LDPE 0.8'; Text section 2.2 Technical peculiarities | Snippet: 'packaging (cardboard and the low density polyethylene, “LDPE”)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High density polyethylene",
+      "aliases": [
+        "HDPE",
+        "high-density polyethylene"
+      ],
+      "locator": "Table 1 Details of employed materials and masses | Other parts section | Row: 'HDPE' | Snippet: 'HDPE 0.87'; Text section 2.2 Technical peculiarities | Snippet: 'external high-density polyethylene (HDPE) pipes used to connect the collector to the water tank.'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric resistance",
+      "aliases": [
+        "electrical resistance",
+        "resistance"
+      ],
+      "locator": "Text section 2.2 Technical peculiarities and mass detail | Snippet: 'the water tank encloses a magnesium anode (to reduce the corrosion) and an electrical resistance.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Thermal fluid mixture water",
+      "aliases": [
+        "water in thermal fluid",
+        "50% water"
+      ],
+      "locator": "Text section 2.2 Technical peculiarities and mass detail | Snippet: 'The thermal fluid is a mixture of water (50–80%) and propyleneglycol (20–50%). It has been supposed to use a 50% mixture.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Propylene glycol",
+      "aliases": [
+        "propyleneglycol",
+        "propylene-glycol"
+      ],
+      "locator": "Text section 2.2 Technical peculiarities and mass detail | Snippet: 'The thermal fluid is a mixture of water (50–80%) and propyleneglycol (20–50%).'; Section 4.3 Global energy consumption | Snippet: 'The propylene-glycol is an oil-derived fluid and it involves a primary consumption of 77.4 MJprim/kg.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "PVC gaskets",
+      "aliases": [
+        "PVC gaskets"
+      ],
+      "locator": "Text section 3.5 Maintenance | Snippet: 'Each operation includes the substitution of the following components: - PVC gaskets;'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sealing material",
+      "aliases": [
+        "Sealing"
+      ],
+      "locator": "Text section 3.5 Maintenance | Snippet: 'Each operation includes the substitution of the following components: - PVC gaskets; - Sealing; Magnesium anode; Electrical resistance; - Thermal fluid (50% water; 50% propylene-glycol)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity MV",
+        "Electricity, MV",
+        "power energy",
+        "electricity used for the production (medium voltage)"
+      ],
+      "locator": "Table 9 Direct energy consumption | Row group: 'Electricity MV' | Snippet: 'Absorbing collector 66.6 MJ', 'Water tank 113.0 MJ', 'Support 9.6 MJ'; Text section 3.3 Air emissions in the factory | Snippet: 'Power energy being the only energy source directly employed during the production process'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, low voltage",
+      "aliases": [
+        "Electricity LV",
+        "low voltage electricity"
+      ],
+      "locator": "Table 9 Direct energy consumption | Row group: 'Electricity LV' | Snippet: 'Installation 0.56 MJ'; Text section 3.4 Installation | Snippet: 'it has been measured the consumption of 0.5 MJ of low voltage electricity.'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (for transports)",
+        "diesel oil"
+      ],
+      "locator": "Table 9 Direct energy consumption | Row group: 'Diesel (for transports)' | Snippet: 'Materials (process input) 6.62 kg', 'Installation 3.30 kg', 'Maintenance 2.96 kg', 'Disposal 0.45 kg'; Text section 3.5 Maintenance | Snippet: 'Travels of maintenance technicians (overall distance 80 km by diesel car)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport, 28,000 kg capacity",
+      "aliases": [
+        "truck 28,000 kg capacity",
+        "28,000 kg truck"
+      ],
+      "locator": "Text section 3.1 Transports | Snippet: 'It has been assumed that every transport occurs by means of trucks with 28,000 kg capacity.'; Text section 3.6 Disposal | Snippet: 'Suppose the transports occur by 28,000 kg truck'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Truck transport, medium and high capacity (glass transport)",
+      "aliases": [
+        "medium and high-capacity trucks"
+      ],
+      "locator": "Text section 3.1 Transports | Snippet: 'glass transport, purchased from a foreign company, that is supposed transported by medium and high-capacity trucks.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Van transport, 3,500 kg capacity",
+      "aliases": [
+        "van of 3500 kg capacity"
+      ],
+      "locator": "Text section 3.4 Installation | Snippet: 'The FU is transported from storehouse to the user place by van of 3500 kg capacity.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Passenger car transport, diesel",
+      "aliases": [
+        "diesel car"
+      ],
+      "locator": "Text section 3.5 Maintenance | Snippet: 'Travels of maintenance technicians (overall distance 80 km by diesel car)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill disposal of solar collector",
+      "aliases": [
+        "disposed to the nearest landfill"
+      ],
+      "locator": "Text section 3.6 Disposal | Snippet: 'it is only supposed that solar collectors would be collected and disposed to the nearest landfill by truck (50 km double way).' ",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dusts from cutting and drilling",
+      "aliases": [
+        "dusts",
+        "metallic dusts"
+      ],
+      "locator": "Text section 3.3 Air emissions in the factory | Snippet: 'The production (mainly concerning with cutting and drilling processes) causes the production of scraps and metallic dusts.'; Table 13 Direct and indirect air emissions | Row: 'Dust (kg)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Scraps and by-products, metal",
+      "aliases": [
+        "scraps & by-products",
+        "scraps"
+      ],
+      "locator": "Figure 4 Details of collector's framework production | Output side | Snippet: 'Scraps & by-products (0.326 kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "C6H6 to air",
+      "aliases": [
+        "C6H6 (mg)",
+        "Benzene (mg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'C6H6 (mg)' | Snippet: 'C6H6 (mg) 5.9'; Table 7 Installation— transport's air emissions | Row: 'C6H6 (mg)' | Snippet: '0.72'; Table 13 Direct and indirect air emissions | Row: 'Benzene (mg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "C20H12 to air",
+      "aliases": [
+        "C20H12 (mg)",
+        "PAH (g)",
+        "Benzopirene (mg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'C20H12 (mg)' | Snippet: '0.03'; Table 7 Installation— transport's air emissions | Row: 'Benzopirene (mg)' | Snippet: '0.004'; Table 13 Direct and indirect air emissions | Row: 'PAH (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide to air",
+      "aliases": [
+        "CO2 (kg)",
+        "CO2"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'CO2 (kg)' | Snippet: '20'; Table 7 Installation— transport's air emissions | Row: 'CO2 (kg)' | Snippet: '10.17'; Table 8 Maintenance phases— transport's air emissions | Row: 'CO2 (kg)' | Snippet: '9.2'; Table 13 Direct and indirect air emissions | Row: 'CO2 (kg)' | Snippet: '657.0'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium to air",
+      "aliases": [
+        "Cd (mg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'Cd (mg)' | Snippet: '0.3'; Table 7 Installation— transport's air emissions | Row: 'Cd (mg)' | Snippet: '0.06'; Table 8 Maintenance phases— transport's air emissions | Row: 'Cd (mg)' | Snippet: '0.03'; Table 13 Direct and indirect air emissions | Row: 'Cd (mg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane volatile organic compounds to air",
+      "aliases": [
+        "NMVOC (g)",
+        "NMCOV (kg)",
+        "COV (g)",
+        "COV content (g/kg)",
+        "Estimated COV emission (g)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'NMVOC (g)' | Snippet: '27.4'; Table 7 Installation— transport's air emissions | Row: 'NMVOC (g)' | Snippet: '12.79'; Table 8 Maintenance phases— transport's air emissions | Row: 'COV (g)' | Snippet: '4.40'; Table 6 Air emissions of epoxy dust coating | Rows: 'COV content (g/kg)', 'Estimated COV emission (g)'; Table 13 Direct and indirect air emissions | Row: 'NMCOV (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane to air",
+      "aliases": [
+        "CH4 (mg)",
+        "CH4 (kg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'CH4 (mg)' | Snippet: '890.4'; Table 7 Installation— transport's air emissions | Row: 'CH4 (mg)' | Snippet: '318'; Table 8 Maintenance phases— transport's air emissions | Row: 'CH4 (mg)' | Snippet: '480.0'; Table 13 Direct and indirect air emissions | Row: 'CH4 (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide to air",
+      "aliases": [
+        "CO (g)",
+        "CO (kg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'CO (g)' | Snippet: '56.4'; Table 7 Installation— transport's air emissions | Row: 'CO (g)' | Snippet: '46.24'; Table 8 Maintenance phases— transport's air emissions | Row: 'CO (g)' | Snippet: '28.0'; Table 13 Direct and indirect air emissions | Row: 'CO (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides to air",
+      "aliases": [
+        "NOx (g)",
+        "NOx (kg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'NOx (g)' | Snippet: '259.7'; Table 7 Installation— transport's air emissions | Row: 'NOx (g)' | Snippet: '61.23'; Table 8 Maintenance phases— transport's air emissions | Row: 'NOx (g)' | Snippet: '22.0'; Table 5 Plasma cutting—global air emissions | Row: 'NOx (g)' | Snippet: '69.2'; Table 13 Direct and indirect air emissions | Row: 'NOx (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur oxides to air",
+      "aliases": [
+        "SO (g)",
+        "SO2 (g)",
+        "SO2 (kg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'SO (g)' | Snippet: '16.9'; Table 7 Installation— transport's air emissions | Row: 'SO2 (g)' | Snippet: '4.44'; Table 8 Maintenance phases— transport's air emissions | Row: 'SO2 (g)' | Snippet: '2.88'; Table 13 Direct and indirect air emissions | Row: 'SO2 (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead to air",
+      "aliases": [
+        "Pb (mg)",
+        "Pb (g)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'Pb (mg)' | Snippet: '2.1'; Table 7 Installation— transport's air emissions | Row: 'Pb (mg)' | Snippet: '0.25'; Table 13 Direct and indirect air emissions | Row: 'Pb (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate to air",
+      "aliases": [
+        "Particulate (g)",
+        "Dust (kg)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'Particulate (g)' | Snippet: '14.2'; Table 7 Installation— transport's air emissions | Row: 'Particulate (g)' | Snippet: '12.43'; Table 8 Maintenance phases— transport's air emissions | Row: 'Particulate (g)' | Snippet: '3.20'; Table 13 Direct and indirect air emissions | Row: 'Dust (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide to air",
+      "aliases": [
+        "N2O (g)"
+      ],
+      "locator": "Table 7 Installation— transport's air emissions | Row: 'N2O (g)' | Snippet: '0.87'; Table 8 Maintenance phases— transport's air emissions | Row: 'N2O (g)' | Snippet: '0.80'; Table 13 Direct and indirect air emissions | Row: 'N2O (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc to air",
+      "aliases": [
+        "Zn (g)"
+      ],
+      "locator": "Table 2 Estimated transport's air emissions | Row: 'Zn (g)' | Snippet: '0.9'; Table 7 Installation— transport's air emissions | Row: 'Zn (g)' | Snippet: '0.11'; Table 8 Maintenance phases— transport's air emissions | Row: 'Zn (g)' | Snippet: '0.003'; Table 13 Direct and indirect air emissions | Row: 'Zn (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia to air",
+      "aliases": [
+        "NH3 (mg)",
+        "NH (g)"
+      ],
+      "locator": "Table 8 Maintenance phases— transport's air emissions | Row: 'NH3 (mg)' | Snippet: '80.0'; Table 13 Direct and indirect air emissions | Row: 'NH (g)' | Snippet: 'NH (g) 2.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium to air",
+      "aliases": [
+        "Cr (mg)",
+        "Cr (g)",
+        "Cr (total) (g)",
+        "Cr (VI) (mg)"
+      ],
+      "locator": "Table 3 Main air-emissions due to welding | Rows: 'Cr (mg)', 'Cr (VI) (mg)' | Snippet: '0.3', '0.1'; Table 5 Plasma cutting—global air emissions | Row: 'Cr (g)' | Snippet: '9.5'; Table 13 Direct and indirect air emissions | Row: 'Cr (total) (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese to air",
+      "aliases": [
+        "Mn (mg)",
+        "Mn (g)",
+        "Mn (kg)"
+      ],
+      "locator": "Table 3 Main air-emissions due to welding | Row: 'Mn (mg)' | Snippet: '99.1', '198.2'; Table 5 Plasma cutting—global air emissions | Row: 'Mn (g)' | Snippet: '12.7'; Table 13 Direct and indirect air emissions | Row: 'Mn (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel to air",
+      "aliases": [
+        "Ni (mg)",
+        "Ni (g)"
+      ],
+      "locator": "Table 3 Main air-emissions due to welding | Row: 'Ni (mg)' | Snippet: '0.4', '0.8'; Table 5 Plasma cutting—global air emissions | Row: 'Ni (g)' | Snippet: '3.5'; Table 13 Direct and indirect air emissions | Row: 'Ni (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron to air",
+      "aliases": [
+        "Fe (g)",
+        "Fe (kg)"
+      ],
+      "locator": "Table 5 Plasma cutting—global air emissions | Row: 'Fe (g)' | Snippet: '123.8'; Table 13 Direct and indirect air emissions | Row: 'Fe (kg)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper to air",
+      "aliases": [
+        "Cu (g)"
+      ],
+      "locator": "Table 5 Plasma cutting—global air emissions | Row: 'Cu (g)' | Snippet: '3.4'; Table 8 Maintenance phases— transport's air emissions | Row: 'Cu (g)' | Snippet: '0.005'; Table 13 Direct and indirect air emissions | Row: 'Cu (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Molybdenum to air",
+      "aliases": [
+        "Mo (g)"
+      ],
+      "locator": "Table 5 Plasma cutting—global air emissions | Row: 'Mo (g)' | Snippet: '0.6'; Table 13 Direct and indirect air emissions | Row: 'Mo (g)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid to air",
+      "aliases": [
+        "HCl (g)"
+      ],
+      "locator": "Table 13 Direct and indirect air emissions | Row: 'HCl (g)' | Snippet: '36.1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrofluoric acid to air",
+      "aliases": [
+        "HF (g)"
+      ],
+      "locator": "Table 13 Direct and indirect air emissions | Row: 'HF (g)' | Snippet: '2.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Selenium to air",
+      "aliases": [
+        "Se (mg)"
+      ],
+      "locator": "Table 8 Maintenance phases— transport's air emissions | Row: 'Se (mg)' | Snippet: '0.03'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Normal wastes",
+      "aliases": [
+        "Normal wastes (kg)"
+      ],
+      "locator": "Table 15 Wastes production | Row: 'Normal wastes (kg)' | Snippet: '59.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Special wastes",
+      "aliases": [
+        "Special wastes (kg)"
+      ],
+      "locator": "Table 15 Wastes production | Row: 'Special wastes (kg)' | Snippet: '5.2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ashes",
+      "aliases": [
+        "Ashes (kg)"
+      ],
+      "locator": "Table 15 Wastes production | Row: 'Ashes (kg)' | Snippet: '6.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [
+        "Coal (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Coal (kg)' | Snippet: '193.7'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas (N m)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Natural gas (N m)' | Snippet: '42.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke",
+      "aliases": [
+        "Coke (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Coke (kg)' | Snippet: '1.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood",
+      "aliases": [
+        "Wood (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Wood (kg)' | Snippet: '7.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignite",
+      "aliases": [
+        "Lignite (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Lignite (kg)' | Snippet: '39.2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [
+        "Oil (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Oil (kg)' | Snippet: '88.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Uranium",
+      "aliases": [
+        "Uranium (kg)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Uranium (kg)' | Snippet: '0.001'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Renewable primary energy",
+      "aliases": [
+        "Renewable sources (MJ)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Renewable sources (MJ)' | Snippet: '673.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fuel energy",
+      "aliases": [
+        "Fuel energy (GJ)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Fuel energy (GJ)' | Snippet: '10.0'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Feedstock energy",
+      "aliases": [
+        "Feedstock energy (GJ)"
+      ],
+      "locator": "Table 11 Main energy and resource consumption | Row: 'Feedstock energy (GJ)' | Snippet: '1.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ferrous minerals",
+      "aliases": [
+        "Ferrous minerals (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Ferrous minerals (kg)' | Snippet: '293.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water (m³)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Water (m³)' | Snippet: '31.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron scraps",
+      "aliases": [
+        "Iron scraps (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Iron scraps (kg)' | Snippet: '47.3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bauxite",
+      "aliases": [
+        "Bauxite (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Bauxite (kg)' | Snippet: '14.9'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium carbonate",
+      "aliases": [
+        "CaCO3 (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'CaCO3 (kg)' | Snippet: '14.3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper minerals",
+      "aliases": [
+        "Copper minerals (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Copper minerals (kg)' | Snippet: '8.2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [
+        "NaCl (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'NaCl (kg)' | Snippet: '7.7'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc",
+      "aliases": [
+        "Zinc (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Zinc (kg)' | Snippet: '6.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [
+        "Sand (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Sand (kg)' | Snippet: '6.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper scraps",
+      "aliases": [
+        "Copper scraps (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Copper scraps (kg)' | Snippet: '5.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Lime (kg)' | Snippet: '2.0'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Clay",
+      "aliases": [
+        "Clay (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Clay (kg)' | Snippet: '1.3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen (kg)"
+      ],
+      "locator": "Table 12 Resource consumption | Row: 'Nitrogen (kg)' | Snippet: '1.2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand in water",
+      "aliases": [
+        "COD (kg)"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'COD (kg)' | Snippet: '18.1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron to water",
+      "aliases": [
+        "Fe (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Fe (g)' | Snippet: '49.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium to water",
+      "aliases": [
+        "Mg (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Mg (g)' | Snippet: '16.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium to water",
+      "aliases": [
+        "K (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'K(g)' | Snippet: '7.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium to water",
+      "aliases": [
+        "NH (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'NH (g)' | Snippet: '4.8'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus to water",
+      "aliases": [
+        "Phosphorus (g)"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Phosphorus (g)' | Snippet: '1.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium to water",
+      "aliases": [
+        "Cr (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Cr (g)' | Snippet: '1.1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead to water",
+      "aliases": [
+        "Pb (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Pb (g)' | Snippet: '0.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium to water",
+      "aliases": [
+        "Na (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Na (g)' | Snippet: '0.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel to water",
+      "aliases": [
+        "Ni (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Ni (g)' | Snippet: '0.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese to water",
+      "aliases": [
+        "Mn (g) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Mn (g)' | Snippet: '0.3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium to water",
+      "aliases": [
+        "Cd (mg) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Cd (mg)' | Snippet: '5.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury to water",
+      "aliases": [
+        "Hg (mg) in water"
+      ],
+      "locator": "Table 14 Water emissions | Row: 'Hg (mg)' | Snippet: '4.0'",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper9/paper.md",
+    "generated_at": "2026-02-07T21:19:34.611907",
+    "cache_path": "outputs/paper9/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

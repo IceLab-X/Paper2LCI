@@ -1,0 +1,6 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| ZnO | Section 3.1, paragraph 3: "The calculations were performed using a ZnO-to-ZnO/rGO weight ratio of 63.7 wt.%." This is the main sub-component of the "ZnO (Conventional)" adsorbent listed in Table 4. | A1-A3 | 0.488579 | kg | Derived from the total adsorbent mass (0.767 kg from Table 4, row "ZnO (Conventional)", column "Value") and the ZnO mass fraction (63.7 wt.%) given in Section 3.1, paragraph 3: "The calculations were performed using a ZnO-to-ZnO/rGO weight ratio of 63.7 wt.%". Calculation: 0.767 * 0.637 = 0.488579. |
+| Energy for ZnO regeneration | Section 2.3.1, paragraph 5: "regeneration requires high temperatures (700-800 °C), which is expected to increase the GWP due to energy use. Therefore, this study quantified the environmental impact of metal oxide regeneration on the overall hydrogen production system..." This is an input for the "Conventional (regeneration)" scenario analyzed in Section 3.3.2 and shown in Figures 10 and 11. | A1-A3 | | | not reported |

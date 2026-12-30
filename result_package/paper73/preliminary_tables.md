@@ -1,0 +1,66 @@
+#### Product Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| A1-A3 | Electricity | Table 1, row "Size reduction", column "Unit process", value "Size reduction". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.16 | kWhe1 | Table 1, row "Size reduction", column "Value", value "0.16"; column "Unit", value "kWhe1". |
+| A1-A3 | Electricity | Table 1, row "Pretreatment", column "Unit process", value "Pretreatment". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.86 | kWhel | Table 1, row "Pretreatment", column "Value", value "0.86"; column "Unit", value "kWhel". |
+| A1-A3 | Heat | Table 1, data row 3, column "Item", value "Heat*". This item is part of the "Pretreatment" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 5.18 | kWhth | Table 1, data row 3, column "Value", value "5.18"; column "Unit", value "kWhth". |
+| A1-A3 | Na2CO3 | Table 1, data row 4, column "Item", value "Na2CO". The flow name is corrected to Na2CO3 based on Section 2.3.2, paragraph 2: "ground woods are added to 0.25 M Na2CO3 solution". This item is part of the "Pretreatment" process for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.08 | kg | Table 1, data row 4, column "Value", value "0.08"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, data row 5, column "Unit process", value "Filtration". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.04 | kWhel | Table 1, data row 5, column "Value", value "0.04"; column "Unit", value "kWhel". |
+| A1-A3 | Electricity | Table 1, row "Neutralization", column "Unit process", value "Neutralization". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 3.24 | kWhe1 | Table 1, row "Neutralization", column "Value", value "3.24"; column "Unit", value "kWhe1". |
+| A1-A3 | Phosphoric acid (H3PO4) | Table 1, data row 7, column "Item", value "HPO". The flow name is corrected to Phosphoric acid (H3PO4) based on Section 2.3.2, paragraph 2: "liquid fraction is neutralized by the addition of phosphoric acid." This item is part of the "Neutralization" process for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.23 | kg | Table 1, data row 7, column "Value", value "0.23"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, row "Hydrolysis", column "Unit process", value "Hydrolysis". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.0003 | kWhe1 | Table 1, row "Hydrolysis", column "Value", value "0.0003"; column "Unit", value "kWhe1". |
+| A1-A3 | Heat | Table 1, data row 9, column "Item", value "Heat*". This item is part of the "Hydrolysis" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.18 | kWhth | Table 1, data row 9, column "Value", value "0.18"; column "Unit", value "kWhth". |
+| A1-A3 | Enzyme | Table 1, data row 10, column "Item", value "Enzyme*". This item is part of the "Hydrolysis" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.31 | kg | Table 1, data row 10, column "Value", value "0.31"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, row "Fermentation", column "Unit process", value "Fermentation". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.003 | kWhe1 | Table 1, row "Fermentation", column "Value", value "0.003"; column "Unit", value "kWhe1". |
+| A1-A3 | Nutrients | Table 1, data row 12, column "Item", value "Nutrients*". This item is part of the "Fermentation" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.27 | kg | Table 1, data row 12, column "Value", value "0.27"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, data row 13, column "Unit process", value "Filtration". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.01 | kWhel | Table 1, data row 13, column "Value", value "0.01"; column "Unit", value "kWhel". |
+| A1-A3 | Electricity | Table 1, row "Purification", column "Unit process", value "Purification". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.19 | kWhel | Table 1, row "Purification", column "Value", value "0.19"; column "Unit", value "kWhel". |
+| A1-A3 | Heat | Table 1, data row 15, column "Item", value "Heat*". This item is part of the "Purification" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 2.83 | kWhth | Table 1, data row 15, column "Value", value "2.83"; column "Unit", value "kWhth". |
+| A1-A3 | Electricity | Table 1, row "Swing adsorption", column "Unit process", value "Swing adsorption". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.18 | kWhel | Table 1, row "Swing adsorption", column "Value", value "0.18"; column "Unit", value "kWhel". |
+| A1-A3 | Carbon dioxide, biogenic | Table 1, data row 17, column "Item", value "CO2". This is a biogenic emission to air from the manufacturing process, assigned to A1-A3. | 0.89 | kg | Table 1, data row 17, column "Value", value "0.89"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, row "Anaerobic digestion emissionb", column "Unit process", value "Anaerobic digestion emissionb". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.26 | kWhel | Table 1, row "Anaerobic digestion emissionb", column "Value", value "0.26"; column "Unit", value "kWhel". |
+| A1-A3 | Heat | Table 1, data row 19, column "Item", value "Heat*". This item is part of the "Anaerobic digestion" process group for the "production of 1 kg wood-based BDO" (table title), indicating the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.003 | kWhth | Table 1, data row 19, column "Value", value "0.003"; column "Unit", value "kWhth". |
+| A1-A3 | Carbon dioxide, biogenic | Table 1, data row 20, column "Item", value "CO2". This is a biogenic emission to air from the manufacturing process, assigned to A1-A3. | 0.08 | kg | Table 1, data row 20, column "Value", value "0.08"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, row "Desulfurization emissionb", column "Unit process", value "Desulfurization emissionb". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.001 | kWhel | Table 1, row "Desulfurization emissionb", column "Value", value "0.001". The unit is not reported in Table 1, but is given in Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, label: "0.001 kWhel". |
+| A1-A3 | Electricity | Table 1, row "Biogas upgrading", column "Unit process", value "Biogas upgrading". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.004 | kWhel | Table 1, row "Biogas upgrading", column "Value", value "0.004". The unit in Table 1 is "kWhel kWhel", which is a typo. The unit is corrected to kWhel based on Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, label: "0.004 kWhel". |
+| A1-A3 | Electricity | Table 1, row "Sedimentation", column "Unit process", value "Sedimentation". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.005 | kWhel | Table 1, row "Sedimentation", column "Value", value "0.005"; column "Unit", value "kWhel". |
+| A1-A3 | Carbon dioxide, biogenic | Table 1, data row 24, column "Item", value "CO2". This is a biogenic emission to air from the manufacturing process, assigned to A1-A3. | 0.08 | kg | Table 1, data row 24, column "Value", value "0.08"; column "Unit", value "kg". |
+| A1-A3 | Electricity | Table 1, row "Dewatering emissionb", column "Unit process", value "Dewatering emissionb". The table title "production of 1 kg wood-based BDO" indicates the Product Stage. As sub-modules are not separated, it is assigned to A1-A3. | 0.65 | kWhel | Table 1, row "Dewatering emissionb", column "Value", value "0.65"; column "Unit", value "kWhel". |
+| A1-A3 | Birch wood | Section 2.3.2, paragraph 1: "Based on our calculations, 4.85 kg wood is required to produce 1 kg of BDO." This is the primary raw material for the production process, assigned to A1-A3. | 4.85 | kg | Section 2.3.2, paragraph 1: "4.85 kg wood is required to produce 1 kg of BDO." |
+| A1-A3 | Water | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, shows water as an input to multiple manufacturing steps (pretreatment, hydrolysis, biogas upgrading). These are process inputs for manufacturing, assigned to A1-A3. | 77.31 | kg | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, shows inputs of "Water (62.76 kg)" to pretreatment, "Water (14.4 kg)" to hydrolysis, and "Water (0.15 kg)" to biogas upgrading. Total quantity is 62.76 + 14.4 + 0.15 = 77.31 kg. |
+| A1-A3 | Oleyl alcohol | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, shows oleyl alcohol as an input to the purification step. This is a process chemical for manufacturing, assigned to A1-A3. | 0.03 | kg | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, label: "Oleyl alcohol (0.03 kg)". |
+| A1-A3 | Electricity | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, shows electricity as an input to water electrolysis. This is an energy input for an ancillary manufacturing process, assigned to A1-A3. | 0.007 | kWhel | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, label: "0.007 kWhel". |
+| A1-A3 | Water (wastewater) | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, shows water as an output from the dewatering step. This is a wastewater emission from the manufacturing process, assigned to A1-A3. | 0.73 | kg | Figure 2: Process flow diagram for the production of 1 kg wood-based BDO, label: "Water (0.73 kg)" as an output from dewatering. |
+
+#### Distribution & Setup Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+#### Use & Operation Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+#### End-of-Life Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+#### Beyond the System Boundary Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| D | Natural gas | Table 1, row "Avoided products Substituting marginal counterparts", column "Unit process", value "Avoided products Substituting marginal counterparts". This indicates substitution of primary production, which is classified under Module D per the taxonomy. | 0.76 | kg | Table 1, row "Avoided products Substituting marginal counterparts", column "Value", value "0.76"; column "Unit", value "kg". |
+| D | Fertilizer | Table 1, data row 27, column "Item", value "Fertilizer". This item is part of the "Avoided products" group, indicating substitution of primary production, which is classified under Module D per the taxonomy. | 0.29 | kg | Table 1, data row 27, column "Value", value "0.29"; column "Unit", value "kg". |
+| D | H2SO4 | Table 1, data row 28, column "Item", value "H2SO4". This item is part of the "Avoided products" group, indicating substitution of primary production, which is classified under Module D per the taxonomy. | 0.03 | kg | Table 1, data row 28, column "Value", value "0.03"; column "Unit", value "kg". |
+
+#### Unassigned Flow
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |

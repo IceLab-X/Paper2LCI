@@ -1,0 +1,387 @@
+{
+  "total_flows": 43,
+  "flows": [
+    {
+      "flow_name": "Electricity, grid",
+      "aliases": [
+        "Electrical Energy-grid",
+        "Electricity",
+        "electricity, medium voltage",
+        "market for electricity,medium voltage lelectricity,medium voltage|APOS,U 2021-PT"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Recycling\" / \"Organic Cotton at Spinning Unit\" / \"Spinning\" / \"Knitting Dyeing and Finishing\" / \"Cutting\" / \"Sewing\" | Col: \"Flow\" and \"Units\" | Snippet: \"Electrical Energy-grid (kWh)\" with quantities such as \"3.82 × 10-1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, solar",
+      "aliases": [
+        "Electrical Energy—solar"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Knitting Dyeing and Finishing\" and following unnamed rows | Col: \"Flow\" | Snippet: \"Electrical Energy—solar\" with quantities \"2.20 × 10-1\" and \"4.15 × 10-1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water",
+        "tap water"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Recycling\" and unnamed row under Dyeing and Finishing | Col: \"Flow\" and \"Units\" | Snippet: \"Water (kg)\" with quantities \"2.50 × 10-2\" and \"1.80×100\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Textile waste",
+      "aliases": [
+        "Textile Waste",
+        "Textile waste",
+        "TextileWaste (total)"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Rows under OUTPUTS: \"Recycling\", \"Spinning\", \"Knitting\", \"Dyeing and Finishing\", \"Cutting\", \"Sewing\", \"All\" | Col: \"Flow\" | Snippet: \"Textile waste\" and \"TextileWaste (total)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Softener",
+      "aliases": [
+        "Chemical product-Softener",
+        "Chemical Product-Softener"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Rows: Recycling input and Dyeing and Finishing input | Col: \"Flow\" | Snippet: \"Chemical product-Softener\" and \"Chemical Product-Softener\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road transport",
+      "aliases": [
+        "Transport road",
+        "transport, freight, lorry 3.5-7.5 metric ton,EURO6"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Multiple rows (Recycling, Organic Cotton at Spinning Unit, Knitting Dyeing and Finishing, Dyeing and Finishing, Cutting) | Col: \"Flow\" | Snippet: \"Transport road\" with unit \"km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic cotton lint",
+      "aliases": [
+        "Organic cotton lint",
+        "fiber, cotton,organic"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Organic Cotton at Spinning Unit\" | Col: \"Flow\" | Snippet: \"Organic cotton lint\" (kg, 9.50×10-1)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Container ship transport, Turkey",
+      "aliases": [
+        "Transport container Turkey",
+        "Transport Maritime",
+        "Transport Maritime C"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Organic Cotton at Spinning Unit\" | Col: \"Flow\" | Snippet: \"Transport container Turkey\" (km, 4.56×103)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural Gas",
+        "natural gas,low pressure"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Rows: \"Spinning\" and unnamed row under Dyeing and Finishing | Col: \"Flow\" | Snippet: \"Natural Gas\" with unit \"Nm3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paraffin",
+      "aliases": [
+        "Chemical product-Paraffin",
+        "Paraffin"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row: \"Spinning\" | Col: \"Flow\" | Snippet: \"Chemical product-Paraffin\" (kg, 4.47 × 10-3)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic chemicals",
+      "aliases": [
+        "Chemical product-Organic",
+        "chemical, organic"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Unnamed row under Dyeing and Finishing inputs | Col: \"Flow\" | Snippet: \"Chemical product-Organic\" (kg, 3.24 ×10-2)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inorganic chemicals",
+      "aliases": [
+        "Chemicals Product-Inorganic",
+        "chemical, inorganic"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Unnamed row under Dyeing and Finishing inputs | Col: \"Flow\" | Snippet: \"Chemicals Product-Inorganic\" (kg, 3.40×10-3)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [
+        "Chemical Product-Hydroxide Peroxide",
+        "hydrogen peroxide, without water, in 50% solution state"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Unnamed row under Dyeing and Finishing inputs | Col: \"Flow\" | Snippet: \"Chemical Product-Hydroxide Peroxide\" (kg, 1.82 × 10-2)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Chemical Product-Sodium Hydroxide",
+        "sodium hydroxide, without water,in a 50% solution state"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Unnamed row under Dyeing and Finishing inputs | Col: \"Flow\" | Snippet: \"Chemical Product-Sodium Hydroxide\" (kg, 4.54 × 10-3)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid (80%)",
+      "aliases": [
+        "Chemical Product-Acetic Acid (80%)",
+        "acetic acid,without water,in 98% solution state"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Unnamed row under Dyeing and Finishing inputs | Col: \"Flow\" | Snippet: \"Chemical Product-Acetic Acid (80%)\" (kg, 1.82 × 10-3)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic",
+      "aliases": [
+        "Plastic"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Rows: \"Cutting\" input and OUTPUTS under Cutting | Col: \"Flow\" | Snippet: \"Plastic\" with units kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper",
+      "aliases": [
+        "Paper",
+        "kraft paper"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Rows: \"Cutting\" input and OUTPUTS under Sewing | Col: \"Flow\" | Snippet: \"Paper\" (kg, 1.17 ×10-2 input; output under Sewing)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Waste Water",
+        "Wastewater"
+      ],
+      "locator": "Table 1. Inventory of inputs and outputs of the processes considered within the study boundaries | Row under OUTPUTS: \"Dyeing and Finishing\" | Col: \"Flow\" | Snippet: \"Waste Water\" (kg, 2.55×100)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cotton fiber, organic",
+      "aliases": [
+        "fiber, cotton,organic"
+      ],
+      "locator": "Table 2. openLCA flows and their providers that were considered for the study | Row: \"fiber, cotton,organic\" | Col: \"openLCA Flows\" | Snippet: \"fiber, cotton,organic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cotton fiber, conventional",
+      "aliases": [
+        "fiber, cotton"
+      ],
+      "locator": "Table 2. openLCA flows and their providers that were considered for the study | Row: \"fiber, cotton\" | Col: \"openLCA Flows\" | Snippet: \"fiber, cotton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicone product",
+      "aliases": [
+        "silicone product",
+        "market for silicone product | silicone product | APOS, U-RER"
+      ],
+      "locator": "Table 2. openLCA flows and their providers that were considered for the study | Row: \"silicone product\" | Col: \"openLCA Flows\" | Snippet: \"silicone product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "tap water",
+        "market for tap water l tap water| APOS,U-Europe without Switzerland"
+      ],
+      "locator": "Table 2. openLCA flows and their providers that were considered for the study | Row: \"tap water\" | Col: \"openLCA Flows\" | Snippet: \"tap water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight transport, lorry 3.5-7.5 t, EURO6",
+      "aliases": [
+        "transport, freight, lorry 3.5-7.5 metric ton,EURO6"
+      ],
+      "locator": "Table 2. openLCA flows and their providers that were considered for the study | Row: \"transport, freight, lorry 3.5-7.5 metric ton,EURO6\" | Col: \"openLCA Flows\" | Snippet: \"transport, freight, lorry 3.5-7.5 metric ton,EURO6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Portuguese electricity mix, 2021",
+      "aliases": [
+        "Electricity Mix-Portugal 2021",
+        "Portuguese electricity production mix in 2021"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 and characterization | Row: header \"Electricity Mix-Portugal 2021\" and subsequent rows (Hydro, Wind, Biomass, etc.) | Cols: \"GWh\", \"%\" | Snippet: \"TOTAL 55,687 100%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydro power electricity",
+      "aliases": [
+        "Hydro"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Hydro\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Hydro 11,607 20.8%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wind power electricity",
+      "aliases": [
+        "Wind"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Wind\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Wind 12,921 23.2%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass power electricity",
+      "aliases": [
+        "Biomass",
+        "Non-cogeneration Biomass",
+        "Cogeneration Biomass"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Rows: \"Biomass Non-cogeneration\" and \"Biomass Cogeneration\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Biomass Non-cogeneration 1837 3.30%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solar power electricity",
+      "aliases": [
+        "Solar"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Solar\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Solar 1729 3.10%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal power electricity",
+      "aliases": [
+        "Coal"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Coal\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Coal 694 1.25%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas power electricity",
+      "aliases": [
+        "Natural Gas Non-cogeneration",
+        "Natural Gas Cogeneration"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Rows: \"Natural Gas Non-cogeneration\" and \"Natural Gas Cogeneration\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Non-cogeneration 10,976 19.7%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil power electricity",
+      "aliases": [
+        "Others Non-cogeneration",
+        "Oil"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Others Non-cogeneration\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Non-cogeneration 213 0.38% Oil *\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pumped storage electricity",
+      "aliases": [
+        "Pumped stored generation"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Pumped stored generation\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Pumped stored generation 1597 2.87%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Imported electricity",
+      "aliases": [
+        "Import (commercial schedules)"
+      ],
+      "locator": "Table 3. Portuguese electricity production mix in 2021 | Row: \"Import (commercial schedules)\" | Col: \"Electricity Mix-Portugal 2021\" | Snippet: \"Import (commercial schedules) 8957 16.1%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Portuguese electricity, medium voltage, 2021",
+      "aliases": [
+        "market for electricity, medium voltage lelectricity, medium voltage| APOS, U—PT",
+        "Portuguese electricity production mix in 2021 (per kWh)"
+      ],
+      "locator": "Table 6. Environmental impact for the Portuguese electricity production mix in 2021 (per kWh) | Row: \"Global warming\" | Cols: \"Impact Result\", \"Unit\" | Snippet: \"Global warming 0.237 kg CO2 eq\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity use in recycling, per kg T-shirt",
+      "aliases": [
+        "Electricity (Recycling)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Recycling\" | Col: \"Electricity (kWh)\" | Snippet: \"Recycling 3.82×10-1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas use in spinning, per kg T-shirt",
+      "aliases": [
+        "Natural Gas (Spinning)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Spinning\" | Col: \"Natural Gas (kg)\" | Snippet: \"Spinning 5.02 × 10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water use in dyeing and finishing, per kg T-shirt",
+      "aliases": [
+        "Water (Dyeing and finishing)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Dyeing and finishing\" | Col: \"Water (m³)\" | Snippet: \"1.80 × 10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals use in dyeing and finishing, per kg T-shirt",
+      "aliases": [
+        "Chemicals (Dyeing and finishing)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Dyeing and finishing\" | Col: \"Chemicals (kg)\" | Snippet: \"1.13 × 10-1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from dyeing and finishing, per kg T-shirt",
+      "aliases": [
+        "Wastewater (Dyeing and finishing)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Dyeing and finishing\" | Col: \"Wastewater (m3)\" | Snippet: \"2.55×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road transport, per kg.km, T-shirt supply chain",
+      "aliases": [
+        "Transport Road (kg.km)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Multiple rows | Col: \"Transport Road (kg.km)\" | Snippet: \"Total 3.74×102\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Maritime transport, per kg.km, organic cotton import",
+      "aliases": [
+        "Transport Maritime (kg.km)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Organic cotton at spinning unit\" and \"Total\" | Col: \"Transport Maritime (kg.km)\" | Snippet: \"4.33 × 103\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic cotton lint, per kg T-shirt",
+      "aliases": [
+        "Org. Cotton Lint (kg)",
+        "Organic cotton lint (Table 5)"
+      ],
+      "locator": "Table 5. Inventory for each supply chain process per 1 kg T-shirt | Row: \"Recycling\" and \"Total\" | Col: \"Org. Cotton Lint (kg)\" | Snippet: \"9.50×10-1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "T-shirt, white, 1 kg product output",
+      "aliases": [
+        "1 kg of a Jersey white T-shirt",
+        "1 kg T-shirt",
+        "1 short-sleeve white T-shirt with 200 g"
+      ],
+      "locator": "Section 2.2. Functional Unit | Snippet: \"This study considered 1 kg of a Jersey white T-shirt as the FU\" and \"assumed to be 1 short-sleeve white T-shirt with 200 g\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper85/paper.md",
+    "generated_at": "2026-03-07T01:22:55.855338",
+    "cache_path": "outputs/paper85/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

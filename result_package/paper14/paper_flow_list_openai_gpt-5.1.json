@@ -1,0 +1,149 @@
+{
+  "total_flows": 20,
+  "flows": [
+    {
+      "flow_name": "Graphite",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Graphite\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Graphite ... kg ... 4.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylidene chloride",
+      "aliases": [
+        "Polyvinylidene chloride (PVdC)"
+      ],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Polyvinylidene chloride (PVdC)\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Polyvinylidene chloride (PVdC) ... kg ... 1.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Aluminium\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Aluminium ... kg ... 0.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium steel",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Chromium steel\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Chromium steel ... kg ... 0.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass fibres",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Glass fibres\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Glass fibres ... kg ... 0.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perfluorosulphonic acid",
+      "aliases": [
+        "Perfluorosulphonic acid (PFSA)",
+        "Perfluorosulphonic acid (PFSA) (Nafion®)"
+      ],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Perfluorosulphonic acid (PFSA) (Nafion®)\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Perfluorosulphonic acid (PFSA) (Nafion®) ... kg ... 0.07\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Carbon black\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Carbon black ... kg ... 0.0008\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Platinum",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row: \"Platinum\" (under Stack) | Col: \"Material\" / \"Value\" | Snippet: \"Platinum ... kg ... 0.00075\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel product",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row group: \"BoP\" | Row: \"Steel product\" | Col: \"Material\" / \"Value\" | Snippet: \"Steel product ... kg ... 3.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene high density granulate",
+      "aliases": [
+        "Polyethylene high density granulate (HDPE)"
+      ],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row group: \"BoP\" | Row: \"Polyethylene high density granulate (HDPE)\" | Col: \"Material\" / \"Value\" | Snippet: \"Polyethylene high density granulate (HDPE) ... kg ... 1.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast-iron component",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row group: \"BoP\" | Row: \"Cast-iron component\" | Col: \"Material\" / \"Value\" | Snippet: \"Cast-iron component ... kg ... 0.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene granulate",
+      "aliases": [
+        "Polypropylene granulate (PP)"
+      ],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row group: \"BoP\" | Row: \"Polypropylene granulate (PP)\" | Col: \"Material\" / \"Value\" | Snippet: \"Polypropylene granulate (PP) ... kg ... 0.25\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 1 - Life cycle inventory for the manufacturing phase of 1 kWe PEMFC system | Row group: \"System\" | Row: \"Electricity\" | Col: \"Unit\" / \"Value\" | Snippet: \"Electricity ... kWh ... 16.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Hydrogen [kg]\" | Cols: \"existing LCI (Without degradation) Inputs\" / \"new LCI (With degradation) Inputs\" | Snippet: \"Hydrogen [kg] ... 1269 ... 1327\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Air [kg]\" | Cols: \"existing LCI Inputs\" / \"new LCI Inputs\" | Snippet: \"Air [kg] ... 86,294 ... 90,215\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric energy",
+      "aliases": [
+        "Electric energy [kWh]"
+      ],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Electric energy [kWh]\" | Cols: \"Outputs\" | Snippet: \"Electric energy [kWh] ... 20,000 ... 20,000\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Water [kg]\" | Cols: \"Outputs\" | Snippet: \"Water [kg] ... 11,288 ... 11,801\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Used air",
+      "aliases": [
+        "Used air [kg]"
+      ],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Used air [kg]\" | Cols: \"Outputs\" | Snippet: \"Used air [kg] ... 76,275 ... 79,741\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat [MJ]"
+      ],
+      "locator": "Table 2 - Life cycle inventory results of 1 kWel power PEMFC for 20,000 h operational time without and with degradation impacts | Row: \"Heat [MJ]\" | Cols: \"Outputs\" | Snippet: \"Heat [MJ] ... 108,000 ... 116,178\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen, produced by electrolysis",
+      "aliases": [
+        "hydrogen production with electrolysis"
+      ],
+      "locator": "Heading: \"Hydrogen production\" | Snippet: \"electrolysis powered by electricity from RES must be introduced\" and \"LCA model for electrolysis was set-up ... for production of 1 Nm3 of hydrogen\" | Extra anchor: \"4.718 kWh_el for production of 1 Nm3 of hydrogen\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper14/paper.md",
+    "generated_at": "2026-02-07T21:32:41.121533",
+    "cache_path": "outputs/paper14/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

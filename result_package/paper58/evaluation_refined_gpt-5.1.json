@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport with container ship'",
+      "issue": "The frozen-list flow 'Transport with container ship' (Table 1, Transportation HDPE) is not represented in the extracted tables; only 'Transport B with container ship' appears, which is treated as a distinct name in the frozen list.",
+      "paper_locator": "Table 1. LCI for conventional packaging | Row 'Transportation HDPE' | Flows column snippet: 'Transport B with container ship'",
+      "suggested_fix": "Add a Product Stage row for 'Transport with container ship' (or explicitly map it as an alias of the existing 'Transport B with container ship' row) with module A2, quantity 6.45 kg km, unit kg km, and evidence pointing to Table 1, Transportation HDPE."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sensitive food product'",
+      "issue": "The functional-unit flow 'Sensitive food product' (10 kg of food contained in the bag) is not present in any extracted table, although it is central to the system definition.",
+      "paper_locator": "Section 2.1.2 Functional Unit | snippet: 'bag) weighting 64.45 gr that can contain about 10 kg of sensitive food product'",
+      "suggested_fix": "Add a Use or Product Stage row for 'Sensitive food product' (10 kg) indicating its production/containment as part of the system, with quantity 10 and unit kg, and evidence from Section 2.1.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Organic waste'",
+      "issue": "The generic flow 'Organic waste' (EoL of organic fraction) from the system boundaries is not explicitly listed; only derived flows 'Organic food waste' and its split to composting/landfilling are present.",
+      "paper_locator": "Section 2.1.3 System Boundaries | snippet: 'the EoL of the organic waste, comprising of landfiling and composting'",
+      "suggested_fix": "Add an End-of-Life Stage row for 'Organic waste' as an input to EoL (3 kg in the CP scenario) or clearly document that 'Organic food waste' is the implementation of this flow and reference Section 2.1.3 in its evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plastic waste'",
+      "issue": "The generic flow 'Plastic waste' from system boundaries is not explicitly represented; only 'Plastic packaging waste' and its split to recycling/incineration/landfilling are present.",
+      "paper_locator": "Section 2.1.3 System Boundaries | snippet: 'the EoL of the plastic waste, comprising of recycling, landfilling and incineration'",
+      "suggested_fix": "Add an End-of-Life Stage row for 'Plastic waste' as the parent flow of the three EoL routes, or explicitly state in the existing 'Plastic packaging waste' row that it corresponds to the 'Plastic waste' described in Section 2.1.3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Residual grid mix electricity'",
+      "issue": "The background electricity flow 'Residual grid mix' used in sensor and substrate processes (Figure 4a,b) is not listed as a separate electricity flow in the extracted tables; only process-level electricity consumptions are present.",
+      "paper_locator": "Figure 4a: GABI flows of the fabrication of the ZnO sensing film | top box label 'Residual grid mix'",
+      "suggested_fix": "Add Product Stage rows for 'Residual grid mix electricity' representing the upstream electricity supply to the sensor and substrate processes, with quantities either read from the model or clearly marked as 'not reported' but linked to Figure 4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc oxide sensing film'",
+      "issue": "The component-level flow 'Zinc oxide sensing film' (ZnO based sensing film) is not explicitly represented; only intermediate 'Sensor—Spin coating' is listed, without linking it to the ZnO sensing film described in the text.",
+      "paper_locator": "Section 2.1.1 Product System | snippet: '2.5% Na-doped ZnO spin-coated films are deposited via sol-gel method'",
+      "suggested_fix": "Either add a Product Stage row named 'Zinc oxide sensing film' (or alias it to 'Sensor—Spin coating') with evidence from Section 2.1.1 and Table 3, or update the existing 'Sensor—Spin coating' row to include an alias and text reference to the ZnO sensing film."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium dopant'",
+      "issue": "The dopant material 'Sodium dopant' (Na-doped) is not explicitly represented as a conceptual flow; only 'Sodium acetate' appears, without being linked as the dopant.",
+      "paper_locator": "Section 2.1.1 Product System | snippet: 'using zinc acetate and sodium acetate as source and dopant material'",
+      "suggested_fix": "Clarify in the existing 'Sodium acetate' row that it serves as the 'Sodium dopant' by adding this as an alias and citing Section 2.1.1, or add a separate conceptual row 'Sodium dopant (as sodium acetate)' referencing both the text and Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Piranha solution'",
+      "issue": "The composite cleaning agent 'Piranha solution (H2O2/H2SO4, 1:1 vol.)' is not represented as a flow; only its components hydrogen peroxide and sulfuric acid are listed, and a derived 'piranha solution' row is added but not linked to the text locator in the frozen list (which treats it as a distinct flow).",
+      "paper_locator": "Section 2.1.1 Product System | snippet: 'cleaned using piranha solution (H2O2/H2SO4, 1:1 vol.)'",
+      "suggested_fix": "Ensure the existing 'piranha solution' row is explicitly mapped to the frozen-list flow by matching the name 'Piranha solution (H2O2/H2SO4, 1:1 vol.)' and citing Section 2.1.1 as evidence; if necessary, adjust the flow name to match the frozen list exactly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Titanium adhesion layer'",
+      "issue": "The flow 'Titanium adhesion layer' is only partially represented as 'Titanium (Ti)' with no explicit link to the adhesion layer concept described in the text.",
+      "paper_locator": "Section 2.1.1 Product System | snippet: 'deposit a 10 nm thick titanium (Ti) adhesion layer'",
+      "suggested_fix": "Update the 'Titanium (Ti)' row name or aliases to include 'Titanium adhesion layer' and reference Section 2.1.1, or add a separate conceptual row 'Titanium adhesion layer (Ti)' with module A3 and evidence from the text."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold metal layer'",
+      "issue": "The 'Gold (Au) metal layer' flow is represented only as 'Gold (Au)' without explicit linkage to the metal layer concept in the text.",
+      "paper_locator": "Section 2.1.1 Product System | snippet: 'and a 50 nm thick gold (Au) metal layer (negligible quantities)'.",
+      "suggested_fix": "Rename or alias the 'Gold (Au)' row to 'Gold metal layer' and cite Section 2.1.1, or add a conceptual row 'Gold metal layer (Au)' with module A3 and evidence from the text."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Oregano essential oil in innovative packaging'",
+      "issue": "The specific flow 'Oregano essential oil in innovative packaging' (6.45×10−4 kg) is not clearly distinguished from the generic 'Oregano Essential oil' rows; the extracted table has a generic OEO input but does not label it as the encapsulated amount per bag.",
+      "paper_locator": "Table 4. LCI for innovative packaging | Row 'Production of innovative packaging' | Flows: 'Oregano Essential oil 6.45 ×10-4 kg'",
+      "suggested_fix": "Ensure there is a distinct Product Stage row named 'Oregano essential oil in innovative packaging' (or alias the existing OEO row accordingly) with quantity 6.45E-04 kg and evidence from Table 4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 emission to air'",
+      "issue": "The greenhouse gas emission flow 'CO2 emission to air' (kg CO2 eq.) used in impact assessment is not represented in any stage table.",
+      "paper_locator": "Figure 6: Climate change impact category | y-axis label 'Climate change [kg CO2 eq.]'",
+      "suggested_fix": "Add Use or aggregated life-cycle rows for 'CO2 emission to air' (and possibly other GHGs) if the inventory is intended to include emission flows, with quantities either from the model or marked 'not reported' and linked to Figure 6 and Section 3.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methane emission to air'",
+      "issue": "The text explicitly mentions methane emissions from combustion of gas, but no corresponding emission flow is present in the extracted tables.",
+      "paper_locator": "Section 3.1 Life Cycle Impact Assessment | snippet: 'to a lesser extent to methane and nitrous oxide (N2O) emissions from combustion of gas'",
+      "suggested_fix": "Add a Use or upstream energy row for 'Methane emission to air' with quantity marked 'not reported' and evidence from Section 3.1, or document that these emissions are embedded in background datasets and not itemized."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrous oxide emission to air'",
+      "issue": "Nitrous oxide (N2O) emissions are mentioned as contributors to climate change but are not represented as flows in the extracted tables.",
+      "paper_locator": "Section 3.1 Life Cycle Impact Assessment | snippet: 'methane and nitrous oxide (N2O) emissions from combustion of gas'",
+      "suggested_fix": "Add a flow 'Nitrous oxide emission to air' with quantity 'not reported' and evidence from Section 3.1, or clarify in notes that these are included only via background datasets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gas for thermal processes'",
+      "issue": "The energy carrier 'Gas for thermal processes' is mentioned as a source of emissions but is not present as a fuel input flow in any stage table.",
+      "paper_locator": "Section 3.1 Life Cycle Impact Assessment | snippet: 'from combustion of gas for thermal processes'",
+      "suggested_fix": "Add a Product or Use Stage row for 'Gas for thermal processes' (e.g., natural gas) with quantity 'not reported' and evidence from Section 3.1, or clarify that it is fully embedded in the 'Thermal energy from natural gas' dataset in Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignite for electricity generation'",
+      "issue": "The fuel 'Lignite for electricity generation' is mentioned as a contributor to climate change but is not represented as a separate flow; only electricity consumption is listed.",
+      "paper_locator": "Section 3.1 Life Cycle Impact Assessment | snippet: 'and lignite for electricity generation'",
+      "suggested_fix": "Add a background energy flow 'Lignite for electricity generation' with quantity 'not reported' and evidence from Section 3.1, or note explicitly that lignite is embedded in the EU-28 electricity mix datasets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Food retail energy and resources'",
+      "issue": "The system boundary includes 'food retail' processes, but no corresponding flows (e.g., electricity, refrigeration, logistics within retail) are present in the extracted tables.",
+      "paper_locator": "Section 2.1.3 System Boundaries | snippet: 'the food retail, which covers all the relevant process steps/technologies over the supply chain of a grocery and a non-food store'",
+      "suggested_fix": "Add Use Stage rows for 'Food retail energy and resources' (e.g., electricity, refrigeration) with quantities 'not reported' and evidence from Section 2.1.3, or document that these are modeled but not itemized in the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycling of plastic waste'",
+      "issue": "While 'Plastic waste to recycling' is present, the frozen list defines 'Recycling of plastic waste' as a conceptual process; the current row is limited to mass flow and does not clearly reference the recycling rate context.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory Analysis | snippet: 'the EoL of the plastic waste includes recycling at the rate of 37%'",
+      "suggested_fix": "Ensure the 'Plastic waste to recycling' row explicitly cites Section 2.2 and labels the 37% rate, or add a separate conceptual row 'Recycling of plastic waste (37%)' referencing the same section."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Incineration of plastic waste'",
+      "issue": "The conceptual flow 'Incineration of plastic waste' is only indirectly represented as 'Plastic waste to incineration' without explicit linkage to the 40% rate described in the text.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory Analysis | snippet: 'incineration at the rate of 40%'",
+      "suggested_fix": "Update the 'Plastic waste to incineration' row to reference Section 2.2 and the 40% rate, or add a conceptual row 'Incineration of plastic waste (40%)' with that evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Landfilling of plastic waste'",
+      "issue": "Similarly, 'Landfilling of plastic waste' is only represented as 'Plastic waste to landfilling' without explicit reference to the 23% rate in the text.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory Analysis | snippet: 'landfilling at the rate of 23%'",
+      "suggested_fix": "Ensure the 'Plastic waste to landfilling' row cites Section 2.2 and the 23% rate, or add a conceptual row 'Landfilling of plastic waste (23%)' with that evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Composting of organic waste'",
+      "issue": "The conceptual flow 'Composting of organic waste' is represented as 'Organic waste to composting' but the extracted row does not explicitly reference the 40% composting rate from the text.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory Analysis | snippet: 'organic waste derived from the packaged food product consists of 40% composting'",
+      "suggested_fix": "Update the 'Organic waste to composting' row to explicitly reference Section 2.2 and the 40% rate, or add a conceptual row 'Composting of organic waste (40%)' with that evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Landfilling of organic waste'",
+      "issue": "The conceptual flow 'Landfilling of organic waste' is represented as 'Organic waste to landfilling' but without explicit linkage to the 60% rate in the text.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory Analysis | snippet: 'and 60% landfilling'",
+      "suggested_fix": "Ensure the 'Organic waste to landfilling' row cites Section 2.2 and the 60% rate, or add a conceptual row 'Landfilling of organic waste (60%)' with that evidence."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows are grounded in tables, figures, or text; no fabricated concepts were found, so groundedness is scored 5.\n\nCoverage: Of 65 frozen-list flows, 22 are judged missing or only implicitly/partially represented without clear mapping (especially several conceptual/background flows and emissions). This corresponds to roughly one-third missing, hence Coverage=4 is slightly generous but reflects that most core material/energy and EoL mass flows are present.\n\nConsistency: Module assignments follow the Universal LCA Taxonomy well. Raw materials and solvents are in A1, on-site processing and intermediate products in A3, inbound transport in A2, and EoL mass splits in C1–C4/C3/C4. The only arguable point is classifying internal recycled scrap input as A3 rather than A1–A3, but this is defensible given it is on-site recycling. No major cross-boundary misclassifications were found, so Consistency=5.\n\nAccuracy: Spot checks of all numeric entries against Tables 1–4 and the text (e.g., 64.45 g bag mass, 3 kg organic waste from 30% of 10 kg, EoL splits 37/40/23% and 40/60%) show correct magnitudes and units. Derived quantities (steam mass, piranha solution mass, EoL splits) are calculated correctly from given data. No clear numeric errors were identified, so Accuracy=5.\n\nTraceability: Most rows cite specific tables, rows, and units, making verification straightforward. A few conceptual flows (e.g., Active bag, Recycled Water, Purged Water, Titanium, Gold, AZ-726 developer) are marked 'not reported' and rely on figure/text references, which is acceptable but slightly weaker than table-based evidence. The unassigned electricity output from Transportation HDPE is correctly flagged as unusual. Overall evidence is strong but not perfect, so Traceability=4.",
+  "metadata": {
+    "paper_name": "paper58",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper58/refined_tables.md",
+    "paper_md_path": "outputs/paper58/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 157625,
+    "response_length": 16337,
+    "images_count": 12,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper58/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 65
+  }
+}

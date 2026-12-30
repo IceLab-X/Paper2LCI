@@ -1,0 +1,349 @@
+{
+  "total_flows": 43,
+  "flows": [
+    {
+      "flow_name": "Barley",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Barley\" | Col: \"Amount per litre of beer\" | Snippet: \"73 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process water",
+      "aliases": [
+        "Water (process)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Water (process)\" | Col: \"Amount per litre of beer\" | Snippet: \"8.43 l\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hops",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Hops\" | Col: \"Amount per litre of beer\" | Snippet: \"1.3 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Yeast",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Yeast\" | Col: \"Amount per litre of beer\" | Snippet: \"21 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diatomaceous earth",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Diatomaceous earth\" | Col: \"Amount per litre of beer\" | Snippet: \"1.7 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide, 50% in water",
+      "aliases": [
+        "Sodium hydroxide (50 %)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Sodium hydroxide (50 %)\" | Col: \"Amount per litre of beer\" | Snippet: \"9 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid, 50% in water",
+      "aliases": [
+        "Phosphoric acid (50 %)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Phosphoric acid (50 %)\" | Col: \"Amount per litre of beer\" | Snippet: \"2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphuric acid, 63% in water",
+      "aliases": [
+        "Sulphuric acid (63 %)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Sulphuric acid (63 %)\" | Col: \"Amount per litre of beer\" | Snippet: \"2.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, liquid",
+      "aliases": [
+        "Carbon dioxide (liquid)",
+        "Liquefied carbon dioxide"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Carbon dioxide (liquid)\" | Col: \"Amount per litre of beer\" | Snippet: \"30 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light fuel oil",
+      "aliases": [],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Light fuel oil\" | Col: \"Amount per litre of beer\" | Snippet: \"0.04 l\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass bottle, 0.33 l",
+      "aliases": [
+        "Glass bottles (0.33 l)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Glass bottles (0.33 1)\" | Col: \"Amount per litre of beer\" | Snippet: \"691 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass bottle, 85% recycled content",
+      "aliases": [
+        "Bottle (85 % recycled content)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Bottle (85 % recycled content)\" | Col: \"Amount per litre of beer\" | Snippet: \"636.4 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel bottle top",
+      "aliases": [
+        "Bottle top (steel)",
+        "Steel bottle tops"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Bottle top (steel)\" | Col: \"Amount per litre of beer\" | Snippet: \"6.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard multi-pack crate",
+      "aliases": [
+        "Multi-pack crate (cardboard)",
+        "Cardboard crates"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Multi-pack crate (cardboard)\" | Col: \"Amount per litre of beer\" | Snippet: \"48.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium can, 0.44 l",
+      "aliases": [
+        "Aluminium cans (0.44 l)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Aluminium cans (0.44 1)\" | Col: \"Amount per litre of beer\" | Snippet: \"36 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium can body, 48% recycled content",
+      "aliases": [
+        "Can body (48 % recycled content)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Can body (48 % recycled content)\" | Col: \"Amount per litre of beer\" | Snippet: \"29.9 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium can ends, virgin aluminium alloy",
+      "aliases": [
+        "Can ends (100 % virgin aluminium alloy)",
+        "Aluminium can (ends)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Can ends (1oo % virgin aluminium alloy)\" | Col: \"Amount per litre of beer\" | Snippet: \"6.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel can, 0.44 l",
+      "aliases": [
+        "Steel cans (0.44 l)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Steel cans (0.44 1)\" | Col: \"Amount per litre of beer\" | Snippet: \"76.0 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel can body, 62% recycled content",
+      "aliases": [
+        "Can body (62 % recycled content)",
+        "Steel can (body)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Can body (62 % recycled content)\" | Col: \"Amount per litre of beer\" | Snippet: \"69.9 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel can ends, virgin aluminium alloy",
+      "aliases": [
+        "Can end (100 % virgin aluminium alloy)",
+        "Steel can (ends)"
+      ],
+      "locator": "Table 1 Inventory data for raw materials and packaging | Row: \"Can end (1oo % virgin aluminium alloy)\" | Col: \"Amount per litre of beer\" | Snippet: \"6.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, UK grid, bottles",
+      "aliases": [
+        "Electricity (bottles)"
+      ],
+      "locator": "Table 2 Electricity and other utilities used for beer production and filling | Row: \"Electricity (bottles)\" | Col: \"Amount per litre of beer\" | Snippet: \"0.121 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, UK grid, cans",
+      "aliases": [
+        "Electricity (cans)"
+      ],
+      "locator": "Table 2 Electricity and other utilities used for beer production and filling | Row: \"Electricity (cans)\" | Col: \"Amount per litre of beer\" | Snippet: \"0.115 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam"
+      ],
+      "locator": "Table 2 Electricity and other utilities used for beer production and filling | Row: \"Steam\" | Col: \"Amount per litre of beer\" | Snippet: \"0.006 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compressed air",
+      "aliases": [
+        "Compressed air"
+      ],
+      "locator": "Table 2 Electricity and other utilities used for beer production and filling | Row: \"Compressed air\" | Col: \"Amount per litre of beer\" | Snippet: \"0.01 Nm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for retail refrigeration, glass bottle",
+      "aliases": [],
+      "locator": "Table 3 Electricity consumption during retail refrigeration | Row: \"Glass bottle\" | Col: \"Electricity consumption per litre of beer (Wh/l-h)\" | Snippet: \"8.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for retail refrigeration, aluminium can",
+      "aliases": [],
+      "locator": "Table 3 Electricity consumption during retail refrigeration | Row: \"Aluminium can\" | Col: \"Electricity consumption per litre of beer (Wh/l-h)\" | Snippet: \"5.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for retail refrigeration, steel can",
+      "aliases": [],
+      "locator": "Table 3 Electricity consumption during retail refrigeration | Row: \"Steel can\" | Col: \"Electricity consumption per litre of beer (Wh/l-h)\" | Snippet: \"5.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refrigerant R404A",
+      "aliases": [
+        "R404",
+        "R404A"
+      ],
+      "locator": "Table 4 Refrigerant leakage during retail refrigeration | Row: \"Glass (0.33 l)\" | Col: \"Refrigerant losses per litre of beer (mg/l day)\" | Snippet: \"9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste glass bottles",
+      "aliases": [
+        "Glass bottles"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Glass bottles\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"95.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste steel bottle tops",
+      "aliases": [
+        "Steel bottle tops"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Steel bottle tops\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"6.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste cardboard crates",
+      "aliases": [
+        "Cardboard crates"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Cardboard crates\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"48.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste aluminium can body",
+      "aliases": [
+        "Aluminium can (body)"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Aluminium can (body)\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"17.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste aluminium can ends",
+      "aliases": [
+        "Aluminium can (ends)"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Aluminium can (ends)\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"3.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste steel can body",
+      "aliases": [
+        "Steel can (body)"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Steel can (body)\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"26.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste steel can ends",
+      "aliases": [
+        "Steel can (ends)"
+      ],
+      "locator": "Table 5 Waste management | Row: \"Steel can (ends)\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"3.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Effluents from brewery",
+      "aliases": [],
+      "locator": "Table 5 Waste management | Row: \"Effluents from brewery\" | Col: \"Amount per litre of beer (g/l)\" | Snippet: \"6997\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road transport, 40 t truck",
+      "aliases": [
+        "Truck (40 t)"
+      ],
+      "locator": "Table 6 Transport modes and distances along the supply chain | Row: \"Raw and auxiliary materials\" | Col: \"Transport mode\" | Snippet: \"Truck (40 t)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road transport, 32 t truck",
+      "aliases": [
+        "Truck (32 t)"
+      ],
+      "locator": "Table 6 Transport modes and distances along the supply chain | Row: \"Packaging\" | Col: \"Transport mode\" | Snippet: \"Truck (32 t)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Beer",
+      "aliases": [
+        "Beer production",
+        "Beer (to retailers)"
+      ],
+      "locator": "Heading: \"2.2.2 Beer production and filling\" | Snippet: \"The beer production process begins with malted barley being crushed\" | Extra anchor: \"production and filling\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater treatment"
+      ],
+      "locator": "Figure 2: The life cycle of beer considered in this study | Anchor: \"WASTEWATER TREATMENT\" box under Waste management | Snippet: \"Wastewater\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, UK grid",
+      "aliases": [
+        "Electricity (UK grid)",
+        "UK electricity"
+      ],
+      "locator": "Figure 2: The life cycle of beer considered in this study | Anchor: \"Electricity (UK grid)\" input to Production and filling | Snippet: \"Electricity (UK grid)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water demand",
+        "Water consumption"
+      ],
+      "locator": "Figure 2: The life cycle of beer considered in this study | Anchor: \"Water\" input to Production and filling | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel for transport",
+      "aliases": [
+        "Fuel",
+        "Diesel"
+      ],
+      "locator": "Figure 2: The life cycle of beer considered in this study | Anchor: \"Fuel\" in Transport oval | Snippet: \"Fuel\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper102/paper.md",
+    "generated_at": "2026-03-07T01:38:51.226165",
+    "cache_path": "outputs/paper102/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

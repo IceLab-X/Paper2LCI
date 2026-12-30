@@ -1,0 +1,18 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Positive electrode | Table 1, section header "Positive electrode" | A1-A3 | 97.36 | kg | Derived from Table 1 material inputs (dry mass): `4.33 (Carbon Black) + 0.87 (CMC) + 77.98 (NMC532) + 3.47 (PVDF Latex) + 10.71 (Aluminum) = 97.36 kg`. |
+| Negative electrode | Table 1, section header "Negative electrode" | A1-A3 | 88.3 | kg | Derived from Table 1 material inputs (dry mass): `0.76 (Carbon Black) + 34.93 (Graphite) + 0.76 (CMC) + 1.52 (SBR) + 50.33 (Copper) = 88.3 kg`. |
+| Separator | Table 1, section header "Separator"; also identified as "Celgard 2325 membrane" in Section 2.3.1, paragraph 3: "stacked with the Celgard 2325 membrane, serving as the separator" | A1-A3 | 4.98 | kg | Derived from Table 1 material inputs: `Table 1, row "PP", column "Quantity (kg)", value "3.32" + Table 1, row "PE", column "Quantity (kg)", value "1.66" = 4.98 kg`. |
+| Electrolyte | Table 1, section header "Electrolyte" | A1-A3 | 36.22 | kg | Derived from Table 1 material inputs: `Table 1, row "LiPF6", column "Quantity (kg)", value "4.35" + Table 1, row "EC", column "Quantity (kg)", value "9.56" + Table 1, row "DEC", column "Quantity (kg)", value "22.31" = 36.22 kg`. |
+| Cell container | Table 1, section header "Cell container"; also identified as "Multilayer pouch" in Figure 2 legend | A1-A3 | 1.52 | kg | Derived from Table 1 material inputs: `0.64 (Aluminum) + 0.58 (Copper) + 0.05 (Nylon) + 0.19 (PP) + 0.06 (PETP) = 1.52 kg`. |
+| Module packaging | Table 1, section header "Module packaging" | A1-A3 | 14.93 | kg | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains ... 14.93 kg module packaging..." |
+| Cooling system | Table 1, section header "Cooling system" | A1-A3 | 13.11 | kg | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains ... 13.11 kg cooling system..." |
+| Pack packaging | Table 1, section header "Pack packaging" | A1-A3 | 38.83 | kg | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains ... and 38.83 kg pack packaging." |
+| Battery cells | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains 226.39 kg battery cells..." | A1-A3 | 226.39 | kg | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains 226.39 kg battery cells..." |
+| Water (emission) | Section 2.3.1, paragraph 3: "The following drying process heats the coated electrodes for two hours at 100 °C to remove the water from the electrode coated on the current collector." | A3 | 231.39 | kg | Derived from Table 1 water inputs: `Table 1, row "Deionized water" (Positive electrode), column "Quantity (kg)", value "160.89" + Table 1, row "Deionized water" (Negative electrode), column "Quantity (kg)", value "70.50" = 231.39 kg`. |
+| Terminals | Figure 2: Primary energy consumption of water-based battery pack through allife cycle stages., legend item "Terminals" | A1-A3 | | | not reported |
+| Used battery pack | Section 2.2.1, paragraph 3: "direct recycling is studied and modeled as the recycling technology in the EoL stage of the battery pack." | C1 | 292.27 | kg | Section 2.1, paragraph 2: "The 292.27 kg battery pack contains..." |
+| Recycled NMC | Section 2.3.4, paragraph 2: "In this study, the direct recycling process consists of three stages: EoL preprocesing, direct recycling of NMC,direct recycling of graphite" | C3 | | | not reported |
+| Recycled Graphite | Section 2.3.4, paragraph 2: "In this study, the direct recycling process consists of three stages: EoL preprocesing, direct recycling of NMC,direct recycling of graphite" | C3 | | | not reported |

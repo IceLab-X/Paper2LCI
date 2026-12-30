@@ -1,0 +1,769 @@
+{
+  "total_flows": 96,
+  "flows": [
+    {
+      "flow_name": "Fluorine",
+      "aliases": [
+        "Fluorine, market for Anti-reflex-coating,"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"Fluorine,market for Anti-reflex-coating,\" | Col: quantity/unit | Snippet: \"Fluorine,market for Anti-reflex-coating, 3.21E-8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Etching, solar glass",
+      "aliases": [
+        "etching,solar glass"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"etching,solar glass\" | Col: unit | Snippet: \"etching,solar glass 1 cm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen, liquid",
+      "aliases": [
+        "Market for oxygen, liquid"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"Market for oxygen, liquid\" | Col: quantity/unit | Snippet: \"4.29E-5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tin",
+      "aliases": [],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"Tin\" | Col: quantity/unit | Snippet: \"Tin 1.04E-6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flat glass, uncoated",
+      "aliases": [
+        "Flat glass,uncoated"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"Flat glass,uncoated\" | Col: quantity/unit | Snippet: \"Flat glass,uncoated 1.54E-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity,medium voltage",
+        "market for electricity, medium voltage"
+      ],
+      "locator": "Table 5 Inventory of photolithography process for 1 mm² | Row: \"market for electricity,medium voltage\" (Ultraviolet, 15 min.) | Col: quantity/unit | Snippet: \"3.82E-4 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Photolithography",
+      "aliases": [
+        "Photolitography"
+      ],
+      "locator": "Table 5 Inventory of photolithography process for 1 mm² | Row: \"Photolitography\" | Col: unit | Snippet: \"Photolitography 1.00 mm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, decarbonised",
+      "aliases": [
+        "production market for water, decarbonised"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"production market for water,\" | Col: quantity/unit | Snippet: \"production market for water, decarbonised 474.10 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone, liquid",
+      "aliases": [
+        "market for acetone, liquid"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for acetone,\" | Col: quantity/unit | Snippet: \"market for acetone, liquid 185.20 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Isopropanol",
+      "aliases": [
+        "market for isopropanol"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for isopropanol\" | Col: quantity/unit | Snippet: \"market for isopropanol 145.60 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methylammonium iodide",
+      "aliases": [
+        "methylammonium iodide CH3NH3I"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"methylammonium iodide CH3NH3I\" | Col: quantity/unit | Snippet: \"0.81 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead chloride",
+      "aliases": [
+        "Lead chloride PbCl2"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"Lead chloride PbCl2\" | Col: quantity/unit | Snippet: \"2.37 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N,N-dimethylformamide",
+      "aliases": [
+        "market for N,N-dimethylformamide"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for N,N-dimethylformamide\" | Col: quantity/unit | Snippet: \"3.28 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dimethyl sulfoxide",
+      "aliases": [
+        "market for dimethyl sulfoxide"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for dimethyl sulfoxide\" | Col: quantity/unit | Snippet: \"0.36 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Monochlorobenzene",
+      "aliases": [
+        "market for monochlorobenzene"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for monochlorobenzene\" | Col: quantity/unit | Snippet: \"46.25 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polymethyl methacrylate, beads",
+      "aliases": [
+        "market for polymethyl methacrylate, beads"
+      ],
+      "locator": "Table 1 Life Cycle Inventory for 1 mm² of perovskite based memristor | Row: \"market for polymethyl methacrylate, beads\" | Col: quantity/unit | Snippet: \"0.05 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gold",
+      "aliases": [
+        "market for gold"
+      ],
+      "locator": "Table 2 Life Cycle Inventory for 1 mm² of hafnium oxide based memristors | Row: \"market for gold\" (M2.4 A - Top electrode - gold) | Col: quantity/unit | Snippet: \"2.20 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [
+        "market for silver"
+      ],
+      "locator": "Table 2 Life Cycle Inventory for 1 mm² of hafnium oxide based memristors | Row: \"market for silver\" (M2.4B - Top electrode - silver) | Col: quantity/unit | Snippet: \"1.01 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Doped single-crystal silicon wafer",
+      "aliases": [
+        "Doped - single-Si wafer production,for electronics"
+      ],
+      "locator": "Table 2 Life Cycle Inventory for 1 mm² of hafnium oxide based memristors | Row: \"Doped - single-Si wafer production,for electronics\" | Col: unit | Snippet: \"1.00 mm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Single-crystal silicon wafer",
+      "aliases": [
+        "single-Si wafer production, for electronics"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"single-Si wafer production, for electronics\" | Col: unit | Snippet: \"1.00 mm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hafnium oxide",
+      "aliases": [
+        "M05 -Hafnium oxide"
+      ],
+      "locator": "Table 2 Life Cycle Inventory for 1 mm² of hafnium oxide based memristors | Row: \"M05 -Hafnium oxide\" | Col: quantity/unit | Snippet: \"5.44 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Argon, liquid",
+      "aliases": [
+        "market for argon, liquid"
+      ],
+      "locator": "Table 2 Life Cycle Inventory for 1 mm² of hafnium oxide based memristors | Row: \"market for argon, liquid\" (M2.3-Hafnium oxide film) | Col: quantity/unit | Snippet: \"210.71 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium isopropoxide",
+      "aliases": [
+        "A03 Titanium Isopropoxide"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"A03 Titanium Isopropoxide\" | Col: quantity/unit | Snippet: \"853.58 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia, anhydrous, liquid",
+      "aliases": [
+        "market for ammonia, anhydrous, liquid"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"market for ammonia, anhydrous, liquid\" | Col: unit | Snippet: \"mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen, liquid",
+      "aliases": [
+        "market for nitrogen, liquid"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"market for nitrogen,\" | Col: unit | Snippet: \"market for nitrogen, liquid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trimethylaluminium",
+      "aliases": [
+        "M06 - TMA (trimethylaluminium)",
+        "M06- TMA (trimethylaluminium)"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"M06- TMA (trimethylaluminium)\" (M3.4 -Al2O3 Layer) | Col: quantity/unit | Snippet: \"0.02 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, deionised",
+      "aliases": [
+        "water production, deionised",
+        "market for water,deionised"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"water production, deionised\" (M3.4 -Al2O3 Layer) | Col: quantity/unit | Snippet: \"0.02 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "TEMAH",
+      "aliases": [
+        "M07 - TEMAH"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"M07 - TEMAH\" (M3.5 - HfO2 Layer) | Col: unit | Snippet: \"M07 - TEMAH\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Platinum",
+      "aliases": [
+        "market for platinum"
+      ],
+      "locator": "Table 3 Life Cycle Inventory for 1 mm² of Al2O3/HfO2/Al2O3 based memristor | Row: \"market for platinum\" (M3.7- Top Electrode - Pt) | Col: quantity/unit | Snippet: \"0.30 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "MICROPOSIT S1818",
+      "aliases": [
+        "M04 - MICROPOSIT S1818"
+      ],
+      "locator": "Table 5 Inventory of photolithography process for 1 mm² | Row: \"M04 -MICROPOSIT S1818\" | Col: quantity/unit | Snippet: \"4704.20 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide, 50% solution",
+      "aliases": [
+        "market for sodium hydroxide,without water,in 50 % solution state"
+      ],
+      "locator": "Table 5 Inventory of photolithography process for 1 mm² | Row: \"market for sodium hydroxide, without water,in 50 % solution state\" | Col: quantity/unit | Snippet: \"8875.00 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "DMI (1,3-dimethyl-2-imidazolidinone)",
+      "aliases": [
+        "M01 -DMI1,3-dimethyl-2-imidazolidinone",
+        "M01 -DMI 1,3-dimethyl-2-imidazolidinone"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"M01 -DMI1,3-dimethyl-2-imidazolidinone\" | Col: unit | Snippet: \"1.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "EDTA",
+      "aliases": [
+        "market for EDTA,ethylenediaminetetraacetic acid"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for EDTA,ethylenediaminetetraacetic acid\" | Col: quantity | Snippet: \"0.83\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid, 30% solution",
+      "aliases": [
+        "market for hydrochloric acid,without water,in 30 % solution state"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for hydrochloric acid,without water,in 30 % solution state\" | Col: quantity | Snippet: \"1.43\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide, 50% solution",
+      "aliases": [
+        "market for sodium hydroxide,without water,in 5O % solution state"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for sodium hydroxide,without water,in 5O % solution state\" | Col: quantity | Snippet: \"7.92\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosgene, liquid",
+      "aliases": [
+        "market for phosgene,liquid",
+        "market for phosgene, liquid"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for phosgene,liquid\" | Col: quantity | Snippet: \"0.47\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "DMC (2-Chloro-1,3-dimethylimidazolinium chloride)",
+      "aliases": [
+        "M02 -DMC 2-Chloro-1,3-dimethylimidazolinium chloride"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"M02 -DMC 2-Chloro-1,3-dimethylimidazolinium chloride\" | Col: unit | Snippet: \"1.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon tetrachloride",
+      "aliases": [
+        "market for carbon tetrachloride"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for carbon tetrachloride\" | Col: quantity | Snippet: \"3.42\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "DNQ diazonaphthoquinones",
+      "aliases": [
+        "M03-DNQ diazonaphthoquinones"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"M03-DNQ diazonaphthoquinones\" | Col: unit | Snippet: \"1.00 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene oxide",
+      "aliases": [
+        "market for ethylene oxide"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for ethylene oxide\" | Col: quantity/unit | Snippet: \"0.33 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium nitrate",
+      "aliases": [
+        "market for sodium nitrate"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for sodium nitrate\" | Col: quantity/unit | Snippet: \"0.62 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetonitrile",
+      "aliases": [
+        "market for acetonitrile"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for acetonitrile\" | Col: quantity/unit | Snippet: \"2.34 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alpha-naphthol",
+      "aliases": [
+        "market for alpha-naphthol"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for alpha-naphthol\" | Col: quantity/unit | Snippet: \"1.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Triethyl amine",
+      "aliases": [
+        "market for triethyl amine"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for triethyl amine\" | Col: quantity/unit | Snippet: \"1.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tetrahydrofuran",
+      "aliases": [
+        "market for tetrahydrofuran"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for tetrahydrofuran\" | Col: quantity/unit | Snippet: \"41.46\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy resin, liquid",
+      "aliases": [
+        "market for epoxy resin, liquid"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for epoxy resin, liquid\" | Col: quantity/unit | Snippet: \"0.20\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dipropylene glycol monomethyl ether",
+      "aliases": [
+        "dipropylene glycol monomethyl ether production"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"dipropylene glycol monomethyl ether production\" | Col: quantity/unit | Snippet: \"0.70 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hafnium tetrachloride",
+      "aliases": [
+        "market for hafnium tetrachloride"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for hafnium tetrachloride\" (M05 -Hafnium oxide) | Col: quantity/unit | Snippet: \"4.32 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "market for potassium hydroxide"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for potassium hydroxide\" | Col: quantity/unit | Snippet: \"5.31 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol, 99.7% from ethylene",
+      "aliases": [
+        "market for ethanol,without water,in 99.7 % solution state,from ethylene"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for ethanol,without water,in 99.7 % solution state,from ethylene\" | Col: quantity/unit | Snippet: \"91.37 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium, cast alloy",
+      "aliases": [
+        "market for aluminium,cast alloy"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for aluminium,cast alloy\" | Col: quantity/unit | Snippet: \"0.39 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methyl chloride",
+      "aliases": [
+        "market for methylchloride"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for methylchloride\" | Col: quantity/unit | Snippet: \"2.22 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium",
+      "aliases": [
+        "market for sodium"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for sodium\" | Col: quantity/unit | Snippet: \"1.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methylamine",
+      "aliases": [
+        "market for methylamine"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for methylamine\" (M07-TEMAH) | Col: quantity/unit | Snippet: \"1.68\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hexane",
+      "aliases": [
+        "market for hexane"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for hexane\" (M07-TEMAH) | Col: quantity/unit | Snippet: \"2.33 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "n-Butyl lithium",
+      "aliases": [
+        "M08 -n-butyl lithium",
+        "M08 - n-butyl lithium"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"M08 - n-butyl lithium\" | Col: unit | Snippet: \"1.00 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium",
+      "aliases": [
+        "market for lithium"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for lithium\" | Col: quantity/unit | Snippet: \"2.31 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Allyl chloride",
+      "aliases": [
+        "market for allyl chloride"
+      ],
+      "locator": "Table 4 Inventory to produce 1 g of the materials required | Row: \"market for allyl chloride\" | Col: quantity/unit | Snippet: \"1.53 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perovskite",
+      "aliases": [],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: ACTIVE LAYER block for M1A/M1B | Snippet: \"Perovskite\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "PMMA",
+      "aliases": [
+        "PMMA Perovskite"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: ACTIVE LAYER block for M1B | Snippet: \"PMMA Perovskite\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hafnium oxide (active layer)",
+      "aliases": [
+        "Hafnium Oxide"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: ACTIVE LAYER block for M2A/M2B | Snippet: \"Hafnium Oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminium oxide",
+      "aliases": [
+        "Al2O3"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: ACTIVE LAYER block for M3C | Snippet: \"Al2O3 Hafnium Oxide Al2O3\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fluorine-doped tin oxide",
+      "aliases": [
+        "FTO",
+        "FTO Substrate"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: BOTTOM ELECTRODE block for M1A/M1B | Snippet: \"FTO Substrate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silicon wafer",
+      "aliases": [
+        "Si doped Wafer",
+        "Si Wafer"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: BOTTOM ELECTRODE blocks for M2A/M2B/M3C | Snippet: \"Si doped Wafer\" and \"Si Wafer\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Titanium nitride",
+      "aliases": [
+        "TiN"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: BOTTOM ELECTRODE block for M3C | Snippet: \"TiN\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Perovskite (MAPI)",
+      "aliases": [
+        "methyl-ammonium lead iodide, CH3NH3PbI3, or MAPI",
+        "MAPI perovskite"
+      ],
+      "locator": "Section 1.1 Memristors | Snippet: \"a hybrid perovskite (methyl-ammonium lead iodide, CH3NH3PbI3, or MAPI)\" | Extra anchor: \"M1 memristors consist of a hybrid perovskite\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Graphene oxide",
+      "aliases": [
+        "GO",
+        "Graphene oxide (GO)"
+      ],
+      "locator": "Nomenclature section | Snippet: \"GO Graphene Oxide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Indium tin oxide",
+      "aliases": [
+        "ITO"
+      ],
+      "locator": "Nomenclature section | Snippet: \"ITO Indium Tin Oxide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminium oxide (Al2O3)",
+      "aliases": [
+        "Al2O3 Aluminum Oxide"
+      ],
+      "locator": "Nomenclature section | Snippet: \"Al2O3 Aluminum Oxide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hafnium dioxide (HfO2)",
+      "aliases": [
+        "HfO2 Hafnium Dioxide"
+      ],
+      "locator": "Nomenclature section | Snippet: \"HfO2 Hafnium Dioxide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methylammonium lead iodide",
+      "aliases": [
+        "MAPI or CH3NH3PbI3 Methylammonium Lead Iodide"
+      ],
+      "locator": "Nomenclature section | Snippet: \"MAPI or CH3NH3PbI3 Methylammonium Lead Iodide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polymethylmethacrylate",
+      "aliases": [
+        "PMMA PolymethylMethacrylate"
+      ],
+      "locator": "Nomenclature section | Snippet: \"PMMA PolymethylMethacrylate\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fluorine-doped tin oxide (FTO)",
+      "aliases": [
+        "FTO Fluorine-doped Tin Oxide"
+      ],
+      "locator": "Nomenclature section | Snippet: \"FTO Fluorine-doped Tin Oxide\" | Extra anchor: \"Nomenclature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gold (electrode material)",
+      "aliases": [
+        "Gold",
+        "Au"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: TOP ELECTRODE blocks for M1A and M2A | Snippet: \"Gold\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silver (electrode material)",
+      "aliases": [
+        "Silver",
+        "Ag"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: TOP ELECTRODE blocks for M1B and M2B | Snippet: \"Silver\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Platinum (electrode material)",
+      "aliases": [
+        "Platinum",
+        "Pt"
+      ],
+      "locator": "Figure 1: Architecture and composition of the five analysed memristors | Anchor: TOP ELECTRODE block for M3C | Snippet: \"Platinum\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "AlOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"AlOx\" | Col: Function \"Active layer\" | Snippet: \"AlOx YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CuOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"CuOx\" | Col: Function \"Active layer\" | Snippet: \"CuOx *\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "MoS2",
+      "aliases": [
+        "MoS2(*)"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"MoS2(*)\" | Col: Function \"Active layer\" | Snippet: \"MoS2(*) NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NiOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"NiOx\" | Col: Function \"Active layer\" | Snippet: \"NiOx *\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perovskite (generic active layer material)",
+      "aliases": [
+        "Perovskite"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"Perovskite\" | Col: Function \"Active layer\" | Snippet: \"Perovskite NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "SiOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"SiOx\" | Col: Function \"Active layer\" | Snippet: \"SiOx YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "SnOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"SnOx\" | Col: Function \"Active layer\" | Snippet: \"SnOx NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "TaOx",
+      "aliases": [
+        "TaOx(*)"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"TaOx(*)\" | Col: Function \"Active layer\" | Snippet: \"TaOx(*) YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "TiO2",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"TiO2\" | Col: Function \"Active layer\" | Snippet: \"TiO2 YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "WOx",
+      "aliases": [
+        "WOx(*)"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"WOx(*)\" | Col: Function \"Active layer\" | Snippet: \"WOx(*) YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ZnOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"ZnOx\" | Col: Function \"Active layer\" | Snippet: \"ZnOx NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ZrOx",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"ZrOx\" | Col: Function \"Active layer\" | Snippet: \"ZrOx NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Cu"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"Cu\" | Col: Function \"Electrode\" | Snippet: \"Cu NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Graphene",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"Graphene\" | Col: Function \"Electrode\" | Snippet: \"Graphene *\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrode oxide",
+      "aliases": [],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"Electrode oxide\" | Col: Function \"Electrode\" | Snippet: \"Electrode oxide NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ITO (electrode material)",
+      "aliases": [
+        "ITO"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"ITO\" | Col: Function \"Electrode\" | Snippet: \"ITO NO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tantalum",
+      "aliases": [
+        "Ta"
+      ],
+      "locator": "Figure 10: Comparison between total environmental impacts of 1 kg of electrode layer materials | Anchor: bar label | Snippet: \"Tantalum\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Titanium",
+      "aliases": [
+        "Ti"
+      ],
+      "locator": "Figure 10: Comparison between total environmental impacts of 1 kg of electrode layer materials | Anchor: bar label | Snippet: \"Titanium\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "TaN",
+      "aliases": [
+        "TaN(*)"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"TaN(*)\" | Col: Function \"Electrode\" | Snippet: \"TaN(*) YES\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "TiN (electrode material)",
+      "aliases": [
+        "TiN"
+      ],
+      "locator": "Table 6 Materials used as active layer and electrode for memristor production | Row: \"TiN\" | Col: Function \"Electrode\" | Snippet: \"TiN YES\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper27/paper.md",
+    "generated_at": "2026-03-01T13:11:14.442275",
+    "cache_path": "outputs/paper27/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

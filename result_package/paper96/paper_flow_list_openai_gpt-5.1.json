@@ -1,0 +1,428 @@
+{
+  "total_flows": 47,
+  "flows": [
+    {
+      "flow_name": "Explosives",
+      "aliases": [
+        "Explosives/kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Explosives/kg\" | Col: \"Input\" | Snippet: \"Explosives/kg 0.05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel/MJ",
+        "Diesel"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Diesel/MJ\" | Col: \"Input\" | Snippet: \"Diesel/MJ 60.94\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity/kWh",
+        "Electricity"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Electricity/kWh\" (mining stage) | Col: \"Input\" | Snippet: \"Electricity/kWh 0.17\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lepidolite ore",
+      "aliases": [
+        "Lepidolite ore/kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Lepidolite ore/kg\" (mining stage output) | Col: \"Output\" | Snippet: \"Lepidolite ore/kg 189.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lepidolite concentrate",
+      "aliases": [
+        "Lepidolite concentrate /kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Lepidolite concentrate /kg\" | Col: \"Output\" | Snippet: \"Lepidolite concentrate /kg 18.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel balls",
+      "aliases": [
+        "Steel balls/kg",
+        "steel ball"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Steel balls/kg\" | Col: \"Input\" | Snippet: \"Steel balls/kg 1.39E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic amine flotation reagent",
+      "aliases": [
+        "Organic amine flotation reagent /kg",
+        "Organic amine flotation reagent"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Organic amine flotation reagent /kg\" | Col: \"Input\" | Snippet: \"1.19E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hexametaphosphate",
+      "aliases": [
+        "Sodium hexametaphosphate /kg",
+        "Sodium hexametaphosphate"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Sodium hexametaphosphate /kg\" | Col: \"Input\" | Snippet: \"9.90E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PAM",
+      "aliases": [
+        "PAM/kg",
+        "Polyacrylamide",
+        "PAM"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"PAM/kg\" | Col: \"Input\" | Snippet: \"PAM/kg 2.70E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyaluminum chloride",
+      "aliases": [
+        "Polyaluminum chloride /kg",
+        "polyaluminium chloride"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Polyaluminum chloride /kg\" | Col: \"Input\" | Snippet: \"1.19E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water/kg",
+        "water"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Water/kg\" (beneficiation stage) | Col: \"Input\" | Snippet: \"Water/kg 27.36\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soda ash",
+      "aliases": [
+        "Soda ash/kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Soda ash/kg\" | Col: \"Input\" | Snippet: \"Soda ash/kg 2.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quicklime",
+      "aliases": [
+        "Quicklime /kg",
+        "Quicklime"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Quicklime /kg\" | Col: \"Input\" | Snippet: \"Quicklime /kg 1.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "NaOH/kg",
+        "NaOH",
+        "sodium hydroxide"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"NaOH/kg\" | Col: \"Input\" | Snippet: \"NaOH/kg 0.01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric acid /kg",
+        "H2SO4",
+        "sulfuric acid"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Sulfuric acid /kg\" | Col: \"Input\" | Snippet: \"Sulfuric acid /kg 1.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum",
+      "aliases": [
+        "Gypsum /kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Gypsum /kg\" | Col: \"Input\" | Snippet: \"Gypsum /kg 2.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2/kg",
+        "CO2",
+        "carbon dioxide"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"CO2/kg\" | Col: \"Input\" | Snippet: \"CO2/kg 0.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas/m3",
+        "Natural gas"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Natural gas/m3\" | Col: \"Input\" | Snippet: \"Natural gas/m3 2.33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust",
+      "aliases": [
+        "Dust/kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Dust/kg\" | Col: \"Output\" | Snippet: \"Dust/kg 3.65E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tailings mud",
+      "aliases": [
+        "Tailings mud /kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Tailings mud /kg\" | Col: \"Output\" | Snippet: \"Tailings mud /kg 4.41\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron slag",
+      "aliases": [
+        "Iron slag /kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Iron slag /kg\" | Col: \"Output\" | Snippet: \"Iron slag /kg 0.40\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tantalum",
+      "aliases": [
+        "Tantalum /kg",
+        "Tantalum"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Tantalum /kg\" | Col: \"Output\" | Snippet: \"Tantalum /kg 3.06E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Niobium",
+      "aliases": [
+        "Niobium /kg",
+        "Niobium"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Niobium /kg\" | Col: \"Output\" | Snippet: \"Niobium /kg 2.52E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium carbonate",
+      "aliases": [
+        "Li2CO3/kg",
+        "Li2CO3",
+        "Lithium carbonate"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Li2CO3/kg\" | Col: \"Output\" | Snippet: \"Li2CO3/kg 1.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD/kg",
+        "COD"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"COD/kg\" | Col: \"Output\" | Snippet: \"COD/kg 3.72E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids",
+      "aliases": [
+        "SS/kg",
+        "SS"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"SS/kg\" | Col: \"Output\" | Snippet: \"SS/kg 7.45E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluoride",
+      "aliases": [
+        "Fluoride/kg",
+        "Fluoride"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Fluoride/kg\" | Col: \"Output\" | Snippet: \"Fluoride/kg 1.25E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia nitrogen",
+      "aliases": [
+        "NH3-N/kg",
+        "NH3-N",
+        "ammonia nitrogen"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"NH3-N/kg\" | Col: \"Output\" | Snippet: \"NH3-N/kg 3.73E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total phosphorus",
+      "aliases": [
+        "TP/kg",
+        "TP"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"TP/kg\" | Col: \"Output\" | Snippet: \"TP/kg 3.73E-06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thallium",
+      "aliases": [
+        "Thallium/kg",
+        "Thallium"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Thallium/kg\" | Col: \"Output\" | Snippet: \"Thallium/kg 2.24E-08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid mist",
+      "aliases": [
+        "Sulfuric acid mist/kg"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Sulfuric acid mist/kg\" | Col: \"Output\" | Snippet: \"Sulfuric acid mist/kg 4.65E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2/kg",
+        "SO2"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"SO2/kg\" | Col: \"Output\" | Snippet: \"SO2/kg 4.15E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx/kg",
+        "NOx"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"NOx/kg\" | Col: \"Output\" | Snippet: \"NOx/kg 3.48E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total suspended particulates",
+      "aliases": [
+        "TSP/kg",
+        "TSP"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"TSP/kg\" | Col: \"Output\" | Snippet: \"TSP/kg 2.60E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfate",
+      "aliases": [
+        "Na2SO4/kg",
+        "Na2SO4",
+        "sodium sulfate"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Na2SO4/kg\" | Col: \"Output\" | Snippet: \"Na2SO4/kg 0.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium sulfate",
+      "aliases": [
+        "KSO4/kg",
+        "K2SO4/kg",
+        "K2SO4",
+        "potassium sulfate"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"KSO4/kg\" | Col: \"Output\" | Snippet: \"KSO4/kg 0.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rubidium",
+      "aliases": [
+        "Rubidium/kg",
+        "Rubidium"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Rubidium/kg\" | Col: \"Output\" | Snippet: \"Rubidium/kg 0.02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cesium",
+      "aliases": [
+        "Cesium/kg",
+        "Cesium"
+      ],
+      "locator": "Table 3 Life cycle inventory of Li2CO3 produced from lepidolite ore | Row: \"Cesium/kg\" | Col: \"Output\" | Snippet: \"Cesium/kg 5.40E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Overburden",
+      "aliases": [
+        "Overburden removal"
+      ],
+      "locator": "Figure 1: Lepidolite mining process | Anchor: box label \"Overburden removal\" connected to \"Lepidolite deposit\" | Snippet: \"Overburden removal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Dumped overburden",
+      "aliases": [
+        "Dumping site"
+      ],
+      "locator": "Figure 1: Lepidolite mining process | Anchor: box label \"Dumping site\" under \"Overburden removal\" | Snippet: \"Dumping site\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Flotation agent",
+      "aliases": [
+        "Flotation agent"
+      ],
+      "locator": "Figure 1: Lepidolite mining process | Anchor: arrow labeled \"Flotation agent\" entering \"Flotation\" | Snippet: \"Flotation agent\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lepidolite deposit",
+      "aliases": [
+        "Lepidolite deposit"
+      ],
+      "locator": "Figure 1: Lepidolite mining process | Anchor: leftmost box \"Lepidolite deposit\" | Snippet: \"Lepidolite deposit\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calcium oxide",
+      "aliases": [
+        "CaO",
+        "Calcium oxide"
+      ],
+      "locator": "Figure 3: The process of producing lithium carbonate from lepidolite using the sulfate method | Anchor: label above \"Mixing\" box | Snippet: \"CaO\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium sulfate for roasting",
+      "aliases": [
+        "Na2SO4",
+        "Na2SO4 (roasting)"
+      ],
+      "locator": "Figure 3: The process of producing lithium carbonate from lepidolite using the sulfate method | Anchor: label above \"Mixing\" box | Snippet: \"Na2SO4\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Process water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 3: The process of producing lithium carbonate from lepidolite using the sulfate method | Anchor: arrow labeled \"Water\" into \"Leaching\" | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater treatment"
+      ],
+      "locator": "Table 2 Unit price for input and output calculations | Row: \"Wastewater treatment\" | Col: \"Inputs/Outputs\" | Snippet: \"Wastewater treatment $/kg 0.0006\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Solidwaste treatment"
+      ],
+      "locator": "Table 2 Unit price for input and output calculations | Row: \"Solidwaste treatment\" | Col: \"Inputs/Outputs\" | Snippet: \"Solidwaste treatment $/kg 0.03\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper96/paper.md",
+    "generated_at": "2026-03-07T01:34:55.109367",
+    "cache_path": "outputs/paper96/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

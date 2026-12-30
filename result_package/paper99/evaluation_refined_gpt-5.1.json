@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 48 frozen-list flows are present in the extracted tables, either as direct material masses from Table 1, as energy terms from Section 3.1, or as material/step categories from Figure 2. Stage assignments follow the Universal LCA Taxonomy (e.g., undifferentiated production data kept as A1–A3; manufacturing-step energies as A3; operational energy as B6; aggregated EoL energy as C1–C4). Quantities and units match the paper or are transparently derived from figures/text with clear calculations. Evidence fields consistently point to specific tables, figure elements, or text snippets, making all entries reproducible. No hallucinated flows were identified; every flow concept is attested in the paper under the same or an alias name.",
+  "metadata": {
+    "paper_name": "paper99",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper99/refined_tables.md",
+    "paper_md_path": "outputs/paper99/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 140194,
+    "response_length": 868,
+    "images_count": 4,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper99/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 48
+  }
+}

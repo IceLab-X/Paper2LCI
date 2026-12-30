@@ -1,0 +1,597 @@
+{
+  "total_flows": 85,
+  "flows": [
+    {
+      "flow_name": "Land occupation",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Land occupation\" under \"Resource and materials consumption\" | Col: \"Unit\" shows \"m²a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Water\" under \"Resource and materials consumption\" | Snippet: \"14.34\" and \"5.07\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Electricity\" under \"Resource and materials consumption\" | Snippet: \"1196.59\" and \"286.62\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Oil\" under \"Resource and materials consumption\" | Snippet: \"76.41\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Coal\" under \"Resource and materials consumption\" | Snippet: \"0.08\" and \"201.15\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Copper concentrate\" | Snippet: \"4.41\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone mine",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Limestone mine\" | Snippet: \"0.11\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Coke\" | Snippet: \"0.16\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Diesel\" | Snippet: \"1.00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica sand",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Silica sand\" | Snippet: \"0.40\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inorganic chemicals",
+      "aliases": [
+        "Chemicals inorganic"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Chemicals inorganic\" | Snippet: \"3.64\" and \"8.89 ×10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic chemicals",
+      "aliases": [
+        "Chemicals organic"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Chemicals organic\" | Snippet: \"18.29\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Natural gas\" | Snippet: \"48.58\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row under \"Resource and materials consumption\": \"Sulfuric acid\" | Snippet: \"12.27\" and \"7.3 ×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Hydrochloric acid\" | Snippet: \"1.66\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soft water",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Row: \"Soft water\" | Snippet: \"2.33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Carbon dioxide\" | Snippet: \"398.19\" and \"331.49\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury (air)",
+      "aliases": [
+        "Mercury"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Mercury\" | Snippet: \"5.75×10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Particulates\" | Snippet: \"167.09\" and \"39.32\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Sulfur dioxide\" | Snippet: \"566.05\" and \"400.38\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Nitrogen oxides\" | Snippet: \"946.84\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic (air)",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Arsenic\" | Snippet: \"0.34\" and \"4.04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead (air)",
+      "aliases": [
+        "Lead"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Lead\" | Snippet: \"0.22\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper (air)",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Copper\" | Snippet: \"0.39\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel (air)",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to air\" | Row: \"Nickel\" | Snippet: \"8.48×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid (water emission)",
+      "aliases": [
+        "Sulfuric acid"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Sulfuric acid\" | Snippet: \"0.21\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus (water emission)",
+      "aliases": [
+        "Phosphorus"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Phosphorus\" | Snippet: \"2.56 × 10-2\" and \"1.54 × 10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"COD\" | Snippet: \"19.56\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen (water emission)",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Nitrogen\" | Snippet: \"1.93\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc (water emission)",
+      "aliases": [
+        "Zinc"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Zinc\" | Snippet: \"3.83 × 10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper (water emission)",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Copper\" | Snippet: \"2.34 × 10-2\" and \"0.19\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfide (water emission)",
+      "aliases": [
+        "Sulfide"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Sulfide\" | Snippet: \"2.13×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead (water emission)",
+      "aliases": [
+        "Lead"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Lead\" | Snippet: \"2.23 × 10-2\" and \"1.65 × 10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel (water emission)",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Nickel\" | Snippet: \"0.24\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium (water emission)",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Cadmium\" | Snippet: \"1.28 × 10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury (water emission)",
+      "aliases": [
+        "Mercury"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Mercury\" | Snippet: \"4.46 × 10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia (water emission)",
+      "aliases": [
+        "Ammonia"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Ammonia\" | Snippet: \"0.20\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic (water emission)",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Arsenic\" | Snippet: \"1.68 × 10-2\" and \"6.51 ×10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluoride (water emission)",
+      "aliases": [
+        "Fluoride"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Fluoride\" | Snippet: \"0.30\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium VI (water emission)",
+      "aliases": [
+        "Chromium VI"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Chromium VI\" | Snippet: \"1.70 × 10-3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petroleum oil (water emission)",
+      "aliases": [
+        "Petroleum oil"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Emission to water\" | Row: \"Petroleum oil\" | Snippet: \"1.70 × 10-2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Drilling waste",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Solid waste\" | Row: \"Drilling waste\" | Snippet: \"14.72\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Municipal solid waste to landfill",
+      "aliases": [
+        "MSW to landfill"
+      ],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Solid waste\" | Row: \"MSW to landfill\" | Snippet: \"1.06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hazardous waste",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventories for the refined copper and reclaimed copper scenarios | Section: \"Solid waste\" | Row: \"Hazardous waste\" | Snippet: \"4.66\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate (element content)",
+      "aliases": [
+        "Copper concentrate"
+      ],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Copper concentrate\" | Snippet: \"Copper 23.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude copper",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Crude copper\" | Snippet: \"Copper 97.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refined copper",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Refined copper\" | Snippet: \"Copper 99.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Smelt smoke dust",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Smelt smoke dust\" | Snippet: \"Copper 5.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude nickel sulfate",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Crude nickel sulfate\" | Snippet: \"Copper 0.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Anode mud",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Anode mud\" | Snippet: \"Copper 20\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gangue",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Gangue\" | Snippet: \"Copper 0.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water quenched slag",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Water quenched slag\" | Snippet: \"Copper 0.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic slag",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Arsenic slag\" | Snippet: \"Copper 2.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfide",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Sodium sulfide\" | Snippet: \"Sulfur 24.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum",
+      "aliases": [],
+      "locator": "Table 2 Element content rate of rawmaterials and wastes | Row: \"Gypsum\" | Snippet: \"Sulfur 12.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosive",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Explosive 0.32 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Xanthate",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Xanthate 29.52 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Black powder",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Black powder 70.82 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Lime 0.82 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phenylamine",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Phenylamine 47.22 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc sulfate",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Zinc sulfate 0.74 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium sulfate",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Sodium sulfate 0.65 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium sulfide (mining stage)",
+      "aliases": [
+        "Sodium sulfide"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Sodium sulfide 0.70 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper sulfate",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Copper sulfate 0.44 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Active carbon",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Active carbon 0.70 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Starch",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Starch 5.88 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fresh water",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Left side input list includes \"Fresh water 77.91 g\" and lower left \"Fresh water 14.34 m³\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Domestic solid waste to landfill",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of mining box shows \"Domestic solid waste to landfill 118.04 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater to river",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of mining box shows \"Wastewater to river 1.76 m³\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste gangue",
+      "aliases": [
+        "Waste gangue storage",
+        "Gangue"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right side shows \"Waste gangue storage 3.32 t\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Dust to landfill",
+      "aliases": [
+        "Dust disposal to landfill"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of electrolytic copper box shows \"Dust disposal to landfill 53.57 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Anode mud",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of electrolytic copper box shows \"Anode mud for sale 7.95 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Crude nickel sulfate",
+      "aliases": [
+        "Crude nickle sulphate"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of electrolytic copper box shows \"Crude nickle sulphate for sale 14.34 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Arsenic residue to landfill",
+      "aliases": [
+        "Arsenic residue disposal to landfill"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of electrolytic copper box shows \"Arsenic residue disposal to landfill 2.72 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater disposal",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (a) refined copper scenario | Right of electrolytic copper box shows \"Wastewater disposal 1.02 t\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Old copper",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Top input arrow labeled \"Old copper\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Heavy fuel oil",
+      "aliases": [
+        "Heavy fuel"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Left side input list includes \"Heavy fuel 76.41 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Inorganic chemicals (reclaimed copper)",
+      "aliases": [
+        "Inorganic chemicals"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Left side input list includes \"Inorganic chemicals 88.89 g\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste refractory matter",
+      "aliases": [
+        "Waste refractory matter and anode"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right side shows \"Waste refractory matter and anode recycle 9.28 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Slag reused as building materials",
+      "aliases": [
+        "Slag reused as building materials (65.40 kg)"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Bottom right shows \"Slag reused as building materials (65.40 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste to landfill",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right of process box shows \"Solid waste to landfill (1.06 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater treatment",
+      "aliases": [],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right of process box shows \"Wastewater treatment (0.86 m³)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hazardous waste to landfill",
+      "aliases": [
+        "Hazardous waste (4.66 kg) to landfill"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right of process box shows \"Hazardous waste (4.66 kg) to landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen oxides (reclaimed copper air emission)",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right side emissions list includes \"NOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfur dioxide (reclaimed copper air emission)",
+      "aliases": [
+        "SO2"
+      ],
+      "locator": "Figure 1: System boundary and materials flow diagrams | Panel (b) reclaimed copper scenario | Right side emissions list includes \"SO2\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper88/paper.md",
+    "generated_at": "2026-03-07T01:28:58.379728",
+    "cache_path": "outputs/paper88/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "scores": {
+    "groundedness": 4,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Sodium troclosene'",
+      "issue": "Flow 'Sodium troclosene' used in Cleaning (Table 2, Cleaning inputs) is in the frozen list but does not appear anywhere in the extracted tables (only cultivation and cleaning water/energy are extracted).",
+      "paper_locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Cleaning input section | Row 'Sodium troclosene' | Col 'Unit'/'Value' | Snippet: 'Sodium troclosene g 10'",
+      "suggested_fix": "Add a row for 'Sodium troclosene' with quantity 10 g, assigned to module B2 (Cleaning as maintenance), with evidence pointing to Table 2 Cleaning inputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Citric acid'",
+      "issue": "Flow 'Citric acid' for Cleaning is listed in the frozen flow list but is missing from the extracted tables.",
+      "paper_locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Cleaning input section | Row 'Citric acid' | Snippet: 'Citric acid g 3797'",
+      "suggested_fix": "Insert a B2-stage row for 'Citric acid' with 3797 g, citing Table 2 Cleaning inputs as quantification evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Tap water' (Cleaning)",
+      "issue": "The frozen list includes Tap water for both Cleaning and Cultivation. The extracted tables only include Tap water for Cultivation (A1–A3) and omit the Cleaning Tap water flow under B2.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cleaning input section | Row 'Tap water' | Snippet: 'Tap water L 563'",
+      "suggested_fix": "Add a B2-stage row 'Tap water' with 563 L for Cleaning, with evidence from Table 2 Cleaning inputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater' (Cleaning)",
+      "issue": "Wastewater from Cleaning is in the frozen list but is not represented in the extracted tables (only cultivation and harvesting wastewater are present).",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cleaning output section | Row 'Wastewater' | Snippet: 'Wastewater L 563'",
+      "suggested_fix": "Add a B2-stage row 'Wastewater' with 563 L as Cleaning output, citing Table 2 Cleaning outputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater' (Cultivation)",
+      "issue": "The frozen list includes Wastewater from Cultivation, but the extracted Product Stage table assigns 56 L to Wastewater, whereas Table 2 shows 56 L under a separate 'Unit' column row; the main Wastewater output row for Cultivation has no numeric value. The extracted table may be misinterpreting this; coverage of the main Wastewater flow is ambiguous.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cultivation output section | Row 'Wastewater' | Col 'Unit'/'Value' | Snippet: 'Wastewater Unit' then next row 'L 56'",
+      "suggested_fix": "Clarify representation by adding a distinct row 'Wastewater' for Cultivation with 56 L (if that is indeed the intended value) and clearly link it to the 'Wastewater' label row in Table 2; ensure the evidence text explains the two-line formatting."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Air' (Cleaning output)",
+      "issue": "The frozen list includes 'Air' as an output from Cleaning, but the extracted tables only include 'Air' for Cultivation (interpreted from 'Air CO2') and omit the Cleaning Air output.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cleaning output section | Row 'Air' | Snippet: 'Air m3 22'",
+      "suggested_fix": "Add a B2-stage row 'Air' with 22 m3 as Cleaning output, citing the Cleaning output row in Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Residual chemicals in wastewater'",
+      "issue": "Residual chemicals (Cleaning and Harvesting outputs) are in the frozen list but only the Harvesting residual chemicals are represented in the extracted Product Stage table; the Cleaning residual chemicals output is missing.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Output rows 'Residual chemicals' (Cleaning) and 'Residual chemicalsg' (Harvesting) | Snippet: 'Residual chemicals g N.A.'",
+      "suggested_fix": "Add a B2-stage row 'Residual chemicals' for Cleaning with unit g and quantity left blank or 'N.A.', citing the Cleaning output row in Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Algal suspension at 2 gDW L-1'",
+      "issue": "The frozen list includes the intermediate product flow 'Algal suspension 2 gDW L−1' from Figure 1, but this flow is not present in any extracted table.",
+      "paper_locator": "Figure 1: Cultivation of Chlorella vulgaris ... | Panel (b) schematics | Arrow from CULTIVATION to HARVESTING | Label 'Algal suspension 2 gDW L−1'",
+      "suggested_fix": "Add a Product Stage (A1–A3) output row 'Algal suspension 2 gDW L−1' with appropriate unit (e.g., L) and, if no quantity is given, leave quantity blank and reference Figure 1 as qualitative evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "Product Stage | Flow Name='Algal suspension at 200 gDW L-1'",
+      "issue": "The concentrated algal suspension at 200 gDW L−1 (final product before gate) is in the frozen list but not represented in the extracted tables.",
+      "paper_locator": "Figure 1: Cultivation of Chlorella vulgaris ... | Panel (b) schematics | Output of HARVESTING (centrifugation) | Label 'Algal suspension 200 gDW L−1'",
+      "suggested_fix": "Add a Product Stage (A1–A3) output row 'Algal suspension 200 gDW L−1' as the main product flow, with unit L and quantity consistent with the FU definition (5 L per 1 kg DW), citing Figure 1 and Section 2.3/functional unit description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Unnamed nutrient'",
+      "issue": "The extracted table introduces a flow 'Unnamed nutrient' with 167 g, attributed to an unlabeled row 7 in Table 2. In the paper, the only 167 g nutrient row is 'CaCl-2H2O Na2EDTA·2H2O', which is already represented separately; there is no distinct unlabeled nutrient flow at 167 g. This appears to be a misreading of the table formatting and thus a fabricated extra flow.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cultivation input section | Row 'CaCl-2H2O Na2EDTA·2H2O g 167' followed by a blank-name row with 'g 167' (same column) | Snippet: 'CaCl-2H2O Na2EDTA·2H2O g 167' and next row 'g 167'",
+      "suggested_fix": "Remove the 'Unnamed nutrient' row from the extracted table or, if the second 167 g is confirmed to belong to an existing named nutrient in a corrected version of Table 2, rename it accordingly and update the evidence; do not keep a generic 'Unnamed nutrient' flow without clear attestation."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Facility land use'",
+      "issue": "The extracted table adds a flow 'Facility land use' with 1.25 m2*a derived from plant area and annual capacity. The paper mentions the facility area and plant capacity but does not define any land-use flow or m2*a indicator in the LCI; this is a derived impact-type metric, not an inventoried flow in Table 2 or figures.",
+      "paper_locator": "Section 2, paragraph 1 | Text: 'facility occupying an area of ~1500 m2' and 'The plant capacity is 1200 kgdw year-1' | No mention of land-use inventory flow or m2*a units in Table 2.",
+      "suggested_fix": "Remove 'Facility land use' from the LCI extraction or clearly mark it as a secondary derived indicator outside the primary LCI; do not treat it as a paper-reported LCI flow."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Greenhouse'",
+      "issue": "The extracted table lists 'Greenhouse' as a component-level flow with no quantity. While the text mentions an 800 m2 greenhouse, the LCI (Table 2) does not inventory greenhouse construction materials or amortized mass; thus 'Greenhouse' as an LCI flow is not attested.",
+      "paper_locator": "Section 2, paragraph 1 | Text: 'located in an 800 m2 greenhouse (Figure 1a).' | Table 2 has no row for greenhouse materials or infrastructure.",
+      "suggested_fix": "Either remove the 'Greenhouse' flow from the LCI table or move it to a qualitative BOM note outside the quantitative LCI, clearly indicating that no inventory data are reported in the paper."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Quartzite'",
+      "issue": "'Quartzite' is added as a separate LCI flow, but the paper only mentions quartzite filtration qualitatively as part of pre-treatment; no mass or inventory entry is given in Table 2 or figures.",
+      "paper_locator": "Section 2, paragraph 2 | Text: 'The pre-treatments include quartzite filtration (100 μm)...' | No corresponding row in Table 2.",
+      "suggested_fix": "Remove 'Quartzite' from the quantitative LCI extraction or clearly flag it as a non-quantified background component outside the LCI tables."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Activated carbons'",
+      "issue": "The extracted table includes 'Activated carbons' as a flow, but the paper only mentions activated carbons qualitatively in the pre-treatment description; there is no LCI row or quantity reported.",
+      "paper_locator": "Section 2, paragraph 2 | Text: 'The pre-treatments include... activated carbons...' | No quantitative entry in Table 2.",
+      "suggested_fix": "Delete 'Activated carbons' from the LCI table or move it to a qualitative description, since the paper does not provide an LCI quantity."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Cartridge microfilters'",
+      "issue": "'Cartridge microfilters' are listed as an LCI flow, but the paper only describes cartridge microfiltration qualitatively; no inventory quantity or material is reported in Table 2.",
+      "paper_locator": "Section 2, paragraph 2 | Text: '...and cartridge microfiltration (10 and 5 μm).' | Absent from Table 2.",
+      "suggested_fix": "Remove 'Cartridge microfilters' from the quantitative LCI extraction or clearly mark it as qualitative equipment information only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='RO modules'",
+      "issue": "The extracted table adds 'RO modules' as a component-level flow. The paper mentions 'Eight RO modules' but does not provide any mass, material, or amortized inventory in Table 2; thus this is not a reported LCI flow.",
+      "paper_locator": "Section 2, paragraph 2 | Text: 'Eight RO modules (FILMTECTM BW30-4040, DuPont) are arranged in four parallel pressure vessels...' | No RO module row in Table 2.",
+      "suggested_fix": "Remove 'RO modules' from the LCI table or treat it as qualitative system description outside the inventory."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Pressure vessels'",
+      "issue": "'Pressure vessels' are included as an LCI flow, but the paper only mentions them qualitatively; there is no quantitative inventory entry.",
+      "paper_locator": "Section 2, paragraph 2 | Text: '...arranged in four parallel pressure vessels...' | No corresponding row in Table 2.",
+      "suggested_fix": "Delete 'Pressure vessels' from the LCI extraction or move it to a qualitative BOM note."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Inoculum PBRs'",
+      "issue": "The extracted table lists 'Inoculum PBRs' as a flow. The paper describes 6 vertical airlift PBRs for inoculum but does not provide any LCI quantity or material data for them.",
+      "paper_locator": "Section 2.2, paragraph 2 | Text: '...industrial-scale system consisting of 6 vertical airlift PBRs of 90L each (540 L in total).' | No inoculum PBR row in Table 2.",
+      "suggested_fix": "Remove 'Inoculum PBRs' from the quantitative LCI table or clearly mark it as qualitative infrastructure information only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='UV lamp system'",
+      "issue": "'UV lamp system' is added as a flow, but the paper only notes that UV light is used; there is no LCI entry for UV lamp materials or energy beyond what is already captured in electricity totals.",
+      "paper_locator": "Section 2.2, paragraph 2 | Text: 'UV light is used for sanitization of the fresh medium.' | No UV lamp row in Table 2.",
+      "suggested_fix": "Delete 'UV lamp system' from the LCI extraction or move it to qualitative description; do not treat it as a separate LCI flow without quantities."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Inoculum monitoring and control system'",
+      "issue": "The monitoring and control system for inoculum is mentioned qualitatively but not inventoried; adding it as an LCI flow is unsupported.",
+      "paper_locator": "Section 2.2, paragraph 2 | Text: 'The inoculum set-up is provided with (i) a monitoring and control system...' | No inventory row in Table 2.",
+      "suggested_fix": "Remove this flow from the LCI table or clearly indicate it as non-quantified equipment outside the inventory."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Inoculum LED lamps'",
+      "issue": "The paper mentions LED lamps in the inoculum set-up qualitatively; there is no separate LCI flow for their materials or energy beyond the aggregated electricity in Table 2. The extracted flow is therefore not attested as an LCI item.",
+      "paper_locator": "Section 2.2, paragraph 2 | Text: '... (ii) LED lamps...' | No corresponding row in Table 2.",
+      "suggested_fix": "Delete 'Inoculum LED lamps' from the LCI table or move it to qualitative system description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Inoculum heat pump'",
+      "issue": "The inoculum heat pump thermoregulation system is described qualitatively but not inventoried; adding it as a separate LCI flow is unsupported by Table 2.",
+      "paper_locator": "Section 2.2, paragraph 2 | Text: '... (iii) a heat pump thermoregulation system.' | No inventory row in Table 2.",
+      "suggested_fix": "Remove 'Inoculum heat pump' from the LCI extraction or treat it as qualitative equipment only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Pneumatic pumps'",
+      "issue": "Seven pneumatic pumps are mentioned as part of the system description, but there is no LCI row for their materials; including them as a flow is not grounded in the reported inventory.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: 'The liquid is circulated through the cultivation PBRs by seven pneumatic pumps...' | Absent from Table 2.",
+      "suggested_fix": "Delete 'Pneumatic pumps' from the LCI table or move it to qualitative description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Air compressor'",
+      "issue": "The compressor is described qualitatively; no LCI quantity is reported. Its inclusion as a separate flow is therefore fabricated from system description rather than inventory data.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: 'Compressed air (produced by a compressor and stored in a vessel)...' | No compressor row in Table 2.",
+      "suggested_fix": "Remove 'Air compressor' from the LCI extraction or clearly mark it as qualitative equipment only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Air storage vessel'",
+      "issue": "The air storage vessel is mentioned qualitatively but not inventoried; adding it as a flow is unsupported.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: '...and stored in a vessel...' | No inventory entry in Table 2.",
+      "suggested_fix": "Delete 'Air storage vessel' from the LCI table or move it to qualitative system description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Nutrient dosing tank'",
+      "issue": "The nutrient dosing tank is described qualitatively; there is no LCI row for its materials. Its inclusion as a flow is not based on reported inventory data.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: 'Nutrients are dosed in a tank containing the fresh medium (~130 L)...' | No corresponding row in Table 2.",
+      "suggested_fix": "Remove 'Nutrient dosing tank' from the LCI extraction or treat it as qualitative equipment only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Heat pump (for thermoregulation)'",
+      "issue": "The thermoregulation system based on a heat pump is mentioned qualitatively; Table 2 only inventories its electricity use ('Thermoregulation' kWh). Adding a separate 'Heat pump' material flow is not supported.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: '...thermoregulation system based on a heat pump...' | Table 2 row 'Thermoregulation kWh 217' but no material row for the heat pump.",
+      "suggested_fix": "Delete the 'Heat pump (for thermoregulation)' flow from the LCI table; keep only the electricity consumption already captured."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Recirculation pump (for thermoregulation)'",
+      "issue": "The recirculation pump is mentioned qualitatively; there is no LCI row for its materials. Including it as a flow is not grounded in the inventory.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: '...including a recirculation pump and shell and tube heat exchangers.' | No corresponding row in Table 2.",
+      "suggested_fix": "Remove 'Recirculation pump (for thermoregulation)' from the LCI extraction or move it to qualitative description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Shell and tube heat exchangers'",
+      "issue": "Shell and tube heat exchangers are described qualitatively; no LCI quantity is reported. Their inclusion as a separate flow is unsupported.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: '...shell and tube heat exchangers.' | Absent from Table 2.",
+      "suggested_fix": "Delete 'Shell and tube heat exchangers' from the LCI table or treat them as qualitative equipment only."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='LED panels'",
+      "issue": "LED panels for cultivation are mentioned qualitatively; Table 2 inventories only their electricity use ('Lighting' kWh). A separate material flow 'LED panels' is not reported.",
+      "paper_locator": "Section 2.2, paragraph 4 | Text: '...artificial light provided by LEDs (4 panels per each couple of PBR loops).' | Table 2 row 'Lighting kWh 40' but no LED material row.",
+      "suggested_fix": "Remove 'LED panels' from the LCI extraction; keep only the electricity consumption already inventoried."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Centrifuge'",
+      "issue": "The centrifuge is described qualitatively; Table 2 inventories only its electricity use ('Centrifugation' kWh). Adding a separate 'Centrifuge' material flow is not supported by the LCI.",
+      "paper_locator": "Section 2.3, paragraph 1 | Text: 'The centrifuge (Macfuge 325) works ~1 hour per day...' | Table 2 row 'Centrifugation kWh 1.4' but no centrifuge material row.",
+      "suggested_fix": "Delete 'Centrifuge' as a material/infrastructure flow from the LCI table; retain only the energy flow already captured."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='VSt tubular horizontal PBRs'",
+      "issue": "The main VSt PBRs are described qualitatively (volume, configuration), but Table 2 inventories only PMMA mass (810 g) as 'PMMA for PBR'; there is no separate flow 'VSt tubular horizontal PBRs'.",
+      "paper_locator": "Section 2, paragraph 1 | Text: '...cultivated in vertically stacked (VSt) tubular horizontal PBRs...' | Table 2 row 'PMMA for PBR g 810' but no 'VSt PBRs' row.",
+      "suggested_fix": "Remove 'VSt tubular horizontal PBRs' as a separate flow; rely on 'PMMA for PBR' as the inventoried construction material."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Storage tanks'",
+      "issue": "Storage tanks are mentioned qualitatively; there is no LCI row for their materials. Including them as a flow is not supported by Table 2.",
+      "paper_locator": "Section 2, paragraph 2 | Text: '...collected in storage tanks, each of 1500 L.' | No storage tank row in Table 2.",
+      "suggested_fix": "Delete 'Storage tanks' from the LCI extraction or move it to qualitative system description."
+    },
+    {
+      "dimension": "groundedness",
+      "table_row_identifier": "Product Stage | Flow Name='Pressurized CO2 cylinders'",
+      "issue": "CO2 is supplied from pressurized cylinders, but the cylinders themselves are not inventoried; only CO2 mass is. Adding 'Pressurized CO2 cylinders' as a flow is not attested.",
+      "paper_locator": "Section 2.2, paragraph 1 | Text: 'CO2 is supplied from pressurized cylinders.' | Table 2 row 'CO2, kg 2.5' but no cylinder row.",
+      "suggested_fix": "Remove 'Pressurized CO2 cylinders' from the LCI table; keep only the CO2 mass flow."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater' (Cultivation)",
+      "issue": "The extracted table assigns 56 L to 'Wastewater' for Cultivation, citing an unlabeled row below 'Wastewater' in Table 2. However, Table 2 shows 'Wastewater' under Cultivation with 'Unit' in the unit column and 'L 56' on the next line; the extracted evidence text is ambiguous and may misinterpret the table structure. It is unclear whether 56 L is indeed the total wastewater from cultivation or a formatting artifact.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cultivation output section | Row 'Wastewater' with 'Unit' in unit column and following row 'L 56' | Snippet: 'Wastewater Unit' and next row 'L 56'",
+      "suggested_fix": "Re-check the original table layout; if 56 L is confirmed as the wastewater quantity, clarify the evidence and row mapping. If not, correct or remove the 56 L value to match the paper."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use Stage (B2) | Flow Name='Retentate'",
+      "issue": "The quantity of Retentate for Cleaning is calculated as 56.3 L from 563 L tap water and 90% recovery. While the 90% recovery is stated, the paper does not explicitly allocate RO retentate volumes between Cleaning and Cultivation; assuming proportional split by tap water may not be justified.",
+      "paper_locator": "Section 2, paragraph 2 | Text: '...producing ~1 m3 h−1 of permeate with ~90% water recovery.' and 'Cleaning and cultivation use demineralized water produced by reverse osmosis (RO) of tap water...' | Table 2 Cleaning tap water row 'Tap water L 563'",
+      "suggested_fix": "Either (i) clearly label the 56.3 L as an estimate based on an assumed proportional split and document that assumption, or (ii) omit separate Cleaning vs Cultivation retentate quantities and instead report a single total retentate flow if the paper does not provide a split."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Retentate' (Cultivation)",
+      "issue": "Similarly, the 55.6 L Retentate for Cultivation is derived from 556 L tap water and 90% recovery, but the paper does not explicitly state that retentate is allocated per subsystem; this is an inferred calculation rather than a reported LCI value.",
+      "paper_locator": "Section 2, paragraph 2 | Text: '...with ~90% water recovery.' and 'Cleaning and cultivation use demineralized water produced by reverse osmosis (RO) of tap water...' | Table 2 Cultivation tap water row 'Tap water L 556'",
+      "suggested_fix": "Mark the 55.6 L as an estimated value based on an explicit assumption, or remove it if the goal is to restrict the LCI to directly reported quantities."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='CO2' (Cultivation output 0.5 kg)",
+      "issue": "The extracted table assigns 0.5 kg CO2 as an output from Cultivation, interpreting an unlabeled row in Table 2 and referencing a 20% CO2 loss assumption. Table 2 indeed shows a 0.5 kg value under Cultivation outputs, but the unit and label are split across rows ('Air CO2' and a separate 'kg 0.5'). The extraction is reasonable but should more clearly tie the 0.5 kg to the 'Air CO2' row rather than to a generic unlabeled row 27.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cultivation output section | Row 'Air CO2 m3 2672' followed by row with 'kg 0.5' | Section 3, Results: '...assuming also a mild loss (20% of the input) limited by the dosage controlled by pH measurements.'",
+      "suggested_fix": "Update the evidence description to explicitly reference the 'Air CO2' row and the following 'kg 0.5' row, clarifying that 0.5 kg is the CO2 loss, and avoid referring to it as an unlabeled row without context."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Unnamed nutrient'",
+      "issue": "The evidence for 'Unnamed nutrient' cites 'Table 2, row 7 (unlabeled)' with 167 g, but this row is not clearly identifiable in the published table and appears to duplicate the 'CaCl-2H2O Na2EDTA·2H2O' entry. This makes the flow impossible to reliably locate or verify.",
+      "paper_locator": "Table 2: Life Cycle Inventory ... | Cultivation input section | Around rows for 'CaCl-2H2O Na2EDTA·2H2O g 167' and a subsequent blank-name row 'g 167'",
+      "suggested_fix": "Remove the 'Unnamed nutrient' row or, if a corrected version of Table 2 clarifies the missing label, update the flow name and evidence to match that explicit label."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Facility land use'",
+      "issue": "The quantification evidence for 'Facility land use' is a derived calculation from facility area and annual capacity, not a direct LCI entry. There is no table or figure where a land-use flow is reported, so reviewers cannot directly verify this as an LCI quantity.",
+      "paper_locator": "Section 2, paragraph 1 | Text: 'facility occupying an area of ~1500 m2' and 'The plant capacity is 1200 kgdw year-1' | No land-use row in Table 2.",
+      "suggested_fix": "If land use is to be reported, clearly label it as a secondary derived indicator and separate it from the primary LCI; otherwise, remove it from the LCI table to maintain strict traceability to reported flows."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Greenhouse' and other infrastructure components without quantities",
+      "issue": "Several infrastructure flows (Greenhouse, RO modules, pumps, tanks, etc.) are listed with empty quantities and 'not reported' as evidence. While the components are mentioned in the text, there is no quantitative LCI data, making these rows non-verifiable as inventory entries.",
+      "paper_locator": "Section 2 and 2.2–2.3 descriptive paragraphs (e.g., greenhouse, RO modules, pumps, tanks) | Table 2 lacks corresponding rows for these components.",
+      "suggested_fix": "Either (i) remove these zero-quantity infrastructure rows from the LCI extraction, or (ii) move them to a separate qualitative BOM section clearly distinguished from the quantitative LCI, so that the main LCI tables only contain flows with traceable quantities."
+    }
+  ],
+  "notes": "Scoring rationale summary:\n- Groundedness=4: Most quantitative flows are attested, but many infrastructure/component rows and 'Facility land use' and 'Unnamed nutrient' are not true paper-reported LCI flows.\n- Coverage=4: The majority of the 30 frozen-list flows are present, but several (notably Cleaning tap water, Cleaning chemicals, Cleaning outputs, and the two algal suspension product flows) are missing or ambiguously represented.\n- Consistency=5: Stage assignments (A1–A3 for production, B2 for cleaning/maintenance) align well with the Universal LCA Taxonomy and the paper’s cradle-to-gate boundary.\n- Accuracy=4: Numeric values generally match Table 2; main issues are around inferred retentate splits and the ambiguous cultivation wastewater value.\n- Traceability=4: Most entries have clear table/section references, but some derived or unlabeled-row-based flows reduce verifiability.",
+  "metadata": {
+    "paper_name": "paper98",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper98/refined_tables.md",
+    "paper_md_path": "outputs/paper98/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 102912,
+    "response_length": 27825,
+    "images_count": 2,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper98/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 30
+  }
+}

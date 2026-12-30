@@ -1,0 +1,223 @@
+{
+  "total_flows": 26,
+  "flows": [
+    {
+      "flow_name": "polyamide",
+      "aliases": [
+        "polyamide"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"polyamide\" | Col: \"Quantity\" | Snippet: \"3.20 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ethylene glycol",
+      "aliases": [
+        "ethylene glycol"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"ethylene glycol\" | Col: \"Quantity\" | Snippet: \"1.25 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "polyethylene, low density",
+      "aliases": [
+        "polyethylene LD"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"polyethylene LD\" | Col: \"Quantity\" | Snippet: \"3.00×10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "polysulfone",
+      "aliases": [
+        "polysulfone"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"polysulfone\" | Col: \"Quantity\" | Snippet: \"0.10810 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "polyurethane",
+      "aliases": [
+        "polyurethane"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"polyurethane\" | Col: \"Quantity\" | Snippet: \"0.80×10-3kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "electricity",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"electricity\" (Production stage) | Col: \"Quantity\" | Snippet: \"0.026 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "carbon dioxide",
+      "aliases": [
+        "carbon dioxide"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"carbon dioxide\" | Col: \"Quantity\" | Snippet: \"2.82 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ethylene oxide",
+      "aliases": [
+        "ethylene oxide"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"ethylene oxide\" | Col: \"Quantity\" | Snippet: \"1.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "polyethylene, high density",
+      "aliases": [
+        "polyethylene HD"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"polyethylene HD\" | Col: \"Quantity\" | Snippet: \"2.00 × 10-2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "carton box",
+      "aliases": [
+        "carton box"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"carton box\" | Col: \"Quantity\" | Snippet: \"1.40 × 10-1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "container ship transport",
+      "aliases": [
+        "container ship"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"container ship\" | Col: \"Quantity\" | Snippet: \"0.11890 kg × 18,760 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "lorry transport",
+      "aliases": [
+        "lorry"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"lorry\" | Col: \"Quantity\" | Snippet: \"0.11890 kg × 250km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "plastic incineration",
+      "aliases": [
+        "plastic incineration"
+      ],
+      "locator": "Table 3. Virgin life stages and materials | Row: \"Incineration plastic incineration\" | Col: \"Quantity\" | Snippet: \"0.11890 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "hydrogen peroxide",
+      "aliases": [
+        "hydrogen peroxide"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"hydrogen peroxide\" | Col: \"Quantity\" | Snippet: \"0.03020 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "sodium bicarbonate",
+      "aliases": [
+        "sodium bicarbonate"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"sodium bicarbonate\" | Col: \"Quantity\" | Snippet: \"1.46 ×10-2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "sodium cumenesulphonate",
+      "aliases": [
+        "sodium cumensulph."
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"sodium cumensulph.\" | Col: \"Quantity\" | Snippet: \"3.50× 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "tap water",
+      "aliases": [
+        "tap water"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"tap water\" | Col: \"Quantity\" | Snippet: \"7.00000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "water, ultrapure",
+      "aliases": [
+        "water, ultrapure"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"water, ultrapure\" | Col: \"Quantity\" | Snippet: \"5.00000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "plastic incineration of rejected catheters",
+      "aliases": [
+        "plastic incineration"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"plastic incineration\" | Col: \"Quantity\" | Snippet: \"0.01784 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "detergent",
+      "aliases": [
+        "Deterg.",
+        "detergent"
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Deterg.\" | Col: \"Category\" | Snippet: \"Deterg.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Water\" | Col: \"Category\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "plastic materials",
+      "aliases": [
+        "Plastic"
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Plastic\" | Col: \"Category\" | Snippet: \"Plastic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "waste treatment",
+      "aliases": [
+        "Waste"
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Waste\" | Col: \"Category\" | Snippet: \"Waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "packaging materials",
+      "aliases": [
+        "Packag."
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Packag.\" | Col: \"Category\" | Snippet: \"Packag.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "transport",
+      "aliases": [
+        "Transp.",
+        "Transport ×2"
+      ],
+      "locator": "Table 4. Remanufacturing life stages and materials | Row: \"Transport ×2\" | Col: \"Stage/Material\" | Snippet: \"Transport from remanu- facturer to user and back.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "sterilisation gas",
+      "aliases": [
+        "Ster.",
+        "Sterilisation gas ingredient"
+      ],
+      "locator": "Table 6. Burden-free catheter remanufacturing emission savings | Row: \"Ster.\" | Col: \"Category\" | Snippet: \"Ster.\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper108/paper.md",
+    "generated_at": "2026-03-07T01:45:12.342982",
+    "cache_path": "outputs/paper108/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

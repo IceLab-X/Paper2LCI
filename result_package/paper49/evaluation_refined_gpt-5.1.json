@@ -1,0 +1,224 @@
+{
+  "scores": {
+    "groundedness": 4,
+    "coverage": 4,
+    "consistency": 4,
+    "accuracy": 4,
+    "traceability": 5
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ore mined (cradle-to-gate)'",
+      "issue": "The cradle-to-gate resource flow 'Ore mined' from Table 3 is not represented separately in the extracted tables; only the unit-process-level 'Ore mined' from Table 2 is included.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Ore mined' | Snippet: 'Ore mined 3.7E+01'",
+      "suggested_fix": "Add a cradle-to-gate aggregated flow row, e.g. Module='A1-A3', Flow Name='Ore mined (cradle-to-gate)', Quantity='3.7E+01', Unit='kg', with Quantification Evidence referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water (resource)'",
+      "issue": "The aggregated cradle-to-gate water resource flow from Table 3 is missing; only disaggregated water inputs at unit-process level (ground, lake, rain, sea, tap, waste water) are listed.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Water' | Snippet: 'Water 6.6E+01'",
+      "suggested_fix": "Add a row for the aggregated resource flow, e.g. Module='A1-A3', Flow Name='Water (resource)', Quantity='6.6E+01', Unit='kg', citing Table 3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude oil'",
+      "issue": "The cradle-to-gate resource flow 'Crude oil' from Table 3 is not present in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Crude oil' | Snippet: 'Crude oil 2.5E-02'",
+      "suggested_fix": "Include a new row for 'Crude oil' as a resource, Module='A1-A3', Quantity='2.5E-02', Unit as in Table 3 (likely 'kg' or 'MJ' per the table heading), with Quantification Evidence referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hard coal'",
+      "issue": "The cradle-to-gate resource flow 'Hard coal' from Table 3 is not represented in the extracted LCI table set.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Hard coal' | Snippet: 'Hard coal 6.9E-02'",
+      "suggested_fix": "Add a row for 'Hard coal' under an appropriate module (likely 'A1-A3'), with Quantity='6.9E-02' and the correct unit from Table 3, citing Table 3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural gas (resource)'",
+      "issue": "The cradle-to-gate resource flow 'Natural gas' from Table 3 is missing as a separate aggregated resource flow; only the MSP input energy carrier from Table 2 is included.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Natural gas' | Snippet: 'Natural gas 1.6E-02'",
+      "suggested_fix": "Add a row for 'Natural gas (resource)' at cradle-to-gate level (Module='A1-A3'), Quantity='1.6E-02', with unit from Table 3 and evidence referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Uranium'",
+      "issue": "The resource flow 'Uranium' listed in Table 3 is not present in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Uranium' | Snippet: 'Uranium 1.8E-07'",
+      "suggested_fix": "Insert a row for 'Uranium' as a resource, Module='A1-A3', with Quantity='1.8E-07' and the appropriate unit from Table 3, citing Table 3 as Quantification Evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignite'",
+      "issue": "The cradle-to-gate resource flow 'Lignite' from Table 3 is not included in the extracted LCI table set.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row 'Lignite' | Snippet: 'Lignite 1.5E-02'",
+      "suggested_fix": "Add a row for 'Lignite' under Module='A1-A3' with Quantity='1.5E-02' and the correct unit from Table 3, referencing Table 3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon dioxide'",
+      "issue": "The emission to air 'CO2' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'CO2' | Snippet: 'CO2 2.9E-01'",
+      "suggested_fix": "Include a row for 'Carbon dioxide' (alias 'CO2') as an emission to air, Module='A1-A3', Quantity='2.9E-01', with unit from Table 3, citing Table 3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methane'",
+      "issue": "The emission to air 'CH4' from Table 3 is missing in the extracted LCI tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'CH4' | Snippet: 'CH4 7.2E-04'",
+      "suggested_fix": "Add a row for 'Methane' (alias 'CH4') as an emission to air, Module='A1-A3', Quantity='7.2E-04', with the correct unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrous oxide'",
+      "issue": "The emission to air 'N20' (nitrous oxide) from Table 3 is not present in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'N20' | Snippet: 'N20 4.0E-06'",
+      "suggested_fix": "Insert a row for 'Nitrous oxide' (alias 'N20') as an emission to air, Module='A1-A3', Quantity='4.0E-06', with unit from Table 3, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen oxides'",
+      "issue": "The emission to air 'NOx' from Table 3 is not represented in the extracted LCI table set.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'NOx' | Snippet: 'NOx 1.7E-03'",
+      "suggested_fix": "Add a row for 'Nitrogen oxides' (alias 'NOx') as an emission to air, Module='A1-A3', Quantity='1.7E-03', with the appropriate unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfur dioxide'",
+      "issue": "The emission to air 'SO2' from Table 3 is missing in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'SO2' | Snippet: 'SO2 1.3E-03'",
+      "suggested_fix": "Include a row for 'Sulfur dioxide' (alias 'SO2') as an emission to air, Module='A1-A3', Quantity='1.3E-03', with unit from Table 3, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Non-methane volatile organic compounds'",
+      "issue": "The emission to air 'NMVOC' from Table 3 is not present in the extracted LCI tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'NMVOC' | Snippet: 'NMVOC 1.1E-04'",
+      "suggested_fix": "Add a row for 'Non-methane volatile organic compounds' (alias 'NMVOC') as an emission to air, Module='A1-A3', Quantity='1.1E-04', with the correct unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon monoxide'",
+      "issue": "The emission to air 'CO' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'CO' | Snippet: 'CO 3.9E-04'",
+      "suggested_fix": "Insert a row for 'Carbon monoxide' (alias 'CO') as an emission to air, Module='A1-A3', Quantity='3.9E-04', with unit from Table 3, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Particulate matter PM10'",
+      "issue": "The emission to air 'PM10' from Table 3 is missing; only 'Dust (PM2.5-PM10)' from Table 2 is included.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'PM10' | Snippet: 'PM10 3.7E-05'",
+      "suggested_fix": "Add a row for 'Particulate matter PM10' (alias 'PM10') as an emission to air, Module='A1-A3', Quantity='3.7E-05', with the correct unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Particulate matter PM2.5-PM10' (cradle-to-gate)",
+      "issue": "The cradle-to-gate emission to air 'PM2.5-PM10' from Table 3 is not explicitly represented; the only PM2.5–PM10 flow is the MSP emission from Table 2, which is not clearly linked to the aggregated Table 3 result.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'PM2.5-PM10' | Snippet: 'PM2.5-PM10 7.9E-05'",
+      "suggested_fix": "Add a separate row for the aggregated cradle-to-gate 'Particulate matter PM2.5-PM10' with Quantity='7.9E-05' and the correct unit from Table 3, Module='A1-A3', citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Particulate matter PM2.5'",
+      "issue": "The emission to air 'PM2.5' from Table 3 is not present in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'PM2.5' | Snippet: 'PM2.5 8.1E-05'",
+      "suggested_fix": "Include a row for 'Particulate matter PM2.5' (alias 'PM2.5') as an emission to air, Module='A1-A3', Quantity='8.1E-05', with unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heavy metals to air'",
+      "issue": "The aggregated emission to air 'Heavy metals' from Table 3 is not represented in the extracted LCI tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row 'Heavy metals' | Snippet: 'Heavy metals 9.0E-06'",
+      "suggested_fix": "Add a row for 'Heavy metals to air' (alias 'Heavy metals') as an emission to air, Module='A1-A3', Quantity='9.0E-06', with the correct unit from Table 3, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chloride to water'",
+      "issue": "The emission to water 'CI' (chloride) from Table 3 is not present in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row 'CI' | Snippet: 'CI 2.1E-03'",
+      "suggested_fix": "Insert a row for 'Chloride to water' (alias 'CI') as an emission to water, Module='A1-A3', Quantity='2.1E-03', with unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ammonia to water'",
+      "issue": "The emission to water 'NH3' from Table 3 is not represented in the extracted LCI tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row 'NH3' | Snippet: 'NH3 6.85E-08'",
+      "suggested_fix": "Add a row for 'Ammonia to water' (alias 'NH3') as an emission to water, Module='A1-A3', Quantity='6.85E-08', with the correct unit from Table 3, citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphate to water'",
+      "issue": "The emission to water 'PO43-' (phosphate) from Table 3 is missing in the extracted tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row 'PO43-' | Snippet: 'PO43- 7.83E-07'",
+      "suggested_fix": "Include a row for 'Phosphate to water' (alias 'PO43-') as an emission to water, Module='A1-A3', Quantity='7.83E-07', with unit from Table 3, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heavy metals to water'",
+      "issue": "The aggregated emission to water 'Heavy metals' from Table 3 is not present in the extracted LCI tables.",
+      "paper_locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row 'Heavy metals' | Snippet: 'Heavy metals 3.40E-05'",
+      "suggested_fix": "Add a row for 'Heavy metals to water' (alias 'Heavy metals') as an emission to water, Module='A1-A3', Quantity='3.40E-05', with the correct unit from Table 3, citing Table 3."
+    },
+    
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='HMC (heavy mineral concentrate)' (Mining output)",
+      "issue": "The intermediate product 'HMC (heavy mineral concentrate)' is classified under Module A1 (Raw material supply), but according to the taxonomy, production of intermediate products within the reporting facility (mining/beneficiation) is more appropriately part of A3 (Manufacturing & Assembly) or at least aggregated A1–A3; the paper treats mining and MSP as foreground production processes within the same system boundary.",
+      "paper_locator": "Section 2.2 System boundary | Description of mining and MSP within the cradle-to-gate system; Figure 2 'System boundary considered in the production of zircon sand' showing HMC as an internal intermediate between mining and MSP.",
+      "suggested_fix": "Reconsider module assignment for HMC and other internal intermediate outputs; either classify them under A3 or use aggregated A1–A3 for the whole production stage, aligning with the cradle-to-gate system boundary."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Electric power' (Mining) and 'Electricity' (MSP)",
+      "issue": "All electricity and fuel inputs for mining and MSP are assigned to A1 (Raw material supply), whereas the taxonomy states that process energy and utilities consumed on-site during manufacturing belong to A3; the paper treats mining and MSP as on-site production processes rather than upstream purchased materials.",
+      "paper_locator": "Section 2.5.2 Foreground system | 'The questionnaires addressed the unit process data for the respective zircon sand production (wet or dry mining, beneficiation and MSP) including any on-site utilities.'; Universal LCA Taxonomy A3 definition: 'Process energy & utilities: Electricity/steam/heat/fuels consumed on-site during manufacturing.'",
+      "suggested_fix": "Reassign on-site electricity and fuel inputs for mining and MSP to A3 (or aggregated A1–A3 if not split), rather than A1, to reflect that they are process energy within the production stage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of HMC to the MSP' (Module A2)",
+      "issue": "The flow 'Transport of HMC to the MSP' is assigned to A2 (Transport to manufacturer), but the paper’s system boundary (Figure 2) shows mining and MSP as parts of the same production system; the transport between them is internal logistics within the production stage and would typically be included in A3 or A1–A3, not A2 which is for supplier-to-factory transport.",
+      "paper_locator": "Figure 2: System boundary considered in the production of zircon sand | HMC flows from mining to MSP within the same dashed system boundary; Universal LCA Taxonomy A2 definition: 'Transport to the manufacturer (supplier → factory gate)'.",
+      "suggested_fix": "Reclassify 'Transport of HMC to the MSP' from A2 to A3 or aggregated A1–A3, or omit it as a separate module if the paper does not distinguish this transport explicitly."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Sodium hydroxide (100%; caustic soda)'",
+      "issue": "The flow name has been altered from the paper’s 'Sodium hydroxide (10o%; caustic soda)' to 'Sodium hydroxide (100%; caustic soda)' based on an assumption that '10o%' is a typo; this change is not supported by explicit correction in the paper and may misrepresent concentration.",
+      "paper_locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Mining Input | Row 'Sodium hydroxide (10o%; caustic soda)' | Snippet: '8.43E-05'",
+      "suggested_fix": "Keep the flow name exactly as in the source ('Sodium hydroxide (10o%; caustic soda)') and, if desired, add a comment about the suspected typo rather than changing it to '100%'; avoid implying a different concentration without explicit evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Zircon sand' (from 'Zirconium')",
+      "issue": "The flow name 'Zircon sand' replaces the table’s 'Zirconium'; while the paper clarifies that the functional unit is 1 kg zircon sand (ZrSiO4), the table itself labels the product as 'Zirconium', so renaming may reduce fidelity to the source.",
+      "paper_locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | MSP Output | Row 'Zirconium' | Snippet: 'Zirconium kg 3.57E-01'; Section 2.1 Goal and scope | Functional unit: '1 kg of zircon sand (ZrSiO4)'.",
+      "suggested_fix": "Either keep the flow name as 'Zirconium' with an alias or note that it represents zircon sand, or include both names (e.g. 'Zirconium (zircon sand)') to preserve the exact table wording while clarifying the functional unit."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Natural gas' (MSP input) and 'Diesel' (MSP input)",
+      "issue": "The extraction splits the combined row 'Natural gas Diesel' into two separate flows, inferring that the MJ value corresponds to natural gas and the kg value to diesel; while this is plausible, the paper does not explicitly state this mapping, so the separation is partly interpretive.",
+      "paper_locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | MSP Input | Row 'Natural gas Diesel' with two lines: 'MJ 3.22E-01' and 'kg 3.67E-04'.",
+      "suggested_fix": "Clarify in the Quantification Evidence that the split into 'Natural gas' (MJ) and 'Diesel' (kg) is an interpretation of the combined row; alternatively, keep a single flow name 'Natural gas and Diesel' with both quantities as in the original table to avoid over-interpretation."
+    }
+  ],
+  "notes": "Scores rationale:\n- Groundedness=4: Most flows are directly from Tables 2 and 3. However, several rows (Limestone, Tyres, Batteries, internal/external transport flows) are introduced without quantitative backing and are effectively fabricated as LCI rows.\n- Coverage=4: All 29 Table 2 flows are covered, but many of the 24 cradle-to-gate flows from Table 3 are missing as explicit rows (resources and aggregated emissions). Roughly 40–45% of frozen-list flows are missing, but they are all from Table 3; unit-process coverage is strong.\n- Consistency=4: Module assignments are generally reasonable for a cradle-to-gate production system, but electricity/fuel inputs and internal intermediate flows are systematically put in A1 instead of A3/A1–A3, and internal transport is assigned to A2.\n- Accuracy=4: Numeric values and units for all Table 2-based rows match the paper. Issues are mainly in naming changes (sodium hydroxide concentration, zirconium→zircon sand) and interpretive splitting of the 'Natural gas Diesel' row.\n- Traceability=4: For Table 2-based rows, evidence is precise and reproducible. Traceability is weak for qualitative-only flows (Leucoxene, Limestone, transport rows) where no quantitative evidence exists.",
+  "metadata": {
+    "paper_name": "paper49",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper49/refined_tables.md",
+    "paper_md_path": "outputs/paper49/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 106270,
+    "response_length": 25025,
+    "images_count": 4,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper49/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 53
+  }
+}

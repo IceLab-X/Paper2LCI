@@ -1,0 +1,64 @@
+#### Product Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| A1 | Seeds | Table 3, row "Seeds", column "Inputs", is a material input for the "Pre-farm" stage, which corresponds to raw material supply (A1). | 1.55E-02 | kg | Table 3, row "Seeds", column "Quantity", cell value: "1.55×10-2"; column "Unit", cell value: "kg/FU". |
+| A1 | Urea | Table 3, row "Urea", column "Inputs", is a material input for the "Pre-farm" stage, which corresponds to raw material supply (A1). | 1.03E-01 | kg | Table 3, row "Urea", column "Quantity", cell value: "1.03 ×10-1"; column "Unit", cell value: "kg/FU". |
+| A1 | Potassium sulphate | Table 3, row "Potassium sulphate", column "Inputs", is a material input for the "Pre-farm" stage, which corresponds to raw material supply (A1). | 6.18E-02 | kg | Table 3, row "Potassium sulphate", column "Quantity", cell value: "6.18×10-2"; column "Unit", cell value: "kg/FU". |
+| A1 | Monoammonium phosphate (MAP) | Table 3, row "Monoammonium phosphate (MAP)", column "Inputs", is a material input for the "Pre-farm" stage, which corresponds to raw material supply (A1). | 1.03E-01 | kg | Table 3, row "Monoammonium phosphate (MAP)", column "Quantity", cell value: "1.03 × 10-1"; column "Unit", cell value: "kg/FU". |
+| A1 | Glyphosate | Table 3, row "Monoammonium phosphate (MAP)", column "Quantity", contains a second value "8.76×10-4" with unit "L/FU". The subsequent line is a sub-header "Glyphosate", indicating this value corresponds to the glyphosate input. This is a "Pre-farm" input, assigned to A1. | 8.76E-04 | L | Table 3, row "Monoammonium phosphate (MAP)", column "Quantity", cell value: "8.76×10-4"; column "Unit", cell value: "L/FU". |
+| A1 | Irrigation | Table 3, row "Irrigation", column "Inputs", is an "On-farm" activity for biomass production, which is part of raw material supply (A1). | | | not reported |
+| A1 | Harvester Harrowing operation | Table 3, row "Harvester Harrowing", column "Inputs", is an "On-farm" machinery operation for biomass production, which is part of raw material supply (A1). | 3.63E-04 | ha | Table 3, row "Harvester Harrowing", column "Quantity", cell value: "3.63 ×10-4"; column "Unit", cell value: "ha/FU". |
+| A1 | Baler operation | Table 3, row "Baler", column "Inputs", is an "On-farm" machinery operation for biomass production, which is part of raw material supply (A1). | 3.09E-03 | ha | Table 3, row "Baler", column "Quantity", cell value: "3.09 ×10-3"; column "Unit", cell value: "ha/FU". |
+| A1 | Ripper operation | Table 3, row "Ripper", is an "On-farm" machinery operation for biomass production, assigned to A1. No quantity is reported for this operation. | | | not reported |
+| A1 | Seeder operation | Table 3, row "Seeder", is an "On-farm" machinery operation for biomass production, assigned to A1. The table lists two quantities (3.09 × 10-3 and 3.87 ×10-3 ha/FU) on this row, making the specific quantity for this operation ambiguous. Quantity is therefore not reported. | | | not reported |
+| A1 | Sprayer operation (weed control) | Table 3, row "Sprayer (weed control)", is an "On-farm" machinery operation for biomass production, assigned to A1. No quantity is reported for this operation. | | | not reported |
+| A1 | Sprayer operation (fertilisation) | Table 3, row "Sprayer (fertilisation)", is an "On-farm" machinery operation for biomass production, assigned to A1. The table lists two quantities (9.16 × 10-4 and 2.21 × 10-3 ha/FU) on this row, making the specific quantity for this operation ambiguous. Quantity is therefore not reported. | | | not reported |
+| A1 | Retting operation | Figure 1: System boundary for conducting the life cycle assessment of 1 m² of hemp-based board., box "Retting" under "On-farm" stage. This is a farming operation for biomass production, assigned to A1. Quantity is not reported. | | | not reported |
+| A1 | Carbon dioxide, from urea hydrolysis | Section 2.3, paragraph 2: "Direct CO2 emissions from urea application: These emissions due to urea hydrolysis were estimated using a CO2-C emission factor (EF...of 20%". This is an emission from soil during the on-farm stage, which is part of raw material supply (A1). | 0.0151 | kg | Derived from: (Urea input) * (C content of urea) * (EF) * (Molar mass ratio CO2/C). Evidence: Section 2.3, paragraph 2: "a CO2-C emission factor (EF...of 20%"; Table 3, row "Urea", column "Quantity", cell value: "1.03 ×10-1" kg/FU. Calculation: (0.103 kg urea) * (12.01/60.06 C/urea) * (0.20) * (44.01/12.01) = 0.0151 kg. |
+| A1 | Nitrous oxide, direct from N fertiliser | Section 2.3, paragraph 3: "The EF for direct N2O emissions was sourced from a meta-analysis...which suggests that 0.63% of the N input is lost as N2O-N emissions". This is an emission from soil during the on-farm stage, which is part of raw material supply (A1). | 6.00E-04 | kg | Derived from: (Total N input from fertilisers) * (EF) * (Molar mass ratio N2O/N2O-N). Evidence: Section 2.3, paragraph 3: "0.63% of the N input is lost as N2O-N"; Table 3, rows "Urea" and "Monoammonium phosphate (MAP)" for N inputs. Calculation: ((0.103 kg urea * 46.6% N) + (0.103 kg MAP * 12.2% N)) * 0.0063 * (44/28) = 0.000600 kg. |
+| A1 | Nitrous oxide, indirect from N fertiliser | Section 2.3, paragraph 4: "For N volatilisation, emissions were estimated according to the IPCC default EF, which assumes that 10% of N fertiliser is lost as NH3 with 1% of the NH3 then emitted as N2O-N". This is an emission from soil during the on-farm stage, which is part of raw material supply (A1). | 9.52E-05 | kg | Derived from: (Total N input from fertilisers) * (Volatilisation EF) * (Emission EF) * (Molar mass ratio N2O/N2O-N). Evidence: Section 2.3, paragraph 4: "10% of N fertiliser is lost as NH3 with 1% of the NH3 then emitted as N2O-N"; Table 3 for N inputs. Calculation: (0.0606 kg N) * 0.10 * 0.01 * (44/28) = 0.0000952 kg. |
+| A1 | Carbon dioxide, biogenic uptake | Section 3.2, paragraph 1: "...the total CO2 eq emitted across its life cycle (8.290 kg CO2 eq/m²) was lower than the CO2 captured during hemp growth (10.592 kg CO2 eq/m²)". This uptake occurs during the on-farm stage (A1). | 10.592 | kg | Section 3.2, paragraph 1: "CO2 captured during hemp growth (10.592 kg CO2 eq/m²)". |
+| A2 | Transport by small truck | Table 3, row "Transport from manufacturer to paddock Small truck", column "Inputs", describes transport of inputs to the farm, which is transport to the manufacturer of hemp (A2). | 1.10E-02 | tkm | Table 3, row "Transport from manufacturer to paddock Small truck", column "Quantity", cell value: "1.10 ×10-2"; column "Unit", cell value: "Tkm */FU". |
+| A2 | Transport by freight ship | Table 3, row "Freight ship", column "Inputs", describes transport of inputs to the farm, which is transport to the manufacturer of hemp (A2). | 4.88E-01 | tkm | Table 3, row "Freight ship", column "Quantity", cell value: "4.88 ×10-1"; column "Unit", cell value: "tkm/FU". |
+| A2 | Transport by articulated truck | Table 3, row "Articulated truck", column "Inputs", under the "Pre-farm" section, describes transport of inputs to the farm, which is transport to the manufacturer of hemp (A2). | 2.34E-01 | tkm | Table 3, row "Articulated truck", column "Quantity", cell value: "2.34 × 10-1"; column "Unit", cell value: "tkm/FU". |
+| A2 | Transport from paddock to board manufacturer | Table 3, row "Transport from paddock to board manufacturer Articulated truck", column "Inputs", describes transport of raw material (hemp) to the board factory, which is transport to manufacturer (A2). | 1.25 | tkm | Table 3, row "Transport from paddock to board manufacturer Articulated truck", column "Quantity", cell value: "1.25"; column "Unit", cell value: "tkm/FU". |
+| A3 | Diesel | Table 3, row "Forklift", column "Inputs", is listed under "Indoor transportation (diesel use)" in the "Post-farm" section, which corresponds to manufacturing (A3). | 1.04E-03 | L | Table 3, row "Forklift", column "Quantity", cell value: "1.04 × 10-3"; column "Unit", cell value: "L/FU". |
+| A3 | Electricity | Table 3, row "Decorticator", column "Inputs", is an electricity-consuming process in the "Post-farm" stage, which is manufacturing (A3). | 4.68E-01 | kw | Table 3, row "Decorticator", column "Quantity", cell value: "4.68 × 10-1"; column "Unit", cell value: "kw/FU". |
+| A3 | Electricity | Table 3, row "Mixer", column "Inputs", is an electricity-consuming process in the "Post-farm" stage, which is manufacturing (A3). | 3.54E-03 | kw | Table 3, row "Mixer", column "Quantity", cell value: "3.54 ×10-3"; column "Unit", cell value: "kw/FU". |
+| A3 | Electricity | Table 3, row "Bio-based binder", column "Inputs", is an electricity-consuming process in the "Post-farm" stage, which is manufacturing (A3). | 3.30 | kw | Table 3, row "Bio-based binder", column "Quantity", cell value: "3.30"; column "Unit", cell value: "kw/FU". |
+| A3 | Electricity | Table 3, row "Presser (boiler)", column "Inputs", is an electricity-consuming process in the "Post-farm" stage, which is manufacturing (A3). | 1.17E-01 | kw | Table 3, row "Presser (boiler)", column "Quantity", cell value: "1.17 × 10-1"; column "Unit", cell value: "kw/FU". |
+| A3 | Electricity | Table 3, row "Presser (hydraulic pump)", column "Inputs", is an electricity-consuming process in the "Post-farm" stage, which is manufacturing (A3). | 9.77E-03 | kw | Table 3, row "Presser (hydraulic pump)", column "Quantity", cell value: "9.77 × 10-3"; column "Unit", cell value: "kw/FU". |
+| A3 | Hemp fibres (co-product) | Section 2.2.3, paragraph 2: "Following decortication, three co-products are obtained: fibres, hurds, and dust." This is an output from the manufacturing stage (A3). | 1.84 | kg | Derived from: (Mass of hurds per FU) / (Mass fraction of hurds) * (Mass fraction of fibres). Evidence: Section 2.2.3, paragraph 1: "A 1 m² hemp-based board consists of 5.154 kg of hurds"; Section 2.3.1, paragraph 1: "These co-products account for 70%, 25%, and 5% of the total biomass, respectively." Calculation: (5.154 kg / 0.70) * 0.25 = 1.84 kg. |
+| A3 | Hemp dust (co-product) | Section 2.2.3, paragraph 2: "Following decortication, three co-products are obtained: fibres, hurds, and dust." This is an output from the manufacturing stage (A3). | 0.368 | kg | Derived from: (Mass of hurds per FU) / (Mass fraction of hurds) * (Mass fraction of dust). Evidence: Section 2.2.3, paragraph 1: "A 1 m² hemp-based board consists of 5.154 kg of hurds"; Section 2.3.1, paragraph 1: "These co-products account for 70%, 25%, and 5% of the total biomass, respectively." Calculation: (5.154 kg / 0.70) * 0.05 = 0.368 kg. |
+
+#### Distribution & Setup Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| | | | | | |
+
+#### Use & Operation Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| | | | | | |
+
+#### End-of-Life Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| | | | | | |
+
+#### Beyond the System Boundary Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| | | | | | |
+
+#### Unassigned Flow
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+| | On-farm machinery operation | Table 3, row 11, column "Quantity", cell value: "6.87 × 10-4". This quantity is listed under the "On-farm" section but has no corresponding flow name in its row, so it cannot be assigned to a specific operation or stage. | 6.87E-04 | ha | Table 3, row 11, column "Quantity", cell value: "6.87 × 10-4"; column "Unit", cell value: "ha/FU". |
+| | On-farm machinery operation | Table 3, row 17, column "Quantity", cell value: "4.85 ×10-3". This quantity is listed under the "On-farm" section but has no corresponding flow name in its row, so it cannot be assigned to a specific operation or stage. | 4.85E-03 | ha | Table 3, row 17, column "Quantity", cell value: "4.85 ×10-3"; column "Unit", cell value: "ha/FU". |

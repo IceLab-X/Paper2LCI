@@ -1,0 +1,396 @@
+{
+  "total_flows": 47,
+  "flows": [
+    {
+      "flow_name": "Coal blend",
+      "aliases": [
+        "Coal blend"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Coal blend\" | Col: \"Amount\" | Snippet: \"Coal blend 1.39 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Washing oil",
+      "aliases": [
+        "Washing oil"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Washing oil\" | Col: \"Amount\" | Snippet: \"Washing oil 0.94 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke oven gas for heating",
+      "aliases": [
+        "COG for heating"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"COG for heating\" | Col: \"Amount\" | Snippet: \"COG for heating 4.30 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, purchased",
+      "aliases": [
+        "Electricity (purchased)"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Electricity (purchased)\" | Col: \"Amount\" | Snippet: \"0.24 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, produced",
+      "aliases": [
+        "Electricity (produced)"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Electricity (produced)\" | Col: \"Amount\" | Snippet: \"0.11 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam, purchased",
+      "aliases": [
+        "Steam (purchased)"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Steam (purchased)\" | Col: \"Amount\" | Snippet: \"0.33 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam, produced",
+      "aliases": [
+        "Steam (produced)"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Steam (produced)\" | Col: \"Amount\" | Snippet: \"1.73 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process water",
+      "aliases": [
+        "Process water",
+        "Process watera",
+        "Process water from surface water"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Process watera\" | Col: \"Amount\" | Snippet: \"3.57 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Drinking water",
+      "aliases": [
+        "Drinking water"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Drinking water\" | Col: \"Amount\" | Snippet: \"0.88 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Desalinated water",
+      "aliases": [
+        "Desalinated water"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Desalinated water\" | Col: \"Amount\" | Snippet: \"0.13 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen, gaseous",
+      "aliases": [
+        "Nitrogen gaseous",
+        "Nitrogen (gaseous)"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Nitrogen gaseous\" | Col: \"Amount\" | Snippet: \"3.62 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compressed air",
+      "aliases": [
+        "Compressed air"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Compressed air\" | Col: \"Amount\" | Snippet: \"33.94 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Sodium hydroxide\" | Col: \"Amount\" | Snippet: \"2.50 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [
+        "Acetic acid"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Acetic acid\" | Col: \"Amount\" | Snippet: \"1.47 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Defoamer",
+      "aliases": [
+        "Defoamer"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Defoamer\" | Col: \"Amount\" | Snippet: \"18.66 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flocculant",
+      "aliases": [
+        "Flocculant"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Flocculant\" | Col: \"Amount\" | Snippet: \"56.48 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glucose",
+      "aliases": [
+        "Glucose"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Glucose\" | Col: \"Amount\" | Snippet: \"388.51 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrated lime",
+      "aliases": [
+        "Hydrated lime"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Hydrated lime\" | Col: \"Amount\" | Snippet: \"84.73 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "Phosphoric acid"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Phosphoric acid\" | Col: \"Amount\" | Snippet: \"1.72 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hypochlorite",
+      "aliases": [
+        "Sodium hypochlorite"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Sodium hypochlorite\" | Col: \"Amount\" | Snippet: \"81.04 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur, input",
+      "aliases": [
+        "Sulphur"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row group: Input | Row: \"Sulphur\" | Snippet: \"Sulphur 42.36 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke",
+      "aliases": [
+        "Coke"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row group: Output | Row: \"Coke\" | Snippet: \"Coke 1.00 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal tar",
+      "aliases": [
+        "Coal tar"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Coal tar\" | Col: \"Amount\" | Snippet: \"43.30 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light oil",
+      "aliases": [
+        "Light oil"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Light oil\" | Col: \"Amount\" | Snippet: \"12.60 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke oven gas for trading",
+      "aliases": [
+        "COG for trading"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"COG for trading\" | Col: \"Amount\" | Snippet: \"3.74 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur, product",
+      "aliases": [
+        "Sulphur"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row group: Output | Row: \"Sulphur\" | Snippet: \"1.35 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater",
+        "Water to wastewater treatment"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row group: Emissions to water | Row: \"Wastewater\" | Snippet: \"0.59 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate in water",
+      "aliases": [
+        "Nitrate"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Nitrate\" | Col: \"Amount\" | Snippet: \"6.90 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total nitrogen in water",
+      "aliases": [
+        "Total nitrogen"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Total nitrogen\" | Col: \"Amount\" | Snippet: \"16.00 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "BTEX in water",
+      "aliases": [
+        "BTEX(benzene,toluene,ethylbenzene, xylenes)",
+        "BTEX"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"BTEX(benzene,toluene,ethylbenzene, xylenes)\" | Col: \"Amount\" | Snippet: \"4.62 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PAHs in water",
+      "aliases": [
+        "PAHs (polycyclic aromatic hydrocarbons)",
+        "PAHs"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"PAHs (polycyclic aromatic hydrocarbons)\" | Col: \"Amount\" | Snippet: \"0.44 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphide in water",
+      "aliases": [
+        "Sulphide"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Sulphide\" | Col: \"Amount\" | Snippet: \"0.06 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cyanide in water",
+      "aliases": [
+        "Cyanide"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Cyanide\" | Col: \"Amount\" | Snippet: \"0.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus in water",
+      "aliases": [
+        "Phosphorus"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"Phosphorus\" | Col: \"Amount\" | Snippet: \"0.11 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "BOD5 in water",
+      "aliases": [
+        "BOD5 (biochemical oxygen demand, 5-day)",
+        "BOD5"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"BOD5 (biochemical oxygen demand, 5-day)\" | Col: \"Amount\" | Snippet: \"1.77\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates to air",
+      "aliases": [
+        "Particulates"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row group: Emissions to air | Row: \"Particulates\" | Snippet: \"0.12 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide to air",
+      "aliases": [
+        "CO2"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"CO2\" | Col: \"Amount\" | Snippet: \"459.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides to air",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"NOx\" | Col: \"Amount\" | Snippet: \"1.19 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur oxides to air",
+      "aliases": [
+        "SOx"
+      ],
+      "locator": "Table 3 The overall inputs and outputs of coke production refer to 1 ton of coke (scenario 1) | Row: \"SOx\" | Col: \"Amount\" | Snippet: \"1.21 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, purchased for gas purification",
+      "aliases": [
+        "Electricity (purchased)"
+      ],
+      "locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Gas purification Input | Row: \"Electricity (purchased)\" | Snippet: \"Scenario 1 60.48 ... Scenario 4 12.20 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process water for gas purification",
+      "aliases": [
+        "Process water"
+      ],
+      "locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Gas purification Input | Row: \"Process water\" | Snippet: \"Scenario 1 1.16 ... Scenario 4 0.01 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water to wastewater treatment from gas purification",
+      "aliases": [
+        "Water to wastewater treatment"
+      ],
+      "locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Gas purification Output | Row: \"Water to wastewater treatment\" | Snippet: \"Scenario 1 0.60 ... Scenario 4 0.14 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides from coking process",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Coking process Main emissions | Row: \"NOx\" | Snippet: \"Scenario 1 1.19 ... Scenario 4 2.27 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur oxides from coking process",
+      "aliases": [
+        "SOx"
+      ],
+      "locator": "Table5 The main differences between the four scenarios refer to 1 ton of coke | Row group: Coking process Main emissions | Row: \"SOx\" | Snippet: \"Scenario 1 1.21 ... Scenario 4 3.55 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [
+        "Coal"
+      ],
+      "locator": "Figure 1: Processflow diagram | Anchor: leftmost input label | Snippet: \"Coal\" feeding Wagon tippler",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Raw coke oven gas",
+      "aliases": [
+        "Raw COG",
+        "raw coke oven gas"
+      ],
+      "locator": "Figure 1: Processflow diagram | Anchor: streams labelled \"Raw COG\" between Coke Oven Battery, Exhausters, Pre-coolers, Electric Tar Separators, Separators | Snippet: \"Raw COG\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "Sludge"
+      ],
+      "locator": "Figure 2: System boundary of the process | Anchor: stream from Wastewater Treatment to Loading and Storage | Snippet: \"Sludge\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper61/paper.md",
+    "generated_at": "2026-03-07T00:51:26.225628",
+    "cache_path": "outputs/paper61/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

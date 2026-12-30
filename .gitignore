@@ -1,0 +1,19 @@
+# Config with real API keys — never commit this
+config.yaml
+
+# Outputs and logs
+outputs/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Claude workspace
+.claude/

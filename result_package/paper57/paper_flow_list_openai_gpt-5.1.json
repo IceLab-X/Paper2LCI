@@ -1,0 +1,879 @@
+{
+  "total_flows": 117,
+  "flows": [
+    {
+      "flow_name": "Water intake",
+      "aliases": [
+        "Water intake Fiber raw material"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Water intake Fiber raw material\" | Col: \"Input/Output\" | Snippet: \"Water intake Fiber raw material\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hardwood logs",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Hardwood logs\" | Col: \"Input/Output\" | Snippet: \"Hardwood logs\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Softwood logs",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Softwood logs\" | Col: \"Input/Output\" | Snippet: \"Softwood logs\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased hardwood chips",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Purchased hardwood chips\" | Col: \"Input/Output\" | Snippet: \"Purchased hardwood chips\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased softwood chips",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Purchased softwood chips\" | Col: \"Input/Output\" | Snippet: \"Purchased softwood chips\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recovered fiber",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Recovered fiber\" | Col: \"Input/Output\" | Snippet: \"Recovered fiber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide (Caustic)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Sodium hydroxide (Caustic)\" | Col: \"Input/Output\" | Snippet: \"Sodium hydroxide (Caustic)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric Acid"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Sulfuric Acid\" | Col: \"Input/Output\" | Snippet: \"Sulfuric Acid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum sulfate",
+      "aliases": [
+        "Aluminum Sulfate"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Aluminum Sulfate\" | Col: \"Input/Output\" | Snippet: \"Aluminum Sulfate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Starch",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Starch\" | Col: \"Input/Output\" | Snippet: \"Starch\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Lime\" | Col: \"Input/Output\" | Snippet: \"Lime\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soda",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Soda\" | Col: \"Input/Output\" | Snippet: \"Soda\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pitch dispersant",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Pitch dispersant\" | Col: \"Input/Output\" | Snippet: \"Pitch dispersant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Strength agents",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Strength agents\" | Col: \"Input/Output\" | Snippet: \"Strength agents\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other fillers",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Other fillers\" | Col: \"Input/Output\" | Snippet: \"Other fillers\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Electricity\" | Col: \"Input/Output\" | Snippet: \"Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased power",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Purchased power\" | Col: \"Input/Output\" | Snippet: \"Purchased power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased steam",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Purchased steam\" | Col: \"Input/Output\" | Snippet: \"Purchased steam\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Containerboard",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Products and co-products Containerboard\" | Col: \"Input/Output\" | Snippet: \"Containerboard\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Turpentine and tall oil",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Turpentine and tall oil\" | Col: \"Input/Output\" | Snippet: \"Turpentine and tall oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sold power",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Sold power\" | Col: \"Input/Output\" | Snippet: \"Sold power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen oxides (NOx)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Nitrogen oxides (NOx)\" | Col: \"Emission to air\" | Snippet: \"Nitrogen oxides (NOx)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur oxides",
+      "aliases": [
+        "Sulfur oxides (Sox)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Sulfur oxides (Sox)\" | Col: \"Emission to air\" | Snippet: \"Sulfur oxides (Sox)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total reduced sulfur as H2S",
+      "aliases": [
+        "Total reduced sulfur (TRS),as HS"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Total reduced sulfur (TRS),as HS\" | Col: \"Emission to air\" | Snippet: \"Total reduced sulfur (TRS),as HS\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Particulates\" | Col: \"Emission to air\" | Snippet: \"Particulates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon monoxide (CO)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Carbon monoxide (CO)\" | Col: \"Emission to air\" | Snippet: \"Carbon monoxide (CO)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, biogenic",
+      "aliases": [
+        "Carbon dioxide (CO2), biogenic"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Carbon dioxide (CO2), biogenic\" | Col: \"Emission to air\" | Snippet: \"Carbon dioxide (CO2), biogenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, fossil",
+      "aliases": [
+        "Carbon dioxide(COz), fossil",
+        "Carbon dioxide (CO2),fossil"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Carbon dioxide(COz), fossil\" | Col: \"Emission to air\" | Snippet: \"Carbon dioxide(COz), fossil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane, biogenic",
+      "aliases": [
+        "Methane (CH4),biogenic"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Methane (CH4),biogenic\" | Col: \"Emission to air\" | Snippet: \"Methane (CH4),biogenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane, fossil",
+      "aliases": [
+        "Methane (CH4),fossil"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Methane (CH4),fossil\" | Col: \"Emission to air\" | Snippet: \"Methane (CH4),fossil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "Nitrous oxide (N2O)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Nitrous oxide (N2O)\" | Col: \"Emission to air\" | Snippet: \"Nitrous oxide (N2O)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Evaporated water",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Evaporated water\" | Col: \"Emission to air\" | Snippet: \"Evaporated water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process effluent",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Process effluent\" | Col: \"Emissions to water\" | Snippet: \"Process effluent\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cooling water discharges",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Cooling water discharges\" | Col: \"Emissions to water\" | Snippet: \"Cooling water discharges\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Adsorbable organic halides",
+      "aliases": [
+        "Adsorbable Organic Halides (AOX)"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Adsorbable Organic Halides (AOX)\" | Col: \"Emissions to water\" | Snippet: \"Adsorbable Organic Halides (AOX)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand",
+      "aliases": [
+        "Biochemical oxygen demand (BOD5)",
+        "BOD,direct",
+        "BOD5"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Biochemical oxygen demand (BOD5)\" | Col: \"Emissions to water\" | Snippet: \"Biochemical oxygen demand (BOD5)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total suspended solids",
+      "aliases": [
+        "Total suspended solids (TSS)",
+        "TSS, direct"
+      ],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Total suspended solids (TSS)\" | Col: \"Emissions to water\" | Snippet: \"Total suspended solids (TSS)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total nitrogen",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Total nitrogen\" | Col: \"Emissions to water\" | Snippet: \"Total nitrogen\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total phosphorus",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Total phosphorus\" | Col: \"Emissions to water\" | Snippet: \"Total phosphorus\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater treatment plant residuals",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Wastewater treatment plant residuals\" | Col: \"Residuals\" | Snippet: \"Wastewater treatment plant residuals\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood ashes",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Wood ashes\" | Col: \"Residuals\" | Snippet: \"Wood ashes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal ashes",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Coal ashes\" | Col: \"Residuals\" | Snippet: \"Coal ashes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other solid wastes",
+      "aliases": [],
+      "locator": "Table 1. Input/Output material and energy for production on containerboard | Row: \"Other solid wastes\" | Col: \"Residuals\" | Snippet: \"Other solid wastes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Logs and chips",
+      "aliases": [
+        "Logs and Chips"
+      ],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: left-side input label | Snippet: \"Logs and Chips\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: left-side input label | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recovered fiber (figure)",
+      "aliases": [
+        "Recovered fiber"
+      ],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: left-side input label | Snippet: \"Recovered fiber\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals (figure 1)",
+      "aliases": [
+        "Chemicals"
+      ],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: left-side input label | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste and by-products (pulp and paper)",
+      "aliases": [
+        "Waste and By-products"
+      ],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: right-side output label | Snippet: \"Waste and By-products\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Containerboard (figure 1)",
+      "aliases": [
+        "Containerboard"
+      ],
+      "locator": "Figure 1: Inputs and outputs of pulp and paper-making operation | Anchor: right-side output label | Snippet: \"Containerboard\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Containerboard (converting input)",
+      "aliases": [
+        "Containerboard"
+      ],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Containerboard\" | Col: \"Input/Output\" | Snippet: \"Containerboard\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Starch (converting)",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Starch\" | Col: \"Input/Output\" | Snippet: \"Starch\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wax",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Wax\" | Col: \"Input/Output\" | Snippet: \"Wax\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ink",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Ink\" | Col: \"Input/Output\" | Snippet: \"Ink\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Adhesive",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Adhesive\" | Col: \"Input/Output\" | Snippet: \"Adhesive\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coating",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Coating\" | Col: \"Input/Output\" | Snippet: \"Coating\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Borax",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Borax\" | Col: \"Input/Output\" | Snippet: \"Borax\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resin",
+      "aliases": [],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Resin\" | Col: \"Input/Output\" | Snippet: \"Resin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide (converting)",
+      "aliases": [
+        "Sodium hydroxide (Caustic)"
+      ],
+      "locator": "Table 2. Input/Output material and energy for production on corrugated boxes | Row: \"Sodium hydroxide (Caustic)\" | Col: \"Input/Output\" | Snippet: \"Sodium hydroxide (Caustic)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity (converting)",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Electricity\" | Col: \"Input/Output\" | Snippet: \"Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased power (converting)",
+      "aliases": [
+        "Purchased power"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Purchased power\" | Col: \"Input/Output\" | Snippet: \"Purchased power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Purchased steam (converting)",
+      "aliases": [
+        "Purchased steam"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Purchased steam\" | Col: \"Input/Output\" | Snippet: \"Purchased steam\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated cardboard box",
+      "aliases": [
+        "Corrugated cardboard box",
+        "Corrugated product"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Products and co-products Corrugated cardboard box\" | Col: \"Input/Output\" | Snippet: \"Corrugated cardboard box\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides (converting)",
+      "aliases": [
+        "Nitrogen oxides (NOx)"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Nitrogen oxides (NOx)\" | Col: \"Emission to air\" | Snippet: \"Nitrogen oxides (NOx)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur oxides (converting)",
+      "aliases": [
+        "Sulfur oxides (Sox)"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Sulfur oxides (Sox)\" | Col: \"Emission to air\" | Snippet: \"Sulfur oxides (Sox)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates (converting)",
+      "aliases": [
+        "Particulates"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Particulates\" | Col: \"Emission to air\" | Snippet: \"Particulates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide (converting)",
+      "aliases": [
+        "Carbon monoxide (CO)"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Carbon monoxide (CO)\" | Col: \"Emission to air\" | Snippet: \"Carbon monoxide (CO)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane, fossil (converting)",
+      "aliases": [
+        "Methane (CH4),fossil"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Methane (CH4),fossil\" | Col: \"Emission to air\" | Snippet: \"Methane (CH4),fossil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide (converting)",
+      "aliases": [
+        "Nitrous oxide (N2O)"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Nitrous oxide (N2O)\" | Col: \"Emission to air\" | Snippet: \"Nitrous oxide (N2O)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane volatile organic compounds",
+      "aliases": [
+        "Non-methane VOCs"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Non-methane VOCs\" | Col: \"Emission to air\" | Snippet: \"Non-methane VOCs\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Evaporated water (converting)",
+      "aliases": [
+        "Evaporated water"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Evaporated water\" | Col: \"Emission to air\" | Snippet: \"Evaporated water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Effluent, direct",
+      "aliases": [],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Effluent,direct\" | Col: \"Emissions to water\" | Snippet: \"Effluent,direct\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Effluent, indirect and other",
+      "aliases": [
+        "Effluent,indirect and other"
+      ],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Effluent,indirect and other\" | Col: \"Emissions to water\" | Snippet: \"Effluent,indirect and other\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Converting losses to recycling",
+      "aliases": [],
+      "locator": "Table 2. Cont. Input/Output material and energy for production on corrugated boxes | Row: \"Converting losses to recycling\" | Col: \"Residuals\" | Snippet: \"Converting losses to recycling\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water (converting)",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 2: Inputs and outputs of converting operation | Anchor: left-side input label | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity (figure 2)",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Figure 2: Inputs and outputs of converting operation | Anchor: left-side input label | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals (converting figure)",
+      "aliases": [
+        "Chemicals"
+      ],
+      "locator": "Figure 2: Inputs and outputs of converting operation | Anchor: left-side input label | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste and by-products (converting)",
+      "aliases": [
+        "Waste and By-products"
+      ],
+      "locator": "Figure 2: Inputs and outputs of converting operation | Anchor: right-side output label | Snippet: \"Waste and By-products\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Truck transport",
+      "aliases": [
+        "Truck"
+      ],
+      "locator": "Table 3. Data from 2017 CFS preliminary report: Shipment characteristics by total modal activity | Row: \"Truck\" | Col: \"Mode of Transport\" | Snippet: \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rail transport",
+      "aliases": [
+        "Rail"
+      ],
+      "locator": "Table 3. Data from 2017 CFS preliminary report: Shipment characteristics by total modal activity | Row: \"Rail\" | Col: \"Mode of Transport\" | Snippet: \"Rail\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water transport",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 3. Data from 2017 CFS preliminary report: Shipment characteristics by total modal activity | Row: \"Water\" | Col: \"Mode of Transport\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air transport",
+      "aliases": [
+        "Air"
+      ],
+      "locator": "Table 3. Data from 2017 CFS preliminary report: Shipment characteristics by total modal activity | Row: \"Air\" | Col: \"Mode of Transport\" | Snippet: \"Air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other transport",
+      "aliases": [
+        "Other"
+      ],
+      "locator": "Table 3. Data from 2017 CFS preliminary report: Shipment characteristics by total modal activity | Row: \"Other\" | Col: \"Mode of Transport\" | Snippet: \"Other\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Generation of paper and paperboard containers and packaging",
+      "aliases": [
+        "Generation"
+      ],
+      "locator": "Table 4. Total paper and paperboard containers and packaging in MSW by weight | Row: \"Generation\" | Col: \"Management Pathway\" | Snippet: \"Generation\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycling of paper and paperboard containers and packaging",
+      "aliases": [
+        "Recycled"
+      ],
+      "locator": "Table 4. Total paper and paperboard containers and packaging in MSW by weight | Row: \"Recycled\" | Col: \"Management Pathway\" | Snippet: \"Recycled\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Composting of paper and paperboard containers and packaging",
+      "aliases": [
+        "Composted"
+      ],
+      "locator": "Table 4. Total paper and paperboard containers and packaging in MSW by weight | Row: \"Composted\" | Col: \"Management Pathway\" | Snippet: \"Composted\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Combustion with energy recovery of paper and paperboard containers and packaging",
+      "aliases": [
+        "Combustion with Energy Recovery"
+      ],
+      "locator": "Table 4. Total paper and paperboard containers and packaging in MSW by weight | Row: \"Combustion with Energy Recovery\" | Col: \"Management Pathway\" | Snippet: \"Combustion with Energy Recovery\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfilling of paper and paperboard containers and packaging",
+      "aliases": [
+        "Landfilled"
+      ],
+      "locator": "Table 4. Total paper and paperboard containers and packaging in MSW by weight | Row: \"Landfilled\" | Col: \"Management Pathway\" | Snippet: \"Landfilled\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal-based electricity",
+      "aliases": [
+        "Coal"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Coal\" | Col: \"Energy Source\" | Snippet: \"Coal\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petroleum-based electricity",
+      "aliases": [
+        "Petroleum"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Petroleum\" | Col: \"Energy Source\" | Snippet: \"Petroleum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas-based electricity",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Natural gas\" | Col: \"Energy Source\" | Snippet: \"Natural gas\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nuclear electricity",
+      "aliases": [
+        "Nuclear"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Nuclear\" | Col: \"Energy Source\" | Snippet: \"Nuclear\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wind electricity",
+      "aliases": [
+        "Wind"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Wind\" | Col: \"Energy Source\" | Snippet: \"Wind\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydropower electricity",
+      "aliases": [
+        "Hydropower"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Hydropower\" | Col: \"Energy Source\" | Snippet: \"Hydropower\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass electricity",
+      "aliases": [
+        "Biomass"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Biomass\" | Col: \"Energy Source\" | Snippet: \"Biomass\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Average electricity mix",
+      "aliases": [
+        "Average Electricity mix"
+      ],
+      "locator": "Table 6. Electricity modeling in OpenLCA by source, share,and values | Row: \"Average Electricity mix\" | Col: \"Energy Source\" | Snippet: \"Average Electricity mix\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood logs transport to pulp and paper mills by truck",
+      "aliases": [
+        "Wood logs to P&P mills - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Wood logs to Pulp & Paper mills\" | Col: \"%\" under Truck | Snippet: \"Wood logs to Pulp & Paper mills\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood logs transport to pulp and paper mills by train",
+      "aliases": [
+        "Wood logs to P&P mills - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Wood logs to Pulp & Paper mills\" | Col: \"%\" under Train | Snippet: \"Wood logs to Pulp & Paper mills\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood chips transport to pulp and paper mills by truck",
+      "aliases": [
+        "Wood chips to Pulp & Paper mills - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Wood chips to Pulp & Paper mills\" | Col: \"%\" under Truck | Snippet: \"Wood chips to Pulp & Paper mills\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood chips transport to pulp and paper mills by train",
+      "aliases": [
+        "Wood chips to Pulp & Paper mills - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Wood chips to Pulp & Paper mills\" | Col: \"%\" under Train | Snippet: \"Wood chips to Pulp & Paper mills\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recovered fiber transport to pulp and paper mills by truck",
+      "aliases": [
+        "Recovered fiber to pulp and paper mills - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Recovered fiber to pulp and paper mills\" | Col: \"%\" under Truck | Snippet: \"Recovered fiber to pulp and paper mills\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recovered fiber transport to pulp and paper mills by train",
+      "aliases": [
+        "Recovered fiber to pulp and paper mills - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Recovered fiber to pulp and paper mills\" | Col: \"%\" under Train | Snippet: \"Recovered fiber to pulp and paper mills\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recovered fiber transport to pulp and paper mills by barge",
+      "aliases": [
+        "Recovered fiber to pulp and paper mills - Boat, Barge"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Recovered fiber to pulp and paper mills\" | Col: \"%\" under Boat, Barge | Snippet: \"Boat, Barge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pulp transport to pulp and paper mills by truck",
+      "aliases": [
+        "Pulp to pulp and paper mills - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Pulp to pulp and paper mills\" | Col: \"%\" under Truck | Snippet: \"Pulp to pulp and paper mills\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pulp transport to pulp and paper mills by train",
+      "aliases": [
+        "Pulp to pulp and paper mills - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Pulp to pulp and paper mills\" | Col: \"%\" under Train | Snippet: \"Pulp to pulp and paper mills\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals transport by truck",
+      "aliases": [
+        "Chemicals - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Chemicals\" | Col: \"%\" under Truck | Snippet: \"Chemicals\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals transport by train",
+      "aliases": [
+        "Chemicals - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Chemicals\" | Col: \"%\" under Train | Snippet: \"Chemicals\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals transport by barge",
+      "aliases": [
+        "Chemicals - Boat, Barge"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Chemicals\" | Col: \"%\" under Boat, Barge | Snippet: \"Chemicals\" and \"Boat, Barge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals transport by ocean ship",
+      "aliases": [
+        "Chemicals - Boat, Ocean"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Chemicals\" | Col: \"%\" under Boat, Ocean | Snippet: \"Chemicals\" and \"Boat, Ocean\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Containerboard transport to converting by truck",
+      "aliases": [
+        "Containerboard to converting - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Containerboard to converting\" | Col: \"%\" under Truck | Snippet: \"Containerboard to converting\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Containerboard transport to converting by train",
+      "aliases": [
+        "Containerboard to converting - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Containerboard to converting\" | Col: \"%\" under Train | Snippet: \"Containerboard to converting\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated sheets transport by truck",
+      "aliases": [
+        "Corrugated sheets - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Corrugated sheets\" | Col: \"%\" under Truck | Snippet: \"Corrugated sheets\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated sheets transport by train",
+      "aliases": [
+        "Corrugated sheets - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Corrugated sheets\" | Col: \"%\" under Train | Snippet: \"Corrugated sheets\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated product transport to use by truck",
+      "aliases": [
+        "Corrugated product to use - Truck"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Corrugated product to use\" | Col: \"%\" under Truck | Snippet: \"Corrugated product to use\" and \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated product transport to use by train",
+      "aliases": [
+        "Corrugated product to use - Train"
+      ],
+      "locator": "Table 7. Transportation data for distance,mode of transportation,and its share | Row: \"Corrugated product to use\" | Col: \"%\" under Train | Snippet: \"Corrugated product to use\" and \"Train\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated container waste recycled",
+      "aliases": [
+        "Corrugated Container - Recycled"
+      ],
+      "locator": "Table 13. Emission factors for CCB w.r.t waste management method | Row: \"Corrugated Container\" | Col: \"Recycled\" | Snippet: \"Corrugated Container\" and \"Recycled\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated container waste landfilled",
+      "aliases": [
+        "Corrugated Container - Landfilled"
+      ],
+      "locator": "Table 13. Emission factors for CCB w.r.t waste management method | Row: \"Corrugated Container\" | Col: \"Landfilled\" | Snippet: \"Corrugated Container\" and \"Landfilled\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated container waste combusted",
+      "aliases": [
+        "Corrugated Container - Combusted"
+      ],
+      "locator": "Table 13. Emission factors for CCB w.r.t waste management method | Row: \"Corrugated Container\" | Col: \"Combusted\" | Snippet: \"Corrugated Container\" and \"Combusted\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper57/paper.md",
+    "generated_at": "2026-03-07T00:47:59.202589",
+    "cache_path": "outputs/paper57/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

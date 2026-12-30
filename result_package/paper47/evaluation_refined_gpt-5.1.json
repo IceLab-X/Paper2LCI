@@ -1,0 +1,55 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Paper Roll Transport Capacity' (Table row: 'Paper RollTransport Capacity')",
+      "issue": "Transport of paper rolls from warehouse to production area is classified as A3 (manufacturing internal transport), but Table 1 labels this stage as 'Raw Material Retrieval from Warehouse to Production Area', which is conceptually inbound logistics before production. Under the Universal Taxonomy this is better aligned with A2 (Transport to Manufacturer) rather than A3.",
+      "paper_locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | header 'Stage of Raw Material Retrieval from Warehouse to Production Area' + row 'Paper RollTransport Capacity'",
+      "suggested_fix": "Reassign 'Paper Roll Transport Capacity' (and associated diesel and emissions from Table 1) from module A3 to module A2 (Transport to Manufacturer), and update the module assignment rationale accordingly to reflect inbound transport before manufacturing."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Diesel' (Table 1, warehouse to production transport)",
+      "issue": "Diesel used for transporting paper rolls from warehouse to production area is assigned to A3, but this stage is described as raw material retrieval prior to production, which fits A2 (Transport to Manufacturer) in the Universal Taxonomy.",
+      "paper_locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | row 'Diesel' and associated explanatory paragraph following Table 1 describing 'transportation of paper rolls from the warehouse to the production area'",
+      "suggested_fix": "Change the module for this diesel flow from A3 to A2 and adjust the rationale to state that it is inbound transport of raw materials before manufacturing, consistent with A2."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Nitrogen Oxide (NOx)' (Table 1 emissions)",
+      "issue": "Emissions (NOx, CH4, NMVOC, CO, N2O, CO2) from diesel combustion in the raw material retrieval stage are assigned to A3, but the described activity is inbound transport before production, which should be A2 under the Universal Taxonomy.",
+      "paper_locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | rows 'Nitrogen Oxide(NOx)', 'Methane (CH4)', 'Non-Metal VolatilOrganicCompound(NMVOC)', 'Carbon Monoxide(CO)', 'Dinitrogen Oxide(N2O)', 'Carbon Dioxide(CO2)'",
+      "suggested_fix": "Reassign all emissions linked to the warehouse-to-production diesel use from A3 to A2 and update the module assignment rationale to indicate they belong to inbound transport (A2)."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Finished Goods Transport Capacity' (Table 5, internal storage)",
+      "issue": "Finished goods transport capacity within the finished goods storage stage is assigned to A3 (manufacturing). While this is internal movement on site, the paper describes this stage as 'Finished Goods Storage Stage', which is post-production but pre-delivery. Depending on interpretation, this could be considered part of A4–A5 (distribution & setup) rather than A3; the current rationale does not justify why it is treated as manufacturing rather than outbound logistics.",
+      "paper_locator": "Table 5. Life Cycle Inventory of the Finished Goods Storage Stage | row 'FinishedGoodsTransportCapacity' + narrative paragraph after Table 5 describing 'finished goods storage stage' and bundling before delivery",
+      "suggested_fix": "Clarify the boundary decision in the rationale. Either (a) justify explicitly why finished goods storage and internal transport are considered part of manufacturing (A3), or (b) reassign 'Finished Goods Transport Capacity' and associated diesel/emissions to A4–A5 if treated as part of distribution/storage after production."
+    }
+  ],
+  "notes": "All 33 flows from the frozen paper-reported list are present in the extracted tables (possibly under slightly different names, e.g., 'Waste Water' vs 'Wastewater', 'Flexo-Ink' vs 'Flexographic ink'). Quantities and units match the paper tables exactly, including decimal commas converted to points and unit abbreviations standardized (e.g., 'gr' to 'g'). Evidence fields consistently point to specific tables, rows, and units, making verification straightforward. The only substantive issues relate to stage/module interpretation for the warehouse-to-production transport (Table 1) and, more debatably, finished goods internal transport in storage (Table 5).",
+  "metadata": {
+    "paper_name": "paper47",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper47/refined_tables.md",
+    "paper_md_path": "outputs/paper47/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 132449,
+    "response_length": 4718,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper47/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 33
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "total_flows": 33,
+  "flows": [
+    {
+      "flow_name": "Diesel fuel",
+      "aliases": [
+        "Diesel fuel",
+        "Diesel"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Diesel fuel\" under Resource = Energy | Col: \"Amount per m of Roundwood\" | Snippet: \"Diesel fuel ... 3.69 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gasoline",
+      "aliases": [
+        "Gasoline"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Gasoline\" under Resource = Energy | Col: \"Amount per m of Roundwood\" | Snippet: \"Gasoline ... 0.70 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Propane",
+      "aliases": [
+        "Propane"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Propane\" under Resource = Energy | Col: \"Amount per m of Roundwood\" | Snippet: \"Propane ... 0.01 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydraulic fluid",
+      "aliases": [
+        "Hydraulic fluid"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Hydraulic fluid\" under Resource = Ancillary Materials | Col: \"Amount per m of Roundwood\" | Snippet: \"Hydraulic fluid ... 0.054 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Motor oil",
+      "aliases": [
+        "Motor oil",
+        "Motor oils"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Motor oil\" | Col: \"Amount per m of Roundwood\" | Snippet: \"Motor oil ... 0.02 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Grease",
+      "aliases": [
+        "Greases",
+        "Grease"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Greases\" | Col: \"Amount per m of Roundwood\" | Snippet: \"Greases ... 0.0017 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Antifreeze",
+      "aliases": [
+        "Antifreeze"
+      ],
+      "locator": "Table 1. Inventory data of resource extraction | Row: \"Antifreeze\" | Col: \"Amount per m of Roundwood\" | Snippet: \"Antifreeze ... 0.0014 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Log at mill (including bark)",
+      "aliases": [
+        "Log at mill (including bark)"
+      ],
+      "locator": "Table 2. Inventory for transportation to the sawmills | Row: \"Log at mill(including bark)\" | Col: \"Output\" | Snippet: \"Output ... Log at mill (including bark) ... 1 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Log at forest road (including bark)",
+      "aliases": [
+        "Log at forest road (including bark)"
+      ],
+      "locator": "Table 2. Inventory for transportation to the sawmills | Row: \"Log at forest road (including bark)\" | Col: \"Input\" | Snippet: \"Input ... Log at forest road (including bark) ... 1 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, combination truck",
+      "aliases": [
+        "Transport, combination truck"
+      ],
+      "locator": "Table 2. Inventory for transportation to the sawmills | Row: \"Transport, combination truck\" | Col: \"Amount\" | Snippet: \"Transport, combination truck ... 104 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Logs",
+      "aliases": [
+        "Logs",
+        "Roundwood",
+        "Log at log yard (including bark)"
+      ],
+      "locator": "Table 4. Wood mass balance for 1 m3 of rough green lumber | Row: \"Logs\" | Cols: \"Input (kg)\" and \"Material Type\" | Snippet: \"Logs ... Input 1336.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Green chips",
+      "aliases": [
+        "Green chips"
+      ],
+      "locator": "Table 4. Wood mass balance for 1 m3 of rough green lumber | Row: \"Green chips\" | Col: \"Output (kg)\" | Snippet: \"Green chips ... 692.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sawdust",
+      "aliases": [
+        "Sawdust",
+        "Green sawdust"
+      ],
+      "locator": "Table 4. Wood mass balance for 1 m3 of rough green lumber | Row: \"Sawdust\" | Col: \"Output (kg)\" | Snippet: \"Sawdust ... 111.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bark",
+      "aliases": [
+        "Bark"
+      ],
+      "locator": "Table 4. Wood mass balance for 1 m3 of rough green lumber | Row: \"Bark\" | Cols: \"Input (kg)\" and \"Output (kg)\" | Snippet: \"Bark ... 124.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rough green lumber",
+      "aliases": [
+        "Rough green lumber",
+        "Green lumber",
+        "Rough green hardwood lumber"
+      ],
+      "locator": "Table 4. Wood mass balance for 1 m3 of rough green lumber | Row: \"Rough green lumber\" | Col: \"Output (kg)\" | Snippet: \"Rough green lumber ... 532\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Log at log yard (including bark)",
+      "aliases": [
+        "Log at log yard (including bark)"
+      ],
+      "locator": "Table 5. Unit process inputs/outputs for log yard activities | Row: \"Log at log yard (including bark)\" | Col: \"Output\" | Snippet: \"Output ... 1 m3 ... 100%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 5. Unit process inputs/outputs for log yard activities | Row: \"Electricity\" | Col: \"Amount\" | Snippet: \"Electricity ... 0.143 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricant fluid",
+      "aliases": [
+        "Lubricant fluid",
+        "Lubricant oil"
+      ],
+      "locator": "Table 6. Unit process inputs/outputs for sawing | Row: \"Lubricant fluid\" | Col: \"Amount\" | Snippet: \"Lubricant fluid ... 0.437 L\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic strapping",
+      "aliases": [
+        "Plastic strapping",
+        "Plastic strap"
+      ],
+      "locator": "Table 6. Unit process inputs/outputs for sawing | Row: \"Plastic strapping\" | Col: \"Amount\" | Snippet: \"Plastic strapping ... 0.116 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, New Brunswick mix",
+      "aliases": [
+        "Electricity mix, New Brunswick/CA U",
+        "Electricity (A3 input)"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Electricity\" | Col: \"Data\" | Snippet: \"Electricity mix, New Brunswick/CA U\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel, combusted in industrial equipment",
+      "aliases": [
+        "Diesel, combusted in industrial equipment NREL/US U"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Diesel\" | Col: \"LCI Data Source\" | Snippet: \"diesel, combusted in industrial equipment\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gasoline, combusted in industrial equipment",
+      "aliases": [
+        "Gasoline, combusted in industrial equipment/US"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Gasoline\" | Col: \"LCI Data Source\" | Snippet: \"gasoline, combusted in industrial equipment\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquefied petroleum gas, combusted in industrial boiler",
+      "aliases": [
+        "liquefied petroleum gas, combusted in industrial boiler/US"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Propane\" | Col: \"LCI Data Source\" | Snippet: \"liquefied petroleum gas, combusted in industrial boiler\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricating oil",
+      "aliases": [
+        "lubricating oil, at plant/US-US-EI U"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Hydraulic fluid, Lubricant oil\" | Col: \"LCI Data Source\" | Snippet: \"lubricating oil, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene glycol",
+      "aliases": [
+        "ethylene glycol, at plant/US-US-EI U"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Antifreeze\" | Col: \"LCI Data Source\" | Snippet: \"ethylene glycol, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene, HDPE, granulate",
+      "aliases": [
+        "polyethylene, HDPE, granulate, at plant/US-US-EI U"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Plastic strap\" | Col: \"LCI Data Source\" | Snippet: \"polyethylene, HDPE, granulate, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, combination truck, diesel-powered",
+      "aliases": [
+        "transport, combination truck, diesel-powered NREL/US U"
+      ],
+      "locator": "Table 7. Secondary data sources | Row: \"Trucking\" | Col: \"LCI Data Source\" | Snippet: \"transport, combination truck, diesel-powered\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Yellow birch logs",
+      "aliases": [
+        "yellow birch (Betula alleghaniensis)"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"four hardwood species, namely, yellow birch (Betula alleghaniensis)... represented 70% of the species mix harvested\" | Extra anchor: \"Total production of harvested logs, including bark\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "White birch logs",
+      "aliases": [
+        "white birch (Betula papyrifera)"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"white birch (Betula papyrifera)\" | Extra anchor: \"four hardwood species\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sugar maple logs",
+      "aliases": [
+        "sugar maple (Acer saccharum)"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"sugar maple (Acer saccharum)\" | Extra anchor: \"represented 70% of the species mix harvested\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Red maple logs",
+      "aliases": [
+        "red maple (Acer rubrum)"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"red maple (Acer rubrum)\" | Extra anchor: \"represented 70% of the species mix harvested\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aspen logs",
+      "aliases": [
+        "aspen (Populus tremuloides)",
+        "Aspen (Populus spp.)"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"Twenty percent was aspen (Populus tremuloides)\" | Extra anchor: \"species mix harvested\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Non-merchantable slash",
+      "aliases": [
+        "non-merchantable slash",
+        "residues left to decay during harvesting"
+      ],
+      "locator": "Section 2.2.1 Resource Extraction | Snippet: \"The co-product, non-merchantable slash, was generally recovered or left on the ground... residues left to decay during harvesting\" | Extra anchor: \"0.165 m3 per m3 of roundwood\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper106/paper.md",
+    "generated_at": "2026-03-07T01:42:59.044356",
+    "cache_path": "outputs/paper106/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

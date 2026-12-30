@@ -1,0 +1,136 @@
+{
+  "total_flows": 15,
+  "flows": [
+    {
+      "flow_name": "Concrete",
+      "aliases": [
+        "concrete"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Foundation - Footing\" | Col: \"Materials\" | Snippet: \"700 t concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "iron"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Foundation - Ferrule\" | Col: \"Materials\" | Snippet: \"25 t iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "steel"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Tower - Three sections\" | Col: \"Materials\" | Snippet: \"143 t steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [
+        "cast iron"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Rotor - Blade hub\" | Col: \"Materials\" | Snippet: \"14 t cast iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resin",
+      "aliases": [
+        "resin"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Rotor - Three blades\" | Col: \"Materials\" | Snippet: \"11.7 t resin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fibreglass",
+      "aliases": [
+        "fibre glass",
+        "Fiberglass"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Rotor - Three blades\" | Col: \"Materials\" | Snippet: \"7.8 t fibre glass\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica",
+      "aliases": [
+        "silica"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Nacelle - Transformer\" | Col: \"Materials\" | Snippet: \"0.149 t silica\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "copper"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Row: \"Nacelle - Transformer\" | Col: \"Materials\" | Snippet: \"1.5 t copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic PVC",
+      "aliases": [
+        "Plastic PVC"
+      ],
+      "locator": "Table 2 Material type and disposal method considered | Row: \"Plastic PVC\" | Col: \"Material type\" | Snippet: \"Plastic PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other plastics",
+      "aliases": [
+        "Other plastics"
+      ],
+      "locator": "Table 2 Material type and disposal method considered | Row: \"Other plastics\" | Col: \"Material type\" | Snippet: \"Other plastics\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rubber",
+      "aliases": [
+        "Rubber"
+      ],
+      "locator": "Table 2 Material type and disposal method considered | Row: \"Rubber\" | Col: \"Material type\" | Snippet: \"Rubber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [
+        "Oil"
+      ],
+      "locator": "Table 2 Material type and disposal method considered | Row: \"Oil\" | Col: \"Material type\" | Snippet: \"Oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Energy",
+        "MWh",
+        "MJ"
+      ],
+      "locator": "Table 1 Key parameters of the life cycle inventory for wind power production | Multiple rows | Col: \"Energy\" | Snippet: examples include \"20, 15 MWh\", \"170.000 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, freight",
+      "aliases": [
+        "transport",
+        "tkm"
+      ],
+      "locator": "Section 3 Results of the LCA, Transportation stage | Snippet: \"We have assumed ‘tkm' as functional unit for transport. This unit is the transport of 1000 kg goods over 1 km. Total transport calculated is 62.546 tkm\" | Extra anchor: \"theoretical energy consumption of 180,000 MJ\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic soil",
+      "aliases": [
+        "organic soil"
+      ],
+      "locator": "Section 2.3.1 Foundations | Snippet: \"covered with a layer of 20–30 cm of organic soil\" | Extra anchor: \"foundations will be left in place\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper95/paper.md",
+    "generated_at": "2026-03-07T01:33:57.473091",
+    "cache_path": "outputs/paper95/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

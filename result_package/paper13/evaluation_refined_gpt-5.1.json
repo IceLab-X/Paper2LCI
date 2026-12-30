@@ -1,0 +1,258 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 3,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphorite'",
+      "issue": "The paper’s LCI table reports a flow named 'phosphorite' (phosphate rock) for both DAP and MAP, but the extracted tables only include 'Phosphate rock (DAP/MAP)' referenced to Figure 1 and do not explicitly map this Table 1 flow. Under the frozen list, 'phosphorite' should be covered directly or via explicit citation of the Table 1 row.",
+      "paper_locator": "Table 1 Life cycle inventory | Row: 'phosphorite' | Columns 'DAP'/'MAP' | Snippet: 'phosphorite t t 2.05 1.81'",
+      "suggested_fix": "Add explicit rows for 'phosphorite (DAP)' and 'phosphorite (MAP)' with quantities 2.05 t and 1.81 t, citing Table 1 row 'phosphorite' as the quantification evidence; or clearly state in the existing 'Phosphate rock' rows that they correspond to Table 1 'phosphorite' to ensure coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "The frozen list includes a generic 'Wastewater' flow from Table 1, but the extracted tables only have 'Wastewater generated (DAP/MAP)' and 'Wastewater to landfill (MAP)' referenced to Figure 1. There is no row that explicitly cites the Table 1 'Wastewater' entry, so the frozen-list flow is not clearly covered.",
+      "paper_locator": "Table 1 Life cycle inventory | Row: 'Wastewater' | Columns 'DAP'/'MAP' | Snippet: 'Wastewater wastewater m 0.73 0.06'",
+      "suggested_fix": "Add rows 'Wastewater (DAP)' and 'Wastewater (MAP)' with quantities 0.73 m³ and 0.06 m³, explicitly citing Table 1 'Wastewater' as evidence, or annotate an existing wastewater row to reference this table entry."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphogypsum to brick making'",
+      "issue": "Figure 1a shows a flow of phosphogypsum to brick making, but the extracted tables only include 'Phosphogypsum to making brick (DAP)' without explicitly naming it as 'Phosphogypsum to brick making' as in the frozen list. Because the evidence field does not mention the frozen-list label, coverage is ambiguous.",
+      "paper_locator": "Figure 1: System boundary and materials flows | Panel a | Arrow from H3PO4 box | Snippet: '0.75 t to making brick Phosphogypsum'",
+      "suggested_fix": "Ensure the existing row is named 'Phosphogypsum to brick making (DAP)' or add such a row, explicitly citing Figure 1 panel a arrow '0.75 t to making brick Phosphogypsum' so it clearly matches the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphogypsum to landfill'",
+      "issue": "The frozen list distinguishes 'Phosphogypsum to landfill' as a specific flow. The extracted tables have 'phosphogypsum to landfill (MAP)' and 'Phosphogypsum to landfill (DAP)', but only the MAP row is present; the DAP landfill quantity 1.00 t is present, yet the frozen list also includes a generic 'Phosphogypsum to landfill' flow that should be clearly mapped for both scenarios.",
+      "paper_locator": "Figure 1: System boundary and materials flows | Panels a and b | Rightward arrows labeled 'Phosphogypsum' | Snippet: '1.00 t to landfill' and '3.00 t to landfill'",
+      "suggested_fix": "Confirm that both DAP and MAP landfill flows are represented with names matching 'Phosphogypsum to landfill (DAP/MAP)' and ensure both arrows from Figure 1 are cited so the frozen-list flow is unambiguously covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions of fluorine'",
+      "issue": "The frozen list includes 'Emissions of fluorine' from Figure 1, but the extracted tables only list HF as an emission and do not have a row explicitly labeled as 'Emissions of fluorine' or referencing the combined emissions arrow in Figure 1.",
+      "paper_locator": "Figure 1: System boundary and materials flows | Emissions arrow from product box (both panels) | Snippet: 'Emissions, F, SO2, NH3,...'",
+      "suggested_fix": "Add a flow 'Emissions of fluorine' (or 'Emissions, F') for both DAP and MAP, with quantity sourced from Table 1 HF if appropriate, and explicitly reference the emissions arrow in Figure 1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions of sulfur dioxide'",
+      "issue": "The frozen list has a separate 'Emissions of sulfur dioxide' flow based on Figure 1, but the extracted tables only include 'SO2 (DAP/MAP)' as emissions from Table 1 and do not explicitly connect them to the Figure 1 emissions arrow, leaving the figure-based flow uncovered.",
+      "paper_locator": "Figure 1: System boundary and materials flows | Emissions arrow from product box | Snippet: 'Emissions, F, SO2, NH3,...'",
+      "suggested_fix": "Either add explicit rows 'Emissions of sulfur dioxide (DAP/MAP)' citing Figure 1, or annotate the existing 'SO2 (DAP/MAP)' rows to reference both Table 1 and Figure 1 emissions arrow so the frozen-list flow is clearly represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions of ammonia'",
+      "issue": "Similarly, 'Emissions of ammonia' from Figure 1 is in the frozen list, but the extracted tables only have 'NH3 (DAP/MAP)' from Table 1 without explicit linkage to the emissions arrow in Figure 1.",
+      "paper_locator": "Figure 1: System boundary and materials flows | Emissions arrow from product box | Snippet: 'Emissions, F, SO2, NH3,...'",
+      "suggested_fix": "Add rows 'Emissions of ammonia (DAP/MAP)' with evidence from Figure 1, or update the 'NH3 (DAP/MAP)' rows to cite Figure 1 emissions arrow so the frozen-list flow is covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Road transport'",
+      "issue": "The paper text explicitly mentions 'road transport' datasets used in the inventory, and this flow appears in the frozen list. The extracted tables contain no transport-related flows, so this frozen-list flow is missing.",
+      "paper_locator": "Section 2.3 Data sources | Sentence: 'Chinese data on national coal-based electricity generation..., solid waste landfill..., and road transport (Chen et al., 2015) were used to adapt to the inventory of chemical production taken from the EU database.'",
+      "suggested_fix": "Add a flow such as 'Road transport' (e.g., tonne-km or similar, if determinable) with module A1–A3 and cite Section 2.3 plus any supporting inventory detail; if quantity cannot be determined, include the flow with empty quantity but clear evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper'",
+      "issue": "Figure 4 identifies copper as a dominant contributing substance, and it is included in the frozen list. The extracted tables do not contain any flows for copper emissions or releases, so this flow is missing.",
+      "paper_locator": "Figure 4: tratrt | Panel d legend | Snippet: 'Copper' listed among substances contributing to human toxicity/marine ecotoxicity",
+      "suggested_fix": "Add a flow 'Copper' (e.g., emission to water/soil/air) with module A1–A3, and if the quantity cannot be read from the paper, leave quantity blank but cite Figure 4 as qualitative evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vanadium'",
+      "issue": "Vanadium is listed in Figure 4 as a contributing substance and appears in the frozen list, but no corresponding flow exists in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panels b and d legend | Snippet: 'Vanadium'",
+      "suggested_fix": "Add a flow 'Vanadium' emission with module A1–A3, citing Figure 4 as evidence; if no numeric value is available, leave quantity blank but include the qualitative flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nickel'",
+      "issue": "Nickel is a dominant substance in Figure 4 and is in the frozen list, yet the extracted tables have no nickel-related flow.",
+      "paper_locator": "Figure 4: tratrt | Panels b and d legend | Snippet: 'Nickel'",
+      "suggested_fix": "Include a 'Nickel' emission flow (A1–A3) with evidence from Figure 4; quantity may be left blank if not specified numerically."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cobalt'",
+      "issue": "Cobalt appears in Figure 4’s legend and in the frozen list but is absent from the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panel d legend | Snippet: 'Cobalt'",
+      "suggested_fix": "Add a 'Cobalt' emission flow under A1–A3, citing Figure 4 as evidence, even if only qualitatively."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mercury'",
+      "issue": "Mercury is listed as a contributing substance in Figure 4 and in the frozen list, but no mercury flow is present in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panels b and d legend | Snippet: 'Mercury'",
+      "suggested_fix": "Add a 'Mercury' emission flow (A1–A3) with Figure 4 as evidence; leave quantity blank if not numerically specified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc'",
+      "issue": "Zinc is included in Figure 4 and the frozen list but is not represented in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panel d legend | Snippet: 'Zinc'",
+      "suggested_fix": "Introduce a 'Zinc' emission flow in the product stage, citing Figure 4 as qualitative evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Beryllium'",
+      "issue": "Beryllium appears in Figure 4’s legend and in the frozen list, but no corresponding flow exists in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panel d legend | Snippet: 'Beryllium'",
+      "suggested_fix": "Add a 'Beryllium' emission flow (A1–A3) with Figure 4 as evidence; quantity can remain unspecified if not available."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Bromine'",
+      "issue": "Bromine is listed in Figure 4 and in the frozen list, but the extracted tables do not include any bromine flow.",
+      "paper_locator": "Figure 4: tratrt | Panel d legend | Snippet: 'Bromine'",
+      "suggested_fix": "Add a 'Bromine' emission flow under A1–A3, citing Figure 4 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lead'",
+      "issue": "Lead is a dominant substance in Figure 4 and is in the frozen list, but no lead flow is present in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panel b legend | Snippet: 'Lead'",
+      "suggested_fix": "Include a 'Lead' emission flow (A1–A3) with Figure 4 as qualitative evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cadmium'",
+      "issue": "Cadmium appears in Figure 4’s legend and in the frozen list, but the extracted tables lack any cadmium flow.",
+      "paper_locator": "Figure 4: tratrt | Panel b legend | Snippet: 'Cadmium'",
+      "suggested_fix": "Add a 'Cadmium' emission flow in the product stage, citing Figure 4 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Barium'",
+      "issue": "Barium is listed in Figure 4 and in the frozen list, but no corresponding flow exists in the extracted tables.",
+      "paper_locator": "Figure 4: tratrt | Panel b legend | Snippet: 'Barium'",
+      "suggested_fix": "Introduce a 'Barium' emission flow (A1–A3) with Figure 4 as qualitative evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Arsenic'",
+      "issue": "Arsenic is a dominant substance in Figure 4 and is in the frozen list, but the extracted tables do not contain an arsenic flow.",
+      "paper_locator": "Figure 4: tratrt | Panels b and d legend | Snippet: 'Arsenic'",
+      "suggested_fix": "Add an 'Arsenic' emission flow under A1–A3, citing Figure 4 as evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='steam (DAP)'",
+      "issue": "The extracted table uses 1.76 t for DAP steam input based on Figure 1, while Table 1 reports 4.00 t of steam for DAP. The extraction states that the figure value is 'preferred over' the table value, but the paper itself does not resolve this discrepancy. Choosing one source without justification introduces a significant quantitative mismatch with the published LCI table.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'steam' | Column 'DAP' | Value '4.00 t'; Figure 1: System boundary and materials flows, panel a | Phosphate rock box | Snippet: 'Steam 1.76 t'",
+      "suggested_fix": "Either (a) use the Table 1 value 4.00 t as the primary quantity and note the discrepancy with Figure 1 in the rationale, or (b) record both values with a comment that the paper is inconsistent, rather than unilaterally overriding the table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Steam recovery (MAP)'",
+      "issue": "The extracted table classifies 'Steam recovery (MAP)' as a product-stage flow with quantity 1.69 t, but in Table 1 the 'steam' row for MAP is 1.69 t and appears under 'Material combustion' as an input, not a recovered output. The extraction assumes the Table 1 value corresponds to recovery, which conflicts with the table’s structure.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'steam' under 'Material combustion' | Column 'MAP' | Value '1.69 t'; Figure 1: System boundary and materials flows, panel b | Box to right of H2SO4 | Snippet: 'Steam recovery (1.69 t)'",
+      "suggested_fix": "Clarify that the 1.69 t value is taken from Figure 1 as a recovery output and treat Table 1’s 'steam' entry as potentially mislabelled, or else separate 'steam input' and 'steam recovery' flows if the paper supports both; avoid directly equating the Table 1 input with the recovery output without explanation."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='NO2 (MAP)'",
+      "issue": "The extracted table assigns a quantity of 0 g for 'NO2 (MAP)' because the corresponding cell in Table 1 is empty. However, an empty cell does not necessarily indicate zero emissions; it may mean 'not reported' or 'not measured'. Treating it as zero is an unsupported assumption.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'NO2' | Column 'MAP' | Cell blank; caption 'Table 1 Life cycle inventory. Values are presented per functional unit.'",
+      "suggested_fix": "Change the quantity for 'NO2 (MAP)' to blank or 'not reported' and note in the rationale that the MAP value is missing in Table 1; do not infer a zero value from an empty cell unless the paper explicitly states this convention."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Sulfuric acid mist (MAP)'",
+      "issue": "Similarly, the extracted table sets 'Sulfuric acid mist (MAP)' to 0 g because the Table 1 cell is empty. The paper does not state that blank cells represent zero, so this is an unjustified assumption.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'Sulfuric acid mist' | Column 'MAP' | Cell blank",
+      "suggested_fix": "Leave the quantity for 'Sulfuric acid mist (MAP)' unspecified or mark as 'not reported', and explain that Table 1 does not provide a value; avoid assigning zero without explicit confirmation."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='coal (MAP)'",
+      "issue": "The extracted table assumes 0 kg coal for MAP because the coal cell in Table 1 is blank. As with other blanks, the paper does not confirm that this means zero, so the numeric value is speculative.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'coal' | Column 'MAP' | Cell blank",
+      "suggested_fix": "Set the coal quantity for MAP to blank or 'not reported' and document that Table 1 omits this value; do not equate blank with zero unless the authors specify this convention."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='cinder (MAP)'",
+      "issue": "The extracted table assigns 0 kg to 'cinder (MAP)' because the Table 1 cell is empty. Again, the paper does not state that blank equals zero, so this is an unsupported inference.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'cinder' | Column 'MAP' | Cell blank",
+      "suggested_fix": "Change the quantity to blank or 'not reported' and note that the MAP cinder value is missing in Table 1; avoid assuming zero."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Wastewater to landfill (MAP)'",
+      "issue": "The extracted table introduces a flow 'Wastewater to landfill (MAP)' with quantity 5.99×10⁻² m³ based on Figure 1, but Table 1 reports total wastewater for MAP as 0.06 m³ without distinguishing treatment vs landfill. The extraction interprets the 5.99×10⁻² m³ arrow as landfill-specific, which may double-count or misallocate relative to the 0.06 m³ total.",
+      "paper_locator": "Figure 1: System boundary and materials flows, panel b | Wastewater treatment box | Arrow 'Wastewater 5.99×10⁻² m³'; Table 1 Life cycle inventory | Row 'Wastewater' | Column 'MAP' | Value '0.06 m'",
+      "suggested_fix": "Clarify in the rationale that 5.99×10⁻² m³ is a subset of the 0.06 m³ total wastewater and ensure that the inventory distinguishes 'total generated' vs 'to landfill' consistently; avoid treating them as independent flows without reconciliation."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='lime (MAP)'",
+      "issue": "The 'lime (MAP)' row has no quantity or unit and cites only a qualitative statement about lime use during landfill in Section 3.1. There is no table or figure reference, making it impossible to verify or quantify this flow as part of the LCI.",
+      "paper_locator": "Section 3.1 Life cycle impact assessment results | Sentence: 'For the MAP scenario, landfill also significantly affected the climate change category because of the use of lime during the landfill stage.'",
+      "suggested_fix": "Either remove this row from the quantitative LCI extraction or add a clear note that it is a qualitative, non-quantified driver; if retained, specify that no numeric inventory data are available and that it belongs to the landfill (end-of-life) stage, not A1–A3."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='tailings'",
+      "issue": "The 'tailings' row lacks quantity and unit and is supported only by a general discussion of beneficiation impacts in Section 4. There is no explicit LCI entry or figure showing tailings flows, so reviewers cannot trace or verify this as an inventory item.",
+      "paper_locator": "Section 4 Discussion | Paragraph on beneficiation | Snippet: 'The beneficiation process generated considerable tailings that contained large amounts of heavy metals...','tailings'",
+      "suggested_fix": "Remove 'tailings' from the LCI table or clearly mark it as a qualitative discussion point; if an inventory flow is desired, it must be backed by a specific table or figure with quantities."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='NO2 (MAP)'",
+      "issue": "The evidence for 'NO2 (MAP)' is described as 'cell is empty, indicating a quantity of zero', but the paper never states that blank cells equal zero. This interpretation is not directly traceable to a clear convention in the source.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'NO2' | Column 'MAP' | Blank cell; no legend explaining blank-as-zero",
+      "suggested_fix": "Revise the evidence text to state that the value is 'not reported' rather than 'indicating zero', or provide a citation where the authors define blank cells as zero; otherwise, leave the quantity unspecified."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Sulfuric acid mist (MAP)'",
+      "issue": "As with NO2, the evidence claims that an empty Table 1 cell 'indicates a quantity of zero', but the paper does not define this convention, so the traceability of the zero value is weak.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'Sulfuric acid mist' | Column 'MAP' | Blank cell",
+      "suggested_fix": "Update the evidence to reflect that the MAP value is missing and avoid asserting that the blank cell means zero unless the paper explicitly states this; consider leaving the quantity blank."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='coal (MAP)'",
+      "issue": "The evidence for 'coal (MAP)' similarly interprets a blank cell as zero without any supporting statement from the authors, making the zero value not reproducible from the paper.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'coal' | Column 'MAP' | Blank cell",
+      "suggested_fix": "Change the evidence description to 'value not reported in Table 1' and leave the quantity unspecified, or provide a citation that defines blank cells as zero if available."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='cinder (MAP)'",
+      "issue": "The 'cinder (MAP)' row uses a zero value inferred from an empty Table 1 cell, but the evidence does not point to any explicit statement that blanks represent zero, so the inference is not verifiable.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'cinder' | Column 'MAP' | Blank cell",
+      "suggested_fix": "Revise the evidence to state that the MAP cinder value is not reported and leave the quantity blank, unless the paper elsewhere defines blank cells as zero."
+    }
+  ],
+  "notes": "Overall, the extraction closely follows Table 1 and Figure 1 for the product stage and assigns all flows to A1–A3, which is consistent with the cradle-to-gate boundary. Main issues are: (1) several frozen-list flows from Figure 4 and text (heavy metals, road transport) are missing; (2) some flows (steam, blank cells) have quantitative choices that conflict with or over-interpret the paper; and (3) two qualitative discussion items (lime, tailings) are treated as LCI flows without inventory support, which I have flagged as groundednesss at the flow level and as traceability issues.",
+  "metadata": {
+    "paper_name": "paper13",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper13/refined_tables.md",
+    "paper_md_path": "outputs/paper13/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 121548,
+    "response_length": 23643,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper13/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 55
+  }
+}

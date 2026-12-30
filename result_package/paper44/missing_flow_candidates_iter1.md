@@ -1,0 +1,7 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Water (for pretreatment) | Figure 2: System boundary for LCA of BDO production from BSG., input arrows labeled "Water" pointing to "Alkali pretreatment" and "Enzymatic hydrolysis". The single water flow in the Preliminary Tables is sourced from the "fermentation" section of Table 1. | A1-A3 | | | not reported |
+| Electricity (for pretreatment) | Figure 2: System boundary for LCA of BDO production from BSG., input arrows labeled "Electricity" pointing to "Alkali pretreatment" and "Enzymatic hydrolysis". Also supported by Section "Contribution Analysis for Each Stage", paragraph 2: "A close look into pretreatment inventories revealed that the contribution of water and electricity was limited to WC and LU categories...". | A1-A3 | | | not reported |
+| Biogas | Figure 1: ProcesfowdagramofBproductiofromBGndmodeledusigpinchtechnology..., flow from "DIGEST" to "BOILER" labeled "BIOGAS". Also confirmed in Section "Process Chain", paragraph 1: "...biogas generated from the anaerobic digester were used as fuel in the boiler...". | A1-A3 | | | not reported |

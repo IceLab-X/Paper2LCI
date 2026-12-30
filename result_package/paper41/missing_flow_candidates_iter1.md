@@ -1,0 +1,11 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Substrate (Glass, Steel or Plastic) | Figure 1: CZTS photovoltaic devices make use of a..., diagram layer label: "Substrate (Glass, Steel or Plastic)". Also mentioned in Section 2.2, paragraph 3: "...sputtering onto a substrate-usually glass or a metal (Fig.3)." | A3 | | | not reported |
+| Pure molybdenum metal | Figure 3: Molybdenum back contact production process diagram, box label: "Pure molybdenum metal (1kg)" | A1-A3 | 1 | kg | Figure 3: Molybdenum back contact production process diagram, box label: "Pure molybdenum metal (1kg)" |
+| Molybdenum waste (from sputtering) | Figure 3: Molybdenum back contact production process diagram, mass imbalance between input "Molybdenum Sputtering Target (-4.99kg)" and output "Sputtered Molybdenum (1kg...)" | A3 | 3.99 | kg | Figure 3: Molybdenum back contact production process diagram, derived from input "Molybdenum Sputtering Target (-4.99kg)" and output "Sputtered Molybdenum (1kg...)". Calculation: `4.99 - 1 = 3.99` (per 1kg of product). |
+| Graphite Paint | Figure 4: Graphite paint back contact process diagram, box label: "Graphite Paint (2.20E-01kg)" | A1-A3 | 2.20E-01 | kg | Figure 4: Graphite paint back contact process diagram, box label: "Graphite Paint (2.20E-01kg)" |
+| Water vapor (from paint deposition and drying) | Figure 4: Graphite paint back contact process diagram, mass imbalance in "Paint Deposition" step, and Section 2.2, paragraph 4: "...on a heated substrate, which is then dried (calculated)." | A3 | ~1.0085 | kg | Derived from mass balance. Inputs from Figure 4, box "Paint Deposition": Graphite Paint (0.220 kg) + Deionized Water (0.800 kg). Output mass from Section 2, paragraph 1: "graphite has a mass of approximately 11.5 g" (0.0115 kg). Calculation: `0.22 + 0.8 - 0.0115 = 1.0085`. |
+| Graphene On Copper | Figure 5: Graphene back contact production process, box label: "Graphene On Copper" | A1-A3 | | | not reported |
+| Gasoline | Figure 7: LCIA results..., legend item "Process Name": "Gasoline" | Unclear | | | not reported |

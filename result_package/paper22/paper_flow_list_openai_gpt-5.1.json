@@ -1,0 +1,507 @@
+{
+  "total_flows": 67,
+  "flows": [
+    {
+      "flow_name": "Raw materials",
+      "aliases": [],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: lower left icons | Snippet: \"raw materials\" label under soil/plant graphic",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Energy",
+      "aliases": [],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: lower middle icons | Snippet: \"energy\" label under battery graphic",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: lower middle-right icons | Snippet: \"water\" label under droplet graphic",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste",
+      "aliases": [],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: yellow arrow near right | Snippet: \"waste\" pointing toward globe and bin",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Air emissions",
+      "aliases": [
+        "air"
+      ],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: around globe | Snippet: \"air\" label near bird above Earth",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water emissions",
+      "aliases": [
+        "water (environmental compartment)"
+      ],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: around globe | Snippet: \"water\" label near fish by Earth",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Land occupation",
+      "aliases": [
+        "land"
+      ],
+      "locator": "Figure 1: Iustrationoftheconceptoflife-cycle asesment | Anchor: around globe | Snippet: \"land\" label near tree by Earth",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electrical energy requirement",
+        "electrical energy consumption"
+      ],
+      "locator": "Table 1A selection of the process steps... | Col: \"Electrical energy requirement (kWh)\" | Snippet: values 1.10, 18.00, 2.30, 4.10 kWh for milling, drying, tapecasting, sintering",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy",
+      "aliases": [
+        "thermal energy requirement",
+        "thermal energy input"
+      ],
+      "locator": "Table 1A selection of the process steps... | Col: \"Thermal energy requirement (kJ)\" | Snippet: 114 and 282 kJ for drying and sintering",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Barium carbonate",
+      "aliases": [
+        "BaCO3"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"BaCO3\" | Snippet: \"BaCO3\" mass 0.64 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium dioxide",
+      "aliases": [
+        "TiO2"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"TiO2\" | Snippet: \"TiO2\" mass 0.26 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Borosilicate glass",
+      "aliases": [
+        "Borosilicate"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Borosilicate\" | Snippet: mass 0.02 kg, GWP 0.44",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methyl ethyl ketone",
+      "aliases": [
+        "Solvent (methyl ethyl ketone)"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Solvent (methyl ethyl ketone)\" | Snippet: mass 0.36 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hypermer KD1 dispersant",
+      "aliases": [
+        "Dispersant (Hypermer KD1)"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Dispersant (Hypermer KD1)\" | Snippet: mass 0.02 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene glycol 400",
+      "aliases": [
+        "Plasticiser (PEG 400)",
+        "PEG 400"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Plasticiser (PEG 400)\" | Snippet: mass 0.05 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Butvar binder",
+      "aliases": [
+        "Binder (Butvar)"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Binder (Butvar)\" | Snippet: mass 0.10 kg",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dysprosium oxide",
+      "aliases": [
+        "Dy2O3"
+      ],
+      "locator": "Table 2Life-cycle inventory (LCI)... | Row: \"Dy2O3\" | Snippet: mass 0.02 kg, GWP 16.61",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass energy resources",
+      "aliases": [
+        "Biomass (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Biomass\" | Snippet: cumulative energy demand 0.51 MJ-eq (electricity), 0.0002 MJ-eq (gas)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fossil energy resources",
+      "aliases": [
+        "Fossil (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Fossil\" | Snippet: 7.71 MJ-eq (electricity), 0.44 MJ-eq (gas)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Geothermal energy resources",
+      "aliases": [
+        "Geothermal (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Geothermal\" | Snippet: 0.00 MJ-eq entries",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nuclear energy resources",
+      "aliases": [
+        "Nuclear (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Nuclear\" | Snippet: 3.25 MJ-eq (electricity), 0.001 MJ-eq (gas)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary forest biomass",
+      "aliases": [
+        "Primary forest (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Primary forest\" | Snippet: 0.001 MJ-eq (electricity)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solar energy resources",
+      "aliases": [
+        "Solar (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Solar\" | Snippet: 0.02 MJ-eq (electricity)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydropower energy resources",
+      "aliases": [
+        "Water (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Water\" | Snippet: 0.10 MJ-eq (electricity), 0.001 MJ-eq (gas)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wind energy resources",
+      "aliases": [
+        "Wind (untransformed energy source)"
+      ],
+      "locator": "Table 3Equivalent energy demand... | Row: \"Wind\" | Snippet: 0.24 MJ-eq (electricity), 5.40E-05 MJ-eq (gas)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Barium titanate",
+      "aliases": [
+        "Barium Titanate"
+      ],
+      "locator": "Figure 4: TheprcentagecontributionofeachX7Rmultilayerceramiccapacitormanufacturingcomponent... | Anchor: legend | Snippet: \"Barium Titanate\" legend entry for stacked bars",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel paste",
+      "aliases": [
+        "Nickel Paste"
+      ],
+      "locator": "Figure 4: TheprcentagecontributionofeachX7Rmultilayerceramiccapacitormanufacturingcomponent... | Anchor: legend | Snippet: \"Nickel Paste\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper paste",
+      "aliases": [
+        "Copper Paste"
+      ],
+      "locator": "Figure 4: TheprcentagecontributionofeachX7Rmultilayerceramiccapacitormanufacturingcomponent... | Anchor: legend | Snippet: \"Copper Paste\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel plate",
+      "aliases": [
+        "Nickel Plate"
+      ],
+      "locator": "Figure 4: TheprcentagecontributionofeachX7Rmultilayerceramiccapacitormanufacturingcomponent... | Anchor: legend | Snippet: \"Nickel Plate\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tin plate",
+      "aliases": [
+        "Tin Plate"
+      ],
+      "locator": "Figure 4: TheprcentagecontributionofeachX7Rmultilayerceramiccapacitormanufacturingcomponent... | Anchor: legend | Snippet: \"Tin Plate\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Drying heat",
+      "aliases": [
+        "Drying (thermal energy input)"
+      ],
+      "locator": "Figure 5: Thermal energy distribution of the production of a 1 kg batch of X7R MLCCs | Anchor: legend | Snippet: \"Drying\" slice 35%",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calcination heat",
+      "aliases": [
+        "Calcination (thermal energy input)"
+      ],
+      "locator": "Figure 5: Thermal energy distribution of the production of a 1 kg batch of X7R MLCCs | Anchor: legend | Snippet: \"Calcination\" slice 28%",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sintering heat",
+      "aliases": [
+        "Sintering (thermal energy input)"
+      ],
+      "locator": "Figure 5: Thermal energy distribution of the production of a 1 kg batch of X7R MLCCs | Anchor: legend | Snippet: \"Sintering\" slice 35%",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aging heat",
+      "aliases": [
+        "Aging of paste (thermal energy input)"
+      ],
+      "locator": "Figure 5: Thermal energy distribution of the production of a 1 kg batch of X7R MLCCs | Anchor: legend | Snippet: \"Aging of paste\" slice 2%",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electroplating electricity",
+      "aliases": [
+        "Electroplating (thermal energy distribution chart)"
+      ],
+      "locator": "Figure 5: Thermal energy distribution of the production of a 1 kg batch of X7R MLCCs | Anchor: legend | Snippet: \"Electroplating\" slice 0.2%",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead oxide",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"PZT material composition\" | Snippet: bullet \"Lead oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Titanium oxide",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"PZT material composition\" | Snippet: bullet \"Titanium oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zirconium dioxide",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"PZT material composition\" | Snippet: bullet \"Zirconium dioxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Potassium carbonate",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"KNN material composition\" | Snippet: bullet \"Potassium carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium carbonate",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: boxes \"KNN material composition\" and \"NBT material composition\" | Snippet: bullet \"Sodium carbonate\" in both lists",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Niobium pentoxide",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"KNN material composition\" | Snippet: bullet \"Niobium pentoxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Bismuth oxide",
+      "aliases": [],
+      "locator": "Figure 3: hesysteboundarycosidereditehybrdlife-cleasessment... | Anchor: box \"NBT material composition\" | Snippet: bullet \"Bismuth oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel paste internal electrode",
+      "aliases": [
+        "nickel paste internal electrode"
+      ],
+      "locator": "Heading: 3.2.2| Inventory analysis | Snippet: \"requires a barium titanate dielectric, a nickel paste internal electrode, a copper paste external electrode, and nickel and tin terminations\" | Extra anchor: \"X7R MLCC requires\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper paste external electrode",
+      "aliases": [
+        "copper paste external electrode"
+      ],
+      "locator": "Heading: 3.2.2| Inventory analysis | Snippet: \"a copper paste external electrode\" in list of X7R MLCC components | Extra anchor: \"barium titanate dielectric\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nickel terminations",
+      "aliases": [
+        "nickel terminations"
+      ],
+      "locator": "Heading: 3.2.2| Inventory analysis | Snippet: \"and nickel and tin terminations\" | Extra anchor: \"X7R MLCC requires\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tin terminations",
+      "aliases": [
+        "tin terminations"
+      ],
+      "locator": "Heading: 3.2.2| Inventory analysis | Snippet: \"and nickel and tin terminations\" | Extra anchor: \"X7R MLCC requires\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Indium tin oxide",
+      "aliases": [
+        "indium tin oxide-coated glass",
+        "ITO"
+      ],
+      "locator": "Heading: 4.2Solar cells | Snippet: \"The highest percentage contribution of the materials to embedded energy is attributed the use of indium tin oxide\" and later \"indium tin oxide-coated glass\" | Extra anchor: \"OSC\" and \"ZnO module\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fluorine-doped tin oxide substrate",
+      "aliases": [
+        "FTO substrate"
+      ],
+      "locator": "Heading: 4.2Solar cells | Snippet: \"TiO2 semiconductors are utilized in dye-sensitized solar cells (DSSCs) along with fluorine-doped tin oxide (FTO) substrates\" | Extra anchor: \"module fabrication\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gold",
+      "aliases": [],
+      "locator": "Heading: 4.2Solar cells | Snippet: \"this was affected by the use of gold in the structure\" for TiO2 module | Extra anchor: \"Gong et al\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "aluminum substitution for gold"
+      ],
+      "locator": "Heading: 4.2Solar cells | Snippet: \"aluminum or silver substitution in this case was found to reduce the environmental impact further\" | Extra anchor: \"use of gold leads to the highest environmental impact\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [
+        "silver substitution for gold"
+      ],
+      "locator": "Heading: 4.2Solar cells | Snippet: \"aluminum or silver substitution in this case was found to reduce the environmental impact further\" | Extra anchor: \"MAPbI3 and FAPbI3\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nano SiO2",
+      "aliases": [
+        "nano SiO2",
+        "engineered nanomaterial SiO2"
+      ],
+      "locator": "Heading: 4.3|High-volumetric efficiency capacitors | Snippet: \"use of the nano SiO2 reduces the overall environmental impacts\" | Extra anchor: \"power capacitors in place of conventional materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tantalum",
+      "aliases": [],
+      "locator": "Heading: 4.3|High-volumetric efficiency capacitors | Snippet: \"over 85% of the environmental impact for TECs can be attributed to the use of tantalum\" | Extra anchor: \"tantalum electrolytic capacitors\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [],
+      "locator": "Heading: 4.4|Solid oxide fuel cells | Snippet: \"The fuels investigated were methanol, bio-methanol, natural gas, biogas, and hydrogen\" | Extra anchor: \"Strazza et al\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Bio-methanol",
+      "aliases": [
+        "bio-methanol fuel"
+      ],
+      "locator": "Heading: 4.4|Solid oxide fuel cells | Snippet: \"methanol, bio-methanol, natural gas, biogas, and hydrogen\" | Extra anchor: \"fuels investigated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Heading: 4.4|Solid oxide fuel cells | Snippet: \"methanol, bio-methanol, natural gas, biogas, and hydrogen\" | Extra anchor: \"SOFC configurations\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [],
+      "locator": "Heading: 4.4|Solid oxide fuel cells | Snippet: \"methanol, bio-methanol, natural gas, biogas, and hydrogen\" | Extra anchor: \"fuel production, fuel storage\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [],
+      "locator": "Heading: 4.4|Solid oxide fuel cells | Snippet: \"methanol, bio-methanol, natural gas, biogas, and hydrogen\" | Extra anchor: \"fuels investigated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Acrylic sheet",
+      "aliases": [
+        "acrylic"
+      ],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Acrylic sheet\" legend entry; also text \"use of acrylic in both structures leads to the highest impact\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "PET film",
+      "aliases": [
+        "PET film"
+      ],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"PET film\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Epoxy resin",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Epoxy resin\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Copper\" legend entry; also text \"copper coating of each module\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Titanium",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Titanium\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Lead\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Deionised water",
+      "aliases": [
+        "Deionised water"
+      ],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Deionised water\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Acetone\" legend entry",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ethylene",
+      "aliases": [],
+      "locator": "Figure 13: The environmental profile of 1 m2 of the Module B triboelectric nanogenerator | Anchor: legend | Snippet: \"Ethylene\" legend entry",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper22/paper.md",
+    "generated_at": "2026-02-09T14:58:08.404256",
+    "cache_path": "outputs/paper22/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

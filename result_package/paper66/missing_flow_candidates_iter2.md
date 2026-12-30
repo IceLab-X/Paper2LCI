@@ -1,0 +1,13 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Citric acid crosslinked chitosan-CNF composite | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, final output oval: "Citric acid crosslinked chitosan-CNF composite" | A1-A3 | 1 | kg | Section 2.1, paragraph 3: "Therefore, the functional unit of the study was chosen as 1 kg of chitosan-CNF composite films." |
+| Water | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, input arrow to process box "Washing" (top left). | A1-A3 | | | not reported |
+| Wastewater to treatment | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, output arrow from process box "Washing" (top left). | A1-A3 | | | not reported |
+| Electricity | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, input arrow to process box "Pressing and drying" (for Chitosan). | A1-A3 | | | not reported |
+| Water | Section 2.3, paragraph 2: "The softwood chips are digested in sodium sulfide and sodium hydroxide aqueous solution to produce kraft pulp." | A1-A3 | | | not reported |
+| Wastewater | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, output arrow from "Digester" with cluster text: "Wastewater, green liquor, limestone residue, digester sludge, air emissions, etc." | A1-A3 | | | not reported |
+| Water | Section 2.2, paragraph 3: "The kraft/sulfate pulp was bleached and washed to remove excess lignin." | A1-A3 | | | not reported |
+| Wastewater | Section 2.2, paragraph 3: "The kraft/sulfate pulp was bleached and washed to remove excess lignin." | A1-A3 | | | not reported |
+| Transport, softwood chips | Section 2.3, paragraph 2: "The LCI data for sulfate wood pulp used in CNF production were obtained based on the softwood forest management operations followed in northeastern and north-central (NE/NC) regions of the USA." This implies transport, which is not explicitly excluded as it was for shrimp shells. | A2 | | | not reported |

@@ -1,0 +1,188 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 3,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, solar'",
+      "issue": "The frozen list includes 'Electricity, solar' (Electrical Energy—solar) used in the Knitting Dyeing and Finishing process, but the extracted tables only contain a row 'Electrical Energy—solar' with the original name, not the harmonized flow name 'electricity, solar'. Under the coverage rules, this specific flow label from the frozen list is not clearly represented.",
+      "paper_locator": "Paper-reported Flow List entry 'Electricity, solar'; Table 1, Knitting Dyeing and Finishing inputs, rows 'Electrical Energy—solar' with 2.20×10^-1 and 4.15×10^-1 kWh.",
+      "suggested_fix": "Add an explicit row with flow name aligned to the frozen list, e.g. 'Electricity, solar' (alias Electrical Energy—solar), referencing Table 1 and summing or separately listing the two quantities as appropriate."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cotton fiber, conventional'",
+      "issue": "The frozen list contains 'Cotton fiber, conventional' (fiber, cotton) from Table 2, but the extracted LCI only includes 'fiber, cotton' for the organic case and scenario‑3 conventional cotton is not represented as a separate flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Cotton fiber, conventional'; Table 2, row 'fiber, cotton'.",
+      "suggested_fix": "Add a product‑stage A1 row for 'Cotton fiber, conventional' (fiber, cotton) for the 100% conventional cotton scenario, with quantity and evidence from Section 2.4 and Table 2, or explicitly state that only scenario 1 is inventoried in this table set."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Portuguese electricity mix, 2021'",
+      "issue": "The frozen list includes 'Portuguese electricity mix, 2021' as a background flow (Table 3), but the extracted tables do not contain a corresponding background electricity mix flow or mapping to this provider.",
+      "paper_locator": "Paper-reported Flow List entry 'Portuguese electricity mix, 2021'; Table 3 'Electricity Mix-Portugal 2021'.",
+      "suggested_fix": "Add a background flow row such as 'Portuguese electricity mix, 2021 (high/medium voltage)' linked to the foreground electricity uses, citing Table 3 and Table 6 as evidence, or clarify in notes that background mixes are handled outside this extracted LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Portuguese electricity, medium voltage, 2021'",
+      "issue": "The frozen list has a specific flow 'Portuguese electricity, medium voltage, 2021' (market for electricity, medium voltage | APOS, U—PT) from Table 6, but the extracted LCI only uses the generic 'electricity, medium voltage' without explicitly tying it to the 2021 Portuguese mix.",
+      "paper_locator": "Paper-reported Flow List entry 'Portuguese electricity, medium voltage, 2021'; Table 6, row 'Global warming 0.237 kg CO2 eq per kWh'.",
+      "suggested_fix": "Clarify at least one electricity row as 'Portuguese electricity, medium voltage, 2021' and reference Table 6 as the provider characterization, or add a separate background row for this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity use in recycling, per kg T-shirt'",
+      "issue": "The frozen list includes an aggregated inventory row 'Electricity use in recycling, per kg T-shirt' from Table 5, but the extracted LCI only has the underlying Table 1 electricity input for Recycling and does not include the Table 5 aggregated flow as such.",
+      "paper_locator": "Paper-reported Flow List entry 'Electricity use in recycling, per kg T-shirt'; Table 5, row 'Recycling', column 'Electricity (kWh)' value 3.82×10^-1.",
+      "suggested_fix": "Add a row representing the Table 5 aggregated electricity use in recycling (per kg T-shirt), or annotate the existing Recycling electricity row to explicitly reference both Table 1 and Table 5 so that the frozen-list flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural gas use in spinning, per kg T-shirt'",
+      "issue": "The frozen list has 'Natural gas use in spinning, per kg T-shirt' from Table 5, but the extracted LCI only includes the Table 1 volumetric natural gas input for Spinning and does not explicitly represent the Table 5 aggregated mass‑based flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Natural gas use in spinning, per kg T-shirt'; Table 5, row 'Spinning', column 'Natural Gas (kg)' value 5.02×10^-3.",
+      "suggested_fix": "Add a row for 'Natural gas use in spinning, per kg T-shirt' with the Table 5 quantity and unit, or cross‑reference Table 5 in the existing Spinning natural gas row’s evidence field."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water use in dyeing and finishing, per kg T-shirt'",
+      "issue": "The frozen list includes 'Water use in dyeing and finishing, per kg T-shirt' from Table 5, but the extracted LCI only has the Table 1 water input for Knitting Dyeing and Finishing and does not explicitly cover the Table 5 aggregated water flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Water use in dyeing and finishing, per kg T-shirt'; Table 5, row 'Dyeing and finishing', column 'Water (m³)' value 1.80×10^-3.",
+      "suggested_fix": "Add a row for the Table 5 water use in dyeing and finishing, or update the existing water row to reference Table 5 and, if needed, convert units consistently."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chemicals use in dyeing and finishing, per kg T-shirt'",
+      "issue": "The frozen list has an aggregated 'Chemicals (Dyeing and finishing)' flow from Table 5, but the extracted LCI only lists individual chemicals from Table 1 and does not include the Table 5 total chemicals flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Chemicals use in dyeing and finishing, per kg T-shirt'; Table 5, row 'Dyeing and finishing', column 'Chemicals (kg)' value 1.13×10^-1.",
+      "suggested_fix": "Either add a separate aggregated 'Chemicals (Dyeing and finishing)' row with the Table 5 quantity, or explicitly state in the evidence that the sum of the listed individual chemicals equals the Table 5 total and reference that table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater from dyeing and finishing, per kg T-shirt'",
+      "issue": "The frozen list includes 'Wastewater (Dyeing and finishing)' from Table 5, but the extracted LCI only has a mass‑based 'Waste Water' output from Table 1 and does not reference the Table 5 m³ wastewater flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Wastewater from dyeing and finishing, per kg T-shirt'; Table 5, row 'Dyeing and finishing', column 'Wastewater (m3)' value 2.55×10^-3.",
+      "suggested_fix": "Add a row for the Table 5 wastewater flow (m³) or annotate the existing wastewater row to include Table 5 as quantification evidence and, if necessary, show the mass–volume conversion."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Road transport, per kg.km, T-shirt supply chain'",
+      "issue": "The frozen list contains an aggregated 'Transport Road (kg.km)' total from Table 5, but the extracted LCI only lists process‑specific road transport legs and does not include the total 3.74×10^2 kg·km flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Road transport, per kg.km, T-shirt supply chain'; Table 5, 'Total' row, column 'Transport Road (kg.km)' value 3.74×10^2.",
+      "suggested_fix": "Add a row for the total road transport per kg·km from Table 5, or clearly document in one row that the sum of the listed legs equals the Table 5 total, citing that table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Maritime transport, per kg.km, organic cotton import'",
+      "issue": "The frozen list includes an aggregated maritime transport flow from Table 5, but the extracted LCI only has a derived A2 sea transport row without explicitly referencing the Table 5 'Transport Maritime (kg.km)' entry.",
+      "paper_locator": "Paper-reported Flow List entry 'Maritime transport, per kg.km, organic cotton import'; Table 5, rows 'Organic cotton at spinning unit' and 'Total', column 'Transport Maritime (kg.km)' value 4.33×10^3.",
+      "suggested_fix": "Update the sea transport row’s evidence to also cite Table 5, or add a separate row explicitly representing the Table 5 maritime transport flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Organic cotton lint, per kg T-shirt'",
+      "issue": "The frozen list has 'Organic cotton lint, per kg T-shirt' from Table 5, but the extracted LCI only includes the Table 1 'Organic cotton lint' input and does not explicitly represent the Table 5 aggregated flow.",
+      "paper_locator": "Paper-reported Flow List entry 'Organic cotton lint, per kg T-shirt'; Table 5, 'Total' row, column 'Org. Cotton Lint (kg)' value 9.50×10^-1.",
+      "suggested_fix": "Add a row for the Table 5 organic cotton lint per kg T-shirt, or extend the existing organic cotton lint row to reference both Table 1 and Table 5 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='T-shirt, white, 1 kg product output'",
+      "issue": "The functional unit flow 'T-shirt, white, 1 kg product output' is described in the text but is not represented as a product output flow in the extracted tables.",
+      "paper_locator": "Section 2.2 Functional Unit: 'This study considered 1 kg of a Jersey white T-shirt as the FU' and 'assumed to be 1 short-sleeve white T-shirt with 200 g'.",
+      "suggested_fix": "Add a product output row (e.g. Module A3 or A1–A3) for 'T-shirt, white, 1 kg product output' with unit kg and quantity 1, citing Section 2.2 as evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='silicone product' (Recycling input)",
+      "issue": "The flow name is mapped to 'silicone product' from Table 2, but the underlying Table 1 flow is 'Chemical product-Softener'. The paper does not explicitly state that the softener is a silicone product; this mapping may be incorrect.",
+      "paper_locator": "Table 1, Recycling inputs, row 'Chemical product-Softener'; Table 2, row 'silicone product'.",
+      "suggested_fix": "Either keep the flow name closer to the paper ('Softener' or 'Chemical product-Softener') and list 'silicone product' only as a possible provider in notes, or provide explicit textual evidence that the softener is indeed a silicone product."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='silicone product' (Knitting Dyeing and Finishing)",
+      "issue": "The quantity 5.25E-02 is correctly taken from Table 1, but the unit is left blank in the extracted table even though Table 1 omits it. Given that all other chemicals in that block are in kg, leaving the unit empty reduces correctness and may cause misinterpretation.",
+      "paper_locator": "Table 1, Knitting Dyeing and Finishing inputs, row 'Chemical Product-Softener', unit column empty, quantity '5.25×10^-2'.",
+      "suggested_fix": "Assign unit 'kg' to this flow, with a note that the unit is inferred by analogy with other chemical inputs, or explicitly flag the unit as uncertain instead of leaving it blank."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Plastic' (Cutting OUTPUTS)",
+      "issue": "The extracted row overrides the reported output quantity (1.35×10^-1 kg) and replaces it with 1.35×10^-2 kg based on an assumption that inputs equal outputs. This contradicts the numeric value in Table 1.",
+      "paper_locator": "Table 1, OUTPUTS under 'Cutting', row 'Plastic', unit 'kg', quantity '1.35×10^-1'; Section 2.6 Assumptions, bullet: 'Plastic and paper used in the cutting process are considered to be reused several times, meaning the inputs are equal to the outputs.'",
+      "suggested_fix": "Report the Table 1 output quantity as printed (1.35E-01 kg) and, if desired, add a comment that this appears inconsistent with the stated assumption, rather than unilaterally correcting the value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Paper' (Cutting OUTPUTS)",
+      "issue": "Similarly, the extracted row changes the reported output quantity from 1.17×10^-1 kg to 1.17×10^-2 kg to match the input, treating the table value as a typo without explicit correction by the authors.",
+      "paper_locator": "Table 1, OUTPUTS under 'Sewing'/'Cutting', row where 'Plastic' and 'Paper' outputs are listed with '1.35×10^-1 1.17×10^-1'; Section 2.6 Assumptions, bullet on plastic and paper reuse.",
+      "suggested_fix": "Keep the original Table 1 output quantity (1.17E-01 kg) and document the discrepancy with the assumption in notes, instead of altering the numeric value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Textile waste' (Sewing OUTPUT, corrected from 'Paper Textile waste')",
+      "issue": "'Paper Textile waste' is interpreted as purely textile waste and used to close a mass balance; while the total textile waste 1.07×10^0 kg supports the sum, the paper never explicitly states that this row is mislabelled. Treating it as 100% textile waste may be an over‑interpretation.",
+      "paper_locator": "Table 1, OUTPUTS, row 'Sewing', 'Paper Textile waste', units 'kg kg', quantity '2.50×10^-1'; row 'All', 'TextileWaste (total)' 1.07×10^0 kg.",
+      "suggested_fix": "Retain the original label 'Paper Textile waste' as the flow name and, if needed, add a note that most of this is likely textile waste based on the total, rather than renaming it outright to 'Textile waste'."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electrical Energy—solar' (A3)",
+      "issue": "The extracted row sums the two solar electricity entries (0.220 and 0.415 kWh) to 0.635 kWh, which is mathematically correct, but the paper does not state that these should be aggregated; they may correspond to different sub‑processes. This is a minor aggregation assumption.",
+      "paper_locator": "Table 1, Knitting Dyeing and Finishing inputs, two rows 'Electrical Energy—solar' with 2.20×10^-1 and 4.15×10^-1 kWh.",
+      "suggested_fix": "Either keep the two solar electricity flows as separate rows with their individual quantities, or clearly state in the rationale that 0.635 kWh is the sum of the two reported values."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='transport, freight, lorry 3.5-7.5 metric ton, EURO6' (Knitting leg, 4.77E+01 kg.km)",
+      "issue": "The mass transported (1.71 kg) is reconstructed from several waste and input flows across processes, but the evidence field only briefly describes this calculation. A reviewer would need to manually recompute the mass balance from multiple rows in Table 1 and Table 5, which reduces traceability.",
+      "paper_locator": "Table 1, Recycling and Spinning OUTPUTS 'Textile waste' 0.17 and 0.19 kg; Table 1, Recycling and Organic cotton inputs; Table 5, row 'Knitting', 'Transport Road (kg.km)' 4.77×10^1.",
+      "suggested_fix": "Expand the quantification evidence to list explicitly the contributing masses with table row references (e.g. '1.12–0.17+0.95–0.19') and state that the final 47.7 kg·km is taken directly from Table 5, so auditors can verify without re‑deriving the mass balance."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='transport, freight, lorry 3.5-7.5 metric ton, EURO6' (Cutting leg, 7.57E+00 kg.km)",
+      "issue": "The evidence mixes a derived calculation (1.51 kg × 5 km) with the Table 5 value but does not clearly separate which numbers come from which table rows, making it harder to follow.",
+      "paper_locator": "Table 1, Knitting Dyeing and Finishing OUTPUTS 'Textile waste' 0.17 kg; Table 1, 'Transport road' under Cutting 5.00×10^0 km; Table 5, row 'finishing Cutting', 'Transport Road (kg.km)' 7.57×10^0.",
+      "suggested_fix": "Clarify the evidence by explicitly citing each table row and indicating that the 7.57×10^0 kg·km is taken from Table 5, while the 1.51 kg mass is a derived intermediate used only to check consistency."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Emissions to air' (A1-A3)",
+      "issue": "The row cites only the system diagram (Figure 2) as evidence and has no quantity or unit. While the concept is present, there is no precise locator for a numeric value or even a qualitative description beyond the figure label, limiting verifiability.",
+      "paper_locator": "Figure 2: System diagram with the cradle-to-gate boundary considered in the study, box 'Emissions to air' under the main process chain.",
+      "suggested_fix": "Either remove this row from the quantitative LCI or add a clear note that it is a qualitative placeholder with no quantified data in the paper; if kept, reference any text that discusses emissions to air in general."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Emissions to water' (A3)",
+      "issue": "Similar to 'Emissions to air', this row is based solely on the system diagram and lacks any quantitative evidence or detailed textual description, making it weakly traceable as an LCI flow.",
+      "paper_locator": "Figure 2: System diagram, box 'Emissions to water' under 'DYEING & FINISHING'.",
+      "suggested_fix": "Clarify that this is an unquantified conceptual flow, or remove it from the LCI table and rely instead on the quantified 'Waste Water' output from Table 1."
+    }
+  ],
+  "notes": "Overall, the extracted LCI is strongly grounded in Table 1 and Table 5, with good stage classification. Main weaknesses are: (1) incomplete mirroring of all aggregated flows from the frozen list (especially Table 5 and background electricity mix flows). Addressing these would raise groundedness to 5, coverage to 5, and accuracy to 4 without major structural changes.",
+  "metadata": {
+    "paper_name": "paper85",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper85/refined_tables.md",
+    "paper_md_path": "outputs/paper85/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 177410,
+    "response_length": 19578,
+    "images_count": 10,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper85/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 43
+  }
+}

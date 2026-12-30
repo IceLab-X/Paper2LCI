@@ -1,0 +1,15 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Direct emissions | Figure 3: Contributions of the various stages..., chart "Agricultural production", legend item: "Direct emissions" | A1 | | | not reported |
+| Diesel | Figure 3: Contributions of the various stages..., chart "Wholesaler", legend item: "Diesel" | A1–A3 | | | not reported |
+| Raw potato strips | Table A3, row "Raw potato strips Wastewater", column "Outputs phase (1)", cell text: "1 系" | A3 | 1 | 系 | Table A3, row "Raw potato strips Wastewater", column "Amount", value "1"; column "Unit", value "系" |
+| Wastewater (phase 1) | Appendix B, bullet 7: "Water input for potato washing and processing equals water output." | A3 | 18 | kg | Section 2.3.4, paragraph 3: "water for the washing process (18kg/kg; personal communication with an engineer for potato processing machines)" and Appendix B, bullet 7: "Water input for potato washing and processing equals water output." |
+| Heat from natural gas (phase 1) | Section 3.3, paragraph 2: "In the processing industry (phase 1), wastewater treatment from washing potatoes and natural gas for producing the steam to be used in the peeling machine are hot spots" | A3 | 0.25 | MJ | Table A3, row "Heat", under "Inputs phase (1)", column "Amount", value "0.25"; column "Unit", value "MJ" |
+| Buildings (processing industry, phase 2) | Figure 3: Contributions of the various stages..., chart "Processing industry (phase 2)", legend item: "Buildings" | A3 | | | not reported |
+| Heat from natural gas (phase 2) | Section 3.3, paragraph 2: "During phase 2 of the processing industry (finishing activities), the use of natural gas and electricity for heating, the frying oil, as well as the use of frying oil itself cause major environmental impacts" | A3 | 4.75 | MJ | Table A3, row below "Heat", under "Inputs phase (11)", column "Amount", value "4.75"; column "Unit", value "MJ" |
+| French fries | Table A3, row "French fries", column "Outputs phase (1I)", cell text: "1 kg" | A3 | 1 | kg | Table A3, row "French fries", column "Amount", value "1"; column "Unit", value "kg" |
+| French fries | Table A4, row "French fries", column "Outputs", cell text: "1 kg" | A4–A5 | 1 | kg | Table A4, row "French fries", column "Amount", value "1"; column "Unit", value "kg" |
+| Transport of losses (from wholesaler) | Section 2.5, paragraph 2: "Transportation of losses is considered at all further stages of the supply chain." and Table 2, footnote *: "Impacts of loss transportation (1 kg) are relevant only to the wholesaler and retailer stages as these losses need to be transported to farms or a biogas plant." | C2 | | | not reported |
+| Transport of losses (from processing industry) | Section 2.5, paragraph 2: "at the processing industry stage, 83% are used as animal feed and 17% in a biogas plant; ... Transportation of losses is considered at all further stages of the supply chain." | C2 | | | not reported |

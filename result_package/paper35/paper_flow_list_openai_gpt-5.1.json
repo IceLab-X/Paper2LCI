@@ -1,0 +1,181 @@
+{
+  "total_flows": 26,
+  "flows": [
+    {
+      "flow_name": "Cotton",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: top-right oval label | Snippet: \"Cotton\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Yarn",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: upper-right oval label | Snippet: \"Yarn\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fabric",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: right-hand oval label | Snippet: \"Fabric\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Shirt",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: bottom-right oval label | Snippet: \"Shirt\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Usage",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: bottom-left oval label | Snippet: \"Usage\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Disposal",
+      "aliases": [],
+      "locator": "Figure 2: Life cycle of shirt | Anchor: left-hand oval label | Snippet: \"Disposal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input box in agricultural phase | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input box in agricultural phase | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fertilizers and pesticides",
+      "aliases": [
+        "Fertilizers & Pesticides"
+      ],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: dashed left-side input box in agricultural phase | Snippet: \"Fertilizers & Pesticides\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Mechanical energy",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input box in agricultural phase | Snippet: \"Mechanical Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel oil",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input to transportation | Snippet: \"Fuel Oil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input box in fabric production phase | Snippet: \"Natural Gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: left-side input box in fabric production phase | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output boxes in multiple phases | Snippet: \"Emissions\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lint cotton",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output box of agricultural phase | Snippet: \"Lint Cotton\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastes",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output boxes in yarn, fabric, and shirt production phases | Snippet: \"Wastes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Yarn",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output box of yarn production phase | Snippet: \"Yarn\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste water",
+      "aliases": [
+        "Waste Water"
+      ],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output box of fabric production phase | Snippet: \"Waste Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fabric",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output box of fabric production phase | Snippet: \"Fabric\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Shirt",
+      "aliases": [],
+      "locator": "Figure 3: Cotton shirt-life cycle system boundaries | Anchor: right-side output box of shirt production phase | Snippet: \"Shirt\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water consumption",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2 | Row: \"Water\" | Col: description | Snippet: \"water footprint for 1kg of cotton is 10,00o liters\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy",
+      "aliases": [],
+      "locator": "Table 2 | Row: \"Energy\" | Col: description | Snippet: \"Thermal energy needed for/meter of cloth is 4,500-5,500 Kcal\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrical energy",
+      "aliases": [],
+      "locator": "Table 2 | Second Energy row (blank first cell) | Col: description | Snippet: \"Electrical energy needed for/meter of cloth is 0.45-0.55 kwh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric energy",
+      "aliases": [
+        "Electric energy consumption",
+        "Electric energy"
+      ],
+      "locator": "Table 4 | Row: \"Energy\" and following row | Col: description | Snippet: \"3.24-3.47 kWh/kg for spinning\" and \"0.0073 kWh/kg for warping &sizing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption in fabric production",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 5 | Row: \"Water\" | Col: description | Snippet: \"unit producing 20,00o lb./day of fabric consumes 3600o liters of water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy consumption in fabric production",
+      "aliases": [
+        "Energy"
+      ],
+      "locator": "Table 5 | Row: \"Energy\" | Col: description | Snippet: \"1.58-2.24 kWh/kg for weaving 0.79-1.05 kWh/kg for wet processing\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper35/paper.md",
+    "generated_at": "2026-03-01T13:18:14.471537",
+    "cache_path": "outputs/paper35/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

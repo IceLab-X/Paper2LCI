@@ -1,0 +1,248 @@
+{
+  "total_flows": 33,
+  "flows": [
+    {
+      "flow_name": "Reinforcing steel",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Reinforcing steel\" | Col: \"Building Materials\" / \"Quantities\" | Snippet: \"Reinforcing steel 175,000.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Reinforcing mat",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Reinforcing mat\" | Col: \"Building Materials\" | Snippet: \"Reinforcing mat 17,197.8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Concrete\" | Col: \"Building Materials\" | Snippet: \"Concrete 2505.0 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glued laminated timber",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Glued laminated timber\" | Col: \"Building Materials\" | Snippet: \"Glued laminated timber 15.42 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated steel cladding",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Corrugated steel cladding\" | Col: \"Building Materials\" | Snippet: \"Corrugated steel cladding 2820 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Insulation, hard pressed stone wool",
+      "aliases": [
+        "Insulation,hard pressed stone wool"
+      ],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Rows: two rows labeled \"Insulation,hard pressed stone wool\" | Col: \"Building Materials\" | Snippet: \"Insulation,hard pressed stone wool 12.3 m3\" and \"Insulation,hard pressed stone wool 306.8 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Insulation lightweight stone wool",
+      "aliases": [
+        "Insulation lightweight stone wool"
+      ],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents (Cont.) | Row: \"Insulation lightweight stone wool\" | Col: \"Building Materials\" | Snippet: \"Insulation lightweight stone wool 234.4 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene, high density",
+      "aliases": [
+        "Polyethylene,high density"
+      ],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Polyethylene,high density\" | Col: \"Building Materials\" | Snippet: \"Polyethylene,high density 575 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum plaster board",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Gypsum plaster board\" | Col: \"Building Materials\" | Snippet: \"Gypsum plaster board 8908.0 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum window",
+      "aliases": [
+        "Aluminum window",
+        "Aluminium window"
+      ],
+      "locator": "Table 1. Inventory data for building materials used in the school based on the tender documents | Row: \"Aluminum window\" | Col: \"Building Materials\" | Snippet: \"Aluminum window 625 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Expanded polystyrene",
+      "aliases": [
+        "Expanded Polystyrene",
+        "EPS"
+      ],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Expanded Polystyrene\" | Col: \"Building Materials\" | Snippet: \"Expanded Polystyrene 210.0 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Extruded polystyrene",
+      "aliases": [
+        "Extruded polystyrene",
+        "XPS"
+      ],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Extruded polystyrene\" | Col: \"Building Materials\" | Snippet: \"Extruded polystyrene 400.5 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Underroof membrane",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Underroof membrane\" | Col: \"Building Materials\" | Snippet: \"Underroof membrane 2670.0 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plywood board",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Plywood board\" | Col: \"Building Materials\" | Snippet: \"Plywood board 13.4 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Built-up asphalt",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Built-up asphalt\" | Col: \"Building Materials\" | Snippet: \"Built-up asphalt 3845.0 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete roofing tile",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Concrete roofing tile\" | Col: \"Building Materials\" | Snippet: \"Concrete roofing tile 131.8 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plaster",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Plaster\" | Col: \"Building Materials\" | Snippet: \"Plaster 148.6 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paint",
+      "aliases": [],
+      "locator": "Table 1. Cont. Inventory data for building materials used in the school | Row: \"Paint\" | Col: \"Building Materials\" | Snippet: \"Paint 2.1 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cement (CEM I 32.5)",
+      "aliases": [
+        "Cement (CEMI32.5)"
+      ],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Cement (CEMI32.5)\" | Col: \"Flow\" | Snippet: \"Cement (CEMI32.5) 0.1334 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Sand\" | Col: \"Flow\" | Snippet: \"Sand 0.3781 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel",
+      "aliases": [],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Gravel\" | Col: \"Flow\" | Snippet: \"Gravel 0.4092 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete admixtures, plasticizer",
+      "aliases": [
+        "Concrete admixtures-plasticizer"
+      ],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Concrete admixtures-plasticizer\" | Col: \"Flow\" | Snippet: \"Concrete admixtures-plasticizer 0.0013 Kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Water\" | Col: \"Flow\" | Snippet: \"Water 0.0780 Kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, hydropower",
+      "aliases": [
+        "Electricity (Hydropower)",
+        "Electricity [hydro power]"
+      ],
+      "locator": "Table 2. Inventory data and embodied energy for 1 kg concrete production in Iceland | Row: \"Electricity (Hydropower)\" | Col: \"Flow\" | Snippet: \"Electricity (Hydropower) 8.90 × 10-6 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Basalt gravel",
+      "aliases": [
+        "Gravel (2/32) [Minerals]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Gravel (2/32) [Minerals]\" | Col: \"Flow\" | Snippet: \"Gravel (2/32) [Minerals] 0.82 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seashell sand",
+      "aliases": [],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Seashell sand\" | Col: \"Flow\" | Snippet: \"Seashell sand 0.22 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Olivine",
+      "aliases": [
+        "Olivine [Non-renewable resources]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Olivine [Non-renewable resources]\" | Col: \"Flow\" | Snippet: \"Olivine [Non-renewable resources] 0.10 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum oxide (alumina)",
+      "aliases": [
+        "Aluminum oxide (alumina) [Inorganic intermediate products]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Aluminum oxide (alumina) [Inorganic intermediate products]\" | Col: \"Flow\" | Snippet: \"Aluminum oxide (alumina) [Inorganic intermediate products] 0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phenol",
+      "aliases": [
+        "Phenol (hydroxyl benzene) [Organic intermediate products]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Phenol (hydroxyl benzene) [Organic intermediate products]\" | Col: \"Flow\" | Snippet: \"Phenol (hydroxyl benzene) [Organic intermediate products] 0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Three-layer panels, packaging",
+      "aliases": [
+        "Three-Layer panels [Parts from renewable materials] (Package)"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Three-Layer panels [Parts from renewable materials] (Package)\" | Col: \"Flow\" | Snippet: \"Three-Layer panels [Parts from renewable materials] (Package) 0.04 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic profile, packaging",
+      "aliases": [
+        "Plastic profile [Plastics] (Package)"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Plastic profile [Plastics] (Package)\" | Col: \"Flow\" | Snippet: \"Plastic profile [Plastics] (Package) 0.015 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urea formaldehyde resin in-situ foam",
+      "aliases": [
+        "Urea formaldehyde resin in-situ foam [Plastics]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Urea formaldehyde resin in-situ foam [Plastics]\" | Col: \"Flow\" | Snippet: \"Urea formaldehyde resin in-situ foam [Plastics] 0.008 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia [Inorganic intermediate products]"
+      ],
+      "locator": "Table 3. Inventory data for 1 kg stone wool production in Iceland | Row: \"Ammonia [Inorganic intermediate products]\" | Col: \"Flow\" | Snippet: \"Ammonia [Inorganic intermediate products] 0.007 kg\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper68/paper.md",
+    "generated_at": "2026-03-07T00:58:50.214897",
+    "cache_path": "outputs/paper68/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

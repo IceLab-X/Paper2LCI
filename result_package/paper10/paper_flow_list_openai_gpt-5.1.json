@@ -1,0 +1,198 @@
+{
+  "total_flows": 25,
+  "flows": [
+    {
+      "flow_name": "Limestone",
+      "aliases": [],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Sand Limestone Clinker Minor raw\" | Col: \"Inputs\" | Snippet: \"Sand Limestone Clinker Minor raw\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Sand Limestone Clinker Minor raw\" | Col: \"Inputs\" | Snippet: \"Sand Limestone Clinker Minor raw\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Clinker",
+      "aliases": [],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Main raw materials are limestone,sand and clinker (acquired in part from an external source).\" | Extra anchor: \"Main raw materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fly ash",
+      "aliases": [
+        "coal fly ash"
+      ],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Minor contents of fly ash,iron ore,slag,among others\" | Extra anchor: \"Main raw materials are limestone,sand and clinker\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Iron ore",
+      "aliases": [],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Minor contents of fly ash,iron ore,slag,among others\" | Extra anchor: \"Main raw materials are limestone,sand and clinker\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Slag",
+      "aliases": [],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Minor contents of fly ash,iron ore,slag,among others\" | Extra anchor: \"Main raw materials are limestone,sand and clinker\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chemical additives",
+      "aliases": [],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Chemical additives Energy Electricity\" | Col: \"Inputs\" | Snippet: \"Chemical additives\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "diesel oil"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Fossil fuels Transportation Oceanic\" | Col: \"Inputs\" | Snippet: \"Fossil fuels\" and Section 2.2 Analysis of inventory | Snippet: \"Fossil fuels are diesel, bituminous coal and petroleum coke.\" | Extra anchor: \"Fossil fuels are diesel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Bituminous coal",
+      "aliases": [],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Fossil fuels are diesel, bituminous coal and petroleum coke.\" | Extra anchor: \"Fossil fuels are\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Petroleum coke",
+      "aliases": [],
+      "locator": "Section 2.2 Analysis of inventory | Snippet: \"Fossil fuels are diesel, bituminous coal and petroleum coke.\" | Extra anchor: \"Fossil fuels are\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Alternative materials/fuels",
+      "aliases": [
+        "Alternative materials",
+        "Alternative fuels"
+      ],
+      "locator": "Figure 1: System boundaries of the LCA of a cement plant in Brazil | Anchor: box label at top center | Snippet: \"Alternative materials/fuels\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Figure 1: System boundaries of the LCA of a cement plant in Brazil | Anchor: left-side box | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Road transportation",
+      "aliases": [
+        "road transportation",
+        "truck transport"
+      ],
+      "locator": "Table 4 Processes considered in each production unit of a cement plant in Brazil | Row: \"Transportation\" | Col: \"Processes considered\" | Snippet: \"Road transportation and transoceanic freight ship\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transoceanic freight ship",
+      "aliases": [
+        "Oceanic transportation",
+        "transoceanic freight ship of raw materials, alternative materials and fossil fuels"
+      ],
+      "locator": "Table 4 Processes considered in each production unit of a cement plant in Brazil | Row: \"Transportation\" | Col: \"Processes considered\" | Snippet: \"transoceanic freight ship of raw materials,alternative materials and fossil fuels\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter",
+      "aliases": [
+        "particulate matter",
+        "PM-10",
+        "PM10"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Emissions to air Particulate\" | Col: \"Inputs\" | Snippet: \"Particulate matter\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Particulate mater,NOx,CO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"matter NOx\" | Col: \"Inputs\" | Snippet: \"NOx\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Particulate mater,NOx,CO2,HCl,HF,Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "locator": "Table 4 Processes considered in each production unit of a cement plant in Brazil | Row: \"Clinkering\" | Col: \"Processes considered\" | Snippet: \"CO2,HCl,HF,Hg,Pb,Cd,Ta and dioxins emitted by the kiln\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen chloride",
+      "aliases": [
+        "HCl"
+      ],
+      "locator": "Table 4 Processes considered in each production unit of a cement plant in Brazil | Row: \"Clinkering\" | Col: \"Processes considered\" | Snippet: \"CO2,HCl,HF,Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [
+        "HF"
+      ],
+      "locator": "Table 4 Processes considered in each production unit of a cement plant in Brazil | Row: \"Clinkering\" | Col: \"Processes considered\" | Snippet: \"CO2,HCl,HF,Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury",
+      "aliases": [
+        "Hg"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"HCl HF Hg\" | Col: \"Inputs\" | Snippet: \"Hg\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [
+        "Pb"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Pb\" | Col: \"Inputs\" | Snippet: \"Pb\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [
+        "Cd"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Cd\" | Col: \"Inputs\" | Snippet: \"Cd\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thallium",
+      "aliases": [
+        "Ta"
+      ],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Ta\" | Col: \"Inputs\" | Snippet: \"Ta\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Hg,Pb,Cd,Ta and dioxins\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dioxins",
+      "aliases": [],
+      "locator": "Table 3 Sources of inventory data of a cement plant in Brazil | Row: \"Dioxins\" | Col: \"Inputs\" | Snippet: \"Dioxins\" and Table 4 | Row: \"Clinkering\" | Snippet: \"Ta and dioxins emitted by the kiln\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cement",
+      "aliases": [
+        "Final product: Cement",
+        "Portland cement"
+      ],
+      "locator": "Figure 1: System boundaries of the LCA of a cement plant in Brazil | Anchor: box at bottom center | Snippet: \"Final product: Cement\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper10/paper.md",
+    "generated_at": "2026-02-07T21:20:55.896936",
+    "cache_path": "outputs/paper10/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

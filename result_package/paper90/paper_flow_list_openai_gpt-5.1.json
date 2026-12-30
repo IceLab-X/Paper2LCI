@@ -1,0 +1,283 @@
+{
+  "total_flows": 32,
+  "flows": [
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel (tower)",
+        "Steel (Transition part)",
+        "Steel (nacelle)",
+        "Steel (platform)"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Rows: \"TOWER\" (Comment: \"Steel\"), \"TOWER\" (Comment: \"Steel (Transition part)\"), \"NACELLE\" (Comment: \"Steel\"), \"PLATFORM\" (Comment: \"Steel\") | Cols: \"Comment\", \"Unit\" | Snippet: \"Steel\" with quantities 133 t, 50 t, 35 t, 912.5 t",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass fibre",
+      "aliases": [
+        "Glass Fibre"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"ROTOR\" | Col: \"Comment\" | Snippet: \"Glass Fibre\" (Unit: 23.5 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [
+        "Cast Iron"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Rows: \"ROTOR\" (Comment: \"Cast Iron\"), \"NACELLE\" (Comment: \"Cast Iron\"), \"PLATFORM\" (Comment: \"Cast Iron\") | Cols: \"Comment\", \"Unit\" | Snippet: \"Cast Iron\" with 5 t, 16 t, 60 t",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"NACELLE\" | Col: \"Comment\" | Snippet: \"Aluminium\" (Unit: 2 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"NACELLE\" | Col: \"Comment\" | Snippet: \"Copper\" (Unit: 7 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass-reinforced plastic",
+      "aliases": [
+        "Glass-Reinforced Plastic",
+        "glass fibre-reinforced plastic"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"NACELLE\" | Col: \"Comment\" | Snippet: \"Glass-Reinforced Plastic\" (Unit: 4 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete",
+      "aliases": [
+        "Concrete",
+        "concrete (C55/67)"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"PLATFORM\" | Col: \"Comment\" | Snippet: \"Concrete\" (Unit: 4350 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon fibre",
+      "aliases": [
+        "Nylon Fibre",
+        "nylon fibres"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"PLATFORM\" | Col: \"Comment\" | Snippet: \"Nylon Fibre\" (Unit: 126 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyurethane foam",
+      "aliases": [
+        "Polyurethane",
+        "Polyurethane foam"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"PLATFORM\" | Col: \"Comment\" | Snippet: \"Polyurethane\" (Unit: 24 t)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cargo vessel transport",
+      "aliases": [
+        "Vessel",
+        "cargo vessels"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"TOWER-RNA 2\" | Cols: \"Stage\", \"Comment\", \"Unit\" | Snippet: \"Transport\" / \"Vessel\" / \"165,300 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport",
+      "aliases": [
+        "Truck",
+        "road transportation"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Rows: multiple \"PLATFORM\" and \"TOWER-RNA\" with Stage \"Transport\" and Comment \"Truck\" | Col: \"Unit\" | Snippet: values such as \"13,775 tkm\", \"87,000 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crane use",
+      "aliases": [
+        "Crane",
+        "Crane and Tugboat"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Rows: \"TOWER\", \"ROTOR\", \"NACELLA\", \"PLATFORM\" with Stage \"Erection\" and Comment including \"Crane\" | Col: \"Unit\" | Snippet: durations such as \"7.92 h\", \"10.56 h\", \"105.56 h\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tugboat use",
+      "aliases": [
+        "Tugboat",
+        "tugboats"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"PLATFORM\" | Cols: \"Stage\", \"Comment\", \"Unit\" | Snippet: \"Erection\" / \"Crane and Tugboat\" / \"105.56 h\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfill of tower materials",
+      "aliases": [
+        "TOWER Landfill"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"TOWER\" with Stage \"Disposal & End of Life\" | Cols: \"Comment\", \"Unit\" | Snippet: \"Landfill\" / \"27.45 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfill of rotor materials",
+      "aliases": [
+        "ROTOR Landfill"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"ROTOR\" with Stage \"Disposal & End of Life\" | Cols: \"Comment\", \"Unit\" | Snippet: \"Landfill\" / \"24.25 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfill of nacelle materials",
+      "aliases": [
+        "NACELLE Landfill"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"NACELLE\" with Stage \"Disposal & End of Life\" | Cols: \"Comment\", \"Unit\" | Snippet: \"Landfill\" / \"12.55 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfill of platform materials",
+      "aliases": [
+        "PLATFORM Landfill",
+        "FOUNDATION Landfill"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Row: \"PLATFORM\" with Stage \"Disposal & End of Life\" | Cols: \"Comment\", \"Unit\" | Snippet: \"Landfill\" / \"4500.675 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport to landfill",
+      "aliases": [
+        "Transport to",
+        "Transport to landfill"
+      ],
+      "locator": "Table 4. Data collection—life cycle inventory | Rows: \"TOWER\", \"ROTOR\", \"NACELLE\", \"FOUNDATION\" with Stage \"Disposal & End of Life\" and Comment \"Transport to\" | Col: \"Unit\" | Snippet: values such as \"549 tkm\", \"900,013.5 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road distance travelled",
+      "aliases": [
+        "Road Distance (km)"
+      ],
+      "locator": "Table 6. Transportation distance | Col header: \"Road Distance (km)\" | Rows: scenarios \"Truck\", \"Train\", \"Vessel\", \"Hybrid\" | Snippet: values such as \"2720\", \"2190\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Railway distance travelled",
+      "aliases": [
+        "Railway Distance (km)"
+      ],
+      "locator": "Table 6. Transportation distance | Col header: \"Railway Distance (km)\" | Rows: scenarios \"Truck\", \"Train\" | Snippet: values such as \"2270\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seaway distance travelled",
+      "aliases": [
+        "Seaway Distance (km)"
+      ],
+      "locator": "Table 6. Transportation distance | Col header: \"Seaway Distance (km)\" | Rows: scenarios \"Vessel\", \"Hybrid\" | Snippet: values such as \"2022\", \"600\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity generation",
+      "aliases": [
+        "annual electricity generation",
+        "6 GWh"
+      ],
+      "locator": "Heading: \"3.2.4. Operation and Maintenance Stage\" | Snippet: \"the annual electricity generation is 6 GWh\" | Extra anchor: \"operation time ... 3000 h per year\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Operation time",
+      "aliases": [
+        "operation time",
+        "3000 h per year"
+      ],
+      "locator": "Heading: \"3.2.4. Operation and Maintenance Stage\" | Snippet: \"operation time of the barge-type platform would have been 3000 h per year\" | Extra anchor: \"annual electricity generation is 6 GWh\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gearbox replacement",
+      "aliases": [
+        "gearbox has to be changed once in the lifetime"
+      ],
+      "locator": "Heading: \"3.2.4. Operation and Maintenance Stage\" | Snippet: \"gearbox has to be changed once in the lifetime of the turbine\" | Extra anchor: \"all components must be examined and lubricated twice a year\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Component lubrication",
+      "aliases": [
+        "components must be examined and lubricated twice a year"
+      ],
+      "locator": "Heading: \"3.2.4. Operation and Maintenance Stage\" | Snippet: \"all components must be examined and lubricated twice a year\" | Extra anchor: \"maintenance stage\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill of concrete",
+      "aliases": [
+        "Concrete ... landfill 100%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Concrete, glass fibre and glass-reinforced plastic: landfill 100%\" | Extra anchor: \"Concrete, glass fibre and nylon fibre materials are landfilled 20 km away from the coast\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill of glass fibre",
+      "aliases": [
+        "glass fibre ... landfill 100%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Concrete, glass fibre and glass-reinforced plastic: landfill 100%\" | Extra anchor: \"Concrete, glass fibre and nylon fibre materials are landfilled 20 km away from the coast\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill of glass-reinforced plastic",
+      "aliases": [
+        "glass-reinforced plastic: landfill 100%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Concrete, glass fibre and glass-reinforced plastic: landfill 100%\" | Extra anchor: \"20 km away from the coast\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of copper",
+      "aliases": [
+        "Copper ... recycling 90%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Copper and aluminium: recycling 90%\" | Extra anchor: \"recyclable percentage of steel and cast iron was assumed to be 85%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of aluminium",
+      "aliases": [
+        "aluminium: recycling 90%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Copper and aluminium: recycling 90%\" | Extra anchor: \"Polyurethane foam: recycling 80%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of nylon fibre",
+      "aliases": [
+        "Nylon fibre: recycling 100%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Nylon fibre: recycling 100%\" | Extra anchor: \"Concrete, glass fibre and nylon fibre materials are landfilled 20 km away from the coast\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of polyurethane foam",
+      "aliases": [
+        "Polyurethane foam: recycling 80%"
+      ],
+      "locator": "Heading: \"3.2.5. Disposal and End-of-Life Stage\" | Snippet: \"Polyurethane foam: recycling 80%\" | Extra anchor: \"Copper and aluminium: recycling 90%\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper90/paper.md",
+    "generated_at": "2026-03-07T01:30:36.694912",
+    "cache_path": "outputs/paper90/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

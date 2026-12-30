@@ -1,0 +1,7 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Construction of Ecopoints | Section 3.2, paragraph 2: "The waste management structure in Bauru is currently comprised of the following facilities: ... 8 Ecopoints...". The construction of other facilities is listed as an inventory item in Section 3.5, paragraph 3, but Ecopoints are omitted from this list. | C1-C4 | | | not reported |
+| Electricity, repurposing facility | Section 5.1, paragraph 2: "For operation and construction, this increase is due to greater electricity use and larger infrastructure needed during PET sorting and recycling." Electricity for sorting is detailed in Table 2, but electricity for the main recycling (repurposing) facility is not explicitly listed. | C3 | | | not reported |
+| Construction of repurposing facility | Figure 1, process box: "Repurposing facility (91% eff.)". This is a distinct process from the "Coops." (sorting cooperatives). The existing "Construction of materials recycling facility" flow in the Preliminary Tables is ambiguous and may only refer to the sorting cooperatives. | C3 | | | not reported |

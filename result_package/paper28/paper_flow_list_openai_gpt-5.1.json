@@ -1,0 +1,238 @@
+{
+  "total_flows": 31,
+  "flows": [
+    {
+      "flow_name": "Oxygen",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Oxygen\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Oxygen g 13,579.29\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Minerals",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Minerals\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Minerals g 179.09\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fossil fuels",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Fossil fuels\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Fossil fuels g 7575.12\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Biomass\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Biomass g 5180.31\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Land use",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Land use\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Land use cm² 37.50\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water used",
+      "aliases": [
+        "Water used (total)"
+      ],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Water used (total)\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Water used (total) 1 55.68\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air emissions",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Air emissions\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Air emissions g 23,666.83\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Land emissions",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Land emissions\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Land emissions g 0.08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water effluents",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Water effluents\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Water effluents g 402.69\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sewage water",
+      "aliases": [],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Sewage water\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Sewage water 1 28.59\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recovered matter",
+      "aliases": [
+        "Recovered matter (total)"
+      ],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Recovered matter (total)\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Recovered matter (total) g 24.20\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste",
+      "aliases": [
+        "Waste (total)"
+      ],
+      "locator": "Table 1 Inventory maafaractedafofliutsutsaiha life cycle | Row: \"Waste (total)\" | Col: \"Unit\" / \"Total LCA (tuna with tomato)\" | Snippet: \"Waste (total) g 579.47\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tuna",
+      "aliases": [],
+      "locator": "Section 2. Food product definition | Snippet: \"formulation of the product is based on fish (tuna), which is the principal ingredient\" | Extra anchor: \"2- kg tray of pasteurized tuna with tomato\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tomato",
+      "aliases": [],
+      "locator": "Section 2. Food product definition | Snippet: \"some vegetables (tomato, onion and pepper among others)\" | Extra anchor: \"formulation of the product is based on fish (tuna)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Onion",
+      "aliases": [],
+      "locator": "Section 2. Food product definition | Snippet: \"some vegetables (tomato, onion and pepper among others)\" | Extra anchor: \"formulation of the product is based on fish (tuna)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Peppers",
+      "aliases": [
+        "Pepper"
+      ],
+      "locator": "Section 2. Food product definition | Snippet: \"some vegetables (tomato, onion and pepper among others)\" | Extra anchor: \"and others such as oil and some spices\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [],
+      "locator": "Section 2. Food product definition | Snippet: \"and others such as oil and some spices\" | Extra anchor: \"formulation of the product is based on fish (tuna)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Spices",
+      "aliases": [],
+      "locator": "Section 2. Food product definition | Snippet: \"and others such as oil and some spices\" | Extra anchor: \"some vegetables (tomato, onion and pepper among others)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "High-density polyethylene tray",
+      "aliases": [
+        "HDPE tray",
+        "tray made of HDPE"
+      ],
+      "locator": "Section 2. Food product definition | Snippet: \"70-g, high-density polyethylene (HDPE) rectangular tray\" | Extra anchor: \"The product is packaged in a 2-kg tray\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oriented polyamide film",
+      "aliases": [
+        "OPA film",
+        "oriented polyamide (OPA)"
+      ],
+      "locator": "Section 2. Food product definition | Snippet: \"film cover made of oriented polyamide (OPA) and polyethylene (PE)\" | Extra anchor: \"with a weight of 10.2 g and a thickness of 30 μm\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyethylene film",
+      "aliases": [
+        "polyethylene (PE) film"
+      ],
+      "locator": "Section 2. Food product definition | Snippet: \"film cover made of oriented polyamide (OPA) and polyethylene (PE)\" | Extra anchor: \"with a weight of 10.2 g and a thickness of 30 μm\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cardboard boxes",
+      "aliases": [
+        "cardboard packing",
+        "cardboard packaging"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"tuna steaks are made, packed in cardboard boxes and sent\" | Extra anchor: \"trays of tuna with tomato are packed in cardboard boxes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Section 3.1 System definition | Snippet: \"pasteurized in an autoclave, using water heated by gas that is not reused\" | Extra anchor: \"hypothetical scenarios... no consumption of natural gas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "cold water",
+        "repacking water"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"first step of reduction of the temperature in the same autoclave with cold water\" | Extra anchor: \"Collection potabilisation and supply of water\" in Figure 1",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electrical consumption"
+      ],
+      "locator": "Figure 1: Diagram of the life cycle of the tuna with tomato cooked dish | Anchor: \"Electricity generation\" box feeding product elaboration | Snippet: \"Electricity generation\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Air transport",
+      "aliases": [
+        "Air transport effort"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"transported by plane and truck to a distributing plant\" | Extra anchor: \"Air transport elimination\" in Table 3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Road transport",
+      "aliases": [
+        "transport by road",
+        "Road transport for distribution"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"sent to the manufacturing plant by trucks\" | Extra anchor: \"Road transport elimination for distribution\" in Table 3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sea transport",
+      "aliases": [
+        "sea transport"
+      ],
+      "locator": "Section 3.4 Scenario analysis | Snippet: \"reduction of sea transport\" | Extra anchor: \"Sea transport reduction\" row in Table 3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polypropylene tray",
+      "aliases": [
+        "PP tray",
+        "PP packaging"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"then to a polypropylene (PP) tray to be sold to the public\" | Extra anchor: \"former HDPE packaging has been replaced by the new PP packaging\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic waste",
+      "aliases": [
+        "Plastic elimination",
+        "Plastic recycling"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"trays of HDPE and PP are either sent to the landfill (85%) or recycled (15%)\" | Extra anchor: \"Plastic recycling\" and \"Plastic elimination\" boxes in Figure 1",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sewage",
+      "aliases": [
+        "sewage water",
+        "sewage treatment"
+      ],
+      "locator": "Section 3.1 System definition | Snippet: \"The sewage goes through the drains to a sewage treatment plant\" | Extra anchor: \"Sewage treatment\" box in Figure 1",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper28/paper.md",
+    "generated_at": "2026-03-01T13:12:38.490836",
+    "cache_path": "outputs/paper28/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 15 frozen-list flows are present in the extracted tables:\n- Palm oil → covered as 'crude palm kernel oil' with correct 2 kg from Table 1.\n- Steam (both sterilization and biological extraction) → two 'Steam' rows with 0.77 MJ and 13.5 kg from Table 1.\n- Potassium sulfate, Sodium hydroxide (both sections), Phosphoric acid, Urea, Calcium chloride, Water (both sections), Electricity (both sections), Sodium hypochlorite, Wastewater → each has a corresponding row with matching quantity and unit from Table 1.\n- Heat, Chemicals, PHA, Sterilized palm oil → all explicitly shown in Figure 1 and represented in the Product Stage table (PHA with 1 kg from Section 2.1; Heat and Sterilized Palm oil as unquantified internal/energy flows; Chemicals implicitly covered via the qualitative 'Chemicals' input to PHA production).\n\nModule assignments to A1–A3 are consistent with the paper’s cradle-to-gate, production-only boundary (Section 2.1) and the Universal LCA Taxonomy’s Product Stage definition. No flows are assigned outside the Product Stage, which matches the stated exclusion of use and end-of-life stages.\n\nQuantities and units for all quantified flows match Table 1 exactly, including the correction of '0.15m' to 0.15 m³ for water. Unquantified internal flows (Biomass, Dried Biomass, Mealworms, Faecal pellet, Cupriavidus necator, Heat, Sterilized Palm oil) are correctly left without fabricated numbers and are clearly marked as 'not reported'.\n\nTraceability is strong: each row cites a specific table row/column or figure element and relevant text section, making verification straightforward. No hallucinated flows were identified; every named flow is attested in Table 1, Figure 1, or Section 2.2.",
+  "metadata": {
+    "paper_name": "paper62",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper62/refined_tables.md",
+    "paper_md_path": "outputs/paper62/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 79772,
+    "response_length": 1851,
+    "images_count": 3,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper62/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 15
+  }
+}

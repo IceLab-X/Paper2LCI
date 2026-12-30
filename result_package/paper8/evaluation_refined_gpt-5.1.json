@@ -1,0 +1,69 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood portion of CLT'",
+      "issue": "The frozen-list flow 'Wood portion of CLT' (466 odkg) is not explicitly represented in any extracted row; only total CLT mass and co-products are listed.",
+      "paper_locator": "Table 3. Primary components of 1 m3 of CLT | Row 'Wood Portion' | Col 'Amount' | Snippet: 'odkg / 466'",
+      "suggested_fix": "Add an A3-stage row for 'Wood portion of CLT' (or equivalent wording) with quantity 466 odkg and evidence pointing to Table 3, row 'Wood Portion'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air'",
+      "issue": "Generic output flow 'Emissions to air' from the system boundary is not present in any extracted table, although emissions are part of the modeled inventory.",
+      "paper_locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Bottom grey output box | Snippet: 'Output: Emissions to air, water and land'",
+      "suggested_fix": "Add an aggregated A1–A3 (or C1–C4 if appropriate) row for 'Emissions to air' with quantity left blank or marked 'not reported', and cite Figure 1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water and land (residue, water, ash, greenhouse gases)'",
+      "issue": "The frozen-list flow describing emissions to water and land (residue, water, ash, GHGs) is not represented in the extracted tables, even in aggregated form.",
+      "paper_locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Bottom grey output box | Snippet: 'water and land: residue, water, ash, GHGs, etc.'",
+      "suggested_fix": "Add an aggregated A1–A3 row such as 'Emissions to water and land (residue, water, ash, GHGs)' with no quantity (or 'not reported') and reference Figure 1 as the evidence."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Water' (A3, input)",
+      "issue": "The row for water input to CLT production cites only Figure 1 and marks quantity as 'not reported'. Figure 1 shows water as a generic system input but does not provide any numeric value, making the flow only qualitatively grounded.",
+      "paper_locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Top grey input box | Snippet: 'Inputs: Fuel, Electricity, Water, Resin, etc.'",
+      "suggested_fix": "Clarify in the Quantification Evidence that no quantitative data are provided in the paper (e.g., 'qualitative input only; no amount reported in Figure 1'), so reviewers understand this is intentionally unquantified rather than missing."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Water (output)' (A1-A3)",
+      "issue": "The 'Water (output)' row is supported only by the generic output box in Figure 1, which does not distinguish water from other emissions or provide any numeric data, limiting verifiability.",
+      "paper_locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Bottom grey output box | Snippet: 'Output: Emissions to air, water and land: residue, water, ash, GHGs, etc.'",
+      "suggested_fix": "Explicitly state in the evidence that this is a qualitative representation of water emissions from the aggregated production system with no reported quantity, and, if possible, narrow the module to the stages explicitly covered by the figure (e.g., A1–A3) in the rationale."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Ash' (A1-A3)",
+      "issue": "The 'Ash' emission row is based solely on the generic output description in Figure 1 without any numeric data or more specific locator, which weakens traceability.",
+      "paper_locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Bottom grey output box | Snippet: 'ash, GHGs, etc.'",
+      "suggested_fix": "Clarify in the Quantification Evidence that ash is only qualitatively indicated in Figure 1 and that no quantitative inventory value is reported; consider grouping it under the broader 'Emissions to water and land' category to align with the figure wording."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows correspond to concepts explicitly present in the paper (tables, text, or Figure 1), including scenario-specific lumber species and generic inputs/outputs, so groundedness score is 5.\n\nCoverage: Of the 15 frozen-list flows, 12 are clearly covered (CLT, resin, shavings, finger joint waste, CNC waste and end cuts, electricity, natural gas, lumber, truck transport, seedlings, water, fuel). Three flows are missing: 'Wood portion of CLT', 'Emissions to air', and 'Emissions to water and land (residue, water, ash, GHGs, etc.)'. This yields noticeable but not major gaps, consistent with a coverage score of 4.\n\nConsistency: Module assignments align well with the Universal LCA Taxonomy and the paper’s cradle-to-gate boundary. Raw material lumber and seedlings are in A1; inbound lumber transport is A2; on-site manufacturing energy, resin, co-products, and CLT output are in A3; outbound CLT transport to the construction site is A4; aggregated emissions are reasonably placed in A1–A3. No clear misclassifications were found, so consistency is scored 5.\n\nAccuracy: All numeric quantities and units checked (lumber volume 1.21 m³, transport distances, electricity and natural gas inputs, resin amounts, CLT and co-product masses, CLT transport distances) match the cited tables and text exactly, with correct units. No scale or unit errors were observed, so accuracy is 5.\n\nTraceability: Most rows provide precise table or section references with row labels and units, making them easy to verify. The only weaker items are qualitative flows derived from Figure 1 (water input, water output, ash), which lack quantitative data and could be described more explicitly as qualitative. Overall traceability remains high but not perfect, so score is 4.",
+  "metadata": {
+    "paper_name": "paper8",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper8/refined_tables.md",
+    "paper_md_path": "outputs/paper8/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 112817,
+    "response_length": 6042,
+    "images_count": 10,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper8/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 15
+  }
+}

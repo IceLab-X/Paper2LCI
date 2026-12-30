@@ -1,0 +1,447 @@
+{
+  "total_flows": 51,
+  "flows": [
+    {
+      "flow_name": "Birch wood",
+      "aliases": [
+        "wood residues",
+        "birch crowns (branches and foliage)",
+        "birch wood"
+      ],
+      "locator": "Section 2.3.1 Feedstock preparation | Snippet: \"The wood residues used to implement the LCA modelling were considered to be birch crowns (branches and foliage)\" | Extra anchor: \"4.85 kg wood is required to produce 1 kg of BDO\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity*",
+        "kWhel",
+        "kWhe1"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Rows: multiple (Size reduction, Pretreatment, Filtration, Neutralization, Hydrolysis, Fermentation, Purification, Swing adsorption, Anaerobic digestion, Desulfurization, Biogas upgrading, Sedimentation, Dewatering) | Col: \"Electricity*\" with units \"kWhel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat*",
+        "kWhth"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Rows: Pretreatment, Hydrolysis, Purification, Anaerobic digestion | Col: \"Heat*\" with unit \"kWhth\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium carbonate",
+      "aliases": [
+        "Na2CO3",
+        "Na2CO3 (make-up)",
+        "sodium carbonate"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Pretreatment | Col: \"Na2CO\" value 0.08 kg; plus Figure 1(a) label \"Na2CO3 (make-up)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "H3PO4",
+        "phosphoric acid"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Neutralization | Col: \"HPO\" 0.23 kg (interpreted as H3PO4) | Snippet: \"HPO 0.23 kg\"; corroborated by text \"neutralized by the addition of phosphoric acid\" in Section 2.3.2",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Enzyme",
+      "aliases": [
+        "Enzyme*",
+        "Cellulase Cellic CTec2",
+        "20 FPU of enzyme"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Hydrolysis | Col: \"Enzyme*\" 0.31 kg; plus Section 2.3.3 snippet \"using 20 FPU of enzyme, Cellulase Cellic CTec2, per gram of dry wood\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nutrients",
+      "aliases": [
+        "Nutrients*",
+        "nutrient-rich sludge",
+        "nutrients"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Fermentation | Col: \"Nutrients*\" 0.27 kg; plus Section 2.3.4 snippet \"supplemented with nutrients to contain 5 g/L yeast extract, 0.4 g/L MgSO4, 6 g/L KH2PO4, and 2 g/L (NH4)2SO4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "carbon dioxide",
+        "CO2 emissionb"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Rows: Swing adsorption (CO2 0.89 kg), Anaerobic digestion (CO2 0.08 kg), Sedimentation (CO2 0.08 kg) | Col: \"CO2\"; plus Section 2.3.6 snippet \"including hydrogen and carbon dioxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Avoided products Substituting marginal counterparts | Col: \"Natural gas\" 0.76 kg | Snippet: \"Natural gas 0.76 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fertilizer",
+      "aliases": [
+        "Fertilizer",
+        "digestate (fertilizer)",
+        "NPK fertilizers"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Avoided products Substituting marginal counterparts | Col: \"Fertilizer\" 0.29 kg; plus Figure 2 label \"Fertilizer (0.29 kg) (containing 0.14 kg NPK)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "H2SO4",
+        "Chemical H2SO4",
+        "Avoided H2SO4"
+      ],
+      "locator": "Table 1 Life cycle inventory data used in Sc.1 | Row: Avoided products Substituting marginal counterparts | Col: \"H2SO4\" 0.03 kg; plus Figure 1(a) box \"Chemical H2SO4\" and Figure 4 legend item \"Avoided H2SO4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water",
+        "treated water",
+        "recycled water"
+      ],
+      "locator": "Figure 2 Process flow diagram | Multiple arrows labeled \"Water (62.76 kg)\", \"Water (14.4 kg)\", \"Water (1.2 kg)\", \"Water (0.15 kg)\", \"Water (0.73 kg)\", and \"Water (to be recycled) (79.55 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Birch wood powder",
+      "aliases": [
+        "Wood powder"
+      ],
+      "locator": "Figure 2 Process flow diagram | Anchor: second unit after birch wood | Snippet: \"Wood powder (4.85 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Slurry",
+      "aliases": [
+        "Slurry"
+      ],
+      "locator": "Figure 2 Process flow diagram | Multiple streams labeled \"Slurry (69.5 kg)\", \"Slurry (17.6 kg)\", \"Slurry (17.31 kg)\", \"Slurry (80.56 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid process stream",
+      "aliases": [
+        "Liquid"
+      ],
+      "locator": "Figure 2 Process flow diagram | Streams labeled \"Liquid (66.66 kg)\", \"Liquid (65.02 kg)\", \"Liquid (16.74 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid process stream",
+      "aliases": [
+        "Solid"
+      ],
+      "locator": "Figure 2 Process flow diagram | Streams labeled \"Solid (2.89 kg)\" and \"Solid (0.57 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Stillage",
+      "aliases": [
+        "Stillage"
+      ],
+      "locator": "Figure 2 Process flow diagram | Anchor: distillation-related unit | Snippet: \"Stillage (15.77 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [
+        "Biogas"
+      ],
+      "locator": "Figure 2 Process flow diagram | Streams labeled \"Biogas (0.8 kg)\" and \"Biogas (0.76 kg)\"; plus Section 2.3.7 snippet \"to produce biogas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "H2",
+        "hydrogen"
+      ],
+      "locator": "Figure 2 Process flow diagram | Stream labeled \"H2 (0.03 kg)\"; plus Section 2.3.4 snippet \"producing BDO and fermentation gases including hydrogen\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4",
+        "methane",
+        "biomethane"
+      ],
+      "locator": "Figure 2 Process flow diagram | Stream labeled \"CH4 (0.76 kg)\"; plus Section 2.3.7 snippet \"The biogas is composed of 60% CH4 and 40% CO2\" and Section 2.3.8 \"Considering biomethane as the coproduct\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "O2"
+      ],
+      "locator": "Figure 2 Process flow diagram | Anchor: upgrading unit | Snippet: \"O2\" near biogas upgrading and water electrolysis depiction",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "sludge",
+        "nutrient-rich sludge"
+      ],
+      "locator": "Figure 2 Process flow diagram | Stream labeled \"Sludge (1.16 kg)\"; plus Section 2.3.7 snippet \"The nutrient-rich sludge ... is valorized as fertilizer\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "2,3-Butanediol",
+      "aliases": [
+        "BDO",
+        "wood-based BDO",
+        "fossil-based BDO"
+      ],
+      "locator": "Figure 2 Process flow diagram | Product stream labeled \"BDO (1 kg)\"; plus Section 2.1 snippet \"functional unit was chosen to be one kg BDO\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oleyl alcohol",
+      "aliases": [
+        "oleyl alcohol"
+      ],
+      "locator": "Figure 2 Process flow diagram | Stream labeled \"Oleyl alcohol (0.03 kg)\"; plus Section 2.3.5 snippet \"oleyl alcohol serving as the extraction solvent\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Yeast extract",
+      "aliases": [
+        "yeast extract"
+      ],
+      "locator": "Section 2.3.4 Fermentation | Snippet: \"supplemented with nutrients to contain 5 g/L yeast extract\" | Extra anchor: list with MgSO4, KH2PO4, (NH4)2SO4",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Magnesium sulfate",
+      "aliases": [
+        "MgSO4"
+      ],
+      "locator": "Section 2.3.4 Fermentation | Snippet: \"0.4 g/L MgSO4\" in nutrient composition list",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Potassium dihydrogen phosphate",
+      "aliases": [
+        "KH2PO4"
+      ],
+      "locator": "Section 2.3.4 Fermentation | Snippet: \"6 g/L KH2PO4\" in nutrient composition list",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium sulfate",
+      "aliases": [
+        "(NH4)2SO4"
+      ],
+      "locator": "Section 2.3.4 Fermentation | Snippet: \"2 g/L (NH4)2SO4\" in nutrient composition list",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glucose",
+      "aliases": [
+        "glucose"
+      ],
+      "locator": "Section 2.3.3 Enzymatic hydrolysis | Snippet: \"simpler fermentable sugars, such as glucose and xylose\" and \"yield for BDO production was estimated at 0.5 g/g glucose\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Xylose",
+      "aliases": [
+        "xylose"
+      ],
+      "locator": "Section 2.3.3 Enzymatic hydrolysis | Snippet: \"simpler fermentable sugars, such as glucose and xylose\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen from water electrolysis",
+      "aliases": [
+        "hydrogen produced from the fermentation and water electrolysis processes"
+      ],
+      "locator": "Section 2.3.7 Wastewater treatment | Snippet: \"hydrogen produced from the fermentation and water electrolysis processes\" | Extra anchor: \"upgrading reactor\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Digestate",
+      "aliases": [
+        "digestate (fertilizer)"
+      ],
+      "locator": "Figure 1(a) Scenario description | Anchor: box after anaerobic digestion | Snippet: \"Digestate (fertilizer)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Butane",
+      "aliases": [
+        "Butane from petroleum",
+        "butane"
+      ],
+      "locator": "Figure 1(b) Scenario description | Anchor: leftmost input | Snippet: \"Butane from petroleum\" feeding oxidation step",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Maleic anhydride",
+      "aliases": [
+        "maleic anhydride"
+      ],
+      "locator": "Section 2.2 Scenario development Sc 2 | Snippet: \"oxidation of butane to maleic anhydride, double stage esterification of maleic anhydride with methanol\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [
+        "methanol"
+      ],
+      "locator": "Section 2.2 Scenario development Sc 2 | Snippet: \"double stage esterification of maleic anhydride with methanol to form dimethyl maleate\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dimethyl maleate",
+      "aliases": [
+        "dimethyl maleate"
+      ],
+      "locator": "Section 2.2 Scenario development Sc 2 | Snippet: \"to form dimethyl maleate, and hydrogenation of dimethyl maleate to yield BDO\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item in all four panels | Snippet: legend entry \"Sodium hydroxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item | Snippet: legend entry \"Nitrogen\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item | Snippet: legend entry \"Nickel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Formaldehyde",
+      "aliases": [
+        "Formaldehyde"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item | Snippet: legend entry \"Formaldehyde\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item | Snippet: legend entry \"Copper\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acetylene",
+      "aliases": [
+        "Acetylene"
+      ],
+      "locator": "Figure 4 Contributions ... | Legend item | Snippet: legend entry \"Acetylene\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Butane (resource contribution)",
+      "aliases": [
+        "Butane"
+      ],
+      "locator": "Figure 4 Contributions ... | Resources panel legend | Snippet: legend entry \"Butane\" distinct from process input in Figure 1(b)",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Glucan in birch wood",
+      "aliases": [
+        "Glucan"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"Glucan\" | Col: \"Content\" 40.3 %w/w",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Xylan in birch wood",
+      "aliases": [
+        "Xylan"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"Xylan\" | Col: \"Content\" 16.9 %w/w",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignin in birch wood",
+      "aliases": [
+        "Lignin"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"Lignin\" | Col: \"Content\" 20.3 %w/w",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Extractives in birch wood",
+      "aliases": [
+        "Extractives"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"Extractives\" | Col: \"Content\" 1.4 %w/w",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ash in birch wood",
+      "aliases": [
+        "Ash"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"Ash\" | Col: \"Content\" 0.4 %w/w",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen in birch wood",
+      "aliases": [
+        "N"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"N\" | Col: \"Content\" 9.7 mg/g",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus in birch wood",
+      "aliases": [
+        "P"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"P\" | Col: \"Content\" 0.86 mg/g",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium in birch wood",
+      "aliases": [
+        "K"
+      ],
+      "locator": "Table 2 Composition of birch wood crown | Row: \"K\" | Col: \"Content\" 3.08 mg/g",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper73/paper.md",
+    "generated_at": "2026-03-07T01:04:29.521732",
+    "cache_path": "outputs/paper73/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

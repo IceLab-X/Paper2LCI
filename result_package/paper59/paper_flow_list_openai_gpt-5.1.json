@@ -1,0 +1,170 @@
+{
+  "total_flows": 24,
+  "flows": [
+    {
+      "flow_name": "Pesticide",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Pesticide\" | Col: \"Input/Output\" | Snippet: \"Pesticide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fungicide",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Fungicide\" | Col: \"Input/Output\" | Snippet: \"Fungicide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium nitrate",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Calcium nitrate\" | Col: \"Input/Output\" | Snippet: \"Calcium nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium nitrate",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Potassium nitrate\" | Col: \"Input/Output\" | Snippet: \"Potassium nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Monoammonium phosphate",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Monoammonium phosphate\" | Col: \"Input/Output\" | Snippet: \"Monoammonium phosphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium sulfate",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Magnesium sulfate\" | Col: \"Input/Output\" | Snippet: \"Magnesium sulfate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Irrigation water",
+      "aliases": [
+        "Irrigation"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Irrigation\" | Col: \"Unit\" | Snippet: \"Irrigation kg 3.14E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cultivated strawberries",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Cultivated strawberries\" | Col: \"Industrial Phase: Transportation\" | Snippet: \"Cultivated strawberries kg 3.14E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport by truck",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Transport by truck\" | Col: \"Input/Output\" | Snippet: \"Transport by truck tkm 7.70E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Strawberries",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Strawberries\" under \"Destemming\" | Col: \"Input/Output\" | Snippet: \"Strawberries kg 3.11E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic waste from destemming",
+      "aliases": [
+        "Waste"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Waste\" under \"Destemming\" | Col: \"Input/Output\" | Snippet: \"Waste kg 2.59E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Destemmed strawberries",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Destemmed strawberries\" under \"Osmotic treatment\" | Col: \"Input/Output\" | Snippet: \"Destemmed strawberries kg 2.85E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process water for osmotic treatment",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Water\" under \"Osmotic treatment\" | Col: \"Input/Output\" | Snippet: \"Water kg 1.14E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fructose",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Fructose\" under \"Osmotic treatment\" | Col: \"Input/Output\" | Snippet: \"Fructose kg 1.71E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Electricity\" under \"Osmotic treatment\" | Col: \"Input/Output\" | Snippet: \"Electricity MJ 2.67E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from osmotic treatment",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Output Wastewater\" under \"Osmotic treatment\" | Col: \"Input/Output\" | Snippet: \"Wastewater 1.38E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Frozen strawberries",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Frozen strawberries\" under \"Vacuum drying\" | Col: \"Input/Output\" | Snippet: \"Frozen strawberries kg 2.85E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for freezing",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Electricity\" under \"Freezing\" | Col: \"Industrial Phase: Freezing\" | Snippet: \"Electricity MJ 1.18E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for vacuum drying",
+      "aliases": [
+        "Electricity Output"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Electricity Output\" under \"Vacuum drying\" | Col: \"Unit\" | Snippet: \"Electricity Output MJ 2.10E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water removed during vacuum drying",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Water\" under \"Vacuum drying\" | Col: \"Input/Output\" | Snippet: \"Water kg 2.43E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Polyethylene\" under \"Packaging\" | Col: \"Input/Output\" | Snippet: \"Polyethylene kg 3.86E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Cardboard\" under \"Packaging\" | Col: \"Input/Output\" | Snippet: \"Cardboard kg 1.00E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packed strawberries",
+      "aliases": [],
+      "locator": "Table 2 lifecycle inventory of the main inputs and outputs | Row: \"Packed strawberries\" under \"Packaging\" | Col: \"Input/Output\" | Snippet: \"Packed strawberries p 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Figure 1: IDEF diagrams of dried strawberries production | Anchor: bottom-left legend | Snippet: \"Diesel\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper59/paper.md",
+    "generated_at": "2026-03-07T00:49:27.281527",
+    "cache_path": "outputs/paper59/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "total_flows": 40,
+  "flows": [
+    {
+      "flow_name": "Pasture land",
+      "aliases": [
+        "Pasture land utilised for sheep"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Pasture land utilised for sheep\" | Col: \"Parameter and units\" / \"NSW (n = 34)\" | Snippet: \"Pasture land utilised for sheep\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "On-farm crop land",
+      "aliases": [
+        "On-farm crop land utilised for sheep"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"On-farm crop land utilised for sheep\" | Col: \"Parameter and units\" | Snippet: \"On-farm crop land utilised for sheep\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh year-1)",
+        "Electricity, high voltage (China)",
+        "Energy, machine wash",
+        "Energy, hand wash",
+        "Energy, dry cleaning",
+        "Energy, drying heated house"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Electricity (kWh year-1)\" | Col: \"Energy\" / \"NSW (n = 34)\" | Snippet: \"Electricity (kWh year-1) 7162\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (L year-1)",
+        "Diesel"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Diesel (L year-1)\" | Col: \"Energy\" | Snippet: \"Diesel (L year-1) 2747\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petrol",
+      "aliases": [
+        "Petrol (L year-1)",
+        "Petrol, unleaded"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Petrol (L year-1)\" | Col: \"Energy\" | Snippet: \"Petrol (L year-1) 2106\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Drinking water",
+      "aliases": [
+        "Drinking water including losses",
+        "Livestock drinking water"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Drinking water including losses (ML year-1)\" | Col: \"Water\" | Snippet: \"Drinking water including losses (ML year-1) 6.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Superphosphate",
+      "aliases": [
+        "Superphosphate (t year-1)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Superphosphate (t year-1)\" | Col: \"Fertiliser and soil conditioner\" | Snippet: \"Superphosphate (t year-1) 19\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime (t year-1)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Lime (t year-1)\" | Col: \"Fertiliser and soil conditioner\" | Snippet: \"Lime (t year-1) 3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Protein grains",
+      "aliases": [
+        "Protein grains (t year-1)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Protein grains (t year-1)\" | Col: \"Purchased feed\" | Snippet: \"Protein grains (t year-1) 36\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Veterinary products",
+      "aliases": [
+        "Veterinary products ($ expenditure year-1)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Veterinary products ($ expenditure year-1)\" | Col: \"Chemicals\" | Snippet: \"Veterinary products ($ expenditure year-1) 8651\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Herbicides",
+      "aliases": [
+        "Herbicides ($ expenditure year-1)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Herbicides ($ expenditure year-1)\" | Col: \"Chemicals\" | Snippet: \"Herbicides ($ expenditure year-1) 391\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport of farm inputs",
+      "aliases": [
+        "Transport of farm inputs (t km)"
+      ],
+      "locator": "Table 1 Farm and flock characteristics, inputs, flows, and outputs | Row: \"Transport of farm inputs (t km)\" | Col: \"Overheads\" | Snippet: \"Transport of farm inputs (t km) 2649\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Greasy wool",
+      "aliases": [
+        "Greasy wool (total kg greasy)",
+        "Greasy wool (i.e. wool prior to scouring)"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Greasy wool\" | Col: \"Material/process\" / \"Amount\" | Snippet: \"Greasy wool kg 1885.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water for wool processing",
+      "aliases": [
+        "Water, China wool processing, WSI region 0.6255"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Water, China wool processing, WSI region 0.6255\" | Col: \"Material/process\" | Snippet: \"Water, China wool processing, WSI region 0.6255 k L 219.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process steam",
+      "aliases": [
+        "Process steam"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Process steam\" | Col: \"Material/process\" | Snippet: \"Process steam kg 9547.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquefied petroleum gas",
+      "aliases": [
+        "LPG"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"LPG\" | Col: \"Material/process\" | Snippet: \"LPG kg 0.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light fuel oil",
+      "aliases": [
+        "Light fuel oil"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Light fuel oil\" | Col: \"Material/process\" | Snippet: \"Light fuel oil kg 1.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [
+        "Coal, combusted in industrial boiler"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Coal, combusted in industrial boiler\" | Col: \"Material/process\" | Snippet: \"Coal, combusted in industrial boiler kg 0.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging film, LDPE",
+      "aliases": [
+        "Packaging, LDPE, film"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Packaging, LDPE, film\" | Col: \"Material/process\" | Snippet: \"Packaging, LDPE, film kg 15.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other packaging",
+      "aliases": [
+        "Packaging, other"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Packaging, other\" | Col: \"Material/process\" | Snippet: \"Packaging, other kg 64.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transoceanic freight transport",
+      "aliases": [
+        "Transport, transoceanic freight ship Australia to China"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Transport, transoceanic freight ship Australia to China\" | Col: \"Material/process\" | Snippet: \"t km 16,080.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Articulated truck transport",
+      "aliases": [
+        "Transport, articulated truck—processing to port and port to retail"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Transport, articulated truck—processing to port and port to retail\" | Col: \"Material/process\" | Snippet: \"t km 1569.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Long haul truck transport",
+      "aliases": [
+        "Transport, truck, long haul (38 t)—farm to port"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Transport, truck, long haul (38 t)—farm to port\" | Col: \"Material/process\" | Snippet: \"t km 1131.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Industrial land occupation",
+      "aliases": [
+        "Land occupation, industrial area"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Land occupation, industrial area\" | Col: \"Material/process\" | Snippet: \"Land occupation, industrial area m2a 0.003\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Final garment",
+      "aliases": [
+        "Final garment kg 1000.0"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Final garment\" | Col: \"Product\" | Snippet: \"Final garment kg 1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool grease",
+      "aliases": [
+        "Wool grease",
+        "Wool grease (lanolin)"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Wool grease\" | Col: \"Product\" | Snippet: \"Wool grease kg 109.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool to woollen system",
+      "aliases": [
+        "Wool, transferred to woollen system"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Wool, transferred to woollen systemb\" | Col: \"Product\" | Snippet: \"Wool, transferred to woollen systemb kg 249.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool to recycling",
+      "aliases": [
+        "Wool, transferred to recycling"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Wool, transferred to recycling\" | Col: \"Product\" | Snippet: \"Wool, transferred to recycling kg 50.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater to treatment plant",
+      "aliases": [
+        "Water, to wastewater treatment plant"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Water, to wastewater treatment plant\" | Col: \"Waste\" | Snippet: \"Water, to wastewater treatment plant k l 186.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water emissions to air",
+      "aliases": [
+        "Water, emissions to air"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Water, emissions to air\" | Col: \"Waste\" | Snippet: \"Water, emissions to air k l 33.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool waste to landfill",
+      "aliases": [
+        "Wool, waste to landfill"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Wool, waste to landfill\" | Col: \"Waste\" | Snippet: \"Wool, waste to landfill kg 36.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge to compost or landfill",
+      "aliases": [
+        "Sludge, waste to compost or landfill"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Sludge, waste to compost or landfill\" | Col: \"Waste\" | Snippet: \"Sludge, waste to compost or landfill kg 600.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other non-wool waste to landfill",
+      "aliases": [
+        "Other non-wool derived waste to landfill"
+      ],
+      "locator": "Table 2 Major wool processing inputs, flows and outputs | Row: \"Other non-wool derived waste to landfill\" | Col: \"Waste\" | Snippet: \"Other non-wool derived waste to landfill kg 43.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water for machine washing",
+      "aliases": [
+        "Water per machine load"
+      ],
+      "locator": "Table 3 Inputs, flows, and outputs associated with woollen garment use and end-of-life disposal | Row: \"Water per machine load\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Water per machine load 46.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water for handwashing",
+      "aliases": [
+        "Water, handwash per kg washed"
+      ],
+      "locator": "Table 3 Inputs, flows, and outputs associated with woollen garment use and end-of-life disposal | Row: \"Water, handwash per kg washed\" | Col: \"Parameter\" | Snippet: \"Water, handwash per kg washed 12.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquid detergent",
+      "aliases": [
+        "Liquid detergent, per kg washed"
+      ],
+      "locator": "Table 3 Inputs, flows, and outputs associated with woollen garment use and end-of-life disposal | Row: \"Liquid detergent, per kg washed\" | Col: \"Parameter\" | Snippet: \"Liquid detergent, per kg washed kg 0.025\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled garment",
+      "aliases": [
+        "End of life, recycling",
+        "Recycled wool",
+        "Recycled garment"
+      ],
+      "locator": "Table 3 Inputs, flows, and outputs associated with woollen garment use and end-of-life disposal | Row: \"End of life, recycling\" | Col: \"Parameter\" | Snippet: \"End of life, recycling % 28.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Municipal solid waste",
+      "aliases": [
+        "End of life, municipal waste"
+      ],
+      "locator": "Table 3 Inputs, flows, and outputs associated with woollen garment use and end-of-life disposal | Row: \"End of life, municipal waste\" | Col: \"Parameter\" | Snippet: \"End of life, municipal waste % 71.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sheep meat",
+      "aliases": [
+        "Sheep meat"
+      ],
+      "locator": "Figure 1: Wool life cycle from cradle to grave showing major production stages and co-products | Anchor: text under \"Farming\" stage | Snippet: \"Sheep meat\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Woollen sweater",
+      "aliases": [
+        "woollen sweater",
+        "lightweight woollen sweater (pullover)",
+        "wool garment"
+      ],
+      "locator": "Section 2.1.1 Functional unit | Snippet: \"a unisex, lightweight woollen sweater (pullover) containing 300 g of fine Merino wool\" | Extra anchor: \"300-g wool\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper6/paper.md",
+    "generated_at": "2026-02-07T21:14:08.209518",
+    "cache_path": "outputs/paper6/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

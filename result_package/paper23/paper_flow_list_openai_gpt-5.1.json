@@ -1,0 +1,296 @@
+{
+  "total_flows": 37,
+  "flows": [
+    {
+      "flow_name": "Printed circuit board, 2-sided, lead-free, including mounting processes",
+      "aliases": [
+        "PCB,2-sided, 50 % SMT,50 % THT,lead-free,including mounting processes"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"PCB,2-sided, 50 % SMT,50 % THT,lead-free,including mounting processes\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"PCB,2-sided, 50 % SMT,50 % THT,lead-free,including mounting processes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Capacitors",
+      "aliases": [
+        "Capacitors (electrolyte,film or unspecified)"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Capacitors (electrolyte,film or unspecified)\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Capacitors (electrolyte,film or unspecified)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diodes",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Diodes\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Diodes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resistors",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Resistors\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Resistors\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transformers",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Transformers\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Transformers\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Integrated circuits",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Integrated circuits\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Integrated circuits\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transistors",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Transistors\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Transistors\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other electronic components",
+      "aliases": [
+        "Other components (active,passive or unspecified)"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Other components (active,passive or unspecified)\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Other components (active,passive or unspecified)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Steel\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastics",
+      "aliases": [
+        "Plastics; injection moulding",
+        "Plastics, injection moulding"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Plastics; injection moulding\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Plastics; injection moulding\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Connectors",
+      "aliases": [
+        "Connectors (65 % nylon 66,27 % copper,7% iron,1% tin)"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"LED array\" | Row: \"Connectors (65 % nylon 66,27 % copper,7% iron,1% tin)\" | Snippet: \"Connectors (65 % nylon 66,27 % copper,7% iron,1% tin)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light-emitting diodes",
+      "aliases": [
+        "Light-emitting diodes (16 pcs)"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"LED array\" | Row: \"Light-emitting diodes (16 pcs)\" | Snippet: \"Light-emitting diodes (16 pcs)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicone product",
+      "aliases": [
+        "Silicone product; thermoforming"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"LED array\" | Row: \"Silicone product; thermoforming\" | Snippet: \"Silicone product; thermoforming\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium (heatsink and reflector),processing",
+        "Aluminium parts"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Aluminium (heatsink and reflector),processing\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Aluminium (heatsink and reflector),processing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coating",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Coating\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Coating\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cable",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Cable\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Cable\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Row: \"Paper\" | Col: \"Rawmaterial,product or process input\" | Snippet: \"Paper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "YAG coating",
+      "aliases": [
+        "YAG (yttrium aluminium garnet) coating"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"Remote phosphor cover\" | Row: \"YAG (yttrium aluminium garnet) coating\" | Snippet: \"YAG (yttrium aluminium garnet) coating\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, French mix",
+      "aliases": [
+        "Electricity, French mix"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Rows: \"Electricity, French mix\" under \"Remote phosphor cover\" and \"Assembly\" | Snippet: \"Electricity, French mix\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium oxide",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"Remote phosphor cover\" | Row: \"Aluminium oxide\" | Snippet: \"Aluminium oxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic chemicals",
+      "aliases": [],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"Remote phosphor cover\" | Row: \"Organic chemicals\" | Snippet: \"Organic chemicals\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycling of cardboard packaging",
+      "aliases": [
+        "Recycling of the intermediary cardboard packages"
+      ],
+      "locator": "Table 1 Raw material and process inputs of the LED downlight luminaire manufacturing | Part: \"Waste treatment (packaging)\" | Row: \"Recycling of the intermediary cardboard packages\" | Snippet: \"Recycling of the intermediary cardboard packages\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for luminaire assembly",
+      "aliases": [
+        "0.03 kWh of electricity per luminaire",
+        "Electricity consumption in production process"
+      ],
+      "locator": "Heading: \"Manufacturing\" | Snippet: \"approximately 0.03 kWh of electricity per luminaire\" | Extra anchor: \"The luminaire assembly process is modelled on the basis of the energy consumption\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cardboard packaging for luminaire parts",
+      "aliases": [
+        "cardboard packages",
+        "cardboard used in the packaging of the luminaire parts"
+      ],
+      "locator": "Heading: \"Manufacturing\" | Snippet: \"The cardboard used in the packaging of the luminaire parts is estimated to total 114 g\" | Extra anchor: \"waste treatment in the manufacturing stage covers the transport and recycling of the cardboard packages\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cardboard packaging for final product",
+      "aliases": [
+        "package of the final product"
+      ],
+      "locator": "Heading: \"Manufacturing\" | Snippet: \"the package of the final product 210 g\" | Extra anchor: \"Packaging is modelled mainly as cardboard\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport of parts by lorry",
+      "aliases": [
+        "2 tkm by lorry"
+      ],
+      "locator": "Heading: \"Manufacturing\" | Snippet: \"a total of approximately 2 tkm by lorry\" | Extra anchor: \"Transport of parts is included in each part accordingly\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport of parts by transoceanic freight ship",
+      "aliases": [
+        "12 tkm by transoceanic freight"
+      ],
+      "locator": "Heading: \"Manufacturing\" | Snippet: \"12 tkm by transoceanic freight\" | Extra anchor: \"Transport of parts is included in each part accordingly\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Global transport by ship",
+      "aliases": [
+        "19000 km by ship"
+      ],
+      "locator": "Heading: \"Transport\" | Snippet: \"global transport is estimated to be 19000 km by ship\" | Extra anchor: \"default scenarios for the product environmental profile (PEP)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Global transport by lorry",
+      "aliases": [
+        "1000 km by lorry"
+      ],
+      "locator": "Heading: \"Transport\" | Snippet: \"19000 km by ship and 1000 km by lorry\" | Extra anchor: \"global transport is estimated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Intercontinental transport by lorry",
+      "aliases": [
+        "3500 km by lorry"
+      ],
+      "locator": "Heading: \"Transport\" | Snippet: \"the intercontinental transport 3500 km by lorry\" | Extra anchor: \"PEP,the global transport is estimated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Local transport by lorry",
+      "aliases": [
+        "1000 km by lorry (local transport)"
+      ],
+      "locator": "Heading: \"Transport\" | Snippet: \"local transport 1000 km by lorry\" | Extra anchor: \"PEP,the global transport is estimated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport for installation by lorry",
+      "aliases": [
+        "30 km by lorry"
+      ],
+      "locator": "Heading: \"Installation\" | Snippet: \"The transport is modelled as 30 km by lorry\" | Extra anchor: \"installation of the luminaire considers the transport and the final storage of the package materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Municipal solid waste deposition of packaging",
+      "aliases": [
+        "final waste disposal is modelled as municipal solid waste deposition"
+      ],
+      "locator": "Heading: \"Installation\" | Snippet: \"The final waste disposal is modelled as municipal solid waste deposition\" | Extra anchor: \"Transport and final storage of the package materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity consumption of luminaire in use",
+      "aliases": [
+        "The downlight luminaire consumes 19 W per hour",
+        "Electricity consumption based on use scenario"
+      ],
+      "locator": "Heading: \"Use\" | Snippet: \"The downlight luminaire consumes 19 W per hour\" | Extra anchor: \"The use of the luminaire is modelled on the basis of the energy consumption\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, French average mix",
+      "aliases": [
+        "French average mix",
+        "French electricity is modelled to be produced by nuclear power (77 %), hydropower (12 %), coal (4 %), natural gas (3 %), and oil (1 %), and imported (2 %)"
+      ],
+      "locator": "Heading: \"Use\" | Snippet: \"The French average mix is used for electricity production\" | Extra anchor: \"French electricity is modelled to be produced by nuclear power (77 %)...\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill disposal of luminaire",
+      "aliases": [
+        "landfill deposition",
+        "95 % of landfill",
+        "40 % of landfill"
+      ],
+      "locator": "Heading: \"End-of-Life\" | Snippet: \"The landfill disposal takes into account the transport of the waste and the deposition on the landfill\" | Extra anchor: \"current scenario is estimated to be 95 % of landfill and 5 % of recycling treatment\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling treatment of luminaire",
+      "aliases": [
+        "recycling treatment",
+        "5 % of recycling treatment",
+        "60 % of recycling treatment"
+      ],
+      "locator": "Heading: \"End-of-Life\" | Snippet: \"The recycling treatment includes the transport of the product from the point of use to the collection point\" | Extra anchor: \"prospective scenario includes 40 % of landfill and 60 % of recycling treatment\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper23/paper.md",
+    "generated_at": "2026-02-11T18:07:23.476273",
+    "cache_path": "outputs/paper23/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

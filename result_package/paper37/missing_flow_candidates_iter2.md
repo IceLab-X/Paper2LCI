@@ -1,0 +1,6 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Silicate Cement | Figure 2: mpactstaclis)ftgtcufacuga construction,and COD in infrastructure construction., bar chart "CADP: Infrastructure construction", segment label: "Silicate Cement 1%" | A1-A3 | | | not reported |
+| Ordinary subgrade | Section 4.2, paragraph 1: "...we compensate the change of the proportion of bridge, tunnel, and reinforced subgrade by accordingly decreasing or increasing the length of ordinary subgrade which has relatively less impact compared to other types of infrastructures." | A1-A3 | 0.4 | % of route length | Derived from Section 4.2, paragraph 1: "we compensate the change of the proportion of bridge, tunnel, and reinforced subgrade by accordingly decreasing or increasing the length of ordinary subgrade...". Calculation: 100% - 80.4% (bridge baseline) - 1.2% (tunnel baseline) - 18% (reinforced subgrade baseline) = 0.4%. Evidence for baselines is also in Section 4.2, paragraph 1. |

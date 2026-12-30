@@ -1,0 +1,220 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Fossil fuels",
+      "aliases": [],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Fossil fuels\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Fossil fuels\" \"MJ\" \"0.08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical fertilizer, urea",
+      "aliases": [
+        "Chemical fertilizer (urea)"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Chemical fertilizer (urea)\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Chemical fertilizer (urea)\" \"kg\" \"0.34 (±1.0)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic fertilizer, cow manure",
+      "aliases": [
+        "Organic fertilizer (cow manure)"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Organic fertilizer (cow manure)\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Organic fertilizer (cow manure)\" \"kg\" \"14.93 (±5.4)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pesticides, unspecified",
+      "aliases": [
+        "Pesticides (unspecified)"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Pesticides (unspecified)\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Pesticides (unspecified)\" \"kg\" \"0.04 (±0.02)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Land use",
+      "aliases": [],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Land use\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Land use\" \"m²\" \"39.85 (±77.40)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene bags",
+      "aliases": [
+        "PE bags"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"PE bags\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"PE bags\" \"kg\" \"0.001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption",
+      "aliases": [],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Row: \"Water consumption\" | Col: \"Unit\" / \"Median (SD)\" | Snippet: \"Water consumption\" \"m\" \"0.26\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, coffee processing",
+      "aliases": [
+        "Energy use"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Coffee processing\" | Row: \"Energy use\" | Snippet: \"Energy use\" \"kWh\" \"0.26\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging materials, primary and tertiary",
+      "aliases": [
+        "Packaging (primary and tertiary)"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Coffee processing\" | Row: \"Packaging (primary and tertiary)\" | Snippet: \"Packaging (primary and tertiary)\" \"kg\" \"0.23\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport distance",
+      "aliases": [
+        "Lorry distance"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Transport\" | Row: \"Lorry distance\" | Snippet: \"Lorry distance\" \"km\" \"579\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight flight distance",
+      "aliases": [],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Transport\" | Row: \"Freight flight distance\" | Snippet: \"Freight flight distance\" \"km\" \"7257\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sea freight distance",
+      "aliases": [
+        "Sea freight distance Outputs"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Transport\" | Row: \"Sea freight distance Outputs\" | Snippet: \"Sea freight distance Outputs\" \"km\" \"15,840\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic residues from coffee cultivation",
+      "aliases": [
+        "Organic residues Coffee processing"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Coffee cultivation\" under Outputs | Row: \"Organic residues Coffee processing\" | Snippet: \"Organic residues\" \"kg\" \"9.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Green coffee beans",
+      "aliases": [],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Coffee husks used as tea\" | Row: \"Green coffee beans\" | Snippet: \"Green coffee beans\" \"kg\" \"2.42\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Defect or low-quality green coffee beans",
+      "aliases": [
+        "Defect/low-quality coffee beans"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Coffee husks used as tea\" | Row: \"Defect/low-quality coffee\" / \"beans\" | Snippet: \"Defect/low-quality coffee\" \"kg\" \"0.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coffee cherries yield",
+      "aliases": [
+        "Yield,coffee cherries"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Farm characteristics\" | Row: \"Yield,coffee cherries\" | Snippet: \"Yield,coffee cherries\" \"kg/ha/year\" \"3030 (±3999)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Green coffee yield",
+      "aliases": [
+        "Yield, green coffee"
+      ],
+      "locator": "Table 1 Summary of life cycle inventory for 1 kg of green Arabica coffee | Section: \"Farm characteristics\" | Row: \"Yield, green coffee\" | Snippet: \"Yield, green coffee\" \"kg/ha/year\" \"398.05 (±392.63)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coffee seeds",
+      "aliases": [
+        "seeds"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Nursery\" | Snippet: label \"seeds\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water for nursery",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Nursery\" | Snippet: label \"water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fertilizers and pesticides",
+      "aliases": [
+        "fertilizers & pesticides"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Nursery\" and \"Cultivation\" | Snippet: label \"fertilizers & pesticides\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sand and soil",
+      "aliases": [
+        "sand & soil"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Nursery\" | Snippet: label \"sand & soil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Plastic bags",
+      "aliases": [
+        "plastic bag"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Nursery\" | Snippet: label \"plastic bag\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Groundwater for irrigation",
+      "aliases": [
+        "ground & surface water"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Cultivation\" | Snippet: label \"ground & surface water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Energy for irrigation",
+      "aliases": [
+        "energy for irrigation"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Cultivation\" | Snippet: label \"energy for irrigation\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Packaging materials for cultivation",
+      "aliases": [
+        "packaging"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: left-side input arrows to \"Cultivation\" | Snippet: label \"packaging\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Coffee husks",
+      "aliases": [
+        "coffee cascara",
+        "coffee husks used as tea"
+      ],
+      "locator": "Figure 1: System boundaries of this study | Anchor: right-side outputs from \"Milling\" / \"Sorting\" | Snippet: label \"coffee cascara\"; plus text Section 2.2.2 Snippet: \"The coffee husk is sold in the local market for tea\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity use in Yemen, processing",
+      "aliases": [
+        "Electricity use Yemen",
+        "electricity use by the milling and sorting machines"
+      ],
+      "locator": "Figure 3: Results on impacts on climate change, per activity | Anchor: legend entry \"Electricity use Yemen\" | Snippet: \"Electricity use Yemen\"; plus text Section 3.1 Snippet: \"milling and sorting machines,which consume 0.26 kWh/kg green coffee beans\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper36/paper.md",
+    "generated_at": "2026-03-01T13:19:00.590434",
+    "cache_path": "outputs/paper36/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

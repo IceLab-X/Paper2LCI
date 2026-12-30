@@ -1,0 +1,223 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Volatile organic compounds'",
+      "issue": "The generic flow 'Volatile organic compounds' from sintering/ceramic processes is not represented; only VOC from photoimaging and PCB assembly are included.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Volatile organic compounds' | Locator: Table 1 sections b and c, and Section 5.1 paragraph 3 'the remainder as volatile organic compounds'",
+      "suggested_fix": "Add a separate row for 'Volatile organic compounds (from sintering)' under A3, with module rationale referencing Section 5.1 paragraph 3; quantity can be left blank if not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water'",
+      "issue": "The generic 'Water' flow from Figure 3 (multiple process inputs) is not explicitly listed; only 'Water, deionized' and some specific water uses are captured.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Water' | Locator: Figure 3 'Overview of the DCB manufacturing steps' with multiple input arrows labeled 'Water'",
+      "suggested_fix": "Add one or more A3 rows for 'Water' (e.g., for slurry mixing, cleaning, UV developing) with rationale referencing Figure 3; leave quantities blank if not specified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cleaning liquid'",
+      "issue": "'Cleaning liquid' used in PCB and power module processes (Figures 1 and 4) is not fully covered; only 'Cleaning liquid, conc.' from Table 1c is present.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Cleaning liquid' | Locator: Figure 4 'The power module assembly' arrows into 'Pre-solder ultrasonic cleaning' and 'Stencil printing and cleaning'",
+      "suggested_fix": "Add A3 rows for 'Cleaning liquid (for pre-solder ultrasonic cleaning)' and 'Cleaning liquid (for stencil printing and cleaning)' with evidence from Figure 4; quantities may be left blank if not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solder paste, lead-free' (figure-level)",
+      "issue": "The generic 'Solder paste' input from Figures 1 and 4 is not explicitly linked; only 'Solder paste, lead-free' for PCB assembly from Table 1c is included.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Solder paste' | Locator: Figure 1 'Overview of the technical system boundaries' and Figure 4 'The power module assembly' arrows labeled 'Solder paste'",
+      "suggested_fix": "Add an A3 row 'Solder paste (for power module soldering dataset)' with rationale from Figure 4 and Section 5.3; if composition is assumed same as PCB paste, note that in rationale."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chips'",
+      "issue": "The generic 'Chips' input from Figure 1 is not explicitly represented; only 'IGBT chips' are listed, which may not cover all chip types implied by the figure.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Chips' | Locator: Figure 1 input arrow labeled 'Chips' into 'Power module assembly'",
+      "suggested_fix": "Clarify whether 'Chips' in Figure 1 are exclusively IGBT chips. If yes, document this in the A1 IGBT chips row rationale; if not, add a separate A1 row 'Other chips' with Figure 1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper, slab'",
+      "issue": "'Copper, slab' as upstream material for copper processing (Figure 2) is not represented in the extracted tables.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Copper, slab' | Locator: Figure 2 'Production activities for copper' left-hand labels 'Copper, slab'",
+      "suggested_fix": "Add an A1 row 'Copper, slab' as the upstream raw material for copper products, with rationale referencing Figure 2 and Section 4.1; quantity can be left blank."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pure copper wire'",
+      "issue": "'Pure copper wire' output from copper processing (Figure 2) is not listed as a flow, though it is a distinct semi-finished product.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Pure copper wire' | Locator: Figure 2 right-hand output label 'Pure copper wire'",
+      "suggested_fix": "Add an A1 row 'Pure copper wire' as a semi-processed copper product, with rationale from Figure 2; leave quantity blank if not specified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Bus bar shapes'",
+      "issue": "'Bus bar shapes' from Figure 2 are not explicitly represented; only 'Laminated bus bar' appears as a component.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Bus bar shapes' | Locator: Figure 2 right-hand illustration label 'Bus bar shapes'",
+      "suggested_fix": "Add an A1 row 'Bus bar shapes' as intermediate copper parts feeding laminated bus bar production, with evidence from Figure 2 and Section 4.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Contacts'",
+      "issue": "Copper 'Contacts' from Figure 2 are not listed as separate flows, though they are distinct copper products.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Contacts' | Locator: Figure 2 right-hand illustration label 'Contacts'",
+      "suggested_fix": "Add an A1 row 'Contacts' as semi-finished copper parts, with rationale from Figure 2; quantities can remain unspecified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plates and foils'",
+      "issue": "'Plates and foils' from Figure 2 are not explicitly listed; only 'Copper foils' appear later for DCB, but the generic category is missing.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Plates and foils' | Locator: Figure 2 right-hand illustration label 'Plates and foils'",
+      "suggested_fix": "Either (a) add an A1 row 'Plates and foils' as generic copper semi-finished products, or (b) explicitly state in the 'Copper foils' row rationale that it covers the 'Plates and foils' category from Figure 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyphenylene sulfide powder'",
+      "issue": "The PPS powder used for plastic frame and lid molding is not explicitly listed as a flow; only the molded plastic parts and 'hard nylon spacers'/'soft silicone rubber o-rings' are included.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Polyphenylene sulfide powder' | Locator: Section 4.2 'polyphenylene sulfide (PPS) powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide'",
+      "suggested_fix": "Add an A1 row 'Polyphenylene sulfide (PPS) powder' as a raw material for molded plastic parts, with rationale from Section 4.2; quantity can be left blank."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glass fiber'",
+      "issue": "'Glass fiber' used in PPS molding is not represented as a separate flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Glass fiber' | Locator: Section 4.2 'PPS powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide'",
+      "suggested_fix": "Add an A1 row 'Glass fiber' as an ingredient to molded plastic parts, with rationale from Section 4.2; leave quantity blank if not specified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diantimony trioxide'",
+      "issue": "'Diantimony trioxide' as flame retardant is not listed; only 'Antimony metal' approximation is included.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Diantimony trioxide' | Locator: Section 4.2 'a small amount of flame retardant diantimony trioxide' and note on approximation with antimony metal",
+      "suggested_fix": "Add an A1 row 'Diantimony trioxide (approximated by antimony metal)' with rationale explaining the approximation per Section 4.2; link to 'Antimony metal' row if desired."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene terephthalate foils'",
+      "issue": "PET foils for laminated bus bar are not explicitly listed as flows.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Polyethylene terephthalate foils' | Locator: Section 4.2 'Extrusion is used for making the PET (polyethylene terephthalate) foils of the laminated bus bar'",
+      "suggested_fix": "Add an A1 row 'Polyethylene terephthalate (PET) foils' as input to laminated bus bar, with rationale from Section 4.2 and Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nylon spacers'",
+      "issue": "Generic 'Nylon spacers' flow from text is only partially covered by 'hard nylon spacers'; the alias mapping is not explicit in the table.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Nylon spacers' | Locator: Section 4.2 'hard nylon spacers'",
+      "suggested_fix": "Clarify in the existing A1 'hard nylon spacers' row that it covers the 'Nylon spacers' flow from the paper_flow_list, or rename the flow to 'Nylon spacers (hard)' to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silicone rubber o-rings and gland seals'",
+      "issue": "The combined flow 'Silicone rubber o-rings and gland seals' is only partially represented as 'soft silicone rubber o-rings'; gland seals are not mentioned.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Silicone rubber o-rings and gland seals' | Locator: Section 4.2 'soft silicone rubber o-rings and gland seals'",
+      "suggested_fix": "Rename the existing A1 row to 'Silicone rubber o-rings and gland seals' and note in the rationale that both components are covered, per Section 4.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Thermal interface material' (components)",
+      "issue": "The composite 'Thermal interface material' is listed, but its constituent materials aluminum oxide, zinc oxide, and silicone oil (as part of TIM) are not linked to that flow; only generic aluminum oxide appears elsewhere.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Thermal interface material' and components | Locator: Section 6.2 'a mix of aluminum oxide, zinc oxide, and silicone oil'",
+      "suggested_fix": "Ensure that separate A1 rows for 'Aluminum oxide', 'Zinc oxide', and 'Silicone oil' are present and cross-referenced in the 'Thermal interface material' row rationale as its composition."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyurethane lacquer'",
+      "issue": "'Polyurethane lacquer' used as conformal coating on PCBs is not listed as a separate flow; only generic coating chemicals are present.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Polyurethane lacquer' | Locator: Section 6.1 'a polyurethane lacquer or a silicone coating is applied'",
+      "suggested_fix": "Add an A3 row 'Polyurethane lacquer (conformal coating)' with rationale from Section 6.1; quantity can be left blank if not quantified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silicone coating'",
+      "issue": "'Silicone coating' alternative to polyurethane lacquer is not represented as a flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Silicone coating' | Locator: Section 6.1 'a polyurethane lacquer or a silicone coating is applied'",
+      "suggested_fix": "Add an A3 row 'Silicone coating (conformal coating)' with rationale from Section 6.1; leave quantity blank if not specified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Flux'",
+      "issue": "The 'flux' component of solder paste is not listed as a separate flow, though its composition is described in the text.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Flux' | Locator: Section 6.1 'The paste is a mixture of solder metal alloy powder and \"flux\" with the role to remove impurities'",
+      "suggested_fix": "Add an A3 row 'Flux (in solder paste)' with rationale from Section 6.1, noting that it is 11% of the paste and composed of denatured alcohol and natural rosin."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Denatured alcohol'",
+      "issue": "'Denatured alcohol' as part of flux is not represented as a separate flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Denatured alcohol' | Locator: Section 6.1 'flux of no-clean type is used at Aros (with 45% denatured alcohol and 55% natural rosin)'",
+      "suggested_fix": "Add an A3 row 'Denatured alcohol (in flux)' with rationale from Section 6.1; quantity can be derived proportionally from solder paste if desired or left blank."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural rosin'",
+      "issue": "'Natural rosin' as part of flux is not listed as a separate flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Natural rosin' | Locator: Section 6.1 '45% denatured alcohol and 55% natural rosin'",
+      "suggested_fix": "Add an A3 row 'Natural rosin (in flux)' with rationale from Section 6.1; quantity may be left unspecified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lead-free Sn95.5Ag3.9Cu0.6 solder'",
+      "issue": "The specific solder alloy composition is not represented as a separate flow; only 'Solder paste, lead-free' is listed.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Lead-free Sn95.5Ag3.9Cu0.6 solder' | Locator: Section 6.1 'modeled to consist of 89% lead-free Sn95.5Ag3.9Cu0.6 solder and 11% flux'",
+      "suggested_fix": "Add an A3 row 'Lead-free Sn95.5Ag3.9Cu0.6 solder' with rationale from Section 6.1, and clarify its relation to the 'Solder paste, lead-free' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyurethane potting resin'",
+      "issue": "'Polyurethane potting resin' used in DC link capacitor fabrication is not listed as a flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Polyurethane potting resin' | Locator: Section 3.2 'sealed with a polyurethane potting resin'",
+      "suggested_fix": "Add an A1 row 'Polyurethane potting resin' as a material input to DC link capacitor production, with rationale from Section 3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polypropylene dielectric films'",
+      "issue": "'Polypropylene dielectric films' used in DC link capacitors are not represented as flows.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Polypropylene dielectric films' | Locator: Section 3.2 'stacking or rolling polypropylene dielectric films with a layer of metal'",
+      "suggested_fix": "Add an A1 row 'Polypropylene dielectric films' as a raw material for DC link capacitors, with rationale from Section 3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminum electrode material'",
+      "issue": "The 'Aluminum electrode material' vacuum-deposited on films is not listed as a separate flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Aluminum electrode material' | Locator: Section 3.2 'a thin layer of electrode material, aluminum or zinc, is vacuum deposited on one side'",
+      "suggested_fix": "Add an A1 row 'Aluminum electrode material (vacuum deposited)' with rationale from Section 3.2; quantity can be left blank."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc electrode material'",
+      "issue": "'Zinc electrode material' alternative to aluminum is not represented as a flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Zinc electrode material' | Locator: Section 3.2 'electrode material, aluminum or zinc, is vacuum deposited'",
+      "suggested_fix": "Add an A1 row 'Zinc electrode material (vacuum deposited)' with rationale from Section 3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tin-copper spray metal'",
+      "issue": "'Tin-copper spray metal' used on capacitor end faces is not listed as a flow.",
+      "paper_locator": "Paper-reported Flow List | Flow Name='Tin-copper spray metal' | Locator: Section 3.2 'sprayed with a metal, for example, a tin-copper mixture'",
+      "suggested_fix": "Add an A1 row 'Tin-copper spray metal' as a material input to DC link capacitor fabrication, with rationale from Section 3.2."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows correspond to concepts present in the paper text, Table 1, or Figures 1–4; no fabricated flow concepts were found, so groundedness score is 5.\n\nConsistency: Stage/module assignments follow the Universal LCA Taxonomy well. Purchased components and upstream materials are consistently assigned to A1; on-site manufacturing, processing, energy, emissions, and wastes are assigned to A3. No clear misclassifications (e.g., A2/A4 transport, B-stage use, or C-stage EoL) are present, so consistency is scored 5.\n\nAccuracy: All quantified entries taken from Table 1 and Section 5.1 match the reported magnitudes and units (e.g., 22 g HCl per m², 16 kg deionized water, 1010 g gold, 0.7 kWh electricity, 21 kWh/m² sintering energy). The interpretation of '16 dm' as 16 dm³ is reasonable and explicitly documented. No unit or value mismatches were detected in spot checks, so accuracy is scored 5.\n\nTraceability: Most rows provide clear references to specific sections, paragraphs, Table 1 rows/columns, or Figures, making verification straightforward. Some figure-based flows are referenced only generically as 'Figure 3' or 'Figure 4' without specifying the exact box/arrow, and many unquantified flows have 'not reported' without further locator detail. This slightly reduces traceability, leading to a score of 4.\n\nCoverage: Of the 89 frozen-list flows, a substantial majority are represented in the extracted tables, but around 20–25 are missing or only partially mapped (as detailed in the critique_list). This corresponds to a small-to-moderate fraction of missing flows, so coverage is scored 4.",
+  "metadata": {
+    "paper_name": "paper100",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper100/refined_tables.md",
+    "paper_md_path": "outputs/paper100/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 189997,
+    "response_length": 17567,
+    "images_count": 4,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper100/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 89
+  }
+}

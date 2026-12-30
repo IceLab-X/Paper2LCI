@@ -1,0 +1,14 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Clothing accessories (e.g. buttons, zippers etc.) | Figure 1: System boundary., list "Outside of system boundary", bullet point: "Clothing accessories (e.g. buttons, zippers etc.)" | A1 | | | not reported |
+| Packaging of apparel | Figure 1: System boundary., list "Outside of system boundary", bullet point: "Packaging of apparel" | A3 | | | not reported |
+| Product care label and other labels | Figure 1: System boundary., list "Outside of system boundary", bullet point: "Product care label and other labels" | A3 | | | not reported |
+| cottonseed | Table 1, row "Allcation: Since cotton production is a multi-output process (coton and cottn seeds),the physical mass allcation of 6O% for cottonseed and 40% for cotton was applied in databases (Wernet et al.,2016)", column "Data" | A1 | 2.1 | kg | Calculation: (1.4 kg / 0.40) * 0.60 = 2.1 kg. Evidence: `Figure 1: System boundary., Sub-process box "Raw fiber production": "- cotton knit T-shirt (1.4 kg conventional cotton fiber)"` and `Table 1, row "Allcation...", column "Data", cell text: "physical mass allcation of 6O% for cottonseed and 40% for cotton"` |
+| Air emissions (Apparel production) | Table 1, row "Air and water emissions: Calculated (The Organisation for Economic Co-operation and Development, 2004, Yuan et al.,2013,Intergovernmental Panel on Climate Change,2006,NPI,1999, Moazzem et al.,2018)", column "Data", under section "Apparel production" | A3 | | | not reported |
+| Water emissions (Apparel production) | Table 1, row "Air and water emissions: Calculated (The Organisation for Economic Co-operation and Development, 2004, Yuan et al.,2013,Intergovernmental Panel on Climate Change,2006,NPI,1999, Moazzem et al.,2018)", column "Data", under section "Apparel production" | A3 | | | not reported |
+| Phosphorus compounds | Section 3.1.5, paragraph 1: "Phosphorus, potassium and nitrogen compounds of the fertilizer and pesticides are mainly contributing FEP." | A1 | | | not reported |
+| Potassium compounds | Section 3.1.5, paragraph 1: "Phosphorus, potassium and nitrogen compounds of the fertilizer and pesticides are mainly contributing FEP." | A1 | | | not reported |
+| Nitrogen compounds | Section 3.1.5, paragraph 1: "Phosphorus, potassium and nitrogen compounds of the fertilizer and pesticides are mainly contributing FEP." | A1 | | | not reported |
+| Detergent production | Table 1, row "Detergent production", column "Data", cell text: "Detergent production inventory (Saouter and Hoof,2002)" | B2 | | | not reported |

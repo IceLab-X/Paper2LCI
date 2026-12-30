@@ -1,0 +1,426 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Primary energy'",
+      "issue": "Flow 'Primary energy' appearing as an input at system boundary is not represented in any extracted table.",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | left-side label | snippet 'Primary Energy'",
+      "suggested_fix": "Add a flow row for 'Primary energy' (e.g. upstream energy inputs) with appropriate module(s) and evidence from Figure 1 and related text, or explicitly note that it is not quantified in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water' (system boundary)",
+      "issue": "System-boundary input flow 'Water' is not present in the extracted tables (the only water-related row is specific to catalyst production, not the generic boundary flow).",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | left-side label | snippet 'Water'",
+      "suggested_fix": "Include a generic 'Water' input flow for the life cycle where applicable, or clarify in the table notes that this boundary flow is not quantified in the inventory."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Virgin metals'",
+      "issue": "'Virgin metals and other materials' at the system boundary are not represented as a flow in the extracted tables (only specific metals/materials are listed).",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | left-side label | snippet 'Virgin metals and other materials'",
+      "suggested_fix": "Add a high-level flow 'Virgin metals and other materials' or ensure that all major virgin metal categories implied by this boundary term are explicitly listed and cross-referenced to Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste materials'",
+      "issue": "Output flow 'Waste materials' from the system boundary is not represented in any extracted table.",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | right-side arrows | snippet 'Waste materials'",
+      "suggested_fix": "Add a generic 'Waste materials' output flow (e.g. for manufacturing and EoL waste) with appropriate module(s), or document explicitly that this boundary flow is not quantified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air'",
+      "issue": "The generic output flow 'Emissions to air' is not represented in the extracted tables.",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | right-side label | snippet 'Emission to air water soil'",
+      "suggested_fix": "Add a generic 'Emissions to air' flow (or a grouped emissions row) with a reference to Figure 1 and any supporting inventory tables, or clarify that emissions are handled only at impact-assessment level."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water'",
+      "issue": "'Emissions to water' as part of the boundary term 'Emission to air water soil' is not covered by any extracted flow (the specific 'Wastewater' row is limited to catalyst production).",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | right-side label | snippet 'Emission to air water soil'",
+      "suggested_fix": "Include a generic 'Emissions to water' flow or clearly state that such emissions are not inventoried explicitly but only via background datasets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to soil'",
+      "issue": "Generic boundary flow 'Emissions to soil' is not represented in the extracted tables.",
+      "paper_locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | right-side label | snippet 'Emission to air water soil'",
+      "suggested_fix": "Add a generic 'Emissions to soil' flow or document that soil emissions are not explicitly inventoried in the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel cell vehicle'",
+      "issue": "The overall product 'Fuel cell vehicle' (PEMFC Vehicle) is not listed as a flow or product in the extracted tables.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | top node | snippet 'PEMFC Vehicle'",
+      "suggested_fix": "Add a top-level product flow 'Fuel cell vehicle' with its total mass or functional unit linkage, referencing Figure 2 and Section 2.3.1.1–2.3.1.11."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel cell system'",
+      "issue": "The aggregate 'Fuel cell system' (PEMFC SYSTEM) is not explicitly represented as a flow; only its subcomponents are listed.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | central node | snippet 'PEMFC SYSTEM'",
+      "suggested_fix": "Add a row for 'Fuel cell system' as an assembly-level flow, with a note that subcomponents are detailed separately, referencing Figure 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel cell stack'",
+      "issue": "The specific flow 'Fuel cell stack' (PEMFC stack) is not present; only 'PEMFC stack' mass is given but not explicitly linked to the frozen-list name.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | middle node | snippet 'PEMFC stack'",
+      "suggested_fix": "Ensure that the existing 'PEMFC stack' row is clearly mapped to the frozen-list flow 'Fuel cell stack' (e.g. by adding an alias or note) so coverage is explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel cell'",
+      "issue": "Individual 'Fuel cell' (PEMFC cell) is not clearly mapped to the frozen-list flow; there is a 'PEMFC cell' row but it lacks quantity and explicit linkage.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | node under PEMFC stack | snippet 'PEMFC cell'",
+      "suggested_fix": "Augment the existing 'PEMFC cell' row with a clear alias to 'Fuel cell' and, if possible, a quantity (e.g. number of cells), referencing Figure 2 and Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gas diffusion layer'",
+      "issue": "The generic flow 'Gas diffusion layer' is not explicitly covered; only 'Anode GDL' and 'Cathode GDL' appear without a parent mapping.",
+      "paper_locator": "Table 3: Thickness and weight for each components of the fuel cell (baseline scenario) | rows 'Anode GDL' and 'Cathode GDL' | snippet 'Gas Diffusion Layer (GDL)'",
+      "suggested_fix": "Add a parent flow 'Gas diffusion layer' and link the existing anode/cathode GDL rows as sub-items, or note in the table that these two rows together represent the GDL flow from the paper."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coolant gaskets'",
+      "issue": "The frozen list includes 'Coolant gaskets', but the extracted tables only have a generic 'Gasket' row without clarifying that it corresponds to coolant gaskets.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | child of PEMFC cell | snippet 'Coolant gaskets' and Table 3 row 'Gasket'",
+      "suggested_fix": "Rename or annotate the 'Gasket' row as 'Coolant gaskets' (or 'Gasket (coolant)') to make the mapping explicit to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Battery'",
+      "issue": "The frozen list flow 'Battery' is not directly present; the table uses 'Li-ion battery' but does not explicitly map it as the vehicle battery component from Figure 2.",
+      "paper_locator": "Figure 2: PEMFC vehicle components and hierarchy | rightmost node | snippet 'Battery' and Section 2.3.1.10 | snippet 'Li-ion battery installed on board'",
+      "suggested_fix": "Clarify that the 'Li-ion battery' row corresponds to the frozen-list 'Battery' flow, e.g. by adding 'Battery (Li-ion)' as the flow name or listing 'Battery' as an alias."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electric motor' (use-phase electricity)",
+      "issue": "The frozen list includes 'Electricity' as an operational energy flow for the BEV, but no corresponding electricity use flow is present in the extracted tables (only manufacturing electricity).",
+      "paper_locator": "Section 2.5 Life cycle inventory: the BEV | snippet 'electric energy needed to drive 1 km was assumed equal to 0.56 MJ/km'",
+      "suggested_fix": "Add a B6-stage flow for 'Electricity' consumption for the BEV use phase, with quantity derived from 0.56 MJ/km and 150,000 km, referencing Section 2.5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nafion membrane'",
+      "issue": "The specific material flow 'Nafion membrane' (dispersion cast membrane NRE-211) is not listed; only a generic 'Membrane' component is present without material detail.",
+      "paper_locator": "Section 2.3.1.2 Membrane | snippet 'dispersion cast membrane NRE-211' and 'Nafion is prepared via the copolymerisation'",
+      "suggested_fix": "Add a material flow 'Nafion membrane (NRE-211)' under the membrane component, with composition evidence from Section 2.3.1.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Perfluorosulfonic acid polymer'",
+      "issue": "PFSA polymer used in the membrane is not represented as a separate material flow in the extracted tables.",
+      "paper_locator": "Section 2.3.1.2 Membrane | snippet 'nearly all of the commercially available membranes for PEMFCs are based on perfluorosulfonic acid (PFSA) membranes'",
+      "suggested_fix": "Include a material flow 'Perfluorosulfonic acid polymer (PFSA)' associated with membrane production, referencing Section 2.3.1.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tetrafluoroethylene'",
+      "issue": "TFE monomer used in Nafion and PTFE production is not listed as a separate flow.",
+      "paper_locator": "Section 2.3.1.2 Membrane | snippet 'copolymerisation ... with tetrafluoroethylene (TFE)' and Section 2.3.1.3 | snippet 'TFE production is available in Ecoinvent 3.1'",
+      "suggested_fix": "Add a raw material flow 'Tetrafluoroethylene (TFE)' used in Nafion/PTFE production, with evidence from Sections 2.3.1.2–2.3.1.3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfuric acid'",
+      "issue": "Sulphuric acid used in the Nafion proxy is not represented as a flow.",
+      "paper_locator": "Section 2.3.1.2 Membrane | snippet '57.4 wt% TFE and 42.6 wt% sulphuric acid'",
+      "suggested_fix": "Add a raw material flow 'Sulfuric acid' for membrane production, referencing Section 2.3.1.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='High density polyethylene' (membrane proxy)",
+      "issue": "HDPE used as an alternative proxy for Nafion is not listed as a separate flow in the tables.",
+      "paper_locator": "Section 2.3.1.2 Membrane | snippet 'An alternative proxy based on high density polyethylene (HDPE) production is analysed'",
+      "suggested_fix": "Include a material flow 'High density polyethylene (HDPE)' associated with the alternative membrane scenario, even if unquantified, with a note referencing Section 2.3.1.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyacrylonitrile'",
+      "issue": "Although PAN is mentioned in the narrative, there is no explicit PAN material flow row in the extracted tables (only 'Polyacrylonitrile (PAN)' appears once near the end without quantity or clear linkage).",
+      "paper_locator": "Section 2.3.1.3 Gas diffusion layer | snippet 'a process based on polyacrylonitrile (PAN) as a precursor was modelled'",
+      "suggested_fix": "Ensure that the existing 'Polyacrylonitrile (PAN)' row is clearly linked to GDL production and, if possible, provide a quantity based on carbon fibre mass and precursor yield."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon fibre'",
+      "issue": "The frozen list includes 'Carbon fibre', but the extracted tables only have 'Carbon fibres' as a generic A1 flow without quantity or explicit linkage to GDL and tank inventories.",
+      "paper_locator": "Section 2.3.1.3 Gas diffusion layer | snippet 'Carbon cloth is made from carbon fibres' and Section 2.3.1.9 | snippet 'carbon fiber-resin (CF) composite-wrapped single tank system'",
+      "suggested_fix": "Augment the 'Carbon fibres' row with quantities for both GDL and hydrogen tank applications, referencing Sections 2.3.1.3 and 2.3.1.9."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polytetrafluoroethylene'",
+      "issue": "PTFE is mentioned as a coating/binder but the extracted tables only have a generic 'Polytetrafluoroethylene (PTFE)' row without quantity or clear linkage to GDL and MPL.",
+      "paper_locator": "Section 2.3.1.3 Gas diffusion layer | snippet 'coated with polytetrafluoroethylene (PTFE)' and 'PTFE production is based on the polymerisation of a tetrafluoroethylene (TFE) solution'",
+      "suggested_fix": "Provide quantities for PTFE used in GDL and MPL, or at least link the existing PTFE row explicitly to these components with references to Section 2.3.1.3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon black'",
+      "issue": "The frozen list includes 'Carbon black', but the extracted tables only have a generic 'Carbon black' A1 row without quantity or explicit association to MPL and catalyst ink.",
+      "paper_locator": "Section 2.3.1.3 Gas diffusion layer | snippet '5 wt% of carbon black for the MPL layer' and Section 2.3.1.4 | snippet '9 wt% carbon black (Vulcan)'",
+      "suggested_fix": "Add quantities for carbon black used in MPL and catalyst ink, or at least cross-reference the existing row to both uses with citations from Sections 2.3.1.3–2.3.1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Potassium hydroxide'",
+      "issue": "KOH is in the frozen list but only appears as a generic A1 row without quantity or explicit linkage to the base preparation step in Figure 3.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'Potassium hydroxide is added to hot water to produce 1 M KOH' and Figure 3: Pt on carbon support production process | base preparation box",
+      "suggested_fix": "Quantify KOH consumption per g Pt/C using Figure 3 and Section 2.3.1.4, or clearly state that it is unquantified but included qualitatively."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water' (catalyst section)",
+      "issue": "The frozen list has a separate 'Water' flow for catalyst production; the extracted tables only include 'Water (for catalyst production)' as an A3 utility without quantity.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'Potassium hydroxide is added to hot water' and '6.5 wt% DI water'",
+      "suggested_fix": "Provide at least an estimated quantity for water used in base preparation and catalyst ink, or clarify that it is not quantified but conceptually included."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon support'",
+      "issue": "'Carbon support' for the catalyst is in the frozen list but not explicitly represented; only generic 'Carbon black' and 'Carbon fibres' rows exist.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'To this, carbon is added and the mixture is stirred' and Figure 3 | input 'Carbon 5:250 (g of carbon to ml of reduction agent)'",
+      "suggested_fix": "Add a distinct material flow 'Carbon support' (e.g. carbon black support) for the Pt/C catalyst, with linkage to Figure 3 and Section 2.3.1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium bicarbonate'",
+      "issue": "Sodium bicarbonate solution used for pH adjustment is not present as a separate flow in the extracted tables.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'adjusted using a sodium bicarbonate solution'",
+      "suggested_fix": "Add a raw material flow 'Sodium bicarbonate solution' for catalyst manufacture, even if unquantified, referencing Section 2.3.1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium borohydride'",
+      "issue": "Sodium borohydride used as reducing agent is not represented as a flow in the extracted tables.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'The reaction mixture is reduced by adding a concentrated solution of sodium borohydride'",
+      "suggested_fix": "Include a raw material flow 'Sodium borohydride' for catalyst manufacture, with evidence from Section 2.3.1.4 and Figure 3 (reduction agent)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chloroplatinic acid'",
+      "issue": "The Pt precursor 'chloroplatinic acid (H2PtCl6)' is not explicitly listed as a flow; only 'Chloroplatinic acid (H2PtCl6)' appears once without quantity or clear linkage.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'platinum precursor (typically H2PtCl6)'",
+      "suggested_fix": "Ensure that the 'Chloroplatinic acid (H2PtCl6)' row is clearly linked to catalyst manufacture and, if possible, provide a quantity based on Pt loading and stoichiometry."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Platinum' (material)",
+      "issue": "While Pt is represented as an A1 flow with quantity, the frozen list also includes Pt as a valuable output for recycling; the material aspect at EoL is only partially covered under Module D without explicit linkage to the primary Pt flow.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'The most widely used electro-catalyst for PEMFC is platinum (Pt)' and Section 2.3.3 Disposal phase | snippet 'mainly nickel, cobalt, platinum, manganese, aluminium, copper and steel'",
+      "suggested_fix": "Clarify the relationship between the A1 Pt input and the D-stage 'Platinum (for recycling)' row, ensuring both aspects of the Pt flow are covered and cross-referenced."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nafion solution'",
+      "issue": "The Nafion DE-521 solution used in the catalyst ink is not explicitly represented as a flow in the extracted tables.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet '72 wt% Nafion DE-521 solution'",
+      "suggested_fix": "Add a material flow 'Nafion DE-521 solution' for catalyst ink preparation, referencing Section 2.3.1.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methanol'",
+      "issue": "Methanol in the catalyst ink is not represented as a separate flow in the extracted tables (only a generic 'Methanol' A1 row without quantity).",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet '6.5 wt% methanol'",
+      "suggested_fix": "Provide a quantity for methanol based on the ink composition and total catalyst mass, or clearly state that it is unquantified but conceptually included."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for ball milling'",
+      "issue": "The frozen list includes 'Electricity for ball milling' as a distinct flow; the extracted tables have 'Electricity (ball milling)' with correct quantity but the naming could be harmonised for explicit coverage.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'The total electricity required for the ball milling is 0.58 kWh·cell−1'",
+      "suggested_fix": "Rename the existing row to 'Electricity for ball milling' or add this as an alias to match the frozen-list flow exactly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for spraying and decal transfer'",
+      "issue": "Similarly, the frozen list has 'Electricity for spraying and decal transfer'; the extracted table uses 'Electricity (spraying and decal transfer)' but coverage is implicit.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'The total electricity required for spraying and decal transfer is 0.05 kWh·cell−1'",
+      "suggested_fix": "Align the flow name with the frozen list (e.g. 'Electricity for spraying and decal transfer') or document the alias mapping."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen in nitrogen gas mixture'",
+      "issue": "The 10% hydrogen in nitrogen treatment gas is not explicitly represented as a flow; only separate 'Hydrogen (for catalyst treatment)' and 'Nitrogen (for catalyst treatment)' rows exist without clear linkage to the mixture concept.",
+      "paper_locator": "Section 2.3.1.4 Catalyst layer | snippet 'treated in a tube furnace at 150–200 C under 10% hydrogen in nitrogen'",
+      "suggested_fix": "Add a composite flow 'Hydrogen in nitrogen gas mixture (10% H2 in N2)' or annotate the separate H2 and N2 rows to indicate they jointly represent this mixture."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Graphite'",
+      "issue": "The frozen list includes 'Graphite'; the extracted tables have an A1 'Graphite' row with quantity for bipolar plates, but the mapping to the hydrogen tank hot-spot 'Carbon cloth (fibre)' is not explicit.",
+      "paper_locator": "Section 2.3.1.6 Bipolar plates | snippet '70% graphite and 30% vinyl ester' and Figure 8: Hydrogen tank hot spot analysis | legend 'Carbon cloth (fibre)'",
+      "suggested_fix": "Clarify that the 'Graphite' row covers graphite used in bipolar plates and, if applicable, in the hydrogen tank, with cross-references to Section 2.3.1.6 and Figure 8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vinyl ester resin'",
+      "issue": "The frozen list has 'Vinyl ester resin'; the extracted tables include 'Vinyl ester' but do not explicitly mention the resin or its proxy VAM.",
+      "paper_locator": "Section 2.3.1.6 Bipolar plates | snippet '30% vinyl ester' and 'proxy based on vinyl acetate monomer (VAM) production'",
+      "suggested_fix": "Rename the flow to 'Vinyl ester resin' or add this as an alias, and reference the VAM proxy in the evidence field."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Titanium dioxide coating'",
+      "issue": "TiO2 coating for stainless steel bipolar plates is not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Section 2.3.1.6 Bipolar plates | snippet 'assuming titanium dioxide as coating material'",
+      "suggested_fix": "Add a material flow 'Titanium dioxide coating' associated with the stainless steel bipolar plate scenario, referencing Section 2.3.1.6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methyl ethyl ketone peroxide' (graphite foil)",
+      "issue": "MEKP used in flexible graphite foil is in the frozen list but only appears as a generic A1 row without quantity or explicit linkage to the alternative bipolar plate scenario.",
+      "paper_locator": "Section 2.3.1.6 Bipolar plates | snippet '1 wt% methyl ethyl ketone peroxide'",
+      "suggested_fix": "Quantify MEKP for the graphite foil scenario or clearly link the existing MEKP row to this application with a reference to Section 2.3.1.6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silicone gasket material'",
+      "issue": "The frozen list includes 'Silicone gasket material'; the extracted tables have 'Silicon' as a raw material but do not explicitly identify it as silicone gasket material.",
+      "paper_locator": "Section 2.3.1.7 Gaskets and end plates | snippet 'gaskets are steel rule die cut from a silicon roll' and 'bulk gasket material, composed by silicon'",
+      "suggested_fix": "Rename the flow to 'Silicone gasket material' or add this as an alias, clarifying that the silicon-based material is silicone rubber for gaskets."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cast aluminium'",
+      "issue": "'Cast aluminium' for end plates is in the frozen list; the extracted tables have 'A465 cast aluminium block' but do not explicitly map it to the generic 'Cast aluminium' flow.",
+      "paper_locator": "Section 2.3.1.7 Gaskets and end plates | snippet 'material is A465 cast aluminium block'",
+      "suggested_fix": "Add 'Cast aluminium' as an alias to the 'A465 cast aluminium block' flow to make the mapping explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Air'",
+      "issue": "The frozen list includes 'Air' as a flow; the extracted tables only have subcomponent rows like 'Air filtration' and 'Compressor expander module (CEM)' without an explicit 'Air' flow.",
+      "paper_locator": "Section 2.3.1.8 Balance of plant (BOP) | snippet 'air filtration and a compressor expander module (CEM) for air supply'",
+      "suggested_fix": "Add a utility flow 'Air (cathode air supply)' associated with BOP operation, referencing Section 2.3.1.8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen recirculation'",
+      "issue": "'Hydrogen recirculation' is in the frozen list but only appears indirectly via the 'Hydrogen recirculation blower' component; there is no explicit flow for the recirculated hydrogen itself.",
+      "paper_locator": "Section 2.3.1.8 Balance of plant (BOP) | snippet 'hydrogen recirculation blower'",
+      "suggested_fix": "Add a flow 'Hydrogen recirculation (anode hydrogen loop)' or clarify that the hydrogen mass flow is included within the main hydrogen consumption modelling."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coolant'",
+      "issue": "The frozen list includes 'Coolant'; the extracted tables only have 'High-temperature coolant pump' as a component, not the coolant fluid itself.",
+      "paper_locator": "Section 2.3.1.8 Balance of plant (BOP) | snippet 'high-temperature radiators and a high-temperature coolant pump'",
+      "suggested_fix": "Add a material/utility flow 'Coolant' (e.g. glycol-water mixture) associated with the thermal management system, referencing Section 2.3.1.8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Epoxy resin'",
+      "issue": "Epoxy resin used in the hydrogen tank is in the frozen list but not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Figure 8: Hydrogen tank hot spot analysis | legend 'Epoxy resin'",
+      "suggested_fix": "Add a material flow 'Epoxy resin' for the hydrogen tank composite, with evidence from Figure 8 and Section 2.3.1.9 (Boureima et al. 2009 model)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium' (tank and BOP)",
+      "issue": "Generic 'Aluminium' is in the frozen list; the extracted tables only have 'A465 cast aluminium block' and 'Aluminium liner' without a generic aluminium material flow.",
+      "paper_locator": "Figure 8: Hydrogen tank hot spot analysis | legend 'Aluminium EU mix' and Section 2.3.3 Disposal phase | snippet 'aluminium, copper and steel'",
+      "suggested_fix": "Add a generic material flow 'Aluminium' (EU mix) used in tank, BOP, and glider, referencing Figure 8 and Section 2.3.3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Stainless steel'",
+      "issue": "Stainless steel appears in the hydrogen tank hot-spot analysis but is not represented as a separate material flow in the extracted tables.",
+      "paper_locator": "Figure 8: Hydrogen tank hot spot analysis | legend 'Stainless steel'",
+      "suggested_fix": "Include a material flow 'Stainless steel' associated with alternative bipolar plates and tank components, referencing Figure 8 and Section 2.3.1.6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon cloth'",
+      "issue": "'Carbon cloth (fibre)' is in the frozen list but not explicitly represented as a flow; only 'Carbon fibres' and 'Graphite' appear.",
+      "paper_locator": "Figure 8: Hydrogen tank hot spot analysis | legend 'Carbon cloth (fibre)' and Section 2.3.1.3 | snippet 'Carbon cloth is made from carbon fibres'",
+      "suggested_fix": "Add a component/material flow 'Carbon cloth' for both GDL and hydrogen tank, with linkage to carbon fibre mass and Figure 8."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for carbon fibre production'",
+      "issue": "The frozen list includes 'Electricity for carbon fibre production'; the extracted tables only have a generic 'Energy (carbon fibre production)' row without specifying electricity or linking to the 80% share noted in the text.",
+      "paper_locator": "Figure 8: Hydrogen tank hot spot analysis | legend 'Electricity EU mix' and Section 3.2 | snippet 'high electricity consumption, which represents almost 80% of the total carbon fibre production impact'",
+      "suggested_fix": "Rename or annotate the energy row as 'Electricity for carbon fibre production' and reference Figure 8 and Section 3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nickel'",
+      "issue": "Nickel as a valuable output for recycling is in the frozen list and appears in Module D, but there is no corresponding primary nickel material flow in the manufacturing stage.",
+      "paper_locator": "Section 2.3.3 Disposal phase | snippet 'mainly nickel, cobalt, platinum, manganese, aluminium, copper and steel'",
+      "suggested_fix": "Add an A1/A1–A3 material flow 'Nickel' where it is used (e.g. in battery or BOP), and cross-reference it to the D-stage recycling flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cobalt'",
+      "issue": "Cobalt is listed for recycling in Module D but not as a primary material flow in manufacturing.",
+      "paper_locator": "Section 2.3.3 Disposal phase | snippet 'nickel, cobalt, platinum, manganese, aluminium, copper and steel'",
+      "suggested_fix": "Include a manufacturing-stage material flow 'Cobalt' (e.g. in Li-ion battery cathode), referencing Section 2.3.1.10 and Tagliaferri et al. (2016) if needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Manganese'",
+      "issue": "Manganese appears only as a D-stage recycling flow; there is no corresponding manufacturing-stage material flow.",
+      "paper_locator": "Section 2.3.3 Disposal phase | snippet 'nickel, cobalt, platinum, manganese, aluminium, copper and steel'",
+      "suggested_fix": "Add a manufacturing-stage material flow 'Manganese' (e.g. in battery cathode), with evidence from the battery inventory referenced in Section 2.3.1.10 and Tagliaferri et al. (2016)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper'",
+      "issue": "Copper is listed for recycling but not as a manufacturing-stage material flow in the extracted tables.",
+      "paper_locator": "Section 2.3.3 Disposal phase | snippet 'manganese, aluminium, copper and steel'",
+      "suggested_fix": "Add a material flow 'Copper' for wiring, BOP, and glider, referencing Section 2.3.1.11 and Ecoinvent 3.1 vehicle inventory."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel'",
+      "issue": "The frozen list includes 'Steel' (conventional steel); the extracted tables only have 'Conventional steel' as a generic A1 row without quantity or explicit linkage to the glider and other components.",
+      "paper_locator": "Section 2.3.1.11 Glider and electric motor | snippet 'glider ... mainly composed by conventional steel'",
+      "suggested_fix": "Provide a quantity for conventional steel in the glider (e.g. from Ecoinvent 3.1) or at least cross-reference the 'Conventional steel' row to the glider inventory."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "The frozen list includes 'Wastewater' from Figure 3; the extracted tables have 'Wastewater (catalyst production)' but with no quantity, making coverage partial.",
+      "paper_locator": "Figure 3: Pt on carbon support production process | arrows above unit operations | snippet 'Waste water'",
+      "suggested_fix": "Estimate wastewater volumes per g Pt/C from Figure 3 ratios or clearly state that wastewater is qualitatively included but not quantified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat'",
+      "issue": "The frozen list includes a generic 'Heat' flow from Figure 3; the extracted tables have several specific heat entries (e.g. 'Heat (carbon pretreatment)', 'Heat (catalyst on carbon support)') but no generic mapping to the frozen-list 'Heat' flow.",
+      "paper_locator": "Figure 3: Pt on carbon support production process | labels under unit operations | snippet 'Heat 22 kJ'",
+      "suggested_fix": "Clarify that the specific heat rows collectively represent the frozen-list 'Heat' flow, or add a parent 'Heat (catalyst production)' flow summarising these contributions."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows correspond to concepts explicitly mentioned in the paper text, tables, or figures (components, materials, utilities, or recycling outputs), so no hallucinated rows were identified.\n\nCoverage: Out of 70 frozen-list flows, a substantial number are only partially or implicitly represented (e.g. via subcomponents or generic names) or missing entirely as explicit rows. I treated coverage conservatively, requiring a clear name/alias or explicit parent–child evidence; this leads to a mid-level coverage score (3). Many of the suggested fixes are relatively minor renamings or alias additions that would quickly improve coverage without changing quantities.\n\nConsistency: Module assignments follow the Universal LCA Taxonomy well: manufacturing-related inputs and process energies are in A1/A3 or A1–A3, operational hydrogen is in B6, and recycling credits are in D. No clear cross-boundary misclassifications were found.\n\nAccuracy: Where quantities are provided (e.g. Pt mass, stack component masses, process energies, hydrogen use), the calculations match the paper’s values and formulas. Figure-based energy values for catalyst production are consistent with Figure 3 and the described scaling. No numerical inconsistencies were detected in spot checks.\n\nTraceability: Most rows provide precise evidence (table/figure IDs, section numbers, and calculation descriptions). A few entries rely on more generic references (e.g. ‘Preliminary Tables’) or omit explicit figure sub-elements, which slightly reduces traceability but still leaves the table broadly verifiable, hence a score of 4.",
+  "metadata": {
+    "paper_name": "paper17",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper17/refined_tables.md",
+    "paper_md_path": "outputs/paper17/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 175355,
+    "response_length": 33657,
+    "images_count": 24,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper17/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 70
+  }
+}

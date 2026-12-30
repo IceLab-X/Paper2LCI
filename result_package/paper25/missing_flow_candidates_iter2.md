@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| The smartphone (Z3) | Figure 1: <caption>, item label "A. The smartphone (Z3)", value "152 g" | A1-A3 | 152 | g | Figure 1: <caption>, item label "A. The smartphone (Z3)", value "152 g" |
+| RBS Embodied | Table IV, row "RBS Embodied(kg COe/subyear)". Section IV.D.2, paragraph 2: "Impacts considered include life cycle impact of the listed network products allocated to the smartphone...". This is an allocated LCI flow. | B6 | 3.5 | kg COe/subyear | Table IV, row "RBS Embodied(kg COe/subyear)", column "RepresentativeUser", value "3.5" |
+| Operation services (travel) | Table IV, row "Operation services(travel)(kg COe/subyear)". Section IV.D.2, paragraph 2: "Also operator's supporting activities were included and allocated per subscriber." This is an allocated LCI flow. | B6 | 2.6 | kg COe/subyear | Table IV, row "Operation services(travel)(kg COe/subyear)", column "RepresentativeUser", value "2.6" |
+| Other embodied | Table IV, row "Other embodied(kg COe/subyear)". This is an allocated LCI flow representing embodied impacts of network components like data centers and IP core networks mentioned in Section IV.D.2, paragraph 1. | B6 | 0.7 | kg COe/subyear | Table IV, row "Other embodied(kg COe/subyear)", column "RepresentativeUser", value "0.7" |
+| Wi-fi embodied | Table IV, row "Wi-fi embodied(kg COe/subyear)". This is an allocated LCI flow representing the embodied impact of Wi-Fi equipment. | B6 | 0.3 | kg COe/subyear | Table IV, row "Wi-fi embodied(kg COe/subyear)", column "RepresentativeUser", value "0.3" |

@@ -1,0 +1,496 @@
+{
+  "total_flows": 64,
+  "flows": [
+    {
+      "flow_name": "Copper in ore",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Copper\" under \"Element in ore\" | Col: \"Amount\" | Snippet: \"8.83 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur in ore",
+      "aliases": [
+        "Sulfur"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Sulfur\" under \"Element in ore\" | Col: \"Amount\" | Snippet: \"84.47 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gold in ore",
+      "aliases": [
+        "Gold"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Gold\" under \"Element in ore\" | Col: \"Amount\" | Snippet: \"0.14 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silver in ore",
+      "aliases": [
+        "Silver"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Silver\" under \"Element in ore\" | Col: \"Amount\" | Snippet: \"10.66 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosive",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Explosive\" under \"Raw material and energy consumption\" | Col: \"Amount\" | Snippet: \"0.89 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Land occupation",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Land occupation\" | Col: \"Unit\" | Snippet: \"m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Water\" | Col: \"Amount\" | Snippet: \"4.04 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Electricity\" | Col: \"Amount\" | Snippet: \"67.35 kwh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Diesel\" | Col: \"Amount\" | Snippet: \"0.29 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cleft timber",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Cleft timber\" | Col: \"Amount\" | Snippet: \"0.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Lime\" | Col: \"Amount\" | Snippet: \"7.50 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alloy",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Alloy\" | Col: \"Amount\" | Snippet: \"1.57 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Steel\" | Col: \"Amount\" | Snippet: \"0.19 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cement",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Cement\" | Col: \"Amount\" | Snippet: \"0.07 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Sand\" | Col: \"Amount\" | Snippet: \"0.08 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Sodium hydroxide\" | Col: \"Amount\" | Snippet: \"51.94 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon disulfide",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Carbon disulfide\" | Col: \"Amount\" | Snippet: \"98.69 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Ethanol\" | Col: \"Amount\" | Snippet: \"59.45 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Terpenic oil",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Terpenic oil\" | Col: \"Amount\" | Snippet: \"68 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide to air",
+      "aliases": [
+        "Carbon dioxide"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Carbon dioxide\" under \"Emission to air\" | Col: \"Amount\" | Snippet: \"0.51 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide to air",
+      "aliases": [
+        "Carbon monoxide"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Carbon monoxide\" under \"Emission to air\" | Col: \"Amount\" | Snippet: \"43.39 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides to air",
+      "aliases": [
+        "Nitrogen oxides"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Nitrogen oxides\" under \"Emission to air\" | Col: \"Amount\" | Snippet: \"344.94 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide to air",
+      "aliases": [
+        "Sulfur dioxide"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Sulfur dioxide\" under \"Emission to air\" | Col: \"Amount\" | Snippet: \"662.40 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates PM10 to air",
+      "aliases": [
+        "Particulates,<10 um"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Particulates,<10 um\" under \"Emission to air\" | Col: \"Amount\" | Snippet: \"1980 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "COD to water",
+      "aliases": [
+        "COD"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"COD\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"4.05 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "BOD to water",
+      "aliases": [
+        "BOD"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"BOD\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"1.35 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids to water",
+      "aliases": [
+        "Suspended solid (SS)"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Suspended solid (SS)\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"48.82 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper to water",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Copper\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"964.40 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead to water",
+      "aliases": [
+        "Lead"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Lead\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"668 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc to water",
+      "aliases": [
+        "Zinc"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Zinc\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"964.20 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic to water",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Arsenic\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"213.76 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium to water",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Cadmium\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"167.50 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium to water",
+      "aliases": [
+        "Chromium"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Chromium\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"13.36 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia nitrogen to water",
+      "aliases": [
+        "Ammonia nitrogen"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Ammonia nitrogen\" under \"Emission to water\" | Col: \"Amount\" | Snippet: \"540 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tailings to soil",
+      "aliases": [
+        "Tailings"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Tailings\" under \"Emission to soil\" | Col: \"Amount\" | Snippet: \"845 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hazardous waste to soil",
+      "aliases": [
+        "Hazardous waste"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Hazardous waste\" under \"Emission to soil\" | Col: \"Amount\" | Snippet: \"0.13 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight transport by lorry 16-32 metric ton",
+      "aliases": [
+        "Lorry (freight,16-32metric ton)"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Lorry (freight,16-32metric ton)\" under \"Transportation\" | Col: \"Amount\" | Snippet: \"12.50 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate",
+      "aliases": [
+        "Copper concentrates"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Copper concentrates\" under \"Products\" | Col: \"Amount\" | Snippet: \"0.03 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High-sulfur concentrate",
+      "aliases": [
+        "High-sulfur concentrate"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"High-sulfur concentrate\" under \"Products\" | Col: \"Amount\" | Snippet: \"0.14 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low-sulfur concentrate",
+      "aliases": [
+        "Low-sulfur concentrate"
+      ],
+      "locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Row: \"Low-sulfur concentrate\" under \"Products\" | Col: \"Amount\" | Snippet: \"0.02 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate product",
+      "aliases": [
+        "Copper concentrate"
+      ],
+      "locator": "Table 1 Economic allocation of concentrates | Row: \"Copper concentrate\" | Col: \"Yield (t)\" | Snippet: \"8.87E4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High sulfur concentrate product",
+      "aliases": [
+        "High sulfur concentrate"
+      ],
+      "locator": "Table 1 Economic allocation of concentrates | Row: \"High sulfur concentrate\" | Col: \"Yield (t)\" | Snippet: \"3.82E5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low sulfur concentrate product",
+      "aliases": [
+        "Low sulfur concentrate"
+      ],
+      "locator": "Table 1 Economic allocation of concentrates | Row: \"Low sulfur concentrate\" | Col: \"Yield (t)\" | Snippet: \"6.01E4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled water",
+      "aliases": [
+        "Recycled water 72.6%"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: arrow labeled \"Recycled water 72.6%\" between tailings system and process | Snippet: \"Recycled water 72.6%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste rock dump",
+      "aliases": [
+        "Waste rock dump 24%"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: box on right side labeled \"Waste rock dump 24%\" | Snippet: \"Waste rock dump 24%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tailings dam",
+      "aliases": [
+        "Tailings dam 20%"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: box on right side labeled \"Tailings dam 20%\" | Snippet: \"Tailings dam 20%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Living consumption water",
+      "aliases": [
+        "Living consumptions in site"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: box labeled \"Living consumptions in site\" with arrows to emissions | Snippet: \"Living consumptions in site\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to air"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: right-hand arrow label | Snippet: \"Emissions to air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water",
+      "aliases": [
+        "Emissions to water"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: middle right arrow label | Snippet: \"Emissions to water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to soil",
+      "aliases": [
+        "Emissions to soil"
+      ],
+      "locator": "Figure 1: System boundary for LCA analysis | Anchor: lower right arrow label | Snippet: \"Emissions to soil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper to air",
+      "aliases": [
+        "Copper (ETA)",
+        "Copper to air (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart segment | Snippet: \"Copper (ETA) 68.60%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc to air",
+      "aliases": [
+        "Zinc (ETA)",
+        "Zinc to air (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart segment | Snippet: \"Zinc (ETA) 9.92%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel to air",
+      "aliases": [
+        "Nickel (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart legend | Snippet: \"Nickel (ETA) 5.87%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vanadium to air",
+      "aliases": [
+        "Vanadium (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart legend | Snippet: \"Vanadium (ETA) 5.68%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Mercury to air",
+      "aliases": [
+        "Mercury (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart legend | Snippet: \"Mercury (ETA) 5.14%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead to air",
+      "aliases": [
+        "Lead (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Terrestrial ecotoxicity pie chart legend | Snippet: \"Lead (ETA) 2.13%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Methane to air",
+      "aliases": [
+        "Methane (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Global warming pie chart | Snippet: \"Methane (ETA) 8.94%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chromium to air",
+      "aliases": [
+        "Chromium (ETA)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Human carcinogenic toxicity pie chart legend | Snippet: \"Chromium (ETA) 3.78%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chromium to water",
+      "aliases": [
+        "Chromium (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Human carcinogenic toxicity pie chart main segment | Snippet: \"Chromium (ETW) 93%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc to water",
+      "aliases": [
+        "Zinc (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Human non-carcinogenic toxicity pie chart | Snippet: \"Zinc (ETW) 87.70%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead to water",
+      "aliases": [
+        "Lead (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Human non-carcinogenic toxicity pie chart legend | Snippet: \"Lead (ETW) 0.81%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vanadium to water",
+      "aliases": [
+        "Vanadium (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Freshwater ecotoxicity pie chart legend | Snippet: \"Vanadium (ETW) 8.87%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel to water",
+      "aliases": [
+        "Nickel (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Freshwater ecotoxicity pie chart legend | Snippet: \"Nickel (ETW) 6.34%\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper to water",
+      "aliases": [
+        "Copper (ETW)"
+      ],
+      "locator": "Figure 7: Substance contributors to key categories | Anchor: Freshwater ecotoxicity pie chart | Snippet: \"Copper (ETW) 21.20%\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper50/paper.md",
+    "generated_at": "2026-03-01T13:32:36.357430",
+    "cache_path": "outputs/paper50/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

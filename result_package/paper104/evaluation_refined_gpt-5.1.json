@@ -1,0 +1,321 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 3
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium Cocoyl Glutamate'",
+      "issue": "The paper distinguishes Sodium-Cocoyl-Glutamate as a separate ingredient/impact contributor, but the extracted tables only list '(Di)Sodium Cocoyl Glutamate' and do not include a separate flow for Sodium Cocoyl Glutamate as reported in Table 3.",
+      "paper_locator": "Table 3 Life cycle environmental impact contributions | Row: 'Sodium-Cocoyl-Glutamate' | Columns: impact category percentages | Snippet: '0.1%' under Global Warming Potential",
+      "suggested_fix": "Add a distinct flow row for 'Sodium Cocoyl Glutamate' (or clearly state that it is aggregated into '(Di)Sodium Cocoyl Glutamate') and link it to Table 3 as evidence; if aggregated, document that mapping explicitly so coverage of this reported ingredient is clear."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tap water'",
+      "issue": "Tap water provision as a background flow is explicitly mentioned for ingredient production and use phase, but there is no generic 'Tap water' provision flow in the extracted tables (only deionized water and water for rinsing/showering).",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Paragraph on Table 1 | Snippet: 'Deionized water ... Raw Materials: tap water' and 'tap water consumption of 15 L per hair wash was assumed'",
+      "suggested_fix": "Add a background flow such as 'Tap water provision' (A1 for ingredient water, B7 for shower water) with a qualitative or quantitative link to the 15 L per FU and to the tap water used to produce deionized water, citing Section 2.2 and Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Brown glass'",
+      "issue": "The material flow 'Brown glass' for the 500 mL bottle is reported in Table 2 but only the component 'Bottle (500 mL)' is listed in A3; there is no explicit material-level flow for brown glass itself.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: 'Bottle (500 mL)' | Column: 'Material' | Snippet: 'brown glass'",
+      "suggested_fix": "Add a separate material flow 'Brown glass' (A1 for raw material supply or A1–A3 if not split) linked to the bottle component, with evidence from Table 2 and, if possible, a mass equal to the bottle weight per FU."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene'",
+      "issue": "Polyethylene (PE) is a key packaging material (dispenser pump, 25 L canister) but appears only implicitly via component names; there is no explicit PE material flow in the extracted tables.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Rows: 'Dispenser pump', 'Canister (25 L)' | Column: 'Material' | Snippet: 'PE/PP' and 'PE'",
+      "suggested_fix": "Introduce explicit material flows 'Polyethylene (PE)' for the dispenser pump and 25 L canister (A1 or A1–A3), referencing Table 2 for material and mass per FU."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polypropylene'",
+      "issue": "Polypropylene (PP) is reported as part of the dispenser pump material but is not represented as a separate material flow in the extracted tables.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: 'Dispenser pump' | Column: 'Material' | Snippet: 'PE/PP'",
+      "suggested_fix": "Add a material flow 'Polypropylene (PP)' associated with the dispenser pump (A1 or A1–A3), with mass per FU derived from Table 2 or clearly marked as not reported if the split is unknown."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cardboard'",
+      "issue": "Cardboard is a key packaging material for covering and secondary boxes; the extracted tables include component-level cardboard recycling/incineration flows but no generic material flow 'Cardboard' in the product stage.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Rows: 'Covering box', 'Box (secondary packaging)' | Column: 'Material' | Snippet: 'cardboard'",
+      "suggested_fix": "Add a product-stage material flow 'Cardboard' (A1 or A1–A3) linked to the relevant components, with quantities based on Table 2 weights per FU."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tinplate'",
+      "issue": "Tinplate is reported as the material for the 5 L canister and has dedicated recycling rates, but the extracted tables only include tinplate recycling/incineration flows; there is no explicit tinplate material flow in the product stage.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: 'Canister (5 L)' | Column: 'Material' | Snippet: 'tinplate'",
+      "suggested_fix": "Add a material flow 'Tinplate' in the product stage (A1 or A1–A3) with mass per FU from Table 2, and keep the existing end-of-life flows linked to it."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene terephthalate'",
+      "issue": "PET is reported as the material for the stand-up pouch, but the extracted tables only include 'PET for incineration' in C4; there is no explicit PET material flow in the product stage.",
+      "paper_locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: 'Stand-up pouch (500 mL)' | Column: 'Material' | Snippet: 'PET'",
+      "suggested_fix": "Add a product-stage material flow 'Polyethylene terephthalate (PET)' (A1 or A1–A3) with mass per FU from Table 2, and link it to the existing C4 incineration flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, Swiss market mix'",
+      "issue": "Electricity consumption for manufacturing is represented as 'Electricity (manufacturing)' but the specific background flow 'Swiss market mix for electricity' mentioned in the paper is not explicitly named, which may obscure coverage of this reported flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Manufacturing paragraph | Snippet: '23.4 Wh per FU based on the Swiss market mix for electricity'",
+      "suggested_fix": "Rename or annotate the A3 electricity flow to 'Electricity, Swiss market mix (manufacturing)' and explicitly reference the Swiss market mix wording from Section 2.2 to show coverage of this background flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, hydropower-based mix'",
+      "issue": "The store electricity mix is described as mainly hydropower; the extracted table lists 'Electricity (store)' but does not explicitly reflect the hydropower-based mix flow name from the paper.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Distribution paragraph | Snippet: 'an electricity consumption of 2.2 Wh per FU using an electricity mix mainly based on hydropower'",
+      "suggested_fix": "Clarify the A4–A5 electricity flow name to 'Electricity, hydropower-based mix (store)' or add a note in the evidence field that this corresponds to the hydropower-based mix described in Section 2.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport, trolley bus'",
+      "issue": "The paper explicitly describes transport to the consumer's home by trolley bus; the extracted table has 'Transport to customer's home (trolley bus)' but does not use the more generic flow name 'Transport, trolley bus' from the frozen list, which may hinder automated matching.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Distribution paragraph | Snippet: 'transportation to the consumer's home was assumed to be undertaken by public transport (5 km with trolley bus)'; Frozen list entry 'Transport, trolley bus'",
+      "suggested_fix": "Ensure the A4 flow name includes or aliases 'Transport, trolley bus' (e.g., 'Transport, trolley bus (5 km to customer's home)') so it clearly covers the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Warm water for rinsing containers'",
+      "issue": "The paper describes 'rinsing of containers with warm water prior to the refill'; the extracted tables include 'Water for rinsing container' and 'Energy for rinsing container' but do not explicitly label the warm water as such, which may obscure coverage of this flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging/refill paragraph | Snippet: 'rinsing of containers with warm water prior to the refill was considered'",
+      "suggested_fix": "Rename the B2 water flow to 'Warm water for rinsing containers' or add this as an alias in the flow name so it directly matches the frozen-list wording."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tap water for showering'",
+      "issue": "The frozen list distinguishes 'Tap water for showering' as a specific flow; the extracted tables have 'Water use (showering)' but do not explicitly use the 'tap water' wording, which may complicate matching.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Use phase paragraph | Snippet: 'tap water consumption of 15 L per hair wash was assumed'",
+      "suggested_fix": "Rename or annotate the B7 flow as 'Tap water for showering (15 L)' to clearly indicate that it corresponds to the tap water consumption described in Section 2.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heating energy for shower water'",
+      "issue": "The frozen list includes a generic flow 'Heating energy for shower water'; the extracted tables split this into several B6 subflows by energy carrier but do not include an aggregated 'Heating energy for shower water' entry.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Use phase paragraph | Snippet: 'which resulted in an energy demand of 1.6 MJ per FU'",
+      "suggested_fix": "Add an aggregate B6 flow 'Heating energy for shower water' with quantity 1.6 MJ per FU (backed by Section 2.2) and keep the disaggregated carrier-specific flows as sub-items, documenting the relationship."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, natural gas (use phase)'",
+      "issue": "Although the extracted tables include 'Heat for showering, from natural gas', the frozen list expects a flow named 'Heat, natural gas (use phase)'; without an explicit alias, automated coverage checks may fail.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Use phase paragraph and Table 4 | Snippet: 'energy mix for heating water ... 49.9% natural gas'",
+      "suggested_fix": "Add 'Heat, natural gas (use phase)' as an alias or parent label to the B6 natural gas heat flow so it clearly maps to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, oil (use phase)'",
+      "issue": "'Heat for showering, from oil' in the extracted table corresponds to 'Heat, oil (use phase)' in the frozen list, but the naming is not aligned, which may obscure coverage.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Use phase paragraph and Table 4 | Snippet: '27.2% oil' in the energy mix for heating water",
+      "suggested_fix": "Rename or alias the B6 oil heat flow to 'Heat, oil (use phase)' to match the frozen-list terminology."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, district heating'",
+      "issue": "The extracted tables include 'Heat for showering, from district heating' but do not explicitly use the frozen-list flow name 'Heat, district heating'.",
+      "paper_locator": "Table 4 Average energy mix for heating water | Row: 'Zurich' | Column: 'District Heating' | Snippet: '15.8%'; plus Section 2.2 use phase paragraph",
+      "suggested_fix": "Ensure the B6 district heating flow name or alias includes 'Heat, district heating' so it is clearly mapped to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, heat pump'",
+      "issue": "The B6 flow 'Heat for showering, using heat pump' corresponds to 'Heat, heat pump' in the frozen list but is not named identically, which may hinder automated matching.",
+      "paper_locator": "Table 4 Average energy mix for heating water | Row: 'Zurich' | Column: 'Heat Pump' | Snippet: '6.0%'; plus Section 2.2 use phase paragraph",
+      "suggested_fix": "Add 'Heat, heat pump' as an alias or adjust the flow name to match the frozen-list wording."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, wood chips'",
+      "issue": "The extracted tables include 'Heat for showering, from wood' but the frozen list specifies 'Heat, wood chips'; the difference in naming may obscure that this flow is covered.",
+      "paper_locator": "Section 3.1.5 Use Phase | Snippet: 'Heating with wood, which makes up only 0.1% of the assumed energy mix'",
+      "suggested_fix": "Clarify the B6 wood heat flow name to 'Heat, wood chips' (or 'Heat, wood/wood chips') and reference Section 3.1.5 so it clearly corresponds to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, electricity'",
+      "issue": "The extracted tables include 'Heat for showering, from electricity' but do not explicitly use the frozen-list name 'Heat, electricity'.",
+      "paper_locator": "Table 4 Average energy mix for heating water | Row: 'Switzerland' | Column: 'Electricity' | Snippet: '24.8%'; plus Section 3.3 sensitivity discussion",
+      "suggested_fix": "Rename or alias the B6 electricity heat flow to 'Heat, electricity' to align with the frozen-list terminology."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat, solar'",
+      "issue": "The B6 flow 'Heat for showering, from solar' corresponds to 'Heat, solar' in the frozen list but is not named identically.",
+      "paper_locator": "Table 4 Average energy mix for heating water | Row: 'Switzerland' | Column: 'Solar' | Snippet: '4.8%'; plus Section 3.3 sensitivity discussion",
+      "suggested_fix": "Ensure the B6 solar heat flow name or alias includes 'Heat, solar' to clearly map to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "The extracted tables include a combined 'Wastewater treatment' flow with volume, but there is no separate 'Wastewater' flow representing the wastewater volume itself as reported in the paper.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | WWTP paragraph | Snippet: 'taking into account the wastewater volume and the chemical composition of the shampoo'",
+      "suggested_fix": "Add a separate flow 'Wastewater' (C1–C4 or C3/C4) with volume equal to the total wastewater generated (e.g., 15 L + shampoo volume), and keep 'Wastewater treatment' as the process acting on this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sewage sludge'",
+      "issue": "The paper explicitly mentions fermented sludge from the WWTP, but the extracted tables only include 'Sludge incineration' implicitly via wastewater treatment; there is no explicit 'Sewage sludge' flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | WWTP paragraph | Snippet: 'including sludge fermentation. The fermented sludge was assumed to be disposed via incineration.'",
+      "suggested_fix": "Add a flow 'Sewage sludge' (C3/C4) representing the sludge output from WWTP, linked to a 'Sludge incineration' treatment flow, even if the quantity is not reported (mark as 'not reported')."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sludge incineration'",
+      "issue": "While sludge incineration is conceptually included in the WWTP description, there is no explicit 'Sludge incineration' flow in the extracted tables, despite its mention in the paper and frozen list.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | WWTP paragraph | Snippet: 'The fermented sludge was assumed to be disposed via incineration.'",
+      "suggested_fix": "Add an explicit C4 flow 'Sludge incineration' linked to the 'Sewage sludge' flow, with quantity marked as not reported if no mass is given."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Municipal solid waste incineration'",
+      "issue": "The paper states that municipal solid waste incineration is applied to non-recycled packaging materials; the extracted tables include specific material incineration flows but not a generic 'Municipal solid waste incineration' process flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging end-of-life paragraph | Snippet: 'Municipal solid waste incineration was applied to the non-recycled materials.'",
+      "suggested_fix": "Add a generic C4 process flow 'Municipal solid waste incineration' and reference it in the packaging incineration flows (glass, cardboard, PE, PET, PE/PP) as the treatment process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glass recycling'",
+      "issue": "The extracted tables include 'Glass for recycling (from Bottle 500 mL)' but do not explicitly name the recycling process 'Glass recycling' as a separate flow, which is how it appears in the frozen list.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging end-of-life paragraph | Snippet: 'recycling rates were considered: 94% for glass'",
+      "suggested_fix": "Add a C3 process flow 'Glass recycling' and link the 'Glass for recycling' mass flow to this process, citing Section 2.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cardboard recycling'",
+      "issue": "Similarly, cardboard recycling is described in the paper but only the mass flows 'Cardboard for recycling' are present; there is no explicit 'Cardboard recycling' process flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging end-of-life paragraph | Snippet: '82% for cardboard'",
+      "suggested_fix": "Introduce a C3 process flow 'Cardboard recycling' and associate the various 'Cardboard for recycling' mass flows with it."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tinplate recycling'",
+      "issue": "Tinplate recycling is mentioned with a 94% rate, but the extracted tables only include 'Tinplate for recycling' mass flow; the 'Tinplate recycling' process is not explicitly represented.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging end-of-life paragraph | Snippet: '94% for tinplate'",
+      "suggested_fix": "Add a C3 process flow 'Tinplate recycling' and link the 'Tinplate for recycling' mass flow to it."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 emissions from packaging incineration'",
+      "issue": "The paper highlights CO2 emissions from incineration of PE and PET packaging; the extracted tables include PE and PET incineration mass flows but no explicit emission flow 'CO2 emissions from packaging incineration'.",
+      "paper_locator": "Section 3.2 Comparison of Different Packaging and Refill Scenarios | Paragraph on scenarios 3 and 4 | Snippet: 'The incineration of PE and PET leads to considerable emissions of CO2'",
+      "suggested_fix": "Add an emission flow 'CO2 emissions from packaging incineration' (C4 or D, depending on modelling) linked qualitatively to the PE and PET incineration flows, even if the quantity is not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Orange oil'",
+      "issue": "The paper states that all essential oils are modelled as orange oil, but the extracted tables only list 'Essential oils and plant extracts' as an ingredient; there is no explicit 'Orange oil' flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Ingredients paragraph | Snippet: 'all essential oils were modelled in a combined way as orange oil'",
+      "suggested_fix": "Add a background ingredient flow 'Orange oil' (A1–A3) representing the combined essential oils modelling, with a qualitative link to the 'Essential oils and plant extracts' ingredient."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Building, manufacturing'",
+      "issue": "The extracted tables include 'Building, including offices' in A3, but the frozen list expects 'Building, manufacturing'; without an explicit alias, automated coverage may not recognize this as the same flow.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Manufacturing paragraph | Snippet: 'The building, including office spaces, was modelled ... a cubature of 22.5 cm3 per FU was derived'",
+      "suggested_fix": "Rename the A3 building flow to 'Building, manufacturing (including offices)' or add 'Building, manufacturing' as an alias to align with the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Building, store'",
+      "issue": "The extracted tables include 'Building (store)' in A4–A5, but the frozen list uses 'Building, store'; the slight naming difference may hinder matching.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Distribution paragraph | Snippet: 'the building and energy demand of the store were derived ... cubature was 2.5 cm3 per FU'",
+      "suggested_fix": "Adjust the A4–A5 building flow name to 'Building, store' or add this as an alias to clearly cover the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport of ingredients to manufacturing site'",
+      "issue": "The extracted tables include a generic 'Transport of ingredients' A2 flow, but the frozen list expects 'Transport of ingredients to manufacturing site'; the current name may be ambiguous for automated coverage.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Ingredients transport paragraph | Snippet: 'The transport from the suppliers to the shampoo manufacturing site was modelled individually for each ingredient'",
+      "suggested_fix": "Rename the A2 flow to 'Transport of ingredients to manufacturing site' or add this as an alias, explicitly citing Section 2.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport of packaging components to manufacturing site'",
+      "issue": "The extracted tables include 'Transport of packaging materials' in A2, but the frozen list uses 'Transport of packaging components to manufacturing site'; the naming mismatch may obscure coverage.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Packaging composition paragraph | Snippet: 'Again, the transport from the suppliers to the shampoo manufacturing site was modelled individually for each component'",
+      "suggested_fix": "Rename or alias the A2 flow as 'Transport of packaging components to manufacturing site' to align with the frozen-list wording."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport of packaged shampoo to store'",
+      "issue": "The extracted tables include 'Transport to store' but the frozen list specifies 'Transport of packaged shampoo to store'; the current name does not explicitly mention that it is the packaged product.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Distribution paragraph | Snippet: 'transportation distance of 18 km from the manufacturing site to the producer-owned store was modelled'",
+      "suggested_fix": "Rename the A4 flow to 'Transport of packaged shampoo to store (18 km)' or add this as an alias to clearly match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Shampoo loss during manufacturing'",
+      "issue": "The extracted tables include 'Shampoo loss' in A3 with a calculated mass, but the flow name does not exactly match the frozen-list 'Shampoo loss during manufacturing', which may affect automated coverage.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Manufacturing paragraph | Snippet: 'A shampoo loss of 2.5% during manufacturing was taken into account'",
+      "suggested_fix": "Rename the A3 flow to 'Shampoo loss during manufacturing' or add this as an alias, keeping the 0.2375 g quantity and evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Heat for showering, from electricity'",
+      "issue": "The percentage used for electricity in the Zurich energy mix appears to be misread as 0.02% instead of 0.1% (Table 4 shows 0.02% electricity and 0.02% solar, but the frozen list for Swiss mix uses 24.8% electricity). The resulting 0.00032 MJ may be inconsistent depending on which mix is intended.",
+      "paper_locator": "Table 4 Average energy mix for heating water | Row: 'Zurich' | Columns: 'Electricity' and 'Solar' | Snippet: '0.02%' for both; Section 2.2 use phase paragraph: 'energy mix for heating water ... representing the energy mix of private households in Zurich'",
+      "suggested_fix": "Double-check whether the 0.00032 MJ value is intended to represent Zurich's 0.02% electricity share; if so, keep it but explicitly state that it is based on 0.02%. If the Swiss national mix (24.8% electricity) was intended, recalculate the electricity share accordingly and correct the quantity."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Wastewater treatment'",
+      "issue": "The wastewater volume is calculated as 15.0095 L by adding 15 L water and 9.5 g shampoo assuming 1 kg/L density. The paper does not explicitly state this assumption, so the extra 0.0095 L may overstate the volume slightly.",
+      "paper_locator": "Section 2.2 Data Collection and Life Cycle Inventory | Use phase paragraph | Snippet: 'tap water consumption of 15 L per hair wash was assumed'; same section WWTP paragraph: 'taking into account the wastewater volume and the chemical composition of the shampoo'",
+      "suggested_fix": "Either round the wastewater volume to 15 L (dominant term) or explicitly note the density assumption used to add the shampoo mass; label the 15.0095 L as an estimate based on assumed density."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='tap water' (A1)",
+      "issue": "The quantification evidence is 'not reported' and no quantity is given, even though Table 1 and Section 2.2 provide enough information to at least estimate the tap water input via deionized water composition and shampoo mass.",
+      "paper_locator": "Table 1 Main composition of investigated shampoo | Row: 'Deionized water' | Column: 'Raw Materials' | Snippet: 'tap water'; Section 2.2 Data Collection and Life Cycle Inventory | Functional unit paragraph | Snippet: '9.5 g shampoo'",
+      "suggested_fix": "Add an estimated quantity for tap water used to produce deionized water (e.g., proportional to 6.65–7.6 g deionized water) and cite both Table 1 and Section 2.2 as evidence, marking the value as an estimate."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Machinery and cleaning of machinery'",
+      "issue": "This flow is only supported by a generic label in Figure 1; no quantitative data or more specific textual reference is provided, making it hard to verify or understand what is included.",
+      "paper_locator": "Figure 1: Investigated product system for one hair wash | Box 'Shampoo manufacturing' | Sub-text: 'Machinery and cleaning of machinery'",
+      "suggested_fix": "Clarify in the evidence field that this is a qualitative flow derived solely from Figure 1 and that no quantity is reported; if possible, link to any supplementary inventory (S1) that quantifies machinery-related inputs."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport of packaging waste'",
+      "issue": "The evidence cites only Figure 1, which implies transport to waste treatment but does not provide distances, modes, or quantities; this makes the flow conceptually grounded but quantitatively untraceable.",
+      "paper_locator": "Figure 1: Investigated product system for one hair wash | Box 'Packaging end-of-life' | Arrow from 'Distribution/Use' to 'Packaging end-of-life'",
+      "suggested_fix": "Augment the evidence with any textual description of packaging waste transport (if present in Section 2.2 or supplementary material); if none exists, explicitly state that no quantitative data are reported and leave quantity blank."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Emissions of residual ingredients into water after wastewater treatment'",
+      "issue": "The flow is supported by Section 3.1.6 and a generic removal-rate statement in Section 2.2, but no specific substances or quantities are given, limiting verifiability.",
+      "paper_locator": "Section 3.1.6 Product End-of-Life | Snippet: 'emissions of residual ingredients into water after wastewater treatment'; Section 2.2 WWTP paragraph | Snippet: 'average removal rate of 99.9% for fragrances and 90% for other ingredients was applied'",
+      "suggested_fix": "Clarify in the evidence that this is a qualitative emission flow without explicit mass values; if the supplementary inventory S1 provides specific ingredient emissions, reference those tables/rows to improve traceability."
+    }
+  ],
+  "notes": "Groundedness score is 5 because all extracted flows correspond to concepts explicitly present in the paper (ingredients, materials, energy carriers, buildings, transports, wastewater, etc.). Coverage is reduced mainly by naming mismatches and missing explicit process/material flows for several frozen-list items, even though many are implicitly represented. Consistency is high: stage assignments follow the Universal LCA Taxonomy and the paper’s life-stage diagram. Accuracy is generally good, with quantities correctly derived from tables and text; only minor issues (e.g., density assumption, very small energy shares) were noted. Traceability is moderate because several flows rely solely on Figure 1 or generic descriptions without precise quantitative evidence or supplementary references.",
+  "metadata": {
+    "paper_name": "paper104",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper104/refined_tables.md",
+    "paper_md_path": "outputs/paper104/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 164974,
+    "response_length": 29662,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper104/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 59
+  }
+}

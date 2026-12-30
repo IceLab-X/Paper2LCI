@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Heat loss | | DEST=Product Stage / A1-A3 ; MODULE=A1-A3 ; FLOW NAME=Heat loss ; MODULE ASSIGNMENT RATIONALE=Figure 7 shows "Heat loss" as an exergy loss from the overall hydrogen production system, which is modeled as the product stage (A1-A3). ; QUANTITY=1263 ; UNIT=kJ/h ; QUANTIFICATION EVIDENCE=Figure 7: Hydrogen production system exergy diagram (percentage of total exergy %), arrow labeled "Heat loss 1263 (8.3)". The unit "kJ/h" is explicitly stated in the figure. | Figure 7: Hydrogen production system exergy diagram (percentage of total exergy %), arrow labeled "Heat loss 1263 (8.3)". |
+| CR-002 | MODIFY | Spent ZnO | Product Stage ; Flow Name=Spent ZnO ; Module=A1-A3 ; snippet=Quantity is assumed equal to the input of "ZnO (Conventional)" | SET=FLOW NAME=Spent ZnO/rGO adsorbent | The corresponding input flow in the Preliminary Tables is "ZnO/rGO adsorbent (Conventional)". The name of the spent output flow is modified for consistency. The composite nature of the adsorbent is described in Section 3.1, paragraph 3: "The calculations were performed using a ZnO-to-ZnO/rGO weight ratio of 63.7 wt.%". |

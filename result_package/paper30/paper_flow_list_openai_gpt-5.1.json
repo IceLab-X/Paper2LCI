@@ -1,0 +1,261 @@
+{
+  "total_flows": 37,
+  "flows": [
+    {
+      "flow_name": "Wood",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Wood\" | Col: \"Material\" | Snippet: \"Wood 5.18 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Water\" | Col: \"Material\" | Snippet: \"Water 39.85 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity from fossil",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Electricity from fossil\" | Col: \"Material\" | Snippet: \"Electricity from fossil 1.82 x 103 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity from biomass",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Electricity from biomass\" | Col: \"Material\" | Snippet: \"Electricity from biomass 7.52 x 103 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Steam\" | Col: \"Material\" | Snippet: \"Steam 4.28x 104 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium Hydroxide"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Sodium Hydroxide\" | Col: \"Chemical\" | Snippet: \"Sodium Hydroxide 64.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chlorate",
+      "aliases": [
+        "Sodium Chlorate"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Sodium Chlorate\" | Col: \"Chemical\" | Snippet: \"Sodium Chlorate 64.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Oxygen\" | Col: \"Chemical\" | Snippet: \"Oxygen 32.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "EDTA",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"EDTA\" | Col: \"Chemical\" | Snippet: \"EDTA 5.13 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur dioxide (input chemical)",
+      "aliases": [
+        "Sulphur Dioxide"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Sulphur Dioxide\" | Col: \"Chemical\" | Snippet: \"Sulphur Dioxide 12.8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [
+        "Hydrogen Peroxide"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Hydrogen Peroxide\" | Col: \"Chemical\" | Snippet: \"Hydrogen Peroxide 38.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ozone (input chemical)",
+      "aliases": [
+        "Ozone"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Ozone\" | Col: \"Chemical\" | Snippet: \"Ozone 6.41 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium sulphate",
+      "aliases": [
+        "Magnesium Sulphate"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Magnesium Sulphate\" | Col: \"Chemical\" | Snippet: \"Magnesium Sulphate 3.85 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium carbonate",
+      "aliases": [
+        "Calcium Carbonate"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Calcium Carbonate\" | Col: \"Chemical\" | Snippet: \"Calcium Carbonate 195 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Starch",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Starch\" | Col: \"Chemical\" | Snippet: \"Starch 34.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Optical brightening agent",
+      "aliases": [
+        "OBA"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"OBA\" | Col: \"Chemical\" | Snippet: \"OBA 4.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "AKD",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"AKD\" | Col: \"Chemical\" | Snippet: \"AKD 15.6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printing and writing paper",
+      "aliases": [
+        "Printing and writing paper product",
+        "Printing and Writing Paper"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Row: \"Printing and writing paper\" | Col: \"Material\" | Snippet: \"Printing and writing paper 1 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen dioxide",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Nitrogen dioxide\" | Snippet: \"Nitrogen dioxide 0.006140023 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur dioxide (air emission)",
+      "aliases": [
+        "Sulphur dioxide"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Sulphur dioxide\" | Snippet: \"Sulphur dioxide 0.001886628 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen sulphide",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Hydrogen sulphide\" | Snippet: \"Hydrogen sulphide 6.00E-05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur oxide",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Sulphur oxide\" | Snippet: \"Sulphur oxide 0.002560132 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Sulphur\" | Snippet: \"Sulphur 0.000895948 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to air\" | Row: \"Nitrogen oxides\" | Snippet: \"Nitrogen oxides 0.93499911 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus (water emission)",
+      "aliases": [
+        "Phosphorus"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Phosphorus\" | Snippet: \"Phosphorus 0.004000278 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "BOD",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"BOD\" | Snippet: \"BOD 0.680000348 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "COD",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"COD\" | Snippet: \"COD 28.10000017 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids",
+      "aliases": [
+        "Suspended solid"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Rows: \"Suspended solid\" | Snippet: \"Suspended solid 1.040000174 kg\" and \"Suspended solid 1.28 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen (water emission)",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Nitrogen\" | Snippet: \"Nitrogen 0.072799994 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Phosphate\" | Snippet: \"Phosphate 0.102399862 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "AOX",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"AOX\" | Snippet: \"AOX 0.384000099 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Cadmium\" | Snippet: \"Cadmium 1.28 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Lead\" | Snippet: \"Lead 0.511999803 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Copper\" | Snippet: \"Copper 1.28 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Chromium\" | Snippet: \"Chromium 0.895999901 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Nickel\" | Snippet: \"Nickel 1.151999803 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc",
+      "aliases": [],
+      "locator": "Table 1. Inventory data for printing and writing paper product | Section: \"Emission to water\" | Row: \"Zinc\" | Snippet: \"Zinc 19.2 g\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper30/paper.md",
+    "generated_at": "2026-03-01T13:14:11.778938",
+    "cache_path": "outputs/paper30/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

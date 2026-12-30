@@ -1,0 +1,287 @@
+{
+  "total_flows": 41,
+  "flows": [
+    {
+      "flow_name": "Smartphone",
+      "aliases": [
+        "The smartphone (Z3)"
+      ],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'A. The smartphone (Z3) 152 g (see details below)' | Snippet: 'A. The smartphone (Z3) 152 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Headset",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'B. Headset 16 g' | Snippet: 'Headset 16 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "USB cable",
+      "aliases": [
+        "USB-cable"
+      ],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'C. USB-cable 21 g' | Snippet: 'USB-cable 21 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Charger",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'D. Charger 50 g' | Snippet: 'Charger 50 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Documentation",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'E. Documentation 48 g' | Snippet: 'Documentation 48 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Delivery packaging",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'X. Delivery packaging 74 g (not included in picture)' | Snippet: 'Delivery packaging 74 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transport packaging",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: label 'Y. Transport packaging 66 g (not included in picture)' | Snippet: 'Transport packaging 66 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Frame/backside",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '1. Frame/backside 27 g (mainly plastics)' | Snippet: 'Frame/backside 27 g (mainly plastics)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Metal sheets",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '2. Metal sheets 15 g' | Snippet: 'Metal sheets 15 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Display",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '3. Display 21 g (facing down, not visible)' | Snippet: 'Display 21 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '4. Battery 48 g' | Snippet: 'Battery 48 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Printed board assemblies and integrated circuits",
+      "aliases": [
+        "PBAs/ICs"
+      ],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '5. PBAs/ICs 13 g' | Snippet: 'PBAs/ICs 13 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Flex-films",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '6. Flex-films 6.5 g' | Snippet: 'Flex-films 6.5 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cameras",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '7. Cameras 1.5 g' | Snippet: 'Cameras 1.5 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Other components",
+      "aliases": [],
+      "locator": "Figure 1: Smartphone composition and accessories | Anchor: numbered part '8. Other components 11 g' | Snippet: 'Other components 11 g'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [],
+      "locator": "Heading: '2） Packaging materials' | Snippet: 'Packaging materials include steel, polyurethane foam, polyurethane wood，plywood and cardboard' | Extra anchor: 'Packaging materials include steel'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyurethane foam",
+      "aliases": [],
+      "locator": "Heading: '2） Packaging materials' | Snippet: 'Packaging materials include steel, polyurethane foam, polyurethane wood，plywood and cardboard' | Extra anchor: 'polyurethane foam'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyurethane wood",
+      "aliases": [],
+      "locator": "Heading: '2） Packaging materials' | Snippet: 'polyurethane wood，plywood and cardboard' | Extra anchor: 'Packaging materials include'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plywood",
+      "aliases": [],
+      "locator": "Heading: '2） Packaging materials' | Snippet: 'polyurethane wood，plywood and cardboard' | Extra anchor: 'Packaging materials include'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cardboard",
+      "aliases": [],
+      "locator": "Heading: '2） Packaging materials' | Snippet: 'polyurethane wood，plywood and cardboard' | Extra anchor: 'Packaging materials include'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Heading: '3） Virgin and recycled materials' | Snippet: 'virgin and recycled inputs for some selected materials; copper, gold， silver and aluminium' | Extra anchor: 'virgin and recycled inputs'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gold",
+      "aliases": [],
+      "locator": "Heading: '3） Virgin and recycled materials' | Snippet: 'copper, gold， silver and aluminium based on world market conditions' | Extra anchor: 'virgin and recycled inputs'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [],
+      "locator": "Heading: '3） Virgin and recycled materials' | Snippet: 'copper, gold， silver and aluminium based on world market conditions' | Extra anchor: 'virgin and recycled inputs'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [],
+      "locator": "Heading: '3） Virgin and recycled materials' | Snippet: 'copper, gold， silver and aluminium based on world market conditions' | Extra anchor: 'virgin and recycled inputs'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cobalt",
+      "aliases": [],
+      "locator": "Heading: '3） Virgin and recycled materials' | Snippet: 'Li-battery recycling (e.g. cobalt） has not been included' | Extra anchor: 'Li-battery recycling'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electricity consumption",
+        "production related electricity mixes"
+      ],
+      "locator": "Heading: 'A. Emission factors' | Snippet: 'production related electricity mixes are based on the locations of the suppliers' | Extra anchor: 'emission factor close to world average (around 0,6 kg/kWh)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Special gases with high global warming potential",
+      "aliases": [
+        "gases with high GWP",
+        "high-emitting GWP gases"
+      ],
+      "locator": "Heading: '2）Integrated circuit (IC) production' | Snippet: 'emissions of gases with high GWP' | Extra anchor: 'emissions of high-emitting GWP gases have been reduced'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Heading: '3）Display production' | Snippet: 'substantial inputs of water， gases and chemicals' | Extra anchor: 'display manufacturing'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chemicals",
+      "aliases": [],
+      "locator": "Heading: '3）Display production' | Snippet: 'substantial inputs of water， gases and chemicals' | Extra anchor: 'display manufacturing'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ancillary products",
+      "aliases": [],
+      "locator": "Heading: '1）Parts production' | Snippet: 'energy consumption, generated waste,ancillary products,emissions to soil,air and water' | Extra anchor: 'Production process data are based on primary data'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Waste",
+      "aliases": [
+        "generated waste"
+      ],
+      "locator": "Heading: '1）Parts production' | Snippet: 'energy consumption, generated waste,ancillary products,emissions to soil,air and water' | Extra anchor: 'Production process data'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [],
+      "locator": "Heading: '1）Parts production' | Snippet: 'emissions to soil,air and water' | Extra anchor: 'Production process data are based on primary data'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Emissions to water",
+      "aliases": [],
+      "locator": "Heading: '1）Parts production' | Snippet: 'emissions to soil,air and water' | Extra anchor: 'Production process data are based on primary data'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Emissions to soil",
+      "aliases": [],
+      "locator": "Heading: '1）Parts production' | Snippet: 'emissions to soil,air and water' | Extra anchor: 'Production process data are based on primary data'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport",
+      "aliases": [
+        "transportation",
+        "transportations"
+      ],
+      "locator": "Heading: '4）Part Transportation' | Snippet: 'Transportation types,weights and distances are obtained from the suppliers' | Extra anchor: 'inbound (both production and ancillary materials）and outbound (parts and waste） transports'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phone energy consumption",
+      "aliases": [
+        "Phone Energy Consumption(kWh/year)*"
+      ],
+      "locator": "Table III. SMARTPHONE DEVICE ENERGY CONSUMPTION | Row: 'Phone Energy Consumption(kWh/year)*' | Col: 'HeavyUser / RepresentativeUser / LightUser' | Snippet: 'Phone Energy Consumption(kWh/year)* 7.74 3.87 2.58'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mobile and Wi-Fi data traffic",
+      "aliases": [
+        "Mobile+wi-fidatatraffic"
+      ],
+      "locator": "Table IV. NETWORK USAGE FOR THE THREE USAGE SCENARIOS | Row: 'Mobile+wi-fidatatraffic' | Col: 'Heavy User / RepresentativeUser / Light User' | Snippet: '30GB**+30GB*' etc.",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "RBS 3G operation electricity",
+      "aliases": [
+        "RBS 3G Operation(kWh/subyear)"
+      ],
+      "locator": "Table IV. NETWORK USAGE FOR THE THREE USAGE SCENARIOS | Row: 'RBS 3G Operation(kWh/subyear)' | Col: 'Heavy User / RepresentativeUser / Light User' | Snippet: '25 22 21'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Operator, transmission and data center electricity",
+      "aliases": [
+        "Operator,transmission,datacenters(kWh/subyear)"
+      ],
+      "locator": "Table IV. NETWORK USAGE FOR THE THREE USAGE SCENARIOS | Row: 'Operator,transmission,datacenters(kWh/subyear)' | Col: 'Heavy User / RepresentativeUser / Light User' | Snippet: '15 8 6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Operation services travel",
+      "aliases": [
+        "Operation services(travel)"
+      ],
+      "locator": "Table IV. NETWORK USAGE FOR THE THREE USAGE SCENARIOS | Row: 'Operation services(travel)(kg COe/subyear)' | Col: 'Heavy User / RepresentativeUser / Light User' | Snippet: '2.6 2.6 2.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wi-Fi operation electricity",
+      "aliases": [
+        "Wi-fi Operation(kWh/subyear)"
+      ],
+      "locator": "Table IV. NETWORK USAGE FOR THE THREE USAGE SCENARIOS | Row: 'Wi-fi Operation(kWh/subyear)' | Col: 'Heavy User / RepresentativeUser / Light User' | Snippet: '9 3.3 1.65'",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper25/paper.md",
+    "generated_at": "2026-03-01T00:38:10.375865",
+    "cache_path": "outputs/paper25/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

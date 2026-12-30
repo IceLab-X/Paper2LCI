@@ -1,0 +1,153 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Co-Au ore'",
+      "issue": "The paper shows a system input flow 'Co-Au ore' into Mining, but no corresponding ore feed flow is listed in the extracted tables (only generic 'Ore' per kg cobalt sulfate is present, not the named Co-Au ore).",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: leftmost input arrow into 'Mining' | Snippet: 'Co-Au ore'",
+      "suggested_fix": "Add a Product Stage A1 row for the Co-Au ore feed (e.g. named 'Co-Au ore') with appropriate quantity/unit per functional unit, citing Figure 1 and any supporting text or Table 3 scaling used."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Energy'",
+      "issue": "The schematic shows a generic 'Energy' input to the system, but no corresponding generic energy carrier flow is present in the extracted tables (only specific carriers like electricity, diesel, heavy oil).",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: left side arrows into system | Snippet: 'Energy'",
+      "suggested_fix": "Either add a generic 'Energy' input flow (if quantified somewhere else) or explicitly document that this conceptual arrow is represented by the detailed electricity/diesel/heavy oil rows, clarifying this in notes so coverage against the figure is explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chemicals'",
+      "issue": "The system schematic includes a generic 'Chemicals' input, but the extracted tables only list specific chemicals; there is no row that explicitly maps to the aggregated 'Chemicals' flow from the figure.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: left side arrows into system | Snippet: 'Chemicals'",
+      "suggested_fix": "Add a note or an aggregate row indicating that the generic 'Chemicals' input in Figure 1 is decomposed into the listed specific chemical flows (sulfuric acid, lime, sodium sulfite, etc.), so that the figure-reported flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold bars'",
+      "issue": "The schematic shows 'Gold bars' as a final product of Au refining, but the extracted tables only include an intermediate 'Gold' co-product per kg cobalt sulfate; the specific final product form 'Gold bars' is not represented.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: bottom output of Au refining | Snippet: 'Gold bars'",
+      "suggested_fix": "Clarify in the extracted tables that the 'Gold (kg/t)*' co-product corresponds to the final 'Gold bars' output in Figure 1, either by renaming the flow to 'Gold bars' or adding an alias/note to link them."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air'",
+      "issue": "Figure 1 shows an aggregated output flow 'Emissions to air', but the extracted tables only list specific air emissions (e.g., CO2, ammonia, oxygen to air) without an explicit mapping to this aggregate flow.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: right side arrow from system | Snippet: 'Emissions to air'",
+      "suggested_fix": "Add a note or an aggregate row indicating that the generic 'Emissions to air' in Figure 1 is represented by the detailed air emission flows listed in the A1/A3 tables, to make coverage against the figure explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water'",
+      "issue": "Figure 1 includes a generic 'Emissions to water' output, but the extracted tables only list specific aqueous emissions (e.g., Cu(II) aq., sulfate aq., wastewater) without an explicit link to this aggregate.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: right side arrow from system | Snippet: 'Emissions to water'",
+      "suggested_fix": "Document that the generic 'Emissions to water' arrow is decomposed into the listed wastewater and dissolved metal/sulfate flows, or add an aggregate row referencing Figure 1 to ensure explicit coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water'",
+      "issue": "The system schematic shows a generic 'Water' input, but the extracted tables only include process water and cooling water; there is no explicit row that maps to the generic 'Water' arrow from Figure 1.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: left side arrows into system | Snippet: 'Water'",
+      "suggested_fix": "Clarify via a note or aggregate row that the generic 'Water' input in Figure 1 is represented by the detailed 'Process water', 'cooling water', and mining water use flows in the tables."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Oil/diesel'",
+      "issue": "Figure 3’s contribution analysis legend includes an 'Oil/diesel' contributor, but the extracted tables only have separate 'Diesel' and 'Heat, heavy oil' flows; there is no explicit 'Oil/diesel' flow matching the figure label.",
+      "paper_locator": "Figure 3: detailed contribution of chemicals and utilities | Anchor: legend at bottom | Snippet: 'Oil/diesel'",
+      "suggested_fix": "Add an explanatory note that the 'Oil/diesel' category in Figure 3 is represented by the combination of 'Diesel' and 'Heat, heavy oil' flows in the LCI, or add an aggregate 'Oil/diesel' row with a reference to the underlying detailed flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Oxygen/air'",
+      "issue": "The contribution analysis legend lists 'Oxygen/air' as a category, but the extracted tables only have separate 'Technical oxygen', 'Air', and 'Oxygen to air' flows; there is no explicit 'Oxygen/air' flow.",
+      "paper_locator": "Figure 3: detailed contribution of chemicals and utilities | Anchor: legend at bottom | Snippet: 'Oxygen/air'",
+      "suggested_fix": "Clarify that the 'Oxygen/air' category in Figure 3 aggregates the detailed oxygen and air flows (Technical oxygen, Air, Oxygen to air) already present in the tables, or add an aggregate row named 'Oxygen/air' referencing these components."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Direct emissions'",
+      "issue": "Figure 3 includes a 'Direct' contribution category, but the extracted tables do not contain a corresponding 'Direct emissions' flow; only specific emissions are listed.",
+      "paper_locator": "Figure 3: detailed contribution of chemicals and utilities | Anchor: legend at bottom | Snippet: 'Direct'",
+      "suggested_fix": "Add a note explaining which specific emission flows are grouped under 'Direct' in Figure 3, or add an aggregate 'Direct emissions' row that references the underlying detailed emission flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Others (minor reagents)'",
+      "issue": "The contribution analysis legend has an 'Others' category for minor reagents, but the extracted tables do not include an explicit 'Others (minor reagents)' flow; only individual reagents are listed.",
+      "paper_locator": "Figure 3: detailed contribution of chemicals and utilities | Anchor: legend at bottom | Snippet: 'Others'",
+      "suggested_fix": "Either add an aggregate 'Others (minor reagents)' row with a note listing which minor reagents it aggregates, or explicitly state that the figure’s 'Others' category is decomposed into the individually listed minor reagent flows in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold cyanide leaching solution'",
+      "issue": "Figure 1 shows a unit operation 'Gold cyanide leaching' within Au refining, but the extracted tables do not include a corresponding process-stream flow (e.g., leach solution) or component explicitly linked to this box.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Au refining | Snippet: 'Gold cyanide leaching'",
+      "suggested_fix": "Add at least one flow (e.g., cyanide solution or leach slurry) explicitly tied to the 'Gold cyanide leaching' unit, or add a note that the Au refining inputs/outputs in Table 3 collectively represent this unit operation."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon adsorption and elution stream'",
+      "issue": "The schematic includes a 'Carbon adsorption and elution' unit, but the extracted tables only list 'Activated carbon' and 'Spent carbon' without explicitly linking them to this process stream.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Au refining | Snippet: 'Carbon adsorption and elution'",
+      "suggested_fix": "Clarify in the tables (e.g., via a note or alias) that the 'Activated carbon' and 'Spent carbon' flows correspond to the 'Carbon adsorption and elution' unit in Figure 1, ensuring that this figure-reported stream is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold electrowinning stream'",
+      "issue": "Figure 1 shows a 'Gold electrowinning' unit, but the extracted tables do not include any explicit flow (e.g., electrowon gold or electrolyte) tied to this unit beyond the generic 'Gold' co-product.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Au refining | Snippet: 'Gold electrowinning'",
+      "suggested_fix": "Add a note or alias indicating that the 'Gold (kg/t)*' co-product in Table 3 represents the output of the 'Gold electrowinning' unit, so that the figure’s process stream is clearly mapped."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold smelting feed'",
+      "issue": "The schematic includes a 'Gold smelting' unit, but the extracted tables do not explicitly represent the smelting feed stream; only the final 'Gold' co-product is listed.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Au refining | Snippet: 'Gold smelting'",
+      "suggested_fix": "Clarify that the 'Gold (kg/t)*' flow corresponds to the output of the gold smelting step, or add a separate 'Gold smelting feed' flow if the model distinguishes between electrowon product and smelted bars."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cobalt re-leaching solution'",
+      "issue": "Figure 1 shows a 'Cobalt re-leaching' unit in Co refining, but the extracted tables do not include any explicit flow representing the re-leach solution or stream associated with this unit.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Co refining | Snippet: 'Cobalt re-leaching'",
+      "suggested_fix": "Add a flow (e.g., 'Cobalt re-leach solution') or a note linking existing Co refining solution flows to the 'Cobalt re-leaching' unit in Figure 1, to make coverage explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cobalt solvent extraction organic phase'",
+      "issue": "The schematic includes a 'Cobalt solvent extraction' unit, but the extracted tables only list 'Organic' and 'Waste organic' without explicitly tying them to this unit operation.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Co refining | Snippet: 'Cobalt solvent extraction'",
+      "suggested_fix": "Clarify via aliases or notes that the 'Organic' and 'Waste organic' flows correspond to the organic phase in the 'Cobalt solvent extraction' unit, ensuring that the figure-reported stream is covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crystallization mother liquor'",
+      "issue": "Figure 1 shows a 'Crystallization' unit in Co refining, but the extracted tables do not include a specific flow for the crystallization mother liquor or similar stream.",
+      "paper_locator": "Figure 1: schematic of the process steps | Anchor: box in Co refining | Snippet: 'Crystallization'",
+      "suggested_fix": "Add a flow representing the crystallization mother liquor (or equivalent) or a note explaining which existing wastewater/solution flows correspond to this unit, to align with the figure-reported stream."
+    }
+  ],
+  "notes": "Groundedness: All flows in the extracted tables are grounded in either Table 3, figures, or explicit qualitative text (e.g., gaseous H2S, cooling water, VOCs, NOx, ammonia, heavy metals to air), so no hallucinated flows were identified.\n\nCoverage: Of the 60 frozen-list flows, 19 are judged missing or only implicitly represented as aggregates without explicit mapping (mainly generic arrows and unit-operation streams from Figure 1 and categories from Figure 3). This corresponds to roughly 30% missing, but many are high-level aggregates rather than core mass/energy flows. Hence Coverage is scored 4 rather than 3.\n\nConsistency: All module assignments follow the Universal LCA Taxonomy and the paper’s cradle-to-gate boundary. Mining and beneficiation inputs/outputs are in A1; all refining steps (base metal, Co, Au) are in A3; no A2/A4–A5/B/C/D items are incorrectly introduced. No clear misclassifications were found.\n\nAccuracy: Spot checks of numeric entries against Table 3 show correct magnitudes, units, and conversions (e.g., kg/t to kg/kg for metals in water, activated carbon, hydrochloric acid, ammonia, copper sulfate). The estimated mining water use from Figure 2f is clearly labeled as approximate and visually consistent. Flows with blank quantities (e.g., sodium cyanide where Table 3 is blank, qualitative emissions) are correctly left unquantified rather than guessed, which is appropriate.\n\nTraceability: Most rows cite precise evidence (Table 3 section, row name, column, and value; or specific figure and bar). A few qualitative flows (e.g., VOCs, NOx, ammonia, heavy metals to air, gaseous H2S, cooling water, natural gas) correctly reference the relevant text sections and paragraphs. One minor traceability weakness is that some aggregate categories from Figure 3 and unit-operation boxes from Figure 1 are not explicitly linked in the tables, which is reflected in the Coverage critiques rather than Traceability, so Traceability is scored 4.",
+  "metadata": {
+    "paper_name": "paper110",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper110/refined_tables.md",
+    "paper_md_path": "outputs/paper110/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 179569,
+    "response_length": 13892,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper110/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 60
+  }
+}

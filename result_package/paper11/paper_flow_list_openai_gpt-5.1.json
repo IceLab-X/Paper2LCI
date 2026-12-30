@@ -1,0 +1,553 @@
+{
+  "total_flows": 78,
+  "flows": [
+    {
+      "flow_name": "One battery pack",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"One battery pack\" | Col: \"Inventory list\" | Snippet: \"One battery pack\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery packaging",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Battery packaging\" | Col: \"Inventory list\" | Snippet: \"Battery packaging\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery management system",
+      "aliases": [
+        "BMS"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"BMS\" | Col: \"Inventory list\" | Snippet: \"BMS\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cooling system",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Cooling system\" | Col: \"Inventory list\" | Snippet: \"Cooling system\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery cell",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Battery cell\" | Col: \"Inventory list\" | Snippet: \"Battery cell\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery tray",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Battery tray\" | Col: \"Inventory list\" | Snippet: \"Battery tray\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery retention",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Battery retention\" | Col: \"Inventory list\" | Snippet: \"Battery retention\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tray with fasteners",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Tray with fasteners\" | Col: \"Inventory list\" | Snippet: \"Tray with fasteners\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tray lid",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Tray lid\" | Col: \"Inventory list\" | Snippet: \"Tray lid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tray seal",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Tray seal\" | Col: \"Inventory list\" | Snippet: \"Tray seal\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Strap retention",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Strap retention\" | Col: \"Inventory list\" | Snippet: \"Strap retention\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lower retention",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Lower retention\" | Col: \"Inventory list\" | Snippet: \"Lower retention\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Propagation plate",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Propagation plate\" | Col: \"Inventory list\" | Snippet: \"Propagation plate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low voltage system",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Low voltage system\" | Col: \"Inventory list\" | Snippet: \"Low voltage system\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High voltage system",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"High voltage system\" | Col: \"Inventory list\" | Snippet: \"High voltage system\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fasteners",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Fasteners\" | Col: \"Inventory list\" | Snippet: \"Fasteners\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Integrated Battery Interface System",
+      "aliases": [
+        "IBIS"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Integrated Battery Interface System(IBIS)\" | Col: \"Inventory list\" | Snippet: \"Integrated Battery Interface System(IBIS)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Radiator",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Radiator\" | Col: \"Inventory list\" | Snippet: \"Radiator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manifolds",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Manifolds\" | Col: \"Inventory list\" | Snippet: \"Manifolds\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Clamps",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Clamps\" | Col: \"Inventory list\" | Snippet: \"Clamps\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pipe fitting",
+      "aliases": [
+        "Pipe fiting"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Pipe fiting\" | Col: \"Inventory list\" | Snippet: \"Pipe fiting\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal pad",
+      "aliases": [
+        "Thermal gap pad"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Thermal pad\" | Col: \"Inventory list\" | Snippet: \"Thermal pad\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Module packaging",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Module packaging\" | Col: \"Inventory list\" | Snippet: \"Module packaging\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Module fasteners",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Module fasteners\" | Col: \"Inventory list\" | Snippet: \"Module fasteners\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Outer frame",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Outer frame\" | Col: \"Inventory list\" | Snippet: \"Outer frame\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inner frame",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Inner frame\" | Col: \"Inventory list\" | Snippet: \"Inner frame\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bimetallic busbars, aluminum and copper",
+      "aliases": [
+        "Bimetallic busbars,Al and Cu"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Bimetallic busbars,Al and Cu\" | Col: \"Inventory list\" | Snippet: \"Bimetallic busbars,Al and Cu\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Busbars, aluminum",
+      "aliases": [
+        "Busbars,Al"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Busbars,Al\" | Col: \"Inventory list\" | Snippet: \"Busbars,Al\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Busbars, copper",
+      "aliases": [
+        "Busbars, Cu"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Busbars, Cu\" | Col: \"Inventory list\" | Snippet: \"Busbars, Cu\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Module lid",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Module lid\" | Col: \"Inventory list\" | Snippet: \"Module lid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrolyte",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Electrolyte\" | Col: \"Inventory list\" | Snippet: \"Electrolyte\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cathode",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Cathode\" | Col: \"Inventory list\" | Snippet: \"Cathode\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Anode",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Anode\" | Col: \"Inventory list\" | Snippet: \"Anode\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cell container",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Cell container\" | Col: \"Inventory list\" | Snippet: \"Cell container\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Separator",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Separator\" | Col: \"Inventory list\" | Snippet: \"Separator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Positive current collector, aluminum",
+      "aliases": [
+        "Positive current collector, Al"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Positive current collector, Al\" | Col: \"Inventory list\" | Snippet: \"Positive current collector, Al\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Positive electrode paste",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Positive electrode paste Negative current collector, Cu\" | Col: \"Inventory list\" | Snippet: \"Positive electrode paste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Negative current collector, copper",
+      "aliases": [
+        "Negative current collector, Cu"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Positive electrode paste Negative current collector, Cu\" | Col: \"Inventory list\" | Snippet: \"Negative current collector, Cu\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Negative electrode paste",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Negative electrode paste\" | Col: \"Inventory list\" | Snippet: \"Negative electrode paste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tab, aluminum",
+      "aliases": [
+        "Tab,Al"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Tab,Al\" | Col: \"Inventory list\" | Snippet: \"Tab,Al\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tab, copper",
+      "aliases": [
+        "Tab,Cu"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Tab,Cu\" | Col: \"Inventory list\" | Snippet: \"Tab,Cu\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum pouch",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Aluminum pouch\" | Col: \"Inventory list\" | Snippet: \"Aluminum pouch\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Positive active material",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Positive active materiala\" | Col: \"Inventory list\" | Snippet: \"Positive active material\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel cobalt manganese hydroxide",
+      "aliases": [],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Nickel cobalt manganese hydroxidea\" | Col: \"Inventory list\" | Snippet: \"Nickel cobalt manganese hydroxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel sulfate",
+      "aliases": [
+        "Nickel sulfatea"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Nickel sulfatea\" | Col: \"Inventory list\" | Snippet: \"Nickel sulfatea\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt sulfate",
+      "aliases": [
+        "Cobalt sulfatea"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Cobalt sulfatea\" | Col: \"Inventory list\" | Snippet: \"Cobalt sulfatea\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese sulfate",
+      "aliases": [
+        "Manganese sulfatea"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \" Manganese sulfatea\" | Col: \"Inventory list\" | Snippet: \"Manganese sulfatea\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium hexafluorophosphate",
+      "aliases": [
+        "Lithium hexafluorophosphateb",
+        "LiPF6"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Lithium hexafluorophosphateb\" | Col: \"Inventory list\" | Snippet: \"Lithium hexafluorophosphateb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Synthetic graphite",
+      "aliases": [
+        "Synthetic graphiteb"
+      ],
+      "locator": "Table 1 List of inventories and subinventories | Row: \"Synthetic graphiteb\" | Col: \"Inventory list\" | Snippet: \"Synthetic graphiteb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "medium voltage electricity mix",
+        "Norwegian electricity mix, at medium voltage"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"we established a medium voltage electricity mix\" | Extra anchor: \"Norwegian electricity mix,at medium voltage,was used for the welding process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [
+        "hard coal"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"46% coal; 33% nuclear; 15% gas; 4.4% oil\" | Extra anchor: \"hard coal\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "gas",
+        "NG"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"15% gas\" | Extra anchor: \"Natural gas,uranium,and crude oil\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [
+        "crude oil"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"4.4% oil\" | Extra anchor: \"crude oil, which are also used to meet the energy requirements\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydropower",
+      "aliases": [
+        "hydro",
+        "hydroelectric power"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"1.4% hydro\" | Extra anchor: \"electricity based on hydroelectric power\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wind power",
+      "aliases": [
+        "wind"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"0.15% wind\" | Extra anchor: \"electricity mix\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Solar photovoltaic power",
+      "aliases": [
+        "solar photovoltaic"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"0.12% solar photovoltaic\" | Extra anchor: \"electricity mix\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Waste incineration",
+      "aliases": [],
+      "locator": "Heading: \"Inventory\" | Snippet: \"0.044% waste incineration\" | Extra anchor: \"medium voltage electricity mix\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Road transport",
+      "aliases": [],
+      "locator": "Heading: \"Inventory\" | Snippet: \"included road transport and ocean freight\" | Extra anchor: \"transport was modeled as receiver input\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ocean freight",
+      "aliases": [],
+      "locator": "Heading: \"Inventory\" | Snippet: \"road transport and ocean freight\" | Extra anchor: \"transportation of battery cells and module packaging\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper products",
+      "aliases": [],
+      "locator": "Heading: \"Inventory\" | Snippet: \"Copper products,in our study,were modeled as 85% of primary and 15% secondary copper\" | Extra anchor: \"copper consumption mix\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum products",
+      "aliases": [],
+      "locator": "Heading: \"Inventory\" | Snippet: \"Aluminum products were modeled as a production mix\" | Extra anchor: \"68% primary aluminum\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steel products",
+      "aliases": [
+        "low-alloyed steel"
+      ],
+      "locator": "Heading: \"Inventory\" | Snippet: \"Steel products were modeled as low-alloyed steel\" | Extra anchor: \"49% is made from recycled material\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Battery assembly welding electricity",
+      "aliases": [
+        "welding process energy"
+      ],
+      "locator": "Heading: \"Battery Assembly\" | Snippet: \"welding process,which only amounts to 0.014 MJ/kWh of battery capacity\" | Extra anchor: \"assembly process itself requires little energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glycol coolant",
+      "aliases": [
+        "glycol"
+      ],
+      "locator": "Heading: \"Cooling System\" | Snippet: \"includes a glycol coolant,which is contained within aluminum manifolds\" | Extra anchor: \"cooling system\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Thermal gap pad",
+      "aliases": [
+        "thermal gap pad made of fiberglass-reinforced filler and polymer"
+      ],
+      "locator": "Heading: \"Cooling System\" | Snippet: \"thermal gap pad made of fiberglass-reinforced filler and polymer\" | Extra anchor: \"Thermal conductivity is further ensured\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyolefin separator film",
+      "aliases": [
+        "porous polyolefin film"
+      ],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"The separator is a porous polyolefin film\" | Extra anchor: \"separator\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum pouch",
+      "aliases": [
+        "multilayer pouch"
+      ],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"The cell container consists of a multilayer pouch and tabs\" | Extra anchor: \"Aluminum pouch\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper current collector",
+      "aliases": [],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"The anode is composed of a copper current collector\" | Extra anchor: \"negative electrode paste\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum current collector",
+      "aliases": [],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"The cathode is composed of an aluminum current collector\" | Extra anchor: \"positive electrode paste\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Synthetic graphite",
+      "aliases": [
+        "synthetic graphite"
+      ],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"negative electrode paste consists mainly of synthetic graphite\" | Extra anchor: \"small amounts of binders\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"small amounts of carbon black and a binder\" | Extra anchor: \"positive electrode paste\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Solvent for electrode paste",
+      "aliases": [
+        "solvent is applied to slurrify the mixtures"
+      ],
+      "locator": "Heading: \"Cell Manufacture\" | Snippet: \"a solvent is applied to slurrify the mixtures\" | Extra anchor: \"electrodes are baked and the solvent evaporates\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "N-methyl-2-pyrrolidone",
+      "aliases": [
+        "N-methyl-2-pyrrolidone (NMP)",
+        "NMP"
+      ],
+      "locator": "Heading: \"Total Impacts and Contribution Analysis\" | Snippet: \"The solvent, N. methyl-2-pyrrolidone (NMP),used in both the positive and negative electrode paste\" | Extra anchor: \"production of dimethylamine used in the solvent\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dimethylamine",
+      "aliases": [],
+      "locator": "Heading: \"Total Impacts and Contribution Analysis\" | Snippet: \"production of dimethylamine used in the solvent contributes to 75% of the battery's total marine eutrophication potential\" | Extra anchor: \"NMP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nickel sulfate",
+      "aliases": [
+        "nickel sulfate"
+      ],
+      "locator": "Heading: \"Total Impacts and Contribution Analysis\" | Snippet: \"Most impacts from the positive electrode paste are predominantly the result of the use of nickel sulfate\" | Extra anchor: \"manganese causes 86% of the paste's metal depletion potential\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Primary copper",
+      "aliases": [],
+      "locator": "Heading: \"Total Impacts and Contribution Analysis\" | Snippet: \"Primary copper used in the negative current collector adds a large share of the battery's total impact\" | Extra anchor: \"disposal of sulfidic tailings\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfidic tailings",
+      "aliases": [],
+      "locator": "Heading: \"Total Impacts and Contribution Analysis\" | Snippet: \"it indirectly causes the disposal of sulfidic tailings that are to blame for 62% of freshwater eutrophication potential\" | Extra anchor: \"primary copper\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lithium in battery",
+      "aliases": [
+        "5 kg of lithium"
+      ],
+      "locator": "Heading: \"Insights and Implications\" | Snippet: \"The production of the battery requires five kg of lithium\" | Extra anchor: \"lithium in the battery will be recycled\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper11/paper.md",
+    "generated_at": "2026-02-07T21:23:52.650932",
+    "cache_path": "outputs/paper11/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

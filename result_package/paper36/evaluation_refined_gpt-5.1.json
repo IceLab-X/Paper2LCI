@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 27 frozen-list flows are clearly represented in the extracted tables, either directly by name (e.g., 'Fossil fuels', 'Chemical fertilizer (urea)', 'Lorry distance') or via unambiguous aliases and figure references (e.g., 'Coffee seeds'→'Seeds', 'Groundwater for irrigation'→'energy for irrigation' input context, 'Electricity, coffee processing'→'Energy use' / 'Electricity use Yemen').\n\nNo hallucinated flows were found: every extracted flow concept is explicitly mentioned in the paper text, Table 1, or Figure 1 (e.g., heavy metal emissions, field emissions, nursery outputs, transport fuels/emissions, packaging components). Where quantities are derived (e.g., fresh cherries 10.19 kg, dried cherries 3.9741 kg, transport tkm), the calculations are transparent and consistent with Table 1 ratios and Section 2.2.2 distances and weight-loss percentages.\n\nStage/module assignments follow the Universal LCA Taxonomy and the paper’s cradle-to-gate boundary: aggregated cultivation/nursery data correctly mapped to A1–A3; on-site processing, drying, milling, sorting, and packaging mapped to A3; inbound farm→processing logistics mapped to A2; outbound Yemen/UK logistics mapped to A4. No misclassifications across A/B/C/D stages were observed.\n\nEvidence fields are specific and reproducible (Table 1 row/column references, Section 2.1/2.2.1/2.2.2 paragraph snippets, Figure 1 arrows, Figure 3 legend). Even where the paper does not provide numeric LCI values (e.g., emissions, heavy metals, some nursery outputs), the table explicitly marks 'not reported' and still cites the exact textual/figure basis, which supports full traceability under the given rubric.",
+  "metadata": {
+    "paper_name": "paper36",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper36/refined_tables.md",
+    "paper_md_path": "outputs/paper36/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 143305,
+    "response_length": 1801,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper36/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 27
+  }
+}

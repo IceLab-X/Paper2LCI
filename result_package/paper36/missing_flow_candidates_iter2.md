@@ -1,0 +1,18 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| fresh coffee cherries | Section 2.2.2, paragraph 1: "After cultivation, fresh cherries are purchased by Qima Coffee in reusable plastic crates and sacks." | A1-A3 | 10.19 | kg | Derived from Table 1, row "Green beans/fresh cherry", column "Median (SD)", cell text: "1:10.19". Calculation: 1 kg green coffee * 10.19 = 10.19 kg fresh cherries. |
+| dried cherries | Section 2.2.2, paragraph 1: "Subsequently, the dried cherries are transported to Sana'a for milling, sorting, and packaging..." | A2 | 3.9741 | kg | Derived from Section 2.2.2, paragraph 1: "Through sun drying, cherries lose 61% of their weight." and Table 1, row "Green beans/fresh cherry", column "Median (SD)", cell text: "1:10.19". Calculation: (1 kg green coffee * 10.19) * (1 - 0.61) = 3.9741 kg. |
+| coffee cascara | Figure 1: System boundaries of this study, diagram element: output arrow from "Milling Sorting" labeled "coffee cascara". | A3 | | | not reported |
+| coffee skin and mucilage | Section 2.2.2, paragraph 2: "In the processing center, the dried cherries are hulled, which removes the coffee skin and mucilage, leaving only green coffee beans." | A3 | | | not reported |
+| Cordia africana tree | Section 2.2.1, paragraph 4: "Sixty-six percent of farmers cultivate shaded coffee using the Cordia africana tree as cover..." | A1-A3 | | | not reported |
+| corn | Section 2.2.1, paragraph 4: "Most farmers do not intercrop, but those who do primarily do so with corn." | A1-A3 | | | not reported |
+| sorghum | Section 4.1, paragraph 3: "Adoption of agroforestry systems and intercropping with nutritious crops such as sorghum (Aldeen et al. 2013; Varisco 1985) presents an opportunity for environmental improvement..." | A1-A3 | | | not reported |
+| cadmium | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| chromium | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| copper | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| lead | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| mercury | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| nickel | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |
+| zinc | Section 2.2.1, paragraph 5: "Freiermuth's (2006) method was used to calculate cadmium, chromium, copper, lead, mercury, nickel, and zinc since they cause the most adverse impacts (Nemecek et al.2020)." | A1-A3 | | | not reported |

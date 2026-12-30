@@ -1,0 +1,576 @@
+{
+  "total_flows": 70,
+  "flows": [
+    {
+      "flow_name": "Primary energy",
+      "aliases": [
+        "Primary Energy"
+      ],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: left-side label | Snippet: \"Primary Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: left-side label | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Virgin metals",
+      "aliases": [
+        "Virgin metals and other materials"
+      ],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: left-side label | Snippet: \"Virgin metals and other materials\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste materials",
+      "aliases": [],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: right-side arrows | Snippet: \"Waste materials\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emission to air water soil"
+      ],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: right-side label | Snippet: \"Emission to air water soil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water",
+      "aliases": [
+        "Emission to air water soil"
+      ],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: right-side label | Snippet: \"Emission to air water soil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to soil",
+      "aliases": [
+        "Emission to air water soil"
+      ],
+      "locator": "Figure 1: System boundary of the whole life cycle assessment of a PEM fuel cell passenger vehicle | Anchor: right-side label | Snippet: \"Emission to air water soil\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel cell vehicle",
+      "aliases": [
+        "PEMFC Vehicle",
+        "FCV",
+        "PEMFCV"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: top node | Snippet: \"PEMFC Vehicle\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Glider",
+      "aliases": [],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: right branch | Snippet: \"Glider\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Powertrain excluding fuel cell system",
+      "aliases": [
+        "Powertrain excluding PEMFC system",
+        "Powertrain excluding FC system"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: upper left branch | Snippet: \"Powertrain excluding PEMFC system\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel cell system",
+      "aliases": [
+        "PEMFC SYSTEM",
+        "FC system"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: central node | Snippet: \"PEMFC SYSTEM\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel cell stack",
+      "aliases": [
+        "PEMFC stack",
+        "FC stack"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: middle node | Snippet: \"PEMFC stack\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel cell",
+      "aliases": [
+        "PEMFC cell",
+        "Fuel cells"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: node under PEMFC stack | Snippet: \"PEMFC cell\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Membrane electrode assembly",
+      "aliases": [
+        "Membrane Electrode Assembly (MEA)",
+        "MEA"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: node under PEMFC cell | Snippet: \"Membrane Electrode Assembly (MEA)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gas diffusion layer",
+      "aliases": [
+        "Gas Diffusion Layer (GDL)",
+        "GDL",
+        "Anode GDL",
+        "Cathode GDL"
+      ],
+      "locator": "Table 3 Thickness and weight for each components of the fuel cell (baseline scenario) | Row: \"Anode GDL\" / \"Cathode GDL\" | Col: \"Weight\" | Snippet: \"Anode GDL\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Membrane",
+      "aliases": [],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: child of Membrane Electrode Assembly | Snippet: \"Membrane\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Catalyst layer",
+      "aliases": [
+        "Catalyst"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: child of Membrane Electrode Assembly | Snippet: \"Catalyst\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Coolant gaskets",
+      "aliases": [
+        "Gaskets",
+        "Coolant gaskets",
+        "Gasket"
+      ],
+      "locator": "Table 3 Thickness and weight for each components of the fuel cell (baseline scenario) | Row: \"Gasket\" | Col: \"Weight\" | Snippet: \"Gasket\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bipolar plates",
+      "aliases": [
+        "Bipolar plate",
+        "BPs"
+      ],
+      "locator": "Table 3 Thickness and weight for each components of the fuel cell (baseline scenario) | Row: \"Bipolar plates\" | Col: \"Weight\" | Snippet: \"Bipolar plates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "End plates and fittings",
+      "aliases": [
+        "End plates"
+      ],
+      "locator": "Table 3 Thickness and weight for each components of the fuel cell (baseline scenario) | Row: \"End plates and fittings\" | Col: \"Weight\" | Snippet: \"End plates and fittings\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Balance of plant",
+      "aliases": [
+        "BOP"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: node to right of PEMFC stack | Snippet: \"BOP\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen tank",
+      "aliases": [],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: node under PEMFC SYSTEM | Snippet: \"Hydrogen tank\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery",
+      "aliases": [
+        "Li-ion battery",
+        "Li ion battery"
+      ],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: rightmost node | Snippet: \"Battery\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Power control unit",
+      "aliases": [],
+      "locator": "Figure 2: PEMFC vehicle components and hierarchy | Anchor: leftmost node | Snippet: \"Power control unit\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electric motor",
+      "aliases": [],
+      "locator": "Section 2.3.1.11 Glider and electric motor | Snippet: \"The electric motor is included in the powertrain\" | Extra anchor: \"heaviest component, accounting for almost 70% of the powertrain\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diesel fuel",
+      "aliases": [
+        "diesel",
+        "diesel production"
+      ],
+      "locator": "Section 2.4 Life cycle inventory: the ICEV | Snippet: \"The fuel consumption is 50.04 mL/km\" and \"The model for the diesel production is based on Thinkstep database\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "H2",
+        "hydrogen consumption",
+        "usable hydrogen"
+      ],
+      "locator": "Section 2.3.2 Use phase | Snippet: \"A hydrogen consumption of 0.85 kg/100 km has been considered\" | Extra anchor: \"hydrogen is considered to be produced according to a mix of technologies\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electric energy",
+        "electricity consumption",
+        "electricity EU mix"
+      ],
+      "locator": "Section 2.5 Life cycle inventory: the BEV | Snippet: \"electric energy needed to drive 1 km was assumed equal to 0.56 MJ/km\" | Extra anchor: \"powertrain efficiency of 80%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nafion membrane",
+      "aliases": [
+        "Nafion",
+        "dispersion cast membrane NRE-211",
+        "extrusion cast membrane"
+      ],
+      "locator": "Section 2.3.1.2 Membrane | Snippet: \"The membrane assumed in the baseline scenario is a dispersion cast membrane NRE-211\" | Extra anchor: \"Nafion is prepared via the copolymerisation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Perfluorosulfonic acid polymer",
+      "aliases": [
+        "PFSA",
+        "perfluorosulfonic acid (PFSA)"
+      ],
+      "locator": "Section 2.3.1.2 Membrane | Snippet: \"nearly all of the commercially available membranes for PEMFCs are based on perfluorosulfonic acid (PFSA)\" | Extra anchor: \"PFSA membranes are relatively strong\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tetrafluoroethylene",
+      "aliases": [
+        "TFE",
+        "tetrafluoroethylene (TFE)"
+      ],
+      "locator": "Section 2.3.1.2 Membrane | Snippet: \"copolymerisation of variable amounts of unsaturated perfluoroalkyl sulfonyl fluoride with tetrafluoroethylene (TFE)\" | Extra anchor: \"57.4 wt% TFE\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "sulphuric acid"
+      ],
+      "locator": "Section 2.3.1.2 Membrane | Snippet: \"57.4 wt% TFE and 42.6 wt% sulphuric acid\" | Extra anchor: \"proxy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "High density polyethylene",
+      "aliases": [
+        "HDPE",
+        "high density polyethylene (HDPE)"
+      ],
+      "locator": "Section 2.3.1.2 Membrane | Snippet: \"An alternative proxy based on high density polyethylene (HDPE) production is analysed\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyacrylonitrile",
+      "aliases": [
+        "PAN"
+      ],
+      "locator": "Section 2.3.1.3 Gas diffusion layer | Snippet: \"a process based on polyacrylonitrile (PAN) as a precursor was modelled\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon fibre",
+      "aliases": [
+        "carbon fiber",
+        "carbon fibre-resin (CF)",
+        "carbon fibre production"
+      ],
+      "locator": "Section 2.3.1.3 Gas diffusion layer | Snippet: \"Carbon cloth is made from carbon fibres\" and \"Carbon fibre production involves heating the PAN fibres\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polytetrafluoroethylene",
+      "aliases": [
+        "PTFE",
+        "polytetrafluoroethylene (PTFE)"
+      ],
+      "locator": "Section 2.3.1.3 Gas diffusion layer | Snippet: \"coated with polytetrafluoroethylene (PTFE)\" | Extra anchor: \"PTFE production is based on the polymerisation of a tetrafluoroethylene (TFE) solution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [
+        "carbon black (Vulcan)"
+      ],
+      "locator": "Section 2.3.1.3 Gas diffusion layer | Snippet: \"5 wt% of carbon black for the MPL layer\" | Extra anchor: \"Simons and Bauer (2015)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "KOH"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"Potassium hydroxide is added to hot water to produce 1 M KOH\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "hot water",
+        "DI water"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"Potassium hydroxide is added to hot water\" and \"6.5 wt% DI water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon support",
+      "aliases": [
+        "carbon",
+        "treated carbon"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"To this, carbon is added and the mixture is stirred\" | Extra anchor: \"The carbon is filtered and washed extensively\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"adjusted using a sodium bicarbonate solution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium borohydride",
+      "aliases": [],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"The reaction mixture is reduced by adding a concentrated solution of sodium borohydride\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chloroplatinic acid",
+      "aliases": [
+        "H2PtCl6",
+        "platinum precursor (typically H2PtCl6)",
+        "Pt salt"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"platinum precursor (typically H2PtCl6)\" | Extra anchor: \"chloroplatinic acid\" later in same section",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Platinum",
+      "aliases": [
+        "Pt",
+        "platinum group metals (PGMs)"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"The most widely used electro-catalyst for PEMFC is platinum (Pt)\" | Extra anchor: \"Pt is mainly produced in South Africa\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nafion solution",
+      "aliases": [
+        "Nafion DE-521 solution"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"72 wt% Nafion DE-521 solution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"6.5 wt% methanol\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for ball milling",
+      "aliases": [
+        "electricity required for the ball milling"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"The total electricity required for the ball milling is 0.58 kWh·cell−1\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for spraying and decal transfer",
+      "aliases": [],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"The total electricity required for spraying and decal transfer is 0.05 kWh·cell−1\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen in nitrogen gas mixture",
+      "aliases": [
+        "10% hydrogen in nitrogen"
+      ],
+      "locator": "Section 2.3.1.4 Catalyst layer | Snippet: \"treated in a tube furnace at 150–200 C under 10% hydrogen in nitrogen\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Graphite",
+      "aliases": [
+        "graphite powder",
+        "graphite, battery grade"
+      ],
+      "locator": "Section 2.3.1.6 Bipolar plates | Snippet: \"70% graphite and 30% vinyl ester\" | Extra anchor: \"graphite, battery grade\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Vinyl ester resin",
+      "aliases": [
+        "vinyl ester",
+        "vinyl acetate monomer (VAM) proxy"
+      ],
+      "locator": "Section 2.3.1.6 Bipolar plates | Snippet: \"30% vinyl ester\" | Extra anchor: \"proxy based on vinyl acetate monomer (VAM) production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Titanium dioxide coating",
+      "aliases": [
+        "titanium dioxide as coating material"
+      ],
+      "locator": "Section 2.3.1.6 Bipolar plates | Snippet: \"assuming titanium dioxide as coating material\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methyl ethyl ketone peroxide",
+      "aliases": [
+        "MEKP",
+        "methyl ethyl ketone peroxide"
+      ],
+      "locator": "Section 2.3.1.6 Bipolar plates | Snippet: \"1 wt% methyl ethyl ketone peroxide\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silicone gasket material",
+      "aliases": [
+        "silicon roll",
+        "silicon bulk gasket material"
+      ],
+      "locator": "Section 2.3.1.7 Gaskets and end plates | Snippet: \"gaskets are steel rule die cut from a silicon roll\" and \"bulk gasket material, composed by silicon\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cast aluminium",
+      "aliases": [
+        "A465 cast aluminium block",
+        "aluminium, production mix, cast alloy"
+      ],
+      "locator": "Section 2.3.1.7 Gaskets and end plates | Snippet: \"material is A465 cast aluminium block\" | Extra anchor: \"aluminium, production mix, cast alloy, at plant\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [
+        "air supply",
+        "cathode air"
+      ],
+      "locator": "Section 2.3.1.8 Balance of plant (BOP) | Snippet: \"air filtration and a compressor expander module (CEM) for air supply\" and \"enthalpy wheel humidifier for cathode air\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen recirculation",
+      "aliases": [
+        "anode hydrogen"
+      ],
+      "locator": "Section 2.3.1.8 Balance of plant (BOP) | Snippet: \"membrane humidifier for anode hydrogen\" and \"hydrogen recirculation blower\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Coolant",
+      "aliases": [
+        "coolant pump",
+        "high-temperature coolant"
+      ],
+      "locator": "Section 2.3.1.8 Balance of plant (BOP) | Snippet: \"high-temperature radiators and a high-temperature coolant pump\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Epoxy resin",
+      "aliases": [],
+      "locator": "Figure 8: Hydrogen tank hot spot analysis | Anchor: legend | Snippet: \"Epoxy resin\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium EU mix"
+      ],
+      "locator": "Figure 8: Hydrogen tank hot spot analysis | Anchor: legend | Snippet: \"Aluminium EU mix\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Stainless steel",
+      "aliases": [],
+      "locator": "Figure 8: Hydrogen tank hot spot analysis | Anchor: legend | Snippet: \"Stainless steel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon cloth",
+      "aliases": [
+        "Carbon cloth (fibre)"
+      ],
+      "locator": "Figure 8: Hydrogen tank hot spot analysis | Anchor: legend | Snippet: \"Carbon cloth (fibre)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity for carbon fibre production",
+      "aliases": [
+        "Electricity EU mix",
+        "electricity consumption for carbon fibre"
+      ],
+      "locator": "Figure 8: Hydrogen tank hot spot analysis | Anchor: legend | Snippet: \"Electricity EU mix\" and Section 3.2 | Snippet: \"high electricity consumption, which represents almost 80% of the total carbon fibre production impact\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [],
+      "locator": "Section 2.3.3 Disposal phase | Snippet: \"the valuable outputs considered by system expansion are the metals: mainly nickel, cobalt, platinum, manganese, aluminium, copper and steel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cobalt",
+      "aliases": [],
+      "locator": "Section 2.3.3 Disposal phase | Snippet: \"mainly nickel, cobalt, platinum, manganese, aluminium, copper and steel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Manganese",
+      "aliases": [],
+      "locator": "Section 2.3.3 Disposal phase | Snippet: \"nickel, cobalt, platinum, manganese, aluminium, copper and steel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Section 2.3.3 Disposal phase | Snippet: \"manganese, aluminium, copper and steel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "conventional steel"
+      ],
+      "locator": "Section 2.3.3 Disposal phase | Snippet: \"aluminium, copper and steel\" and Section 2.3.1.11 | Snippet: \"glider ... mainly composed by conventional steel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "waste water"
+      ],
+      "locator": "Figure 3: Pt on carbon support production process | Anchor: arrows above unit operations | Snippet: \"Waste water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [],
+      "locator": "Figure 3: Pt on carbon support production process | Anchor: labels under unit operations | Snippet: \"Heat 22 kJ\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper17/paper.md",
+    "generated_at": "2026-02-07T21:40:14.458303",
+    "cache_path": "outputs/paper17/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

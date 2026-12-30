@@ -1,0 +1,282 @@
+{
+  "total_flows": 32,
+  "flows": [
+    {
+      "flow_name": "Glycerol",
+      "aliases": [
+        "Glycerol",
+        "Bio-glycerol",
+        "Petro-glycerol"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Glycerol\" | Col: \"Input (kg)\" | Snippet: \"Glycerol 0.63\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylic acid",
+      "aliases": [
+        "Acrylic acid"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Acrylic acid\" | Col: \"Input (kg)\" | Snippet: \"Acrylic acid 0.49\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylated glycerol",
+      "aliases": [
+        "AG",
+        "Acrylated glycerol",
+        "Acrylated Glycerin (AG)"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"AG\" | Col: \"Output (kg)\" | Snippet: \"AG 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Water\" | Col: \"Output (kg)\" | Snippet: \"Water 0.12\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanethiol",
+      "aliases": [
+        "Ethanethiol"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Ethanethiol\" | Col: \"Input (kg)\" | Snippet: \"Ethanethiol 0.29\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon disulfide",
+      "aliases": [
+        "Carbon disulfide"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Carbon disulfide\" | Col: \"Input (kg)\" | Snippet: \"Carbon disulfide 0.36\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "3-chloro-2-butanone",
+      "aliases": [
+        "3-chloro-2-butanone"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"3-chloro-2-butanone\" | Col: \"Input (kg)\" | Snippet: \"3-chloro-2-butanone 0.52\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "Potassium hydroxide"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Potassium hydroxide\" | Col: \"Input (kg)\" | Snippet: \"Potassium hydroxide 0.27\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chain transfer agent",
+      "aliases": [
+        "OXCART",
+        "Chain transfer agent (CTA)",
+        "CTA"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"OXCART\" | Col: \"Output (kg)\" | Snippet: \"OXCART 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium chloride",
+      "aliases": [
+        "Potassium chloride"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"Potassium chloride\" | Col: \"Output (kg)\" | Snippet: \"Potassium chloride 0.35\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Azobisisobutyronitrile",
+      "aliases": [
+        "AIBN",
+        "Azobisisobutyronitrile (AIBN)"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"AIBN\" | Col: \"Input (kg)\" | Snippet: \"AIBN 2.46E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Poly-acrylated glycerol",
+      "aliases": [
+        "PAG",
+        "Poly-Acrylated Glycerin (PAG)"
+      ],
+      "locator": "Table 1 Main mass balance of the structural bio-adhesive production process | Row: \"PAG\" | Col: \"Output (kg)\" | Snippet: \"PAG 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Structural bio-adhesive",
+      "aliases": [
+        "Structural adhesive",
+        "Structural bio-adhesive"
+      ],
+      "locator": "Section 2.1 Goal and scope description | Snippet: \"The functional unit (FU) was 1 kg of structural bio-adhesive produced.\" | Extra anchor: \"functional unit (FU) was 1 kg\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Soybean grains",
+      "aliases": [
+        "Soybean grains"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"The biodiesel production process starts with soybean grains cultivation\" | Extra anchor: \"soybean grains cultivation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Soybean oil",
+      "aliases": [
+        "Soybean oil"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"then soybean is crushed to produce the soybean oil\" | Extra anchor: \"1037 kg of soybean oil\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biodiesel",
+      "aliases": [
+        "Biodiesel"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"Approximately 150 kg of crude glycerol is generated during production of 1000 kg of biodiesel.\" | Extra anchor: \"1000 kg of biodiesel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Crude glycerol",
+      "aliases": [
+        "Crude glycerol"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"could also produce crude glycerol (80% wt.) as a co-product\" | Extra anchor: \"150 kg of crude glycerol\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [
+        "Methanol"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"90 kg of methanol\" | Extra anchor: \"The process requires 1037 kg of soybean oil, 90 kg of methanol\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"and catalysts such as sodium hydroxide, as raw inputs\" | Extra anchor: \"The process requires 1037 kg of soybean oil, 90 kg of methanol, 356 kg of water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"and 1356 tons of steam required to produce 1000 kg of biodiesel\" | Extra anchor: \"energy input includes 28.9 kWh of electricity and 1356 tons of steam\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity",
+        "Electrical power"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"The energy input includes 28.9 kWh of electricity\" | Extra anchor: \"28.9 kWh of electricity and 1356 tons of steam\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water (biodiesel process)",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"356 kg of water\" | Extra anchor: \"The process requires 1037 kg of soybean oil, 90 kg of methanol, 356 kg of water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Propylene",
+      "aliases": [
+        "Propylene"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"Propylene is oxidized under the temperature of 300–320 °C\" | Extra anchor: \"In scenario 2, glycerol is obtained from petroleum refineries.\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Petroleum",
+      "aliases": [
+        "Petroleum"
+      ],
+      "locator": "Figure 2: Acrylated glycerol production processes (scenario 1,left; scenario 2,right) | Anchor: right-hand flowchart input box | Snippet: \"Petroleum\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Propane",
+      "aliases": [
+        "Propane"
+      ],
+      "locator": "Figure 2: Acrylated glycerol production processes (scenario 1,left; scenario 2,right) | Anchor: lower input box in both scenarios | Snippet: \"Propane\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Catalysts (AG production)",
+      "aliases": [
+        "Catalysts",
+        "Catalysts (phenothiazine and Amberlyst-15)"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"acrylic acid with catalysts (phenothiazine and Amberlyst-15) are added to make acrylated glycerol\" | Extra anchor: \"For both scenarios, once glycerol is produced\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phenothiazine",
+      "aliases": [
+        "Phenothiazine"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"catalysts (phenothiazine and Amberlyst-15)\" | Extra anchor: \"acrylic acid with catalysts (phenothiazine and Amberlyst-15) are added\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Amberlyst-15",
+      "aliases": [
+        "Amberlyst-15"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"phenothiazine and Amberlyst-15\" | Extra anchor: \"catalysts (phenothiazine and Amberlyst-15)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"The whole CTA production process happens in an acetone solution, and the acetone recycle rate\" | Extra anchor: \"acetone recycle rate suggested by polymerization professionals is assumed to be 97%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Initiator (4,4'-azobis)",
+      "aliases": [
+        "Initiator (4,4'-azobis)",
+        "4,4'-azobis"
+      ],
+      "locator": "Section 2.2 Life cycle inventory analysis | Snippet: \"followed by initiator (4, 4'-azobis) used to produce the structural bio-adhesive\" | Extra anchor: \"After the RAFT polymerization process, water is added to precipitate the polymer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Truck transport, diesel",
+      "aliases": [
+        "Truck, powered by diesel",
+        "Transportation distance (miles)"
+      ],
+      "locator": "Section 2.1 Goal and scope description | Snippet: \"Truck, powered by diesel, was chosen as the transportation vehicle.\" | Extra anchor: \"transport distance of materials within the state of Iowa is assumed to be 50 miles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diesel fuel for transport",
+      "aliases": [
+        "Diesel",
+        "Diesel as transportation fuel"
+      ],
+      "locator": "Section 3.3 Sensitivity analyses | Snippet: \"due to the usage of diesel as transportation fuel\" | Extra anchor: \"transportation distance may result in changes of GHG emission\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper89/paper.md",
+    "generated_at": "2026-03-07T01:30:01.281742",
+    "cache_path": "outputs/paper89/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

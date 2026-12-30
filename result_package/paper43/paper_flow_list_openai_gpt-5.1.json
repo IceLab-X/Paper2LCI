@@ -1,0 +1,377 @@
+{
+  "total_flows": 44,
+  "flows": [
+    {
+      "flow_name": "Conventional cotton fiber",
+      "aliases": [
+        "conventional cotton fiber",
+        "cotton fiber"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Raw fiber production: - cotton knit T-shirt (1.4 kg conventional cotton fiber)\" | Snippet: \"1.4 kg conventional cotton fiber\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polyester fiber",
+      "aliases": [
+        "polyester fiber",
+        "polyester knit jacket (1.37 kg polyester fiber)"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"- polyester knit jacket (1.37 kg polyester fiber)\" | Snippet: \"1.37 kg polyester fiber\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cotton yarn",
+      "aliases": [
+        "cotton knit T-shirt (1.23 kg cotton yarn)"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Yarn production: - cotton knit T-shirt (1.23 kg cotton yarn)\" | Snippet: \"1.23 kg cotton yarn\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polyester yarn",
+      "aliases": [
+        "polyester knit jacket (1.27 kg polyester yarn)"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"- polyester knit jacket (1.27 kg polyester yarn)\" | Snippet: \"1.27 kg polyester yarn\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cotton finished fabric",
+      "aliases": [
+        "cotton knit T-shirt (1.13 kg cotton finished fabric)"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Wet treatment: - cotton knit T-shirt (1.13 kg cotton finished fabric)\" | Snippet: \"1.13 kg cotton finished fabric\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polyester finished fabric",
+      "aliases": [
+        "polyester knit jacket (1.16 kg polyester finished fabric)"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"- polyester knit jacket (1.16 kg polyester finished fabric)\" | Snippet: \"1.16 kg polyester finished fabric\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cotton knit T-shirt",
+      "aliases": [
+        "1 kg cotton knit T-shirt",
+        "cotton knit T-shirts",
+        "cotton knit shirt"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Apparel production: - 1 kg cotton knit T-shirt\" | Snippet: \"1 kg cotton knit T-shirt\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polyester knit jacket",
+      "aliases": [
+        "1 kg polyester knit jacket",
+        "polyester jackets"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Apparel production: - 1 kg polyester knit jacket\" | Snippet: \"1 kg polyester knit jacket\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Raw fiber production",
+      "aliases": [
+        "Raw fiber production"
+      ],
+      "locator": "Figure 1: System boundary | Anchor: \"Raw fiber production\" | Snippet: \"Raw fiber production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electric energy",
+      "aliases": [
+        "Electric energy",
+        "electric energy"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Electric energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Thermal energy",
+      "aliases": [
+        "Thermal energy"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Thermal energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals",
+      "aliases": [
+        "Chemicals"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Auxiliaries",
+      "aliases": [
+        "Auxiliaries"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Auxiliaries\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Process waste",
+      "aliases": [
+        "Process waste"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Process waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emission to air",
+      "aliases": [
+        "Emission to air",
+        "emissions to the air"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Emission to air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emission to water",
+      "aliases": [
+        "Emission to water",
+        "water emissions"
+      ],
+      "locator": "Figure 1: System boundary | Inventory box (blue) | Snippet: \"Emission to water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transport modes",
+      "aliases": [
+        "Transport modes",
+        "transport mode"
+      ],
+      "locator": "Figure 1: System boundary | Inventory boxes (orange/green) | Snippet: \"Transport modes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Irrigation water for conventional cotton",
+      "aliases": [
+        "Irrigation water for conventional cotton:1080 m³/ha"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Irrigation water for conventional cotton\" | Snippet: \"1080 m³/ha\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy consumption for cotton ginning",
+      "aliases": [
+        "Energy consumption (cotton ginning): 0.63-0.95 MJ/kg cotton"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy consumption (cotton ginning)\" | Snippet: \"0.63-0.95 MJ/kg cotton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyester melt spinning energy",
+      "aliases": [
+        "Polyester melt spinning inventory"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Polyester melt spinning inventory\" | Snippet: \"Polyester melt spinning\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Yarn spinning energy",
+      "aliases": [
+        "Yarn spinning energy:1.76 kWh/kg"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Yarn spinning energy\" | Snippet: \"1.76 kWh/kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fabric production energy",
+      "aliases": [
+        "Fabric production energy: 0.086 kWh/kg knit fabric output"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Fabric production energy\" | Snippet: \"0.086 kWh/kg knit fabric output\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process loss in fabric production",
+      "aliases": [
+        "Process loss: Cotton knit T-shirt-13-16%; Polyester knit jacket -4%",
+        "Process loss:3%"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Process loss: Cotton knit T-shirt-13-16%;Polyester knit jacket -4%\" | Snippet: \"Process loss\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric energy for dyeing and pre-treatment",
+      "aliases": [
+        "electric energy 0.173 kWh/kg output"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy: Dyeing and pre-treatment\" | Snippet: \"electric energy 0.173 kWh/kg output\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy for dyeing and pre-treatment",
+      "aliases": [
+        "thermal energy 2.58 kWh/kg output"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy: Dyeing and pre-treatment\" | Snippet: \"thermal energy 2.58 kWh/kg output\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy for finishing process",
+      "aliases": [
+        "Finishing process - thermal energy 0.614 kWh/kg output"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Finishing process - thermal energy\" | Snippet: \"0.614 kWh/kg output\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water for wet treatment",
+      "aliases": [
+        "Water, dyestuff,chemicals amount"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Water, dyestuff,chemicals amount\" | Snippet: \"Water, dyestuff,chemicals\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dyestuff for wet treatment",
+      "aliases": [
+        "dyestuff"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Water, dyestuff,chemicals amount\" | Snippet: \"dyestuff\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemicals for wet treatment",
+      "aliases": [
+        "chemicals amount"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Water, dyestuff,chemicals amount\" | Snippet: \"chemicals amount\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air emissions from apparel production",
+      "aliases": [
+        "Air and water emissions"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Air and water emissions\" | Snippet: \"Air and water emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water emissions from apparel production",
+      "aliases": [
+        "water emissions"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Air and water emissions\" | Snippet: \"water emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric energy for transport and distribution",
+      "aliases": [
+        "Electric energy 2.67 kWh/kg textile"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy\" under Transportation stage | Snippet: \"Electric energy 2.67 kWh/kg textile\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy for transport and distribution",
+      "aliases": [
+        "thermal energy 3.6 MJ/kg textile"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy\" under Transportation stage | Snippet: \"thermal energy 3.6 MJ/kg textile\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sea freight transport",
+      "aliases": [
+        "sea freight"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Transportation type\" | Snippet: \"92% sea freight\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air freight transport",
+      "aliases": [
+        "air freight"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Transportation type\" | Snippet: \"8% air freight\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Road transport by truck",
+      "aliases": [
+        "road travel by truck"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"The travel distance by road\" | Snippet: \"road travel by truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity consumption of washing machine",
+      "aliases": [
+        "Estimated energy consumption for cold wash is 0.24 kWh/wash",
+        "for the warm wash is 2.1 kWh/wash"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Washing energy\" | Snippet: \"0.24 kWh/wash\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity consumption of dryer",
+      "aliases": [
+        "Energy consumption of 6 kg load dryer is 267 kWh/year",
+        "Estimated energy consumption per drying cycle is 5.1 kWh/cycle"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Drying energy\" | Snippet: \"5.1 (267 ÷ 52) kWh/ cycle\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity consumption of ironing",
+      "aliases": [
+        "Average 1600 Watts"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Ironing energy\" | Snippet: \"Average 1600 Watts\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water use in washing machine",
+      "aliases": [
+        "Average 90 L per wash cycle for 6 kg machine load"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Water\" under use stage | Snippet: \"Average 90 L per wash cycle\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Detergent for washing",
+      "aliases": [
+        "Detergent",
+        "50g per wash for 5 kg load machine (10 g for 1 kg apparel)"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Detergent\" | Snippet: \"50g per wash for 5 kg load machine\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Detergent production",
+      "aliases": [
+        "Detergent production inventory"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Detergent production\" | Snippet: \"Detergent production inventory\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy for reuse of clothing",
+      "aliases": [
+        "1.7 kWh energy per kg clothing"
+      ],
+      "locator": "Table 1 Life cycle inventory and parameters | Row: \"Energy for reuse\" | Snippet: \"1.7 kWh energy per kg clothing\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper43/paper.md",
+    "generated_at": "2026-03-01T13:25:45.168536",
+    "cache_path": "outputs/paper43/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

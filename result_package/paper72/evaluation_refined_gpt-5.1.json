@@ -1,0 +1,293 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Rapeseed oil transport by ship'",
+      "issue": "The paper-reported flow for maritime transport of rapeseed oil to the biorefinery (ship, 5,050 km) is not represented in any extracted table, even though related SS2.2 transport flows are included.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Rapeseed oil' | Cols 'Transport mode'/'Distance (km)' | Snippet 'Rapeseed oil Ship 5,050'",
+      "suggested_fix": "Add a Product Stage A2 (or A1–A3 if kept aggregated) row such as 'Rapeseed oil - Ship' with the 5,050 km distance (or corresponding t·km if calculated) and cite Table 1 as quantification evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methanol transport by ship'",
+      "issue": "The maritime transport of methanol input (ship, 7,200 km) is listed in the paper but absent from the extracted tables.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Methanol' | Cols 'Transport mode'/'Distance (km)' | Snippet 'Methanol Ship 7,200'",
+      "suggested_fix": "Add an A2 (or A1–A3) row 'Methanol - Ship' with the 7,200 km (or derived t·km) and reference Table 1 for evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silica gel transport by truck'",
+      "issue": "Truck transport of silica gel (2,328 km) is reported in the paper but not present in the extracted inventory, while silica gel consumption itself is included.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Silica gel' | Col 'Transport mode' | Snippet 'Silica gel Truck 2,328'",
+      "suggested_fix": "Add a row for 'Silica gel - Truck' under A2/A1–A3 with the appropriate tonne-kilometres based on silica gel mass and 2,328 km, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Potassium methylate transport by truck'",
+      "issue": "The paper lists truck transport for potassium methylate (2,328 km), but the extracted tables only include the material input, not its transport.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Potassium methylate' | Col 'Transport mode' | Snippet 'Potassium methylate Truck 2,328'",
+      "suggested_fix": "Include a transport row 'Potassium methylate - Truck' with calculated t·km using 16.7 kg and 2,328 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Citric acid transport by truck'",
+      "issue": "Truck transport of citric acid (1,121 km) is reported but not represented in the extracted LCI, although citric acid consumption is.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Citric acid' | Col 'Transport mode' | Snippet 'Citric acid Truck 1,121'",
+      "suggested_fix": "Add 'Citric acid - Truck' transport flow with t·km based on the citric acid mass and 1,121 km, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphoric acid transport by truck'",
+      "issue": "The inventory omits the truck transport of phosphoric acid (1,121 km) that is specified in the paper.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Phosphoric acid' | Col 'Transport mode' | Snippet 'Phosphoric acid Truck 1,121'",
+      "suggested_fix": "Add a row 'Phosphoric acid - Truck' with transport activity calculated from 1.01 kg and 1,121 km, using Table 1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Bentonite transport by truck'",
+      "issue": "Truck transport of bentonite (688 km) is listed in Table 1 but not included in the extracted tables, though bentonite use is.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Bentonite' | Col 'Transport mode' | Snippet 'Bentonite Truck 688'",
+      "suggested_fix": "Add 'Bentonite - Truck' transport flow with appropriate t·km and reference Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solvents and absorbents transport by truck'",
+      "issue": "The paper reports truck transport for 'Solvents,absorbents' (440 km), but the extracted tables only have a generic 'Solvents, absorbents' input without the associated transport flow from the frozen list.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Solvents,absorbents' | Col 'Transport mode' | Snippet 'Solvents,absorbents Truck 440'",
+      "suggested_fix": "Add a transport row 'Solvents, absorbents - Truck' with t·km based on the underlying mass (if available) and 440 km, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Filtration materials transport by truck'",
+      "issue": "Truck transport of 'Filtration materials' (440 km) is in Table 1 but not represented in the extracted LCI, while the material input is mentioned qualitatively.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Filtration materials' | Col 'Transport mode' | Snippet 'Filtration materials Truck 440'",
+      "suggested_fix": "Include 'Filtration materials - Truck' transport flow with calculated t·km and Table 1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nonchloride oils transport by truck'",
+      "issue": "The frozen list includes truck transport for 'Nonchloride oils' (440 km), but no corresponding transport flow appears in the extracted tables.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Nonchloride oils' | Col 'Transport mode' | Snippet 'Nonchloride oils Truck 440'",
+      "suggested_fix": "Add 'Nonchloride oils - Truck' transport row with t·km based on the mass and 440 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfuric acid transport by truck'",
+      "issue": "Truck transport of sulfuric acid (289 km) is reported in Table 1 but not present in the extracted LCI, though sulfuric acid consumption is.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Sulfuric acid' | Col 'Transport mode' | Snippet 'Sulfuric acid Truck 289'",
+      "suggested_fix": "Add 'Sulfuric acid - Truck' transport flow with t·km calculated from 0.30 kg and 289 km, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen transport by truck'",
+      "issue": "The paper lists truck transport for nitrogen (289 km), but the extracted tables only include nitrogen as a material input, not its transport flow from the frozen list.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Nitrogen' | Col 'Transport mode' | Snippet 'Nitrogen Truck 289'",
+      "suggested_fix": "Add 'Nitrogen - Truck' transport row with t·km based on nitrogen mass and 289 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chlorhydric acid transport by truck'",
+      "issue": "Truck transport of chlorhydric acid (154 km) is specified in Table 1 but not represented in the extracted tables, although chlorhydric acid use is.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Chlorhydric acid' | Col 'Transport mode' | Snippet 'Chlorhydric acid Truck 154'",
+      "suggested_fix": "Add 'Chlorhydric acid - Truck' transport flow with t·km based on 13.24 kg and 154 km, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium hydroxide transport by truck'",
+      "issue": "The frozen list includes truck transport for sodium hydroxide (154 km), but the extracted tables only contain sodium hydroxide as a material input.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Sodium hydroxide' | Col 'Transport mode' | Snippet 'Sodium hydroxide Truck 154'",
+      "suggested_fix": "Add 'Sodium hydroxide - Truck' transport row with t·km calculated from the total NaOH mass and 154 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sludge transport by truck'",
+      "issue": "Truck transport of 'Sludge from WWTP' (120 km) is in Table 1 and used in C2 calculations in the extracted tables, but the specific frozen-list flow 'Sludge from WWTP - Truck' is not explicitly represented as such.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Sludge from WWTP' | Col 'Transport mode' | Snippet 'Sludge from WWTP Truck 120'",
+      "suggested_fix": "Rename or add a C2 row explicitly labelled 'Sludge from WWTP - Truck' (or similar) with 186 kg·km and cite both Table 1 and Table 2 as evidence to align with the frozen-list naming."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plastic and glass wastes transport by truck'",
+      "issue": "The paper reports truck transport for 'Plastic and glass wastes' (120 km), but no corresponding transport flow appears in the extracted LCI.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Plastic and glass wastes' | Col 'Transport mode' | Snippet 'Plastic and glass wastes Truck 120'",
+      "suggested_fix": "Add a C2 row 'Plastic and glass wastes - Truck' with t·km based on the hazardous waste mass and 120 km, citing Table 1 and Section 3.1 text on hazardous waste."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium chloride transport by truck'",
+      "issue": "Truck transport of sodium chloride (54 km) is listed in Table 1 but not represented in the extracted tables, though sodium chloride consumption is included.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Sodium chloride' | Col 'Transport mode' | Snippet 'Sodium chloride Truck 54'",
+      "suggested_fix": "Add 'Sodium chloride - Truck' transport flow with t·km based on 0.037 kg and 54 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lab wastes transport by truck'",
+      "issue": "The frozen list includes 'Lab wastes - Truck' (54 km), but the extracted tables do not contain a specific transport flow for lab wastes, even though hazardous waste incineration is modelled.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Lab wastes' | Col 'Transport mode' | Snippet 'Lab wastes Truck 54'",
+      "suggested_fix": "Add a C2 row 'Lab wastes - Truck' with t·km based on the lab waste mass (part of hazardous waste) and 54 km, citing Table 1 and Section 3.1 on hazardous waste."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lands from pretreatment transport by truck'",
+      "issue": "Although C2 transport for lands is calculated in the extracted tables, the flow is not labelled using the frozen-list alias 'Lands from pretreatment - Truck', which is the reference flow.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Lands from pretreatment' | Col 'Transport mode' | Snippet 'Lands from pretreatment Truck 41'",
+      "suggested_fix": "Rename the C2 row to 'Lands from pretreatment - Truck' (or add an alias) and keep the 135.3 kg·km value, citing Table 1 and Table 2 for mass and distance."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural gas transport by truck'",
+      "issue": "Truck transport of natural gas (14 km) is reported in Table 1 but not represented in the extracted LCI, though natural gas consumption is included.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Natural gas' | Col 'Transport mode' | Snippet 'Natural gas Truck 14'",
+      "suggested_fix": "Add 'Natural gas - Truck' transport flow with t·km based on the natural gas mass and 14 km, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biodiesel transport by ship'",
+      "issue": "The maritime transport of biodiesel (ship, 14.0 km) is listed in Table 1 and in the frozen list but is not explicitly represented as a separate flow in the extracted tables; only a generic 'Transoceanic freight ship (SS2.7)' is present without clear linkage to the frozen-list naming.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Biodiesel' | Col 'Transport mode' | Snippet 'Biodiesel Ship 14.0'",
+      "suggested_fix": "Clarify or add a distribution-stage row explicitly named 'Biodiesel - Ship' with 14.0 t·km and cite Table 1 as evidence, ensuring it is clearly mapped to the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glycerine transport by ship'",
+      "issue": "The paper reports maritime transport of glycerine (ship, 2,078 km), but the extracted tables only have a generic 'Transoceanic tanker, Glycerine' row without explicit alias to the frozen-list 'Glycerine - Ship' flow; to be conservative for coverage, this is treated as missing.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Glycerine' | Col 'Transport mode' | Snippet 'Glycerine Ship 2,078'",
+      "suggested_fix": "Ensure the A4 row is explicitly named or aliased as 'Glycerine - Ship' and that the 2,077.5 t·km value is clearly linked to the 2,078 km distance in Table 1 so it unambiguously covers the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gums transport by truck'",
+      "issue": "Truck transport of gums (18.5 km) is listed in Table 1 and in the frozen list, but the extracted A4 row is labelled generically 'Transport, Truck 16-32 t, Gums' without explicit alias; to maintain strict mapping, this is considered not clearly covering the frozen-list flow.",
+      "paper_locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row 'Gums' | Col 'Transport mode' | Snippet 'Gums Truck 18.5'",
+      "suggested_fix": "Rename or alias the A4 row as 'Gums - Truck' and document that 18.48 t·km corresponds to 18.5 km for 1 t of gums, citing Table 1, so it clearly matches the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fertilizers'",
+      "issue": "Fertilizer application in rapeseed cultivation (NPK-based fertilizers) is discussed as a key contributor in SS1, but there is no corresponding fertilizer input flow in the extracted tables.",
+      "paper_locator": "Section 4.1 Characterization results | Paragraph discussing SS1 | Snippet 'include the application of fertilizers (NPK-based fertilizers) and pesticides'",
+      "suggested_fix": "Add an A1-stage flow 'NPK-based fertilizers' (or 'Fertilizers') with quantity derived from the underlying Ecoinvent dataset or, if not quantified, include a qualitative row with unit left blank and clearly note that the amount is taken from background data."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pesticides'",
+      "issue": "Pesticide application in rapeseed cultivation is mentioned as part of SS1 impacts, but no pesticide input flow appears in the extracted inventory.",
+      "paper_locator": "Section 4.1 Characterization results | Snippet 'include the application of fertilizers (NPK-based fertilizers) and pesticides'",
+      "suggested_fix": "Add an A1-stage flow 'Pesticides' with quantity from the Ecoinvent rapeseed dataset or, if not directly available, include a qualitative row indicating that pesticide use is modelled in background data."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ammonia emission to air'",
+      "issue": "Diffuse emissions of ammonia to air from agricultural activities are highlighted as important for eutrophication, but there is no corresponding air emission flow in the extracted tables.",
+      "paper_locator": "Section 4.1 Characterization results | Snippet 'Diffuse emissions of ammonia to the air and nitrate to the water showed a remarkable contribution to EP'",
+      "suggested_fix": "Add an A1-stage emission flow 'Ammonia to air' with quantity consistent with the underlying Ecoinvent dataset, or at least a qualitative emission row referencing the background model."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrate emission to water'",
+      "issue": "Nitrate emissions to water from fertilizer application are mentioned as a key contributor to eutrophication, but no nitrate-to-water emission flow is present in the extracted inventory.",
+      "paper_locator": "Section 4.1 Characterization results | Snippet 'Diffuse emissions of ammonia to the air and nitrate to the water showed a remarkable contribution to EP'",
+      "suggested_fix": "Include an A1-stage emission flow 'Nitrate to water' with quantity from the rapeseed cultivation dataset or a qualitative row referencing that background data covers this emission."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diesel'",
+      "issue": "Use of conventional diesel in the comparative well-to-wheels analysis is described, but there is no explicit diesel production or upstream diesel flow in the extracted tables beyond the B6 operational fuel mass.",
+      "paper_locator": "Section 5.3 Comparison of rapeseed oil-derived biodiesel with diesel | Snippet 'Operation of a 28-t truck with conventional diesel is also taken' and 'Fuel economy assumed was 0.27 kg km−1 and 0.25 kg km−1 for biodiesel and diesel'",
+      "suggested_fix": "Add a Product/Distribution stage flow representing 'Diesel production and distribution' per tkm, or at least a qualitative upstream diesel flow referencing the Ecoinvent datasets used for the comparison."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphate-based fertilizer'",
+      "issue": "The avoided product 'Phosphate-based fertilizer' is mentioned in Table 3 and Section 3.1 as the product substituted by lands and sludge, but the extracted tables only include an avoided flow in Module D without explicitly naming it as 'Phosphate-based fertilizer' from the frozen list.",
+      "paper_locator": "Table 3 Summary of data sources | Row 'Phosphate-based fertilizer' | Col 'Avoided product' | Snippet 'Phosphate-based fertilizer' and Section 3.1 | Snippet 'both were treated as avoided products because they are currently used as substitute for a phosphate-based fertilizer'",
+      "suggested_fix": "Ensure the Module D row is explicitly named 'Phosphate-based fertilizer (avoided)' and clearly linked to Table 3 and Section 3.1 so that it unambiguously covers the frozen-list flow."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Ultrapure water'",
+      "issue": "The extracted table leaves the quantity and unit for 'Ultrapure water' blank and marks 'not reported', whereas Table 2 clearly reports 'Ultrapure water 0.01 kg' under SS2.5.",
+      "paper_locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Materials SS2.5 | Row 'Ultrapure water' | Snippet 'Ultrapure water 0.01 kg'",
+      "suggested_fix": "Fill in the quantity as 0.01 and unit as 'kg' for the 'Ultrapure water' row, citing Table 2 as quantification evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Unnamed chemical (SS2.5)'",
+      "issue": "The extracted table introduces an 'Unnamed chemical (SS2.5)' with 0.01 kg, but Table 2 shows a blank name with 0.01 kg; treating this as a separate flow without clarifying its identity may double-count or misrepresent a chemical already covered (e.g., acetone cyanohydrin).",
+      "paper_locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Materials SS2.5 | Row with empty name and '0.01 kg' between 'Helium' and 'Heptane'",
+      "suggested_fix": "Clarify from the paper or supplementary data whether this 0.01 kg corresponds to a specific chemical; if not identifiable, either merge it into a generic 'Other lab chemicals' flow with clear labelling or document it as 'Unspecified lab chemical' and ensure it is not double-counted elsewhere."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Transport, Conventional diesel'",
+      "issue": "The extracted A4 row for 'Transport, Conventional diesel' has no quantity or unit, even though the paper states that distribution of fuel from refinery to end user is included in the well-to-wheels comparison and is based on Ecoinvent datasets.",
+      "paper_locator": "Section 5.3 Comparison of rapeseed oil-derived biodiesel with diesel | Paragraph describing system boundaries | Snippet 'the distribution of fuel from the corresponding refinery to the end user'",
+      "suggested_fix": "Either quantify this transport using the same Ecoinvent truck/ship distances as for biodiesel (if specified) or clearly state that the upstream diesel distribution is modelled entirely in background and omit this row to avoid an unquantified duplicate."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Biodiesel' (B6)",
+      "issue": "The B6 biodiesel use flow is given as 0.27 kg per functional unit (1 tkm), which is consistent with the text, but the module assignment rationale does not clarify that this is per tkm and not per tonne of biodiesel, which could be misinterpreted when integrating with the cradle-to-gate inventory based on 1 t biodiesel.",
+      "paper_locator": "Section 2.2 Functional unit | Snippet 'the functional unit considered was 1 t km' and Section 5.3 | Snippet 'Fuel economy assumed was 0.27 kg km−1 ... for biodiesel'",
+      "suggested_fix": "Explicitly state in the Quantity or rationale that 0.27 kg is per 1 tkm functional unit, and, if integrating with the 1 t biodiesel cradle-to-gate inventory, provide a conversion or keep the well-to-wheels comparison in a separate functional-unit context."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport, Truck, Hazardous waste'",
+      "issue": "The extracted C2 row for hazardous waste transport has no quantity or unit, even though Table 2 provides the hazardous waste mass (0.292 kg) and Table 1 provides truck distance for lab wastes and plastic/glass wastes (54 and 120 km).",
+      "paper_locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Waste to treatment | Row 'Waste to incineration (from SS2.5) 0.292 kg' and Section 3.1 | Snippet 'Lab wastes,solvents,absorbents,filtration materials, nonchloride oils as well as plastic and glass based wastes have been quantified together as hazardous waste and assumed to be incinerated.' and Table 1 | Rows 'Lab wastes' and 'Plastic and glass wastes'",
+      "suggested_fix": "Estimate a representative transport distance (e.g., weighted average of 54 and 120 km) and compute kg·km for 0.292 kg, documenting the assumption, or else remove the unquantified row and state that hazardous waste transport is fully modelled in background datasets."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Water (treated, to sea)'",
+      "issue": "The 'Water (treated, to sea)' emission row has no quantity and only a vague reference to Section 2.3(d); there is no clear locator for a numeric value, making the flow hard to verify or use.",
+      "paper_locator": "Section 2.3 Description of the system under study | Subsection (d) SS2.4—WWTP | Snippet 'Treated water is discharged into the sea'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI and note that treated water discharge is implicitly covered by background wastewater treatment datasets, or (b) add a clear reference to a table/figure or calculation that provides the treated water volume, if available."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Diesel (for agriculture)'",
+      "issue": "The diesel-for-agriculture row cites only Figure 1, which is a schematic without quantities; no numeric evidence or background dataset reference is provided, so the flow is not verifiable as a quantitative LCI item.",
+      "paper_locator": "Figure 1: System boundaries and process chain | Left side arrows | Label 'Diesel production' feeding 'Crop production'",
+      "suggested_fix": "Either (a) link this flow explicitly to the Ecoinvent rapeseed cultivation dataset (Jungbluth et al. 2007; Nemecek and Käggi 2007) and state that diesel use is taken from there without re-quantifying, or (b) omit the row from the explicit LCI and rely on the background dataset for agricultural diesel."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Maintenance of lorry and roads'",
+      "issue": "The maintenance row is unquantified and references only Figure 6 and general text; there is no direct pointer to the Ecoinvent datasets or any numeric basis, making it difficult to audit.",
+      "paper_locator": "Figure 6: Relative contributions per stage for biodiesel and diesel | Legend 'Maintenance' and Section 5.3 | Snippet 'The combustion emissions derived from the fuel use in the truck as well as infrastructures and truck construction and maintenance were also included'",
+      "suggested_fix": "Clarify that maintenance of lorry and roads is modelled entirely via Ecoinvent datasets for truck operation and infrastructure, and either remove this as a separate LCI row or add a precise dataset reference instead of an unquantified placeholder."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond System Boundary Stage | Flow Name='Phosphate-based fertilizer (avoided)'",
+      "issue": "The Module D avoided product row has no quantity and only a generic reference to Section 3.1; there is no explicit link to Table 3 or to the amount of lands and sludge used as fertilizer, so the magnitude of the avoided burden is not reproducible from the table.",
+      "paper_locator": "Section 3.1 Inventory analysis | Snippet 'both were treated as avoided products because they are currently used as substitute for a phosphate-based fertilizer.' and Table 3 Summary of data sources | Row 'Phosphate-based fertilizer'",
+      "suggested_fix": "Add a note in the Quantification Evidence that the avoided fertilizer amount is calculated from the P content of lands and sludge using the Ecoinvent 'Phosphate-based fertilizer' dataset, and, if possible, provide the equivalent kg of fertilizer avoided per t biodiesel."
+    }
+  ],
+  "notes": "Overall, the extracted tables closely follow Table 2 and the system description, with good stage mapping (A1–A3 for aggregated production, A4 for distribution, C2/C3/C3-C4/D for end-of-life and credits). The main weaknesses are (1) incomplete coverage of the many transport flows listed in Table 1 and several SS1/background flows from the frozen list, and (2) a number of qualitative or unquantified rows whose evidence is schematic (figures) or generic text rather than numeric tables. Quantities taken directly from Table 2 are generally accurate; most issues are omissions or missing/unclear quantification rather than wrong numbers or misclassified stages.",
+  "metadata": {
+    "paper_name": "paper72",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper72/refined_tables.md",
+    "paper_md_path": "outputs/paper72/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 161882,
+    "response_length": 27349,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper72/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 72
+  }
+}

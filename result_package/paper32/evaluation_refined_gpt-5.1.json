@@ -1,0 +1,153 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 2,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 80.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PET waste'",
+      "issue": "The functional unit flow '1 metric ton (t) of PET waste' is not explicitly listed in any stage table, although several downstream PET waste streams are included.",
+      "paper_locator": "Section 3.1 Goal and scope | snippet: 'The functional unit is 1 metric ton (t) of PET waste'",
+      "suggested_fix": "Add a row representing the functional unit input, e.g. in C1–C4 or as a separate FU entry, with Flow Name 'PET waste', Quantity 1, Unit 't', and cite Section 3.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PET granulate'",
+      "issue": "The product output '0.026 t PET granulate' is not represented as a flow in the extracted tables, though it is central to recycling and Module D substitution.",
+      "paper_locator": "Figure 1: System boundary for base scenario (S1) | right-side product output box labeled '0.026 t PET granulate'",
+      "suggested_fix": "Add a flow row for 'PET granulate' (e.g. in C3 as output or in Module D as avoided product basis) with Quantity 0.026 t and Figure 1 as quantification evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diesel fuel'",
+      "issue": "Diesel fuel used for collection, transportation trucks, and process equipment is mentioned in the system boundaries but not listed as a flow in any module table (only a generic 'Diesel fuel for transport' row without quantity).",
+      "paper_locator": "Section 3.2 System boundaries | snippet: 'diesel fuel for collection and transportation trucks and process equipment'",
+      "suggested_fix": "Add explicit diesel fuel flows with quantities and units for transport and process equipment, assigning them to appropriate modules (e.g. C2 for transport, C3/C4 for process equipment) and citing Section 3.2 and transport inventory tables as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, medium voltage'",
+      "issue": "Electricity uses at the sorting cooperative (conveyor belt, press, baling, auxiliary conveyor) are present as separate flows, but the underlying medium-voltage electricity carrier itself is not clearly represented as a single energy flow matching the paper’s description.",
+      "paper_locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET) | rows 'Electricity*, conveyor belt', 'Electricity*, 1 press', etc.; footnote '* Electricity is medium voltage.'",
+      "suggested_fix": "Clarify that the existing electricity rows represent medium-voltage electricity by adding an alias or parent flow 'Electricity, medium voltage' and referencing Table 2’s footnote in the evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat'",
+      "issue": "Heat for process operations (including heat from burning wood chips and heat used in incineration) is described in the system boundaries and inventory, but no explicit heat flow is listed in the tables.",
+      "paper_locator": "Section 3.2 System boundaries | snippet: 'energy flows, such as electricity and heat for process operations'; Section 3.5 Life cycle inventory | snippet: 'heat utilized for PET production from PET waste came from burning wood chips'",
+      "suggested_fix": "Add one or more heat flows (e.g. 'Heat for PET recycling from wood chips', 'Heat used in incineration facility') with appropriate modules (C3 or C3/C4) and cite Sections 3.2 and 3.5 as evidence; if quantities are not reported, mark as 'not reported' but include the flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel wire drawing for bales'",
+      "issue": "Although 'Steel wire drawing, for bales' appears as a C3 flow, it is scaled to only 3.6% of the functional unit; the frozen list refers to the per‑ton input from Table 2, so the base per‑t value is not fully represented as a generic flow.",
+      "paper_locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET) | row 'Steel wire drawing, for bales'",
+      "suggested_fix": "Clarify in the existing C3 row that it represents the contribution for the S1 scenario (3.6% of FU) and, if needed for completeness, add a separate parameter row documenting the per‑t value 1.65 kg/t from Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Liquefied petroleum gas'",
+      "issue": "Fork-lift fuel LPG is included as a C3 flow, but the frozen list flow 'Liquefied petroleum gas' as an energy carrier is not explicitly named or aliased, which may obscure coverage.",
+      "paper_locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET) | row 'Fork-lift fuel LPG'; footnote 'LPG stands for Liquefied Petroleum Gas'",
+      "suggested_fix": "Ensure the existing 'Fork-lift fuel LPG' row is explicitly linked to the carrier 'Liquefied petroleum gas' (e.g. via alias in Flow Name or notes) so that coverage of the LPG flow is unambiguous."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Leachate'",
+      "issue": "Leachate flows are partially represented (e.g. 'Leachate from landfill (PET)' and 'Leachate from landfill (sludge)'), but the generic leachate flow from Landfill1 to WWTP1 shown in Figure 1 is not clearly captured as a distinct flow matching the frozen list concept.",
+      "paper_locator": "Figure 1: System boundary for base scenario (S1) | arrows from 'Landfill1' to 'WWTP1' labeled 'Leachate' and 'Transport 350 km'",
+      "suggested_fix": "Add a generic 'Leachate' mass/volume flow from Landfill1 to WWTP1 (even if quantity is derived) and link it to the specific leachate subflows already present, citing Figure 1 process data box for rates."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sludge'",
+      "issue": "'Sludge from leachate treatment' and 'Sludge from wastewater treatment (recycling)' are present, but the broader sludge flow from WWTP1 to composting in Figure 1 is not explicitly represented as a generic sludge flow as in the frozen list.",
+      "paper_locator": "Figure 1: System boundary for base scenario (S1) | arrow from 'WWTP1' to 'Composting' labeled 'Sludge'",
+      "suggested_fix": "Add a generic 'Sludge' flow from WWTP1 to composting (with quantity derived or marked 'not reported') and reference Figure 1 to fully cover the sludge flow concept."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "Wastewater from recycling is represented, but the frozen list’s broader 'Wastewater/WW' concept (including the WW stream to WWTP2) is not clearly captured as a generic flow beyond the specific 'Wastewater from recycling' row.",
+      "paper_locator": "Figure 1: System boundary for base scenario (S1) | arrow from 'Repurposing facility' to 'Sewer grid' labeled 'Waste water'; process data box '6.37E-3 m³ WW/kg granulate PET'",
+      "suggested_fix": "Clarify that 'Wastewater from recycling' corresponds to the WW flow in Figure 1 and, if needed, add a generic 'Wastewater (WW)' flow with the same quantity and evidence to match the frozen list naming."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity from incineration'",
+      "issue": "Avoided electricity from incineration is represented as 'Avoided electricity from grid' in Module D with quantity 0, but the underlying 'electricity generated during incineration of PET waste' flow is not explicitly listed as a positive energy output.",
+      "paper_locator": "Section 3.3 Scenarios description | snippet: 'The energy generated during incineration of PET was estimated... electricity and heat generation efficiencies'; Figure 2 legend 'Avoided Products' including electricity from incineration",
+      "suggested_fix": "Add a flow such as 'Electricity from incineration' (Module C3/C4 or D) with per‑t generation rate from Doka (2013) and then show the avoided grid electricity in Module D; for S1 the quantity can be 0 but the flow should exist."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Landfill gas'",
+      "issue": "Landfill gas (LFG) capture and flaring is described in the system boundaries, but no explicit LFG flow is listed in the tables.",
+      "paper_locator": "Section 3.2 System boundaries | snippet: 'Landfill gas (LFG) is captured and flared, and even though a LFG energy project is being considered, no energy recovery was assumed.'",
+      "suggested_fix": "Add a 'Landfill gas (LFG)' emission/flow (e.g. to air or to flare) in C4 with quantity marked 'not reported' and Section 3.2 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Slags and residues from incineration'",
+      "issue": "Slags and residues from incineration are mentioned and partially represented via 'Slags and residues from incineration to landfill' transport, but the material flow itself as a waste output is only implicitly covered and not clearly named as in the frozen list.",
+      "paper_locator": "Section 3.3 Scenarios description | snippet: 'The slags and residues produced during incineration were assumed to be landfilled, with no leachate production.'",
+      "suggested_fix": "Ensure that a distinct material flow 'Slags and residues from incineration' exists (e.g. in C3/C4) with appropriate quantity (or 'not reported') and link it to the existing transport row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='NaOH'",
+      "issue": "NaOH is included as a C3 flow but with quantity 'not reported'; the frozen list expects the presence of this washing chemical, which is conceptually covered but weakly represented.",
+      "paper_locator": "Section 5.2 Ozone depletion | snippet: 'due to the production of NaOH, which is used in the PET cleaning process'",
+      "suggested_fix": "Retain the NaOH flow but, if possible, estimate or document its quantity from the underlying Ecoinvent datasets or supplementary data; at minimum, clearly link it to Section 5.2 and the recycling operation description."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='H2SO4'",
+      "issue": "H2SO4 is included as a C3 flow with 'not reported' quantity; similar to NaOH, the concept is present but not quantified, which only partially covers the frozen-list flow.",
+      "paper_locator": "Section 5.3 Terrestrial acidification and freshwater eutrophication | snippet: 'which includes heat utilization and washing chemicals (NaOH, H2SO4)'.",
+      "suggested_fix": "Keep the H2SO4 flow and, if possible, add a quantity from inventory sources; otherwise, explicitly note that the amount is modeled via background datasets and cannot be directly read from the paper."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fossil-based PET'",
+      "issue": "The avoided fossil-based PET granulate is represented in Module D as 'Avoided fossil-based PET granulate', but there is no explicit positive 'Fossil-based PET production' flow that is being substituted, which may obscure the link to the frozen-list 'Fossil-based PET' flow.",
+      "paper_locator": "Section 3.2 System boundaries | snippet: 'replacement of fossil-based PET granulate (by the esterification of ethylene glycol and terephthalic acid process)'; Section 5.1 Climate change | discussion of avoided fossil-based PET production",
+      "suggested_fix": "Clarify in the D-stage row that the avoided product corresponds to 'fossil-based PET granulate' and, if desired, add a conceptual background flow 'Fossil-based PET production' (Module D) with the same magnitude but opposite sign."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood chips'",
+      "issue": "Wood chips as the fuel providing heat for PET recycling are mentioned in the inventory section and included as a C3 flow with 'not reported' quantity; the frozen list expects this energy carrier, which is conceptually covered but not quantified.",
+      "paper_locator": "Section 3.5 Life cycle inventory | snippet: 'heat utilized for PET production from PET waste came from burning wood chips.'",
+      "suggested_fix": "Retain the 'Wood chips' flow and, if possible, add an estimated quantity based on the heat demand in the PET recycling dataset; otherwise, clearly state that the amount is modeled via Ecoinvent and not directly reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PET bales'",
+      "issue": "Sorted PET bales are represented as 'Sorted PET' and as transport of 'Sorted PET bales to recycling facility', but the specific term 'PET bales' from the frozen list is not explicitly used, which may hinder direct matching.",
+      "paper_locator": "Section 3.2 System boundaries | snippet: 'The bales are then bought by recycling companies.'; Figure 1: arrow from 'Coops.' to 'Repurposing facility' labeled 'Sorted (80.4%)'",
+      "suggested_fix": "Rename or annotate the existing 'Sorted PET' / 'Sorted PET bales' rows to include 'PET bales' as an alias so that they clearly correspond to the frozen-list 'PET bales' flow."
+    }
+  ],
+  "notes": "Groundedness: All flows in the extracted tables are grounded in the paper text, Table 2, Figure 1, or the scenario descriptions; none appear fabricated.\n\nCoverage: Of the 18 frozen-list flows, most are at least conceptually present, but several are only implicitly or partially represented (e.g., PET waste FU, PET granulate, generic leachate/sludge/wastewater, LFG, fossil-based PET). This leads to noticeable gaps and a Coverage score of 2.\n\nConsistency: Stage assignments are generally reasonable and aligned with the Universal LCA Taxonomy (e.g., C2 for waste transport, C3 for recycling/sorting, C4 for landfill emissions, D for avoided products). A few items (e.g., generic diesel fuel for process equipment assigned to C3/C4) are somewhat coarse but still acceptable, so Consistency is scored 4.\n\nAccuracy: Where quantities are provided, they match the paper’s values or are correctly derived from Figure 1 and Table 2 (e.g., transport distances, leachate and sludge calculations, wastewater volume, electricity and LPG scaling). No clear numerical errors were found, so Accuracy is 5.\n\nTraceability: Most rows include precise references (section, table, figure, and calculation steps), making verification straightforward. A minority of qualitative flows rely on more general text references, so Traceability is 4.",
+  "metadata": {
+    "paper_name": "paper32",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper32/refined_tables.md",
+    "paper_md_path": "outputs/paper32/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 125929,
+    "response_length": 14265,
+    "images_count": 4,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper32/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 18
+  }
+}

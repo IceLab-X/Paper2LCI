@@ -1,0 +1,219 @@
+{
+  "total_flows": 23,
+  "flows": [
+    {
+      "flow_name": "Deionized water",
+      "aliases": [
+        "Deionized Water (kg)",
+        "DI water"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Deionized Water (kg)\" | Col: \"Inputs\" | Snippet: \"Deionized Water (kg) 3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap Water (kg)"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Tap Water (kg)\" | Col: \"Inputs\" | Snippet: \"Tap Water (kg) 5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose acetate",
+      "aliases": [
+        "Cellulose Acetate (kg)",
+        "CA production",
+        "Cellulose acetate"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Cellulose Acetate (kg)\" | Col: \"Inputs\" | Snippet: \"Cellulose Acetate (kg) 0.0075\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "TEMPO-oxidized cellulose nanofiber",
+      "aliases": [
+        "TOCNF (kg)",
+        "TEMPO-oxidized Cellulose nanofiber",
+        "TEMPO-Oxidized CNF",
+        "TEMPO-CNF (kg)",
+        "TOCNF production"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"TOCNF (kg)\" | Col: \"Inputs\" | Snippet: \"TOCNF (kg) 0.00013\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone (kg)",
+        "Market for acetone"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Acetone (kg)\" | Col: \"Inputs\" | Snippet: \"Acetone (kg) 0.212\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N,N-dimethylformamide",
+      "aliases": [
+        "DMF (kg)",
+        "Market for DMF"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"DMF (kg) Electricity (kWh)\" | Col: \"Inputs\" | Snippet: \"DMF (kg) 0.0212\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity (kWh)",
+        "Market for electricity, medium voltage",
+        "Market for Electricity"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: empty input row with electricity | Col: \"Amount\" | Snippet: \"Electricity (kWh) 18.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight transport, lorry",
+      "aliases": [
+        "Transportation (kg*km)",
+        "Market group for transport, freight, lorry, Unspecified",
+        "Market for transport"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Transportation (kg*km)\" | Col: \"Inputs\" | Snippet: \"Transportation (kg*km) 138.91\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater (kg)",
+        "Emission to water"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"Wastewater (kg)\" | Col: \"Outputs\" | Snippet: \"Wastewater (kg) 8 Emission to water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "0.25TOCNF/CA electrospun nanofibrous membrane",
+      "aliases": [
+        "0.25CNF/CA-ENM (number)",
+        "0.25TOCNF/CA ENM",
+        "0.25TOCNF/CA electrospun membrane",
+        "0.25CNF/CA electrospun nanofibrous membrane"
+      ],
+      "locator": "Table 1 Life cycle inventory to produce one batch 0.25TOCNF/CA nanofibrous membrane | Row: \"0.25CNF/CA-ENM (number)\" | Col: \"Outputs\" | Snippet: \"0.25CNF/CA-ENM (number) 1 Final product\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [
+        "Acetic Acid (kg)",
+        "acetic acid"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: Cellulose acetate Inputs | Row: \"Acetic Acid (kg)\" | Snippet: \"Acetic Acid (kg) 0.063\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose fiber",
+      "aliases": [
+        "Cellulose Fiber (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: Cellulose acetate Inputs | Row: \"Cellulose Fiber (kg)\" | Snippet: \"Cellulose Fiber (kg) 0.001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic anhydride",
+      "aliases": [
+        "Acetic Anhydride (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: Cellulose acetate Inputs | Row: \"Acetic Anhydride (kg)\" | Snippet: \"Acetic Anhydride (kg) 0.0043\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [
+        "Sodium Bicarbonate (kg)",
+        "soda",
+        "sodium bicarbonate"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: Cellulose acetate Inputs | Row: \"Sodium Bicarbonate (kg)\" | Snippet: \"Sodium Bicarbonate (kg) 1.32\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric Acid (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: Cellulose acetate Inputs | Row: \"Sulfuric Acid (kg)\" | Snippet: \"Sulfuric Acid (kg) 0.0004\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "Ethanol (kg)",
+        "ethanol consumption"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Ethanol (kg)\" | Snippet: \"Ethanol (kg) 504.96\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Kraft paper",
+      "aliases": [
+        "Kraft Paper (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Kraft Paper (kg)\" | Snippet: \"Kraft Paper (kg) 0.040\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Piperidine",
+      "aliases": [
+        "Piperidine (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Piperidine (kg)\" | Snippet: \"Piperidine (kg) 0.24\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [
+        "Sodium Chloride (kg)",
+        "NaCl"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Sodium Chloride (kg)\" | Snippet: \"Sodium Chloride (kg) 0.0055\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium Hydroxide (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Sodium Hydroxide (kg)\" | Snippet: \"Sodium Hydroxide (kg) 0.43\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hypochlorite",
+      "aliases": [
+        "Sodium Hypochlorite (kg)"
+      ],
+      "locator": "Table 2 Synthesis data inventory to produce 1.14 gr CA and 10 gr TEMPO-CNF | Section: TEMPO-Oxidized CNF Inputs | Row: \"Sodium Hypochlorite (kg)\" | Snippet: \"Sodium Hypochlorite (kg) 0.097\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydroelectricity",
+      "aliases": [
+        "hydroelectricity power",
+        "renewable water energy"
+      ],
+      "locator": "Section 3.2 Environmental Impacts of Manufacturing Process | Snippet: \"renewable water energy which are used for the sodium bicarbonate production process and hydroelectricity power\" | Extra anchor: \"94% of electricity generation in Quebec province of Canada comes from hydroelectric resources\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ethylene",
+      "aliases": [
+        "ethylene consumption"
+      ],
+      "locator": "Section 3.2 Environmental Impacts of Manufacturing Process | Snippet: \"due to ethylene consumption whereas the main risk burden in non-carcinogenic was embedded in CA production\" | Extra anchor: \"dominant contributor in carcinogenic toxicity potential was the TOcNF production process\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper97/paper.md",
+    "generated_at": "2026-03-07T01:35:40.290850",
+    "cache_path": "outputs/paper97/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "total_flows": 24,
+  "flows": [
+    {
+      "flow_name": "Glider",
+      "aliases": [
+        "Glider (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Glider\" | Col: \"Components\" / \"Amount\" | Snippet: \"Glider (kg) 1150.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gearbox",
+      "aliases": [
+        "Gearbox (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Gearbox (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Gearbox (kg) 23.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric motor",
+      "aliases": [
+        "Electric motor (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Electric motor (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Electric motor (kg) 45.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inverter",
+      "aliases": [
+        "Inverter (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Inverter (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Inverter (kg) 10.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Converter",
+      "aliases": [
+        "Converter (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Converter (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Converter (kg) 4.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Charger",
+      "aliases": [
+        "Charger (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Charger (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Charger (kg) 12.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Power distribution unit",
+      "aliases": [
+        "PDU (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"PDU (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"PDU (kg) 3.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery pack",
+      "aliases": [
+        "Battery pack (kg)"
+      ],
+      "locator": "Table 2 Mass composition of the battery electric vehicle components | Row: \"Battery pack (kg)\" | Col: \"Components\" / \"Amount\" | Snippet: \"Battery pack (kg) 326.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery packaging",
+      "aliases": [
+        "Battery packaging (kg)"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Battery packaging (kg)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Battery packaging (kg) 21\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery management system",
+      "aliases": [
+        "Battery management system (kg)",
+        "BMS"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Battery management system (kg)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Battery management system (kg) 3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cooling system",
+      "aliases": [
+        "Cooling system (kg)"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Cooling system (kg)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Cooling system (kg) 3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, freight",
+      "aliases": [
+        "Transport (tkm)"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Transport (tkm)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Transport (tkm) 0.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity,medium voltage (kWh)"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Electricity,medium voltage (kWh)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Electricity,medium voltage (kWh) 77.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refurbished LIB energy capacity",
+      "aliases": [
+        "Refurbished LIB energy capacity at 80% SoH(kWh)"
+      ],
+      "locator": "Table 5 Inventory of LIB refurbishment at a 50% cell conversion rate | Row: \"Refurbished LIB energy capacity at 80% SoH(kWh)\" | Col: \"Parameter\" / \"Amount\" | Snippet: \"Refurbished LIB energy capacity at 80% SoH(kWh) 21.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery cell",
+      "aliases": [
+        "Battery Cell"
+      ],
+      "locator": "Figure 3: rea | Anchor: left panel legend / stacked bars | Snippet: \"Battery Cell\" in LIB components by mass and GWP impact by LIB components",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery management system, mass share",
+      "aliases": [
+        "BMS"
+      ],
+      "locator": "Figure 3: rea | Anchor: left panel legend / stacked bars | Snippet: \"BMS\" in LIB components by mass and GWP impact by LIB components",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cooling system, mass share",
+      "aliases": [
+        "Cooling system"
+      ],
+      "locator": "Figure 3: rea | Anchor: left panel legend / stacked bars | Snippet: \"Cooling system\" in LIB components by mass and GWP impact by LIB components",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Battery packaging, mass share",
+      "aliases": [
+        "Battery packaging"
+      ],
+      "locator": "Figure 3: rea | Anchor: left panel legend / stacked bars | Snippet: \"Battery packaging\" in LIB components by mass and GWP impact by LIB components",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Iron and steel",
+      "aliases": [
+        "Iron & steel"
+      ],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Iron & steel\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "High alloy steel",
+      "aliases": [
+        "Steel (high alloy)"
+      ],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Steel (high alloy)\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminium, cast",
+      "aliases": [
+        "Aluminium (cast)"
+      ],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Aluminium (cast)\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminium, wrought",
+      "aliases": [
+        "Aluminium (wrought)"
+      ],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Aluminium (wrought)\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Magnesium",
+      "aliases": [],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Magnesium\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Figure 3: rea | Anchor: right panel legend / stacked bars | Snippet: \"Copper\" in Breakdown of material by mass and Breakdown of GWP impact by material",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper1/paper.md",
+    "generated_at": "2026-02-07T20:51:17.501020",
+    "cache_path": "outputs/paper1/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 4,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cellulose'",
+      "issue": "Cellulose, listed as both input and output in multiple LCI stages, does not appear as a separate flow in the extracted tables (only implicitly aggregated into the derived 'Vine shoots' mass).",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Rows under 'Autohydrolysis', 'Delignification', 'Autohydrolysis (solid phase)', 'Delignification (solid phase)' | Snippets: 'Cellulose'",
+      "suggested_fix": "Add explicit rows for Cellulose inputs and outputs for the relevant stages (Autohydrolysis, Delignification, Autohydrolysis solid phase, Delignification solid phase) with the amounts and units from Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hemicellulose'",
+      "issue": "Hemicellulose, reported as both input and output in Table 1, is not represented as a distinct flow in the extracted tables (only a liquid-phase waste output is included).",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Rows: 'Hemicellulose' under 'Autohydrolysis' and 'Autohydrolysis (solid/liquid phase)' | Snippet: 'Hemicellulose'",
+      "suggested_fix": "Include separate rows for Hemicellulose input to Autohydrolysis and solid-phase output, using the amounts and units from Table 1, in addition to the existing liquid-phase waste row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignin'",
+      "issue": "Lignin appears as an input and output in several stages in Table 1 but is not captured as a standalone flow in the extracted tables (only as part of 'Lignin + Water' and in the derived Vine shoots mass).",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Rows: 'Lignin' under 'Autohydrolysis (solid phase)', 'Delignification', 'Simultaneous Saccharification and Fermentation (SSF)' | Snippet: 'Lignin'",
+      "suggested_fix": "Add explicit rows for Lignin inputs and outputs for the relevant stages with the reported quantities and units from Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='By-products'",
+      "issue": "'By-products' from Autohydrolysis liquid phase are reported in Table 1 but not represented as a separate flow; only 'Water + by-products' from SSF is included.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: 'Autohydrolysis (liquid phase)' / 'By-products' | Snippet: 'By-products'",
+      "suggested_fix": "Add a row for 'By-products' as an output of Autohydrolysis (liquid phase) with 2.79 kg as reported in Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "Wastewater is shown as an output from Autohydrolysis and Enzymatic hydrolysis + fermentation in the system boundary but is not explicitly listed as a flow in the extracted tables (only water-containing mixtures are present).",
+      "paper_locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Bottom boxes under 'Autohydrolysis' and 'Enzymatic hydrolysis + fermentation' | Snippet: 'wastewater'",
+      "suggested_fix": "Add explicit wastewater output flows for Autohydrolysis and Enzymatic hydrolysis + fermentation, referencing Figure 1 and, if needed, clarifying that quantities are not reported (leave Quantity blank or marked as not reported)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='NaClO2'",
+      "issue": "NaClO2 (sodium chlorite) is shown as a specific input in Figure 1 but is only represented generically as 'Sodium chlorite' without the NaClO2 alias; coverage list expects this named flow.",
+      "paper_locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Input box to 'Delignification' | Snippet: 'NaClO2+acetic acid, water, hemicellulose, cellulose, lignin'",
+      "suggested_fix": "Ensure a row explicitly labeled 'NaClO2' (or 'Sodium chlorite (NaClO2)') is present and linked to Delignification, so it clearly covers the NaClO2 flow from Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water + by-products'",
+      "issue": "The combined output 'Water + by-products' from SSF is listed in Table 1 but is not clearly represented; the existing 'Water + by-products (waste)' row covers it, but the name does not exactly match the frozen list alias capitalization.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: 'Simultaneous Saccharification and Fermentation (SSF)' / 'Water + by-products' | Snippet: 'Water + by-products'",
+      "suggested_fix": "Confirm that the existing 'Water + by-products (waste)' row is intended to represent this flow and, if so, align the flow name exactly with 'Water + by-products' to avoid ambiguity."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignin + water'",
+      "issue": "'Lignin + Water' from Delignification (liquid phase) is present in the extracted table, but the capitalization differs slightly from the frozen list alias; this is minor but may hinder automated matching.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: 'Delignification (liquid phase)' / 'Lignin + Water' | Snippet: 'Lignin + Water'",
+      "suggested_fix": "Standardize the flow name in the extracted table to 'Lignin + Water' (matching Table 1) to ensure unambiguous coverage of this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vine pruning'",
+      "issue": "Vine pruning is shown as the initial raw material in Figure 2 but is only partially represented via a generic 'Vine pruning' row without quantity; the pellets/briquettes system boundary step is not fully captured as a flow with evidence.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | First box | Snippet: 'Vine pruning'",
+      "suggested_fix": "Retain the existing 'Vine pruning' row but add a clearer link to Figure 2 and, if possible, quantify or explicitly mark the quantity as not reported to fully cover this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vine shoot waste collection and transportation'",
+      "issue": "The combined process 'Vine shoot waste collection & transportation' in Figure 2 is not explicitly represented as a flow; only its diesel and electricity sub-activities (S1–S4) are listed without referencing this parent process.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Second box | Snippet: 'Vine shoot waste collection & transportation'",
+      "suggested_fix": "Add a row for 'Vine shoot waste collection & transportation' referencing Figure 2, and link the S1–S4 diesel uses to this process in the Module Assignment Rationale or evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Storage'",
+      "issue": "The 'Storage' step in Figure 2 is not represented as a separate flow; no row references this process even qualitatively.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Third box | Snippet: 'Storage'",
+      "suggested_fix": "Add a qualitative flow row for 'Storage' in the pellets/briquettes pathway, referencing Figure 2, with quantity left blank or marked as not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural/artificial drying'",
+      "issue": "'Natural/artificial drying' is a distinct process box in Figure 2 but is not explicitly named in the extracted tables; only S7 'Dehydration of the shoots' is present without linking to this label.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Fourth box | Snippet: 'Natural/artificial drying'",
+      "suggested_fix": "Either rename or annotate the S7 electricity row to explicitly reference 'Natural/artificial drying' from Figure 2, or add a separate process flow row with that name and link S7 as its energy input."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coarse chopping and fine grinding'",
+      "issue": "The process 'Coarse chopping & fine grinding' in Figure 2 is only indirectly represented by S8 'Chopping and grinding shoots' without explicit linkage to the figure label.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Fifth box | Snippet: 'Coarse chopping & fine grinding'",
+      "suggested_fix": "Clarify that the S8 electricity row corresponds to 'Coarse chopping & fine grinding' by referencing Figure 2 in the Module Assignment Rationale or by adding a separate process flow row with that name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sieving'",
+      "issue": "The 'Sieving' step in Figure 2 is not represented at all in the extracted tables; no flow or energy use is linked to this process.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Sixth box | Snippet: 'Sieving'",
+      "suggested_fix": "Add a qualitative flow row for 'Sieving' in the pellets/briquettes pathway, referencing Figure 2, with quantity left blank or marked as not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pelletization'",
+      "issue": "'Pelletization' is a distinct process box in Figure 2, but the extracted table only has 'Electricity (for Pelletizing the wood material)' without explicitly naming the Pelletization process.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Seventh box | Snippet: 'Pelletization'",
+      "suggested_fix": "Add a process flow row named 'Pelletization' and link the S9 electricity input to it in the Module Assignment Rationale, referencing Figure 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pellets/briquettes'",
+      "issue": "Pellets/briquettes are the final product in Figure 2 but are only represented as an A3 flow with no explicit link to the system boundary figure; coverage is partial and could be clearer.",
+      "paper_locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Final product box | Snippet: 'Pellets/Briquettes'",
+      "suggested_fix": "Ensure the 'Pellets/briquettes' row explicitly cites Figure 2 as evidence and clarifies that 1 kg corresponds to the functional unit defined in Section 2.1."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Pellets/briquettes'",
+      "issue": "The pellets/briquettes product is assigned to A3 (Manufacturing), but in the pellets pathway the agricultural collection steps (S1–S6) are also included; the product output could reasonably be assigned to aggregated A1–A3 for cradle-to-gate consistency.",
+      "paper_locator": "Section 2.1 Goal and Scope | Snippet: 'cradle to gate analysis... The systems cover biomass transport and conversion and bioethanol production.'; Figure 2: full chain from 'Vine pruning' to 'Pellets/Briquettes'",
+      "suggested_fix": "Consider assigning the pellets/briquettes product to A1–A3 (Product Stage aggregated) rather than only A3, or clarify that the reported 1 kg refers specifically to the manufacturing gate if that is the intended boundary."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Vine pruning'",
+      "issue": "Vine pruning is assigned to A1 (Raw Material Supply), which is reasonable, but the rationale does not distinguish between agricultural production and waste collection; given the cradle-to-gate boundary, some of these activities might be considered outside the product system or part of agricultural background.",
+      "paper_locator": "Section 2.1 Goal and Scope | Snippet: 'The systems cover biomass transport and conversion and bioethanol production.'; Figure 2: 'Agricultural process' bracket over 'Vine pruning' and 'Vine shoot waste collection & transportation'",
+      "suggested_fix": "Clarify in the Module Assignment Rationale whether 'Vine pruning' is treated as an upstream agricultural process (possibly outside A1–A3) or as part of A1; if outside, consider moving it to an unassigned/background note rather than A1."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Sodium chlorite'",
+      "issue": "The unit for Sodium chlorite is left blank even though Table 1 omits the unit; this makes the quantity 19.1 ambiguous and may hinder correct modeling.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: 'Delignification' / 'Sodium chlorite Water' | Columns 'Amount' and 'Unit' | Snippet: '19.1 77' with empty Unit cell",
+      "suggested_fix": "Explicitly note in the Unit field that the unit is 'not reported' or infer a plausible unit (e.g., kg) only if justified elsewhere in the paper, documenting the assumption in the rationale."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water' (Delignification)",
+      "issue": "The 77 quantity for water in Delignification is recorded without a unit, mirroring the missing unit in Table 1; while faithful, it should be clearly labeled as 'unit not reported' to avoid misinterpretation.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: 'Delignification' / 'Sodium chlorite Water' | Snippet: '19.1 77' with no Unit",
+      "suggested_fix": "Set the Unit field explicitly to 'not reported' or add a comment that the original table omits the unit, rather than leaving it blank."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity' (Delignification)",
+      "issue": "The extracted row interprets the 165 kWh value as 'Electricity' but uses the 'Cellulose' label from Table 1, which is likely a formatting error; this could misrepresent whether 165 kWh is electricity or cellulose mass.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Under 'Delignification' | Rows: 'Electricity' (empty amount, 'kg' unit) and 'Cellulose' (165, 'kWh')",
+      "suggested_fix": "Clarify in the table that 165 kWh is electricity consumption during Delignification (correcting the misaligned labels in Table 1) and document this interpretation explicitly in the Quantification Evidence."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Vine shoots' (derived 14.81 kg)",
+      "issue": "The 14.81 kg quantity for Vine shoots is derived by summing cellulose, hemicellulose, and lignin inputs; while mathematically correct, the paper does not explicitly state this total mass, so the value is an interpretation rather than a directly reported figure.",
+      "paper_locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Autohydrolysis inputs: 'Cellulose' 6.73 kg, 'Hemicellulose' 3.35 kg, 'Lignin Electricity [Parr reactor]' 4.73 kg",
+      "suggested_fix": "Mark the 14.81 kg as a derived value (e.g., note 'sum of cellulose, hemicellulose, lignin inputs from Table 1') in the Quantification Evidence to distinguish it from directly reported quantities."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Acetic acid'",
+      "issue": "Acetic acid is included as a flow with no quantity or unit and the evidence only cites Figure 1, which is qualitative; without a table or text reference, the quantity is not reproducible.",
+      "paper_locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Input box to 'Delignification' | Snippet: 'NaClO2+acetic acid, water, hemicellulose, cellulose, lignin'",
+      "suggested_fix": "Either explicitly state that no quantity is reported (and leave Quantity blank) or remove the quantity field entirely, keeping Acetic acid as a qualitative flow with clear figure-based evidence."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Distillation mixture'",
+      "issue": "Distillation mixture is listed without quantity or unit and only supported by Figure 1; there is no table or text quantification, making the flow non-quantitative and weakly traceable for inventory purposes.",
+      "paper_locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Box under 'Fractioned distillation' | Snippet: 'Distillation mixture'",
+      "suggested_fix": "Clarify in the Quantification Evidence that the flow is qualitative only (no amount reported) and ensure the figure reference is precise enough (e.g., 'Figure 1, lower right box under Fractioned distillation')."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Pellets/briquettes'",
+      "issue": "The pellets/briquettes product row cites only Section 2.1 for the 1 kg functional unit but does not reference Figure 2, which visually defines the system boundary; this slightly weakens traceability to the process context.",
+      "paper_locator": "Section 2.1 Goal and Scope | Snippet: 'a functional unit of 1 kg of pellets/briquettes were established'; Figure 2: final product box 'Pellets/Briquettes'",
+      "suggested_fix": "Augment the Quantification Evidence to reference both Section 2.1 (for the 1 kg quantity) and Figure 2 (for the process context and system boundary)."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Diesel (S1–S6)'",
+      "issue": "Diesel rows for S1–S6 are correctly quantified from Table 2 but the Module Assignment Rationales do not explicitly link each S-stage to the corresponding process box in Figure 2, which would improve verifiability of stage interpretation.",
+      "paper_locator": "Table 2. Life cycle inventory for pellets/briquetes production (1 kg) | Rows S1–S6; Figure 2: boxes 'Vine shoot waste collection & transportation', 'Storage', 'Natural/artificial drying', etc.",
+      "suggested_fix": "For each diesel row, add a brief reference to the corresponding S-stage description in Table 2 and, where applicable, to the relevant process box in Figure 2 to strengthen traceability of the activity classification."
+    }
+  ],
+  "notes": "Overall, the extracted tables closely follow Tables 1 and 2 and the system-boundary figures. Most flows are attested, quantities match the paper, and stage assignments are generally reasonable. The main weaknesses are partial coverage of some reported flows (especially intermediate components and pellets pathway process steps), a few ambiguous units/labels inherited from Table 1, and some qualitative-only flows with limited traceability. These issues modestly reduce coverage and traceability but do not fundamentally undermine the usability of the extracted inventory.",
+  "metadata": {
+    "paper_name": "paper60",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper60/refined_tables.md",
+    "paper_md_path": "outputs/paper60/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 112435,
+    "response_length": 18522,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper60/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 26
+  }
+}

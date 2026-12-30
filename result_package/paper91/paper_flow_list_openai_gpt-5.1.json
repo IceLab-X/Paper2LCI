@@ -1,0 +1,234 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "11-aminoundecanoic acid",
+      "aliases": [
+        "11-aminoundecanoic acid"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"11-aminoundecanoic acid\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.0705 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "1,18-octadecanedioic acid",
+      "aliases": [
+        "1,18-octadecanedioic acid"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"1,18-octadecanedioic acid\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "1,12-diaminododecane",
+      "aliases": [
+        "1,12-diaminododecane"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"1,12-diaminododecane\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.0701 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hypophosphite monohydrate",
+      "aliases": [
+        "Sodium hypophosphite monohydrate"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"Sodium hypophosphite monohydrate\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.0002 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"Electricity\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"Confidential information (CI)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"Nitrogen\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.0006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"Water\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"40 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PA11coPA1218",
+      "aliases": [
+        "PA11coPA1218",
+        "PA11coPA1218 granules"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"PA11coPA1218\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.23 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater, untreated",
+      "aliases": [
+        "Wastewater (untreated)"
+      ],
+      "locator": "Table 1 LCI for the copolymerization of monomers to obtain PA11coPA1218 | Row: \"Wastewater (untreated)\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"40kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Octadecyl isocyanate",
+      "aliases": [
+        "ODI",
+        "octadecyl isocyanate (ODI)"
+      ],
+      "locator": "Table 2 LCI for the surface modification of starch to obtain ODI-gstarch | Row: \"ODI\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potato starch",
+      "aliases": [
+        "Potato starch"
+      ],
+      "locator": "Table 2 LCI for the surface modification of starch to obtain ODI-gstarch | Row: \"Potato starch\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.1kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "ODI-g-starch",
+      "aliases": [
+        "ODI-g-starch"
+      ],
+      "locator": "Table 2 LCI for the surface modification of starch to obtain ODI-gstarch | Row: \"ODI-g-starch\" | Col: \"Quantity of the constituent (per 1 kg of biocomposite)\" | Snippet: \"0.11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyamide-starch biocomposite granules",
+      "aliases": [
+        "Polyamide-starch bio- composite granules",
+        "polyamide-starch biocomposite"
+      ],
+      "locator": "Table 3 LCI for the melt blending of PA11coPA1218 and ODI-gstarch to obtain polyamide-starch biocomposite | Row: \"Polyamide-starch bio- composite granules\" | Col: \"Quantity of the constituent (per 1 kg of polyamide-starch biocomposite)\" | Snippet: \"1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potatoes",
+      "aliases": [
+        "Potatoes"
+      ],
+      "locator": "Figure 1: A simplified scheme about the system boundaries of the manufacture of polyamide-starch biocomposite from cradle to gate | Anchor: pink box at bottom left \"Cultivation of potatoes\" leading to \"Potatoes\" | Snippet: \"Potatoes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Potato juice",
+      "aliases": [
+        "Potato juice"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"potato starch processing resulted in the by-products of potato juice and pulp\" | Extra anchor: \"Potato juice was mainly utilized as a fertilizer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Potato pulp",
+      "aliases": [
+        "potato pulp"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"potato starch processing resulted in the by-products of potato juice and pulp\" | Extra anchor: \"potato pulp was used as a feed\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dry soil",
+      "aliases": [
+        "dry soil"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"waste streams consisted of dry soil, stones and other light substances, sludge, as well as wastewater\" | Extra anchor: \"dry soil, stones and other light substances\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Stones and other light substances",
+      "aliases": [
+        "stones and other light substances"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"waste streams consisted of dry soil, stones and other light substances, sludge, as well as wastewater\" | Extra anchor: \"stones and other light substances\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "sludge"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"waste streams consisted of dry soil, stones and other light substances, sludge, as well as wastewater\" | Extra anchor: \"soil and sludge were further able to be used\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"waste streams consisted of dry soil, stones and other light substances, sludge, as well as wastewater\" | Extra anchor: \"Wastewater, in turn, was treated in the activated sludge plants\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Process steam from natural gas",
+      "aliases": [
+        "process steam from natural gas"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"process steam from natural gas for the processing of potato starch was selected to be the Finnish one\" | Extra anchor: \"integrated steam and heat production (CHP)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tap water from groundwater",
+      "aliases": [
+        "tap water",
+        "EU-28 tap water from groundwater at the plant"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"EU-28 tap water from groundwater at the plant served as a source of tap water\" | Extra anchor: \"processing of potato starch\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic contaminated untreated industrial wastewater",
+      "aliases": [
+        "organic, contaminated, and untreated industrial wastewater"
+      ],
+      "locator": "Heading: \"Cultivation of potatoes and production of potato starch\" | Snippet: \"input flow for this process was further selected to be organic, contaminated, and untreated industrial wastewater\" | Extra anchor: \"municipal wastewater treatment (with agricultural sludge application)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diesel, EU-28 mix",
+      "aliases": [
+        "EU-28 diesel mix at the refinery"
+      ],
+      "locator": "Heading: \"Transportation of substances\" | Snippet: \"EU-28 diesel mix at the refinery, manufactured both from crude oil and from biocomponents\" | Extra anchor: \"selected as the energy sources for transportation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heavy fuel oil, 1.0 wt% S",
+      "aliases": [
+        "EU-28 heavy fuel oil at refinery (1.0 wt% S)"
+      ],
+      "locator": "Heading: \"Transportation of substances\" | Snippet: \"EU-28 heavy fuel oil at refinery (1.0 wt% S) was selected as the energy sources for transportation\" | Extra anchor: \"transport of substances\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Groundwater process water",
+      "aliases": [
+        "desalinated and deionized EU-28 process water from groundwater",
+        "process water from groundwater"
+      ],
+      "locator": "Heading: \"Manufacture of polyamide-starch biocomposite\" | Snippet: \"desalinated and deionized EU-28 process water from groundwater ... was exploited as a source of cooling water\" | Extra anchor: \"source of cooling water for the unit processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sequestered carbon dioxide in potato starch",
+      "aliases": [
+        "sequestered CO2 in potato starch",
+        "CDR (CO2)"
+      ],
+      "locator": "Heading: \"Sequestered CO2 in potato starch\" | Snippet: \"CO2 sequestration into the biomass was considered by calculating the CO2 content of the processed and modified potato starch\" | Extra anchor: \"CDR (CO2) stands for the amount of sequestered CO2 in potato starch\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper91/paper.md",
+    "generated_at": "2026-03-07T01:31:25.095187",
+    "cache_path": "outputs/paper91/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

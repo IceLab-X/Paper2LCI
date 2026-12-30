@@ -1,0 +1,18 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Lumber | Section 3.3, paragraph 1: "Other building materials such as lumber, reinforcing steel, metal claddings, structural steel, aluminum window frames, window glass raw materials for paints, as well as electrical and plumbing materials are imported..." | A1-A3 | | | not reported |
+| Structural steel | Section 3.3, paragraph 1: "Other building materials such as lumber, reinforcing steel, metal claddings, structural steel, aluminum window frames, window glass raw materials for paints, as well as electrical and plumbing materials are imported..." | A1-A3 | | | not reported |
+| double glazed insulation glass panes | Section 3, paragraph 2: "Windows and doors are of aluminum, with double glazed insulation glass panes." | A1-A3 | | | not reported |
+| Basalt sand | Section 3.3, paragraph 2: "Icelandic stone wool is mainly made of local basalt sand and crushed sea shells (for CaO), including the insignificant volume of dust binding oil and other elements." | A1-A3 | | | not reported |
+| Dust binding oil | Section 3.3, paragraph 2: "Icelandic stone wool is mainly made of local basalt sand and crushed sea shells (for CaO), including the insignificant volume of dust binding oil and other elements." | A1-A3 | | | not reported |
+| Aluminum sheets | Section 3, paragraph 2: "The central hallway has an insulated lightweight timber structure which is cladded on the outside with aluminum sheets." | A1-A3 | | | not reported |
+| Doors | Section 3, paragraph 2: "Windows and doors are of aluminum, with double glazed insulation glass panes." | A1-A3 | | | not reported |
+| Foundation | Section 3.2, paragraph 1: "The analysis covered the materials utilized in the structure and the envelope of the school building (foundation, beams and columns, floor slabs, exterior and interior walls, roofs, windows, and paint)." | A1-A3 | | | not reported |
+| Beams and columns | Section 3.2, paragraph 1: "The analysis covered the materials utilized in the structure and the envelope of the school building (foundation, beams and columns, floor slabs, exterior and interior walls, roofs, windows, and paint)." | A1-A3 | | | not reported |
+| Floor slabs | Section 3.2, paragraph 1: "The analysis covered the materials utilized in the structure and the envelope of the school building (foundation, beams and columns, floor slabs, exterior and interior walls, roofs, windows, and paint)." | A1-A3 | | | not reported |
+| Exterior and interior walls | Section 3.2, paragraph 1: "The analysis covered the materials utilized in the structure and the envelope of the school building (foundation, beams and columns, floor slabs, exterior and interior walls, roofs, windows, and paint)." | A1-A3 | | | not reported |
+| Roofs | Section 3.2, paragraph 1: "The analysis covered the materials utilized in the structure and the envelope of the school building (foundation, beams and columns, floor slabs, exterior and interior walls, roofs, windows, and paint)." | A1-A3 | | | not reported |
+| Transport from source country to Iceland | Section 3.4, paragraph 1: "Regarding environmental impacts from transportation needed from the source country to Iceland and from seaport to the construction site (the standard EN 15804 phase A4)..." | A4 | | | not reported |
+| Transport from seaport to construction site | Section 3.4, paragraph 1: "Regarding environmental impacts from transportation needed from the source country to Iceland and from seaport to the construction site (the standard EN 15804 phase A4)..." | A4 | | | not reported |

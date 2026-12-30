@@ -1,0 +1,118 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation of supporting materials'",
+      "issue": "The extracted quantity 9.06E+02 km is correct, but the flow name and rationale imply only supporting materials, while Table 1 labels this row generically as 'Transportation' with a sub‑note 'o Freight, lorry Supporting materials'. This could be misread as total transport or only freight; the current wording is slightly misleading about scope rather than reflecting the exact table label.",
+      "paper_locator": "Table 1, row 'Transportation', columns 'Unit'='km', 'Value'='9.06E+02'; subheading line 'o Freight, lorry Supporting materials' immediately below.",
+      "suggested_fix": "Rename the flow to 'Transportation (freight, lorry – supporting materials)' and clarify in the rationale that the 9.06E+02 km corresponds to the generic 'Transportation' row labelled with 'Freight, lorry Supporting materials' in Table 1."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Alcohol 70% (emission)'",
+      "issue": "The quantity is given as 1.39E+00 kg, but Table 1 (continued) lists Alcohol 70% emissions with unit 'kg' and value 1.39E+00 without specifying that this is 70% alcohol solution; the input row earlier uses unit 'Liter'. While the numeric value matches, the flow name could cause confusion between mass and volume representations of the same substance.",
+      "paper_locator": "Table 1, first part: row '0 Alcohol 70%' under Inputs, Unit='Liter', Value='1.39E+00'; Table 1 (continued): row '0 Alcohol 70%' under Emissions, Unit='kg', Value='1.39E+00'.",
+      "suggested_fix": "Clarify in the flow name or rationale that this emission is 'Alcohol 70% (mass, wastewater parameter)' and explicitly note that the 1.39E+00 kg value and unit are taken from the emissions section of Table 1 (continued), distinct from the 1.39E+00 Liter input."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Micropore'",
+      "issue": "The extracted row assigns unit 'kg m²' and leaves quantity blank, matching Table 1 where the value cell is empty. However, the rationale states it is a supporting material input for the cradle‑to‑gate process, which may imply a non‑zero quantity even though none is reported.",
+      "paper_locator": "Table 1, row 'o Micropore', Unit='kg m²', Value cell empty, Data source quantity 'On-site measurement'.",
+      "suggested_fix": "Explicitly state in the rationale that no quantity is reported in Table 1 (value cell blank), and that the flow is included qualitatively with Quantity left empty to reflect the source."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Tissue' (input)",
+      "issue": "The extracted row correctly uses value 5.61E-02 but leaves the unit blank, whereas Table 1 also leaves the unit blank. However, other supporting materials with similar context (e.g., Rubber, Gloves, Cotton) are in kg, and the waste Tissue row has unit kg. Not inferring a unit is acceptable, but the rationale could better emphasize that the unit is genuinely missing in the source to avoid misinterpretation as an extraction omission.",
+      "paper_locator": "Table 1, row 'o Tissue' under Supporting materials, Unit cell empty, Value='5.61E-02'; later under Waste, row 'o Tissue', Unit='kg', Value='1.34E-01'.",
+      "suggested_fix": "Add to the rationale that the unit is not specified in Table 1 for the input Tissue row and therefore is intentionally left blank in the extraction, despite the waste Tissue being reported in kg."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Gloves' (input)",
+      "issue": "The extraction interprets the first of the two numbers '1.34E-01 2.05E-01' as the input quantity and assigns 1.34E-01 kg, which is consistent with the separate waste Gloves row (2.05E-01 kg). However, Table 1 presents both numbers in a single cell without explicit labelling, so this split is an interpretation rather than directly stated.",
+      "paper_locator": "Table 1, Supporting materials section, row 'o Gloves', Unit='kg', Value cell '1.34E-01 2.05E-01'; Waste section, row 'o Gloves', Unit='kg', Value='2.05E-01'.",
+      "suggested_fix": "Clarify in the rationale that the 1.34E-01 kg value is inferred as the input amount by matching the 2.05E-01 kg figure to the separate waste Gloves row, and mark this as an interpretation of a combined value cell."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Tapioca'",
+      "issue": "The flow is listed with no quantity or unit and evidence 'not reported'. This is faithful to the text, which only mentions transport distance and that tapioca is a raw material, but it is not in Table 1. However, the rationale states it is a raw material for the factory 'as stated in Section 2.2, paragraph 4', which is correct, yet the absence of any quantity could be misread as an extraction omission rather than a genuine data gap.",
+      "paper_locator": "Section 2.2 Life cycle inventory, paragraph starting 'The substrate used for production comes from carbohydrates derived from sawdust.' and subsequent sentences: 'In addition, the distances between the raw materials, such as tapioca (5 km) ... and the MyleaTM factory are included in the LCA calculations.'",
+      "suggested_fix": "Explicitly state in the rationale that no mass or volume quantity for tapioca is provided anywhere in the paper or Table 1, so the flow is included without quantity to reflect the qualitative mention only."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Pollard'",
+      "issue": "Same pattern as Tapioca: the flow is correctly attested only in text with transport distance, but no quantity is reported. Without an explicit note, users may think the quantity is missing due to extraction error.",
+      "paper_locator": "Section 2.2 Life cycle inventory, same paragraph: '... pollard (35 km) ... and calcium carbonate (35 km), and the MyleaTM factory are included in the LCA calculations.'",
+      "suggested_fix": "Clarify in the rationale that Pollard is only qualitatively mentioned as a raw material in Section 2.2 with a transport distance, and that no mass quantity is reported in Table 1 or elsewhere, hence Quantity and Unit are left blank intentionally."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Tapioca'",
+      "issue": "The quantification evidence is 'not reported', and the rationale only cites Section 2.2 generically without a direct quote or clear locator to the sentence mentioning tapioca as a raw material. This makes it harder to verify the attestation.",
+      "paper_locator": "Section 2.2 Life cycle inventory, paragraph describing substrate and transport: sentence 'In addition, the distances between the raw materials, such as tapioca (5 km) ... and the MyleaTM factory are included in the LCA calculations.'",
+      "suggested_fix": "Update the Quantification Evidence to explicitly reference 'Section 2.2 Life cycle inventory, paragraph on substrate and transport, sentence mentioning \"tapioca (5 km)\" as a raw material', and note that no quantity is given."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Pollard'",
+      "issue": "As with Tapioca, the evidence field is 'not reported' and the rationale does not give a precise textual anchor, reducing verifiability.",
+      "paper_locator": "Section 2.2 Life cycle inventory, same paragraph: phrase 'pollard (35 km)'.",
+      "suggested_fix": "Fill the Quantification Evidence with 'Section 2.2 Life cycle inventory, paragraph on substrate and transport, phrase \"pollard (35 km)\"' and state that only transport distance is reported, not quantity."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation, Ganoderma sp. inoculum'",
+      "issue": "The flow is justified by 'as stated in Section 2.2, paragraph 2', but no direct quotation or distance is provided in the evidence field, and the paper text does not clearly list a specific distance for Ganoderma sp. inoculum transport (only that transportation is considered). This makes it difficult to confirm the existence and magnitude of this flow.",
+      "paper_locator": "Section 2.2 Life cycle inventory, first and second paragraphs describing transportation: 'Transportation is considered at several stages in the boundary system, for instance, the transportation of sawdust, substrate, and Ganoderma sp. inoculum to the MyleaTM factory location.' No distance is given for inoculum.",
+      "suggested_fix": "Revise the Quantification Evidence to quote the sentence mentioning 'transportation of ... Ganoderma sp. inoculum', and either (a) leave Quantity and Unit blank with a note that no distance is reported, or (b) if a distance is available only in supplementary material, explicitly reference that source."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation of supporting materials'",
+      "issue": "The evidence cites 'Table 1, row \"Transportation\"', but does not mention the associated sub‑label 'o Freight, lorry Supporting materials', which is important to understand that this is freight transport and not, for example, passenger travel or generic distance.",
+      "paper_locator": "Table 1, row 'Transportation', Unit='km', Value='9.06E+02'; immediately following line 'o Freight, lorry Supporting materials'.",
+      "suggested_fix": "Extend the Quantification Evidence to include the sub‑label, e.g., 'Table 1, row \"Transportation\", Unit=\"km\", Value=\"9.06E+02\"; sub‑label \"o Freight, lorry Supporting materials\"' so that the scope of the transport is unambiguous."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Micropore'",
+      "issue": "The evidence correctly points to Table 1 but does not explicitly note that the value cell is blank, which is relevant for understanding why Quantity is empty in the extracted row.",
+      "paper_locator": "Table 1, Supporting materials section, row 'o Micropore', Unit='kg m²', Value cell empty.",
+      "suggested_fix": "Amend the Quantification Evidence to state 'Table 1, row \"o Micropore\", Unit=\"kg m²\", Value cell blank (no quantity reported)', making the absence of a value clearly traceable to the source."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Isolation' (input)",
+      "issue": "The evidence notes that the value is blank and unit is kg, but does not clearly distinguish this input row from the separate waste Isolation row with unit m² and value 7.99E-03, which could cause confusion when auditing.",
+      "paper_locator": "Table 1, Supporting materials section, row 'o Isolation', Unit='kg', Value blank; Waste section, row 'o Isolation', Unit='m²', Value='7.99E-03'.",
+      "suggested_fix": "Clarify in the evidence that this row refers specifically to the Supporting materials 'o Isolation' entry with Unit='kg' and blank value, distinct from the Waste 'o Isolation' row with Unit='m²' and value 7.99E-03."
+    }
+  ],
+  "notes": "Paper_flow_list is null, so Coverage is evaluated as trivially complete (no frozen reference flows). All extracted flows are directly attested in Table 1 or Section 2.2; no hallucinated concepts were found. Module assignments to A1–A3 and A2 are consistent with the cradle-to-gate boundary and the Universal LCA Taxonomy, since the paper aggregates all foreground inventory as a single production system without further stage split.",
+  "metadata": {
+    "paper_name": "paper83",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper83/refined_tables.md",
+    "paper_md_path": "outputs/paper83/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 144543,
+    "response_length": 11405,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": null,
+    "paper_flow_list_model": null,
+    "paper_flow_list_count": 0
+  }
+}

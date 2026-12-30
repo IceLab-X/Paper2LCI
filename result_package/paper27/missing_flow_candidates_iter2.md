@@ -1,0 +1,26 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| M1.1- FTO | Table 1, row "M1.1- FTO", column 1, cell text: "M1.1- FTO" | A1-A3 | 1.00 | mm² | Table 1, row "M1.1- FTO", column 3, value "1.00"; column 4, value "mm²". |
+| M1.2 -Photolithography | Table 1, row "M1.2 -Photolithography", column 2, cell text: "M1.2 -Photolithography" | A3 | 1.00 | mm² | Table 1, row "M1.2 -Photolithography", column 3, value "1.00"; column 4, value "mm²". |
+| M1.3 - Substrate Cleaning | Table 1, row "M1.3 - Substrate Cleaning sodium phosphate", column 2, cell text: "M1.3 - Substrate Cleaning" | A3 | 1.00 | mm² | Table 1, row "M1.3 - Substrate Cleaning sodium phosphate", column 3, value "1.00"; column 4, value "mm²". |
+| ethanol | Section 1.4, paragraph 3: "mixed 1:1 ethanol-isopropanol" | A1 | 145.60 | mg | Derived from 1:1 ratio with isopropanol. Evidence for ratio: Section 1.4, paragraph 3: "mixed 1:1 ethanol-isopropanol". Evidence for isopropanol quantity: Table 1, row "market for isopropanol market for electricity,", column 3, value "145.60"; column 4, value "mg". |
+| nitrogen | Section 1.4, paragraph 3: "and dried with nitrogen." | A3 | | | not reported |
+| M1.4 - Perovskite layer | Table 1, row "M1.4 - Perovskite layer A07 methylammonium", column 2, cell text: "M1.4 - Perovskite layer" | A1-A3 | 1.00 | mm² | Table 1, row "M1.4 - Perovskite layer A07 methylammonium", column 3, value "1.00"; column 4, value "mm²". |
+| Inert gas | Section 1.4, paragraph 4: "The fabrication of the devices is carried out in inert atmosphere, inside a glovebox." and Table 1, column 5, cell text: "glove box" for M1.4, M1.6A, M1.6B. | A3 | | | not reported |
+| M1.5A-PMMA | Table 1, row "M1.5A-PMMA market for polymethyl", column 2, cell text: "M1.5A-PMMA" | A1-A3 | 1.00 | mm² | Table 1, row "M1.5A-PMMA market for polymethyl", column 3, value "1.00"; column 4, value "mm²". |
+| M1.6A - Gold layer | Table 1, row "M1.6A - Gold layer", column 2, cell text: "M1.6A - Gold layer" | A1-A3 | 1.00 | mm² | Table 1, row "M1.6A - Gold layer", column 3, value "1.00"; column 4, value "mm²". |
+| M1.6B - Silver layer | Table 1, row "M1.6B - Silver layer market for silver", column 2, cell text: "M1.6B - Silver layer" | A1-A3 | 1.00 | mm² | Table 1, row "M1.6B - Silver layer market for silver", column 3, value "1.00"; column 4, value "mm²". |
+| M2.1 - Substrate - Si Wafer doped | Table 2, row "M2.1 - Substrate - Si Wafer doped", column 2, cell text: "M2.1 - Substrate - Si Wafer doped" | A1-A3 | 1.00 | mm² | Table 2, row "M2.1 - Substrate - Si Wafer doped", column 3, value "1.00"; column 4, value "mm²". |
+| M2.2 -Photolithography | Table 2, row "M2.2 -Photolithography", column 2, cell text: "M2.2 -Photolithography" | A3 | 1.00 | mm² | Table 2, row "M2.2 -Photolithography", column 3, value "1.00"; column 4, value "mm²". |
+| M2.3-Hafnium oxide film | Table 2, row "M2.3-Hafnium oxide film", column 2, cell text: "M2.3-Hafnium oxide film" | A1-A3 | 1.00 | mm² | Table 2, row "M2.3-Hafnium oxide film", column 3, value "1.00"; column 4, value "mm²". |
+| M2.4 A - Top electrode - gold | Table 2, row "medium voltage M2.4 A - Top electrode - gold", column 2, cell text: "M2.4 A - Top electrode - gold" | A1-A3 | 1.00 | mm² | Table 2, row "medium voltage M2.4 A - Top electrode - gold", column 3, value "1.00"; column 4, value "mm²". |
+| M2.4B- Top electrode- silver | Table 2, row "medium voltage M2.4B- Top electrode- silver", column 2, cell text: "M2.4B- Top electrode- silver" | A1-A3 | 1.00 | mm² | Table 2, row "medium voltage M2.4B- Top electrode- silver", column 3, value "1.00"; column 4, value "mm²". |
+| M3.1 Substrate - Si Wafer | Table 3, row "M3.1 Substrate - Si Wafer", column 2, cell text: "M3.1 Substrate - Si Wafer" | A1-A3 | 1.00 | mm² | Table 3, row "M3.1 Substrate - Si Wafer", column 3, value "1.00"; column 4, value "mm²". |
+| M3.2 -Photolithography | Table 3, row "M3.2 -Photolithography", column 2, cell text: "M3.2 -Photolithography" | A3 | 1.00 | mm² | Table 3, row "M3.2 -Photolithography", column 3, value "1.00"; column 4, value "mm²". |
+| M3.3- TiN Layer | Table 3, row "M3.3- TiN Layer", column 2, cell text: "M3.3- TiN Layer" | A1-A3 | 1.00 | mm² | Table 3, row "M3.3- TiN Layer", column 3, value "1.00"; column 4, value "mm²". |
+| M3.4-Al2O3 Layer | Table 3, row "M3.4-Al2O3 Layer M06-TMA", column 2, cell text: "M3.4-Al2O3 Layer" | A1-A3 | 1.00 | mm² | Table 3, row "M3.4-Al2O3 Layer M06-TMA", column 3, value "1.00"; column 4, value "mm²". |
+| M3.5 - HfO2 Layer | Table 3, row "M3.5 - HfO2 Layer M07 - TEMAH", column 2, cell text: "M3.5 - HfO2 Layer" | A1-A3 | 1.00 | mm² | Table 3, row "M3.5 - HfO2 Layer M07 - TEMAH", column 3, value "1.00"; column 4, value "mm²". |
+| M3.6 -Al203 Layer | Table 3, row "medium voltage M3.6 -Al203 Layer", column 2, cell text: "M3.6 -Al203 Layer" | A1-A3 | 1.00 | mm² | Table 3, row "medium voltage M3.6 -Al203 Layer", column 3, value "1.00"; column 4, value "mm²". |
+| M3.7- Top Electrode - Pt | Table 3, row "medium voltage M3.7- Top Electrode - Pt", column 2, cell text: "M3.7- Top Electrode - Pt" | A1-A3 | 1.00 | mm² | Table 3, row "medium voltage M3.7- Top Electrode - Pt", column 4, value "mm²"; column 3, value "1.00". |

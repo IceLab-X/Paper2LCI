@@ -1,0 +1,209 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='wood cladding'",
+      "issue": "Flow name 'wood cladding' is used while the quantitative LCI source is Table 1 row 'Lumber' with unit process 'Reclaimed lumber'; no separate quantity for cladding vs other lumber uses is reported, and Quantity/Unit fields are left blank.",
+      "paper_locator": "Table 1: LCI Databases for Building Materials | Building Category='Exterior Walls' | Building Material='Lumber' | Unit Process Name snippet 'Reclaimed lumber/ecoinvent UP used'",
+      "suggested_fix": "Either rename the flow to 'Lumber (reclaimed)' to match Table 1 or clearly state that no separate quantity for wood cladding is reported and keep Quantity/Unit as 'not reported' with that explanation."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='paver patio'",
+      "issue": "The flow 'paver patio' is introduced from a qualitative description of the roof; no corresponding LCI material row or quantity is provided, yet it appears as if it were an inventory flow.",
+      "paper_locator": "Section 2.1 Case Study Description, paragraph describing roof: snippet 'the roof is a combination of a green roof, paver patio, and thermoplastic polyolefin white roof'",
+      "suggested_fix": "Mark this row explicitly as qualitative only (e.g., note 'no LCI quantity reported in paper') or remove it from the quantitative LCI table set and instead document it in a separate qualitative-notes section."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='thermoplastic polyolefin white roof'",
+      "issue": "The material is mentioned only in the narrative description of the roof; there is no matching LCI unit process or quantity in Table 1, but the row is presented like other quantified materials.",
+      "paper_locator": "Section 2.1 Case Study Description, roof description: snippet 'thermoplastic polyolefin white roof'",
+      "suggested_fix": "Clarify in the Quantification Evidence that no specific LCI dataset or quantity is reported for this roof membrane, or remove it from the quantitative LCI table and keep it as qualitative documentation."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='green roof'",
+      "issue": "'Green roof' is a system-level feature, not a single material; the paper does not provide a distinct LCI dataset or quantity for it, so including it as a standalone flow without quantity or unit is ambiguous.",
+      "paper_locator": "Section 2.1 Case Study Description, roof description: snippet 'a combination of a green roof, paver patio, and thermoplastic polyolefin white roof'",
+      "suggested_fix": "Either decompose the green roof into its constituent materials if the paper provides them, or clearly label this row as non-quantified and outside the LCI scope to avoid implying a missing numeric value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='solar hot water collectors'",
+      "issue": "Solar hot water collectors are mentioned qualitatively as part of the CSL systems, but there is no corresponding LCI entry or quantity in Table 1; the row appears in the LCI table with empty Quantity/Unit fields.",
+      "paper_locator": "Section 2.1 Case Study Description: snippet 'solar hot water collctors'",
+      "suggested_fix": "Indicate explicitly that no LCI quantity is reported for solar hot water collectors in this paper, or omit this row from the quantitative LCI table and document it separately as an unquantified system component."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='permeable paving'",
+      "issue": "'Permeable paving' is listed as a facility component in the text but has no dedicated LCI dataset or quantity in Table 1; including it as a flow without clarifying its non-quantified status may mislead users.",
+      "paper_locator": "Section 2.1 Case Study Description: snippet 'permeable paving, and a green roof'",
+      "suggested_fix": "Add a note in Quantification Evidence that the paper does not provide a separate LCI dataset or quantity for permeable paving, or move this item to a qualitative-only list outside the numeric LCI tables."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='integrated circuit'",
+      "issue": "Sub-components of inverters (integrated circuit, wiring board, inductor, copper wiring) are discussed only in impact interpretation; the paper does not provide separate LCI flows or quantities for them, yet they are listed as if they were distinct inventory items.",
+      "paper_locator": "Section 3.1 Life Cycle Environmental Impacts, paragraph on inverters: snippet 'Components such as the integrated circuit, wiring board, and inductor contribute to global warming potential, while the copper wiring contributes...'",
+      "suggested_fix": "Clarify that these are qualitative contributors within the inverter dataset and not separate LCI flows with quantities, or remove them from the quantitative LCI table and keep them in a commentary section."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='wiring board'",
+      "issue": "Same issue as for 'integrated circuit': mentioned only as a qualitative contributor within the inverter, with no separate LCI dataset or quantity.",
+      "paper_locator": "Section 3.1, inverter discussion: snippet 'integrated circuit, wiring board, and inductor'",
+      "suggested_fix": "Mark this row as qualitative-only with no separate LCI quantity, or omit it from the LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='inductor'",
+      "issue": "Listed as a separate flow though the paper only mentions it qualitatively as part of the inverter; no LCI dataset or quantity is provided.",
+      "paper_locator": "Section 3.1, inverter discussion: snippet 'integrated circuit, wiring board, and inductor'",
+      "suggested_fix": "Either explicitly state that no separate LCI quantity is available and that this is a sub-component of the inverter dataset, or remove it from the quantitative LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='copper wiring'",
+      "issue": "'Copper wiring' is discussed as a contributor to certain impact categories within the inverter but is not modeled as a separate LCI flow with its own quantity; the table row may therefore overstate the level of disaggregation supported by the paper.",
+      "paper_locator": "Section 3.1, inverter discussion: snippet 'the copper wiring contributes to categories such as acidification, eutrophication, and human health impacts'",
+      "suggested_fix": "Clarify in the table that copper wiring is part of the inverter dataset and that no standalone quantity is reported, or remove it from the quantitative LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Exterior Wall'",
+      "issue": "Component-level entries such as 'Exterior Wall' are introduced based on Figure 1 but have no associated quantities or units; they aggregate multiple materials already listed separately, which can confuse users about double counting or missing data.",
+      "paper_locator": "Figure 1: System boundary: material phase | callout box 'Exterior Wall' listing sub-items 'Concrete, Rebar, Lumber, Glazing, Doors, Windows'",
+      "suggested_fix": "Either remove these component-level rows from the quantitative LCI tables or clearly label them as non-quantified structural groupings with no separate quantities to avoid implying additional flows."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Interior Partitions & Finishes'",
+      "issue": "Same aggregation issue as for 'Exterior Wall': the paper provides material-level LCIs, not separate quantities for the system label itself.",
+      "paper_locator": "Figure 1: System boundary | callout 'Interiors' listing 'Concrete, Steel, Gypsum, Insulation, Doors' and Figure 2 legend 'Interior Partitions & Finishes'",
+      "suggested_fix": "Clarify that this is a system label without its own LCI quantity, or omit it from the quantitative LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Roofing & Waterproofing'",
+      "issue": "System-level label taken from Figure 1; no distinct LCI quantity is reported for the aggregate beyond its constituent materials already listed.",
+      "paper_locator": "Figure 1: System boundary | callout 'Roofing & Waterproofing' listing 'Concrete Block, Rebar, Plywood, Lumber, Insulation, Plastics'",
+      "suggested_fix": "Remove or clearly mark this row as an unquantified system grouping to prevent misinterpretation as an additional flow."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Structure'",
+      "issue": "'Structure' is a building system label in Figure 1; the LCI is reported at material level (concrete, rebar, mesh, steel, insulation, poles), not as a separate flow with its own quantity.",
+      "paper_locator": "Figure 1: System boundary | callout 'Structure' listing 'Concrete, Rebar, Mesh, Steel, Insulation, Poles'",
+      "suggested_fix": "Either omit this row from the LCI table or explicitly state that it is a non-quantified grouping of underlying material flows."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Excavation & Foundations'",
+      "issue": "As with other system labels, 'Excavation & Foundations' is shown in Figure 1 but the paper provides LCIs for its constituent materials (concrete, rebar, gravel, waterproofing, insulation) rather than for the aggregate; including it as a separate flow without quantity is ambiguous.",
+      "paper_locator": "Figure 1: System boundary | callout 'Excavation & Foundations' listing 'Concrete, Rebar, Gravel, Waterproofing, Insulation'",
+      "suggested_fix": "Clarify that this is a system label only and not a separate LCI flow, or remove it from the quantitative LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Plumbing'",
+      "issue": "'Plumbing' is a system label in Figure 1; the LCI is specified for gravel, plastic piping, copper piping, and cast iron piping, not for 'Plumbing' as a separate flow.",
+      "paper_locator": "Figure 1: System boundary | callout 'Plumbing' listing 'Gravel, Plastic Piping, Copper Piping, Cast Iron Piping'",
+      "suggested_fix": "Remove this row from the quantitative LCI table or mark it clearly as a non-quantified system grouping."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='HVAC'",
+      "issue": "HVAC is a system label in Figure 1; the LCI is provided for steel ducts, aluminum ducts, plastic ducts, and geothermal wells, not for 'HVAC' as a separate flow.",
+      "paper_locator": "Figure 1: System boundary | callout 'HVAC' listing 'Steel Ducts, Aluminum Ducts, Plastic Ducts, Geothermal Wells'",
+      "suggested_fix": "Clarify that this row is a system grouping without its own quantity, or omit it from the LCI table to avoid confusion."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electrical'",
+      "issue": "'Electrical' is a system label in Figure 1; the LCI is reported for PV panels and inverters, not for 'Electrical' as a separate flow.",
+      "paper_locator": "Figure 1: System boundary | callout 'Electrical' listing 'PV Panels, Inverter'",
+      "suggested_fix": "Remove this row from the quantitative LCI table or explicitly state that it is a non-quantified grouping of underlying material flows."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Aluminum Ducts'",
+      "issue": "The Module Assignment Rationale cites 'Figure 1 shows \"Aluminum Ducts\" as a component of the HVAC system', but Figure 1 only labels the HVAC box with 'Steel Ducts, Aluminum Ducts, Plastic Ducts, Geothermal Wells' without distinguishing individual ducts; the primary quantitative evidence is actually Table 1 Cont., which is not referenced in the Quantification Evidence field.",
+      "paper_locator": "Figure 1: System boundary | HVAC callout listing 'Steel Ducts, Aluminum Ducts, Plastic Ducts, Geothermal Wells'; Table 1 Cont., Electrical category, Aluminum Ducts row with unit process 'Flexible duct, aluminum/PET, DN of 125, at plant/RER U/ecoinvent Unit Process'",
+      "suggested_fix": "Update Quantification Evidence to reference 'Table 1 Cont., Electrical, row Aluminum Ducts' as the primary source, and keep Figure 1 only as supplementary context."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Exterior Wall'",
+      "issue": "The rationale refers generically to 'Figure 1 shows \"Exterior Wall\" as a major building component system', but does not specify that no numeric quantity is associated with this label; without a table or figure giving quantities, the row is not verifiable as an LCI flow.",
+      "paper_locator": "Figure 1: System boundary | callout 'Exterior Wall'",
+      "suggested_fix": "Explicitly state in the Quantification Evidence that Figure 1 provides only a qualitative system label and that no quantity is reported; alternatively, remove the row from the LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='integrated circuit'",
+      "issue": "The evidence cites only a narrative sentence in Section 3.1 about impact contributions; there is no table or figure where an LCI quantity for integrated circuits can be located, making the flow non-verifiable as inventory data.",
+      "paper_locator": "Section 3.1, inverter discussion: snippet 'Components such as the integrated circuit, wiring board, and inductor contribute to global warming potential'",
+      "suggested_fix": "Clarify in the evidence field that this is a qualitative attribution with no separate LCI quantity, or remove the row from the quantitative LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Flyash'",
+      "issue": "The rationale correctly cites Section 3.1 for the 40% flyash cement replacement, but the Quantification Evidence is 'not reported'; since the paper does not provide a separate mass of flyash, the row cannot be quantitatively checked.",
+      "paper_locator": "Section 3.1, paragraph on flyash: snippets 'used a minimum of 40% flyash for cement replacement' and 'results in an overall 25% reduction in energy consumption for the production of the concrete'",
+      "suggested_fix": "Add an explicit note in Quantification Evidence that the paper provides only percentage replacement and not absolute flyash mass, and that no numeric quantity can be extracted; keep Quantity/Unit blank or marked as 'not reported'."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='paver patio'",
+      "issue": "The only evidence is a qualitative mention in Section 2.1; there is no link to Table 1 or any figure with quantities, so the flow cannot be traced to numeric LCI data.",
+      "paper_locator": "Section 2.1, roof description: snippet 'paver patio'",
+      "suggested_fix": "Clarify that no quantitative LCI data are provided in the paper for the paver patio, or remove this row from the quantitative LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='solar hot water collectors'",
+      "issue": "The row cites Section 2.1 as evidence, but there is no table or figure with LCI data for solar hot water collectors; without a quantitative source, the flow is not verifiable as part of the inventory.",
+      "paper_locator": "Section 2.1, systems description: snippet 'solar hot water collctors'",
+      "suggested_fix": "Note explicitly that the paper does not provide LCI quantities for solar hot water collectors, or omit this row from the LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='permeable paving'",
+      "issue": "As with 'solar hot water collectors', the only evidence is a qualitative mention in Section 2.1; no LCI dataset or quantity is referenced, so the flow cannot be checked quantitatively.",
+      "paper_locator": "Section 2.1, systems description: snippet 'permeable paving'",
+      "suggested_fix": "Indicate in the evidence field that no LCI quantity is reported, or remove the row from the quantitative LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='green roof'",
+      "issue": "The evidence relies solely on the narrative description of the roof; there is no table or figure with a distinct LCI dataset or quantity for the green roof, so the row is not quantitatively traceable.",
+      "paper_locator": "Section 2.1, roof description: snippet 'a combination of a green roof, paver patio, and thermoplastic polyolefin white roof'",
+      "suggested_fix": "Clarify that the paper does not provide separate LCI data for the green roof assembly, or move this item out of the quantitative LCI table."
+    }
+  ],
+  "notes": "All 27 flows from the frozen paper-reported list are present in the extracted tables (either directly or via clear aliases), so Coverage is scored as 5. Module assignments are consistently within the product stage (A1 or A1–A3), matching the paper’s boundary definition that only the materials phase (extraction, processing, manufacturing) is included; no transport-to-site, use, or end-of-life flows are reported, which is appropriate given the study scope. The main weaknesses are (1) many rows with no numeric Quantity/Unit despite the paper providing only qualitative mentions, and (2) several system-level or sub-component labels included as if they were separate LCI flows without traceable quantitative backing. These issues affect Accuracy and Traceability but do not constitute groundednesss because all concepts are attested in the paper text, tables, or figures.",
+  "metadata": {
+    "paper_name": "paper26",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper26/refined_tables.md",
+    "paper_md_path": "outputs/paper26/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 113614,
+    "response_length": 17472,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper26/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 27
+  }
+}

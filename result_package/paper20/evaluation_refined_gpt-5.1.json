@@ -1,0 +1,342 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity'",
+      "issue": "Electricity consumption during pyrolysis (230 kWh) from Table 3 is not represented as an LCI flow in the extracted tables, although it is part of the frozen flow list.",
+      "paper_locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Electricity (kWh)' | Snippet: 'Electricity (kWh) ... 230'",
+      "suggested_fix": "Add a C3-stage flow row for 'Electricity' (or equivalent) with quantity 230 kWh and evidence pointing to Table 3 and Section 3.1 description of the furnace power and duration."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Calcium oxide'",
+      "issue": "CaO consumption during pyrolysis (6.22 kg) is listed in Table 3 and the frozen flow list but not included as a flow in the extracted tables.",
+      "paper_locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'CaO (kg)' | Snippet: 'CaO (kg) ... 6.22'",
+      "suggested_fix": "Add a C3-stage input flow 'Calcium oxide' (CaO) with quantity 6.22 kg and evidence from Table 3 and Section 3.1 where CaO demand is calculated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen gas'",
+      "issue": "Nitrogen gas consumption (180.55 L) during pyrolysis is reported in Table 3 but not represented as a flow in the extracted tables.",
+      "paper_locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Nitrogen Gas (L)' | Snippet: 'Nitrogen Gas (L) ... 180.55'",
+      "suggested_fix": "Add a C3-stage input flow 'Nitrogen gas' with quantity 180.55 L and evidence from Table 3 and Section 3.1 description of nitrogen demand."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Thermal power electricity'",
+      "issue": "Electricity mix components, including 'Thermal power', are reported in Table 4 and included in the frozen flow list but not represented in the extracted tables.",
+      "paper_locator": "Table 4. The electricity mix in China 2017 | Row: 'Thermal power' | Snippet: 'Thermal power ... 45,558'",
+      "suggested_fix": "Add a suitable-stage flow (likely background C3 electricity production) for 'Thermal power electricity' or document why electricity mix flows are excluded from the extracted LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydropower electricity'",
+      "issue": "Hydropower contribution to the electricity mix is listed in Table 4 but not represented in the extracted tables.",
+      "paper_locator": "Table 4. The electricity mix in China 2017 | Row: 'Hydropower' | Snippet: 'Hydropower ... 11,931'",
+      "suggested_fix": "Add a flow for 'Hydropower electricity' associated with electricity production, or clarify in the extraction scope why electricity mix components are omitted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wind power electricity'",
+      "issue": "Wind power contribution to the electricity mix is reported in Table 4 but absent from the extracted tables.",
+      "paper_locator": "Table 4. The electricity mix in China 2017 | Row: 'Wind power' | Snippet: 'Wind power ... 3034'",
+      "suggested_fix": "Include a flow 'Wind power electricity' in the appropriate stage for electricity production burdens, or justify its exclusion."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nuclear power electricity'",
+      "issue": "Nuclear power contribution to the electricity mix is reported in Table 4 but not represented in the extracted tables.",
+      "paper_locator": "Table 4. The electricity mix in China 2017 | Row: 'Nuclear power' | Snippet: 'Nuclear power ... 2481'",
+      "suggested_fix": "Add a flow 'Nuclear power electricity' linked to electricity production, or document why electricity mix breakdown is not included in the extracted LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solar power electricity'",
+      "issue": "Solar power contribution to the electricity mix is reported in Table 4 but not represented in the extracted tables.",
+      "paper_locator": "Table 4. The electricity mix in China 2017 | Row: 'Solar Power' | Snippet: 'Solar Power ... 1166'",
+      "suggested_fix": "Add a flow 'Solar power electricity' in the electricity production background stage, or explain its omission from the extracted inventory."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Brown coal'",
+      "issue": "The total LCI in Table 5 reports 'Coal, brown' consumption (9.60 kg), but this flow is not present in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Coal, brown' | Snippet: 'Coal, brown ... Total 9.60 kg'",
+      "suggested_fix": "Add an appropriate-stage flow 'Brown coal' (or 'Coal, brown') with quantity 9.60 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hard coal'",
+      "issue": "'Coal, hard' consumption (184.54 kg) from Table 5 is not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Coal, hard' | Snippet: 'Coal, hard ... Total 184.54 kg'",
+      "suggested_fix": "Add a flow 'Hard coal' (or 'Coal, hard') with quantity 184.54 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crude oil'",
+      "issue": "'Oil, crude' consumption (11.24 kg) from Table 5 is missing in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Oil, crude' | Snippet: 'Oil, crude ... Total 11.24 kg'",
+      "suggested_fix": "Include a flow 'Crude oil' (alias 'Oil, crude') with quantity 11.24 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural gas'",
+      "issue": "Natural gas consumption (12.87 m3) from Table 5 is not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Natural gas' | Snippet: 'Natural gas ... Total 12.87 m3'",
+      "suggested_fix": "Add a flow 'Natural gas' with quantity 12.87 m3 and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Oxygen'",
+      "issue": "Oxygen consumption (75.48 kg) from Table 5 is absent from the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Oxygen' | Snippet: 'Oxygen ... Total 75.48 kg'",
+      "suggested_fix": "Add a flow 'Oxygen' with quantity 75.48 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen'",
+      "issue": "Nitrogen consumption (0.49 kg) from Table 5 is not represented in the extracted tables (distinct from nitrogen gas volume in Table 3).",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Nitrogen' | Snippet: 'Nitrogen ... Total 0.49 kg'",
+      "suggested_fix": "Add a flow 'Nitrogen' with quantity 0.49 kg and evidence from Table 5, clarifying its role in background processes."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gravel'",
+      "issue": "Gravel consumption (38.70 kg) from Table 5 is not included in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Gravel' | Snippet: 'Gravel ... Total 38.70 kg'",
+      "suggested_fix": "Add a flow 'Gravel' with quantity 38.70 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Calcite'",
+      "issue": "Calcite consumption (8.38 kg) from Table 5 is missing in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Calcite' | Snippet: 'Calcite ... Total 8.38 kg'",
+      "suggested_fix": "Include a flow 'Calcite' with quantity 8.38 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Clay'",
+      "issue": "Clay consumption (1.25 kg) from Table 5 is not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Clay' | Snippet: 'Clay ... Total 1.25 kg'",
+      "suggested_fix": "Add a flow 'Clay' with quantity 1.25 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Energy from others'",
+      "issue": "'Energy from others1' (227.07 MJ) from Table 5 is not present in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Energy from others1' | Snippet: 'Energy from others1 ... Total 227.07 MJ'",
+      "suggested_fix": "Add a flow 'Energy from others' with quantity 227.07 MJ and evidence from Table 5, or explain if this aggregate is intentionally excluded."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon dioxide'",
+      "issue": "CO2 emissions to air (534.57 kg) from Table 5 are not represented as a flow in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Carbon dioxide' | Snippet: 'Carbon dioxide ... Total 534.57 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Carbon dioxide' with quantity 534.57 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon monoxide'",
+      "issue": "CO emissions to air (2.32 kg) from Table 5 are not included in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Carbon monoxide' | Snippet: 'Carbon monoxide ... Total 2.32 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Carbon monoxide' with quantity 2.32 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste heat to air'",
+      "issue": "'Heat, waste' to air (711.66 MJ) from Table 5 is not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Heat, waste' (under 'Emissions to air') | Snippet: 'Heat, waste ... Total 711.66 MJ'",
+      "suggested_fix": "Add an emissions-to-air flow 'Waste heat to air' (alias 'Heat, waste') with quantity 711.66 MJ and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methane'",
+      "issue": "Methane emissions to air (1.69 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Methane' | Snippet: 'Methane ... Total 1.69 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Methane' with quantity 1.69 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen oxides'",
+      "issue": "NOx emissions to air (2.44 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Nitrogen oxides' | Snippet: 'Nitrogen oxides ... Total 2.44 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Nitrogen oxides' with quantity 2.44 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Noble gas, radioactive'",
+      "issue": "Radioactive noble gas emissions (843.72 kBq) from Table 5 are not included in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Noble gas, radioactive' | Snippet: 'Noble gas, radioactive ... Total 843.72 kBq'",
+      "suggested_fix": "Add an emissions-to-air flow 'Noble gas, radioactive' with quantity 843.72 kBq and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PM2.5'",
+      "issue": "PM2.5 emissions (0.23 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'PM2.5' | Snippet: 'PM2.5 ... Total 0.23 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'PM2.5' with quantity 0.23 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PM10'",
+      "issue": "PM10 emissions (0.15 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'PM10' | Snippet: 'PM10 ... Total 0.15 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'PM10' with quantity 0.15 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfur dioxide'",
+      "issue": "SO2 emissions to air (2.46 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Sulfur dioxide' | Snippet: 'Sulfur dioxide ... Total 2.46 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Sulfur dioxide' with quantity 2.46 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Dimethyl carbonate emissions'",
+      "issue": "Total DMC emissions to air (5.52 kg) from Table 5 are not explicitly represented as a separate flow in the extracted tables (only a C3 foreground DMC emission is present, but not the total LCI flow).",
+      "paper_locator": "Table 5. Cont. | Row: 'DMC' | Snippet: 'DMC ... Total 5.52 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Dimethyl carbonate emissions' with quantity 5.52 kg and evidence from Table 5, or clarify that the C3 DMC flow already represents the total and align naming accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ethyl methyl carbonate emissions'",
+      "issue": "Total EMC emissions to air (4.60 kg) from Table 5 are not clearly represented as a separate total-LCI flow in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'EMC' | Snippet: 'EMC ... Total 4.60 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Ethyl methyl carbonate emissions' with quantity 4.60 kg and evidence from Table 5, or reconcile with the existing C3 EMC flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ethylene carbonate emissions'",
+      "issue": "Total EC emissions to air (5.52 kg) from Table 5 are not clearly represented as a separate total-LCI flow in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'EC' | Snippet: 'EC ... Total 5.52 kg'",
+      "suggested_fix": "Add an emissions-to-air flow 'Ethylene carbonate emissions' with quantity 5.52 kg and evidence from Table 5, or align with the existing C3 EC flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biological oxygen demand'",
+      "issue": "BOD5 emissions to water (1.37 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'BOD5, Biological Oxygen Demand' | Snippet: 'BOD5, Biological Oxygen Demand ... Total 1.37 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Biological oxygen demand (BOD5)' with quantity 1.37 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chemical oxygen demand'",
+      "issue": "COD emissions to water (5.74 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'COD, Chemical Oxygen Demand' | Snippet: 'COD, Chemical Oxygen Demand ... Total 5.74 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Chemical oxygen demand (COD)' with quantity 5.74 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Dissolved organic carbon'",
+      "issue": "DOC emissions to water (4.11 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'DOC, Dissolved Organic Carbon' | Snippet: 'DOC, Dissolved Organic Carbon ... Total 4.11 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Dissolved organic carbon (DOC)' with quantity 4.11 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Total organic carbon'",
+      "issue": "TOC emissions to water (4.11 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'TOC, Total Organic Carbon' | Snippet: 'TOC, Total Organic Carbon ... Total 4.11 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Total organic carbon (TOC)' with quantity 4.11 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chloride'",
+      "issue": "Chloride emissions to water (3.59 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Chloride' | Snippet: 'Chloride ... Total 3.59 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Chloride' with quantity 3.59 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste heat to water'",
+      "issue": "'Heat, waste' to water (163.64 MJ) from Table 5 is not included in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Heat, waste' (under 'Emissions to water') | Snippet: 'Heat, waste ... Total 163.64 MJ'",
+      "suggested_fix": "Add an emissions-to-water flow 'Waste heat to water' with quantity 163.64 MJ and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen-3'",
+      "issue": "Hydrogen-3 emissions to water (104.30 kBq) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Hydrogen-3' | Snippet: 'Hydrogen-3 ... Total 104.30 kBq'",
+      "suggested_fix": "Add an emissions-to-water flow 'Hydrogen-3' with quantity 104.30 kBq and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Magnesium'",
+      "issue": "Magnesium emissions to water (1.56 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Magnesium' | Snippet: 'Magnesium ... Total 1.56 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Magnesium' with quantity 1.56 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfate'",
+      "issue": "Sulfate emissions to water (11.37 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Sulfate' | Snippet: 'Sulfate ... Total 11.37 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Sulfate' with quantity 11.37 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cadmium'",
+      "issue": "Cadmium emissions to water (3.49 kg) from Table 5 are not present in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Cadmium' | Snippet: 'Cadmium ... Total 3.49 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Cadmium' with quantity 3.49 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium'",
+      "issue": "Sodium emissions to water (3.82 kg) from Table 5 are not represented in the extracted tables.",
+      "paper_locator": "Table 5. Cont. | Row: 'Sodium' | Snippet: 'Sodium ... Total 3.82 kg'",
+      "suggested_fix": "Add an emissions-to-water flow 'Sodium' with quantity 3.82 kg and evidence from Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen fluoride'",
+      "issue": "HF gas emissions from PVDF and LiPF6 decomposition are discussed in the text (Section 2.3.2 and 3.1) and included in the frozen flow list, but there is no explicit HF flow in the extracted tables (only derived HF-related products like CaF2).",
+      "paper_locator": "Section 2.3.2 The Assumptions and Calculations for LCI in the Pyrolysis Phase | Bullet: 'all of the element F in the blender (PVDF) will be transformed into HF gas' | Section 3.1 | Snippet: 'releases 0.543 kg HF gas for one battery pack'",
+      "suggested_fix": "Add a C3 emissions-to-air flow 'Hydrogen fluoride (HF gas)' with quantity 0.543 kg from PVDF plus the HF from LiPF6 (as calculated in the paper), or clearly document if HF is fully neutralized and not treated as an emission flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphorus oxyfluoride'",
+      "issue": "POF3 gas is mentioned as an emission gas neutralized by limewater (Section 2.1) and is in the frozen flow list, but there is no explicit POF3 flow in the extracted tables (only a derived stoichiometric estimate is present as 'POF3 gas' but not linked to the frozen list name 'Phosphorus oxyfluoride').",
+      "paper_locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'emission gases (HF,POF3, and PF5) were neutralized by limewater'",
+      "suggested_fix": "Ensure that the existing 'POF3 gas' C3 flow is clearly mapped to the frozen flow 'Phosphorus oxyfluoride' (POF3), or add such a flow if missing."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphorus pentafluoride'",
+      "issue": "PF5 gas is mentioned as an emission gas (Section 2.1) and is in the frozen flow list, but the extracted tables do not clearly include a PF5 flow mapped to 'Phosphorus pentafluoride' (only 'PF5 gas' is present without alias linkage).",
+      "paper_locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'LiPF6 → LiF + PF5' and 'emission gases (HF,POF3, and PF5) were neutralized by limewater'",
+      "suggested_fix": "Map the existing 'PF5 gas' C3 flow explicitly to the frozen flow 'Phosphorus pentafluoride', or add such a flow if absent."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lithium fluoride'",
+      "issue": "LiF formation and inclusion in solid residue are described in Section 2.1 and 3.1 and listed in the frozen flow list, but the extracted tables only include 'LiF (in solid residue)' as a C3 flow; there is no explicit mapping to the frozen flow 'Lithium fluoride'.",
+      "paper_locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'LiPF6 → LiF + PF5' and 'LiF will be included in the solid residue'",
+      "suggested_fix": "Clarify that the 'LiF (in solid residue)' C3 flow corresponds to the frozen flow 'Lithium fluoride', ensuring naming/alias alignment."
+    }
+  ],
+  "notes": "Scoring rationale:\n- Groundedness (5): All extracted flows correspond to concepts explicitly mentioned in the paper (BOM materials, dismantling components, pyrolysis inputs/outputs, or reaction products). No fabricated substances or components were found.\n- Coverage (3): The extraction covers BOM materials (Table 2) and most foreground dismantling/pyrolysis flows (Table 3, Section 3.1), but omits a large set of total LCI flows from Table 5 (energy carriers, many emissions to air/water/soil) and the electricity mix breakdown from Table 4. Roughly half of the 68 frozen-list flows are missing or only partially mapped, leading to a mid-level coverage score.\n- Consistency (4): Stage assignments are generally well aligned with the Universal LCA Taxonomy and the paper’s boundary logic: BOM materials to A1–A3, dismantling outputs to C1, pyrolysis and neutralization to C3. Only minor arguable points (e.g., whether some dismantling outputs should be aggregated as C1–C4) but no systematic misclassification.\n- Accuracy (5): Where flows are present, quantities and units match the paper tables and text, including calculated masses from BOM percentages and stoichiometric derivations (LiPF6 → LiF, HF, PF5, POF3). No clear numerical or unit mismatches were identified.\n- Traceability (5): Each extracted row includes precise evidence (table IDs, row/column labels, section references, and calculation descriptions) that allows straightforward verification against the paper. Stoichiometric calculations are transparently documented with references to equations and BOM data.",
+  "metadata": {
+    "paper_name": "paper20",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper20/refined_tables.md",
+    "paper_md_path": "outputs/paper20/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 140717,
+    "response_length": 24232,
+    "images_count": 2,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper20/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 68
+  }
+}

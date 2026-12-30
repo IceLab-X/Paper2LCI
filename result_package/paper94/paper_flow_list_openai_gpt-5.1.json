@@ -1,0 +1,928 @@
+{
+  "total_flows": 111,
+  "flows": [
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Electricity\" | Col: \"Mass\" | Snippet: \"0.024 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gasoline and diesel",
+      "aliases": [
+        "Gasoline and diesel (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Gasoline and diesel\" | Col: \"Mass\" | Snippet: \"0.002 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Water\" | Col: \"Mass\" | Snippet: \"0.455 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosive",
+      "aliases": [
+        "Explosive (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Explosive\" | Col: \"Mass\" | Snippet: \"0.223 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mine",
+      "aliases": [
+        "Mine (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Mine\" | Col: \"Mass\" | Snippet: \"4.02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon ore",
+      "aliases": [
+        "Silicon ore (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Silicon ore\" | Col: \"Mass\" | Snippet: \"4.02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon monoxide (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Carbon monoxide\" | Col: \"Mass\" | Snippet: \"1.67 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "Sulfur dioxide (g)",
+        "SO2 (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Sulfur dioxide\" | Col: \"Mass\" | Snippet: \"3.82 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen sulfide",
+      "aliases": [
+        "Hydrogen sulfide (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Hydrogen sulfide\" | Col: \"Mass\" | Snippet: \"1.91 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Ammonia\" | Col: \"Mass\" | Snippet: \"1.02 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust",
+      "aliases": [
+        "Dust (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Dust\" | Col: \"Mass\" | Snippet: \"0.07 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Solid waste (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Solid waste\" | Col: \"Mass\" | Snippet: \"0.03 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petroleum coke",
+      "aliases": [
+        "Petroleum coke (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Petroleum coke\" | Col: \"Mass\" | Snippet: \"0.76 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood chips",
+      "aliases": [
+        "Wood chips (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Wood chips\" | Col: \"Mass\" | Snippet: \"0.46 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Graphite electrode block",
+      "aliases": [
+        "Graphite electrode block (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Graphite electrode block\" | Col: \"Mass\" | Snippet: \"0.18 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Semi coke",
+      "aliases": [
+        "Semi coke (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Semi coke\" | Col: \"Mass\" | Snippet: \"0.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon electrode charcoal",
+      "aliases": [
+        "Carbon electrode Charcoal (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Carbon electrode Charcoal\" | Col: \"Mass\" | Snippet: \"0.057 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Standard coal",
+      "aliases": [
+        "Standard coal (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Standard coal\" | Col: \"Mass\" | Snippet: \"3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tar",
+      "aliases": [
+        "Tar (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Tar\" | Col: \"Mass\" | Snippet: \"0.048 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bituminous coal",
+      "aliases": [
+        "Bituminous coal (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Bituminous coal\" | Col: \"Mass\" | Snippet: \"0.79 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Metallurgical grade silicon",
+      "aliases": [
+        "MG-Si (kg)",
+        "Output MG-Si"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Output MG-Si\" | Col: \"Mass\" | Snippet: \"1.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide (kg)",
+        "CO2 (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Carbon dioxide\" | Col: \"Mass\" | Snippet: \"8.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxide",
+      "aliases": [
+        "Nitrogen oxide (g)",
+        "NOx (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Nitrogen oxide\" | Col: \"Mass\" | Snippet: \"187.92 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen chloride",
+      "aliases": [
+        "Hydrogen chloride (g)",
+        "Hydrogen chloride (31%) (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Hydrogen chloride\" | Col: \"Mass\" | Snippet: \"0.91 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste water",
+      "aliases": [
+        "Waste water including biochemical oxygen demand (BOD) 1152.8 g, COD 252 g, NH-N 238.6 g, suspended solids (SS) 53.6 g",
+        "Waste water (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Waste water including biochemical oxygen demand (BOD) 1152.8 g, COD 252 g, NH-N 238.6 g, suspended solids(SS) 53.6 g\" | Col: \"Mass\" | Snippet: \"4691.69 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand",
+      "aliases": [
+        "BOD (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Waste water including biochemical oxygen demand(BOD) 1152.8 g, COD 252 g, NH-N 238.6 g,suspended solids(SS) 53.6 g\" | Col: \"Snippet\" | Snippet: \"BOD 1152.8 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD (g)",
+        "COD (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Waste water including biochemical oxygen demand(BOD) 1152.8 g, COD 252 g, NH-N 238.6 g,suspended solids(SS) 53.6 g\" | Col: \"Snippet\" | Snippet: \"COD 252 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia nitrogen",
+      "aliases": [
+        "NH-N (g)",
+        "NH3-N (kg)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Waste water including biochemical oxygen demand(BOD) 1152.8 g, COD 252 g, NH-N 238.6 g,suspended solids(SS) 53.6 g\" | Col: \"Snippet\" | Snippet: \"NH-N 238.6 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids",
+      "aliases": [
+        "SS (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Waste water including biochemical oxygen demand(BOD) 1152.8 g, COD 252 g, NH-N 238.6 g,suspended solids(SS) 53.6 g\" | Col: \"Snippet\" | Snippet: \"SS 53.6 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Slag",
+      "aliases": [
+        "Slag (g)"
+      ],
+      "locator": "Table 2 Inventory data of quartzite mining and MG-Si production | Row: \"Slag\" | Col: \"Mass\" | Snippet: \"522.79 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solar grade silicon",
+      "aliases": [
+        "SoG-Si (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"SoG-Si\" | Col: \"Mass\" | Snippet: \"1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "Hydrogen (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Hydrogen\" | Col: \"Mass\" | Snippet: \"0.11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fresh water",
+      "aliases": [
+        "Fresh water (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Fresh water\" | Col: \"Mass\" | Snippet: \"903.78 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam (0.7mpa,170 C) (kg)",
+        "Steam (0.7Mpa,170 C) (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Steam (0.7mpa,170 C)\" | Col: \"Mass\" | Snippet: \"37.97 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen (Nm)",
+        "Nitrogen (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Nitrogen\" | Col: \"Mass\" | Snippet: \"4.12 Nm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compressed air",
+      "aliases": [
+        "Compressed air (Nm)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Compressed air\" | Col: \"Mass\" | Snippet: \"1.98 Nm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tetrachlorosilane",
+      "aliases": [
+        "Four chlorinated silica (kg)",
+        "Four chlorinated silica (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Four chlorinated silica\" | Col: \"Mass\" | Snippet: \"0.3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide 50% solution",
+      "aliases": [
+        "NaOH (50% without water) (kg)",
+        "sodium hydroxide"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"NaOH (50% without water)\" | Col: \"Mass\" | Snippet: \"26.76 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrofluoric acid",
+      "aliases": [
+        "Hydrofluoric acid (kg)",
+        "Hydrogen fluoride (55%) (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Hydrofluoric acid\" | Col: \"Mass\" | Snippet: \"0.002 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium oxide",
+      "aliases": [
+        "Calcium oxide (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Calcium oxide\" | Col: \"Mass\" | Snippet: \"0.24 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitric acid",
+      "aliases": [
+        "Nitric acid (40%) (kg)",
+        "Nitric acid (60%) (kg)",
+        "Nitric acid (50%) (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Nitric acid (40%)\" | Col: \"Mass\" | Snippet: \"0.008 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorine",
+      "aliases": [
+        "Chlorine (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Chlorine\" | Col: \"Mass\" | Snippet: \"1.43 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trichlorosilane",
+      "aliases": [
+        "Trichlorosilane (kg)",
+        "Trichlorosilane (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Trichlorosilane\" | Col: \"Mass\" | Snippet: \"1.78 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [
+        "Hydrochloric acid (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Hydrochloric acid\" | Col: \"Mass\" | Snippet: \"0.31 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Industrial waste water",
+      "aliases": [
+        "Waste water (kg)",
+        "IWU (kg)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Waste water\" | Col: \"Mass\" | Snippet: \"653.62 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [
+        "Hydrogen fluoride (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Hydrogen fluoride\" | Col: \"Mass\" | Snippet: \"0.013 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen dioxide",
+      "aliases": [
+        "Nitrogen dioxide (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Nitrogen dioxide\" | Col: \"Mass\" | Snippet: \"0.44 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluoride",
+      "aliases": [
+        "Fluoride (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Fluoride\" | Col: \"Mass\" | Snippet: \"0.017 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chloride",
+      "aliases": [
+        "Chloride (kg)",
+        "Chloride (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Chloride\" | Col: \"Mass\" | Snippet: \"1.37 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorosilane",
+      "aliases": [
+        "Chlorosilane (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Chlorosilane\" | Col: \"Mass\" | Snippet: \"1.72 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica fume",
+      "aliases": [
+        "Silica fume (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Silica fume\" | Col: \"Mass\" | Snippet: \"0.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon dioxide",
+      "aliases": [
+        "Silicon dioxide (g)"
+      ],
+      "locator": "Table 3 Inventory data of SoG-Si purifying by modified Siemens method | Row: \"Silicon dioxide\" | Col: \"Mass\" | Snippet: \"0.54 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime (kg)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Lime\" | Col: \"Mass\" | Snippet: \"0.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quartz sand",
+      "aliases": [
+        "Quartz sand (g)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Quartz sand\" | Col: \"Mass\" | Snippet: \"41.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Circulating water",
+      "aliases": [
+        "Circulating water (kg)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Circulating water\" | Col: \"Mass\" | Snippet: \"4.2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluorspar",
+      "aliases": [
+        "Fluorspar (g)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Fluorspar\" | Col: \"Mass\" | Snippet: \"8.2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quartz crucible",
+      "aliases": [
+        "Quartz crucible (kg)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Quartz crucible\" | Col: \"Mass\" | Snippet: \"0.21 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium fluoride",
+      "aliases": [
+        "Calcium fluoride (kg)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Calcium fluoride\" | Col: \"Mass\" | Snippet: \"0.2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste crucible",
+      "aliases": [
+        "Waste crucible (g)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Waste crucible\" | Col: \"Mass\" | Snippet: \"164 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste residue",
+      "aliases": [
+        "Waste residue (g)"
+      ],
+      "locator": "Table 4 Inventory data of SoG-Si purifying by metallurgical route | Row: \"Waste residue\" | Col: \"Mass\" | Snippet: \"162 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Argon",
+      "aliases": [
+        "Argon (kg)",
+        "Argon liquid (kg)",
+        "Argon (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Argon\" | Col: \"Mass\" | Snippet: \"0.44 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mortar",
+      "aliases": [
+        "Mortar (kg)",
+        "Waste mortar (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Mortar\" | Col: \"Mass\" | Snippet: \"5.57 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene glycol",
+      "aliases": [
+        "Polyethylene glycol (kg)",
+        "Polyethylene glycol (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Polyethylene glycol\" | Col: \"Mass\" | Snippet: \"0.685 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon chloride",
+      "aliases": [
+        "Silicon chloride (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Silicon chloride\" | Col: \"Mass\" | Snippet: \"0.002 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquid nitrogen",
+      "aliases": [
+        "Liquid nitrogen (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Liquid nitrogen\" | Col: \"Mass\" | Snippet: \"0.018 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "Potassium hydroxide (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Potassium hydroxide\" | Col: \"Mass\" | Snippet: \"0.0001 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid",
+      "aliases": [
+        "Citric acid (kg)",
+        "Citric acid (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Citric acid\" | Col: \"Mass\" | Snippet: \"0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid glue",
+      "aliases": [
+        "Solid glue (epoxy resin) (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Solid glue (epoxy resin)\" | Col: \"Mass\" | Snippet: \"0.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "AB glue",
+      "aliases": [
+        "AB glue (epoxy resin) (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"AB glue (epoxy resin)\" | Col: \"Mass\" | Snippet: \"0.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alkaline detergent",
+      "aliases": [
+        "Alkaline detergent (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Alkaline detergent\" | Col: \"Mass\" | Snippet: \"0.09 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [
+        "Acetic acid (kg)",
+        "Acetic acid (98%) (kg)",
+        "Acetic acid (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Acetic acid\" | Col: \"Mass\" | Snippet: \"0.02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel wire",
+      "aliases": [
+        "Steel wire (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Steel wire\" | Col: \"Mass\" | Snippet: \"0.75 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crucible",
+      "aliases": [
+        "Crucible (kg)",
+        "Crucible (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Crucible\" | Col: \"Mass\" | Snippet: \"0.56 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass",
+      "aliases": [
+        "Glass (kg)",
+        "Glass (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Glass\" | Col: \"Mass\" | Snippet: \"0.09 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon nitride",
+      "aliases": [
+        "Silicon nitride (kg)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Silicon nitride\" | Col: \"Mass\" | Snippet: \"0.002 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon carbide",
+      "aliases": [
+        "Silicon carbide (kg)",
+        "Silicon carbide (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Silicon carbide\" | Col: \"Mass\" | Snippet: \"0.73 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lactic acid",
+      "aliases": [
+        "Lactic acid (kg)",
+        "Lactic acid (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Lactic acid\" | Col: \"Mass\" | Snippet: \"0.0443 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alkaline detergent waste water",
+      "aliases": [],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Waste water\" | Col: \"Mass\" | Snippet: \"72.08 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total nitrogen",
+      "aliases": [
+        "Total nitrogen (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Total nitrogen\" | Col: \"Mass\" | Snippet: \"0.37 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust emission",
+      "aliases": [
+        "Dust (g)"
+      ],
+      "locator": "Table 5 Inventory data of SoG-Si ingot casting and polysilicon wafer slicing | Row: \"Dust\" | Col: \"Mass\" | Snippet: \"0.052 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Single crystal silicon wafer",
+      "aliases": [
+        "Single crystal silicon wafer (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Single crystal silicon wafer\" | Col: \"Mass\" | Snippet: \"0.62 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat (MJ)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Heat\" | Col: \"Mass\" | Snippet: \"66.9 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Acetone\" | Col: \"Mass\" | Snippet: \"0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glue",
+      "aliases": [
+        "Glue (g)",
+        "Waste rubber (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Glue\" | Col: \"Mass\" | Snippet: \"6 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cleaning agent",
+      "aliases": [
+        "Cleaning agent (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Cleaning agent\" | Col: \"Mass\" | Snippet: \"55.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide 50% solution",
+      "aliases": [
+        "Sodium hydroxide (50%) (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Sodium hydroxide (50%)\" | Col: \"Mass\" | Snippet: \"0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap water (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Tap water\" | Col: \"Mass\" | Snippet: \"102.53 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electronic grade silicon",
+      "aliases": [
+        "Electronic grade silicon (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Electronic grade silicon\" | Col: \"Mass\" | Snippet: \"0.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste from silicon wafer production",
+      "aliases": [
+        "Waste from silicon wafer production (kg)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Waste from silicon wafer production\" | Col: \"Mass\" | Snippet: \"4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste rubber",
+      "aliases": [
+        "Waste rubber (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Waste rubber\" | Col: \"Mass\" | Snippet: \"6 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scrap line",
+      "aliases": [
+        "Scrap line (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Scrap line\" | Col: \"Mass\" | Snippet: \"657 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydroxide",
+      "aliases": [
+        "Hydroxide (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Hydroxide\" | Col: \"Mass\" | Snippet: \"8.08 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dissolved organic carbon",
+      "aliases": [
+        "Dissolved organic carbon (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Dissolved organic carbon\" | Col: \"Mass\" | Snippet: \"44.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrocarbon",
+      "aliases": [
+        "Hydrocarbon (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Hydrocarbon\" | Col: \"Mass\" | Snippet: \"24.9 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total organic carbon",
+      "aliases": [
+        "Total organic carbon (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Total organic carbon\" | Col: \"Mass\" | Snippet: \"44.1 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste mortar",
+      "aliases": [
+        "Waste mortar (g)"
+      ],
+      "locator": "Table 6 Inventory data of single crystal silicon rod manufacturing and wafer slicing | Row: \"Waste mortar\" | Col: \"Mass\" | Snippet: \"4791 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary energy demand",
+      "aliases": [
+        "PED (MJ)"
+      ],
+      "locator": "Table 7 Life cycle impact assessment results of four kinds of silicon wafers | Row: \"PED (MJ)\" | Col: \"Index\" | Snippet: \"PED (MJ)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Industrial water use",
+      "aliases": [
+        "IWU (kg)"
+      ],
+      "locator": "Table 7 Life cycle impact assessment results of four kinds of silicon wafers | Row: \"IWU (kg)\" | Col: \"Index\" | Snippet: \"IWU (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polysilicon silicon wafer",
+      "aliases": [
+        "Polysilicon Silicon Wafer"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Polysilicon Silicon Wafer\" | Snippet: \"Polysilicon Silicon Wafer\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Single crystal silicon wafer",
+      "aliases": [
+        "Single Crystal Silicon Wafer"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Single Crystal Silicon Wafer\" | Snippet: \"Single Crystal Silicon Wafer\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Quartzite",
+      "aliases": [
+        "Quartzite mining"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Quartzite Mining\" | Snippet: \"Quartzite Mining\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Energy, unspecified",
+      "aliases": [
+        "Energy"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Energy\" | Snippet: \"Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Resources, unspecified",
+      "aliases": [
+        "Resources"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Resources\" | Snippet: \"Resources\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions, unspecified",
+      "aliases": [
+        "Emissions"
+      ],
+      "locator": "Figure 1: LCA boundary of crystalline silicon wafers production | Anchor: \"Emissions\" | Snippet: \"Emissions\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Thickness of silicon wafer",
+      "aliases": [
+        "Thickness of silicon wafer (μm)"
+      ],
+      "locator": "Table 1 Specifications of the four products | Row: \"Thickness of silicon wafer\" | Col: \"Parameters\" | Snippet: \"180 μm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Area of silicon wafer",
+      "aliases": [
+        "Area of silicon wafer (mm²)"
+      ],
+      "locator": "Table 1 Specifications of the four products | Row: \"Area of silicon wafer\" | Col: \"Parameters\" | Snippet: \"156 × 156 mm²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Weight per silicon wafer",
+      "aliases": [
+        "Weight per silicon wafer (kg)"
+      ],
+      "locator": "Table 1 Specifications of the four products | Row: \"Weight per silicon wafer\" | Col: \"Parameters\" | Snippet: \"0.013 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydropower",
+      "aliases": [
+        "Using hydropower"
+      ],
+      "locator": "Table 11 ECER-135 before and after power improvement | Row: \"ECER-135 after improvement (Using hydropower)\" | Col: \"Items\" | Snippet: \"Using hydropower\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal power",
+      "aliases": [
+        "Using thermal power"
+      ],
+      "locator": "Table 11 ECER-135 before and after power improvement | Row: \"ECER-135 before improvement (Using thermal power)\" | Col: \"Items\" | Snippet: \"Using thermal power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity consumption",
+      "aliases": [
+        "electricity consumption"
+      ],
+      "locator": "Section 4.2 Contribution Analysis | Snippet: \"the electricity consumption of SoG-Si purifying by modified Siemens method is higher\" | Extra anchor: \"electricity consumption\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Petroleum coke combustion emissions",
+      "aliases": [
+        "use of petroleum coke, tar"
+      ],
+      "locator": "Section 4.3 Sensitivity Analysis | Snippet: \"the use of petroleum coke,tar,and so on,leads to the emission of SO2\" | Extra anchor: \"petroleum coke\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper94/paper.md",
+    "generated_at": "2026-03-07T20:46:10.978197",
+    "cache_path": "outputs/paper94/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

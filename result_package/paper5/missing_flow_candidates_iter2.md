@@ -1,0 +1,16 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Raw cotton | Figure 1: System boundaries of the present study., box "Cotton Production", value label: "0.439 kg" | A1 | 0.439 | kg | Figure 1: System boundaries of the present study., box "Cotton Production", value label: "0.439 kg" |
+| Transport to Lima warehouse | Section 2.2.3.1, paragraph 1: "Initially, it is routed to the Lima warehouse and subsequently transported to the Callao port." | A4 | | | not reported |
+| Transport to Callao port | Section 2.2.3.1, paragraph 1: "Initially, it is routed to the Lima warehouse and subsequently transported to the Callao port." | A4 | | | not reported |
+| Overseas transport to port of New York | Section 2.2.3.1, paragraph 1: "From there, it is transported overseas to the port of New York in the United States." | A4 | | | not reported |
+| Transport to main warehouse (New York) | Section 2.2.3.1, paragraph 1: "Upon arrival, it is then transferred to the main warehouse located in the same city." | A4 | | | not reported |
+| Transport from warehouse to retail store or distribution center | Section 2.2.3.1, paragraph 2: "To calculate the distances from the warehouse to the retail store or distribution center, generic data from the PEFCR (Quantis, 2021) was employed." | A4 | | | not reported |
+| Phosphoric acid | Section 3.1.1, paragraph 2: "The production of phosphoric acid and ammonium sulphate contributes to 59% of these impacts, primarily associated with sulfuric acid production for the manufacture of these fertilizers." | A1 | | | not reported |
+| Ammonium sulphate | Section 3.1.1, paragraph 2: "The production of phosphoric acid and ammonium sulphate contributes to 59% of these impacts, primarily associated with sulfuric acid production for the manufacture of these fertilizers." | A1 | | | not reported |
+| Leachate from lignite mining spoil disposal | Section 3.1.2, paragraph 1: "This is due to the leachate resulting from the disposal of spoil from lignite mining, driven by the use of lignite for energy production." | B6 | | | not reported |
+| Leachate from hard coal mining spoil disposal | Section 3.1.2, paragraph 2: "The use of phosphoric acid and ammonium sulphate contributes significantly, accounting for 54% of emissions in cotton production, due to leachate resulting from the disposal of spoil from hard coal mining in surface landfills during ammonia production..." | A1 | | | not reported |
+| Leachate from phosphoric acid residue treatment | Section 3.1.2, paragraph 2: "...and leachate originating from the treatment of phosphoric acid residues." | A1 | | | not reported |
+| Wastewater from dyeing process | Section 3.1.2, paragraph 3: "The third most significant contributing process comes from fabric production and dyeing, contributing 8% to the overall impacts, attributed to the wastewater generated during the dyeing process." | A3 | | | not reported |

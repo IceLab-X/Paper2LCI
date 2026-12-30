@@ -1,0 +1,188 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water, steam (spinning)'",
+      "issue": "The frozen list includes 'Water, steam (spinning)' from Table 3, but the extracted tables only have a generic 'Water, steam' row without indicating that it corresponds to the spinning process; however, since the evidence clearly cites Table 3, this is actually covered. No coverage issue here.",
+      "paper_locator": "Table 3 Yarn spinning process inventory ... | Row 'Water, steam' | Snippet: 'kg 430.5'",
+      "suggested_fix": "No fix needed for coverage; ensure the alias mapping in metadata recognises that 'Water, steam' in Table 3 is the same as 'Water, steam (spinning)' in the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Virgin polyester production'",
+      "issue": "Figure 1 shows a process box 'Virgin polyester production', but there is no corresponding flow in the extracted LCI tables for any stage, so this process-level flow from the frozen list is not represented.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Right-hand system | Box label 'Virgin polyester production'",
+      "suggested_fix": "Add a background-process flow 'Virgin polyester production' (likely A1) with a qualitative or referenced quantity if available, or explicitly note that this process is modelled only via ecoinvent and not expanded as a separate LCI line."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Virgin wool production'",
+      "issue": "The frozen list includes 'Virgin wool production' from Figure 1, but the extracted tables do not contain any flow representing this process, so it is uncovered.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Left-hand system | Box label 'Virgin wool production'",
+      "suggested_fix": "Include a process-level flow 'Virgin wool production' (A1) referencing the pre-existing inventory [15], or document explicitly that virgin wool production is outside the detailed LCI extracted here."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Virgin pure wool garment manufacture'",
+      "issue": "Figure 1 has a box 'Virgin pure wool garment manufacture', but the extracted tables only detail the recycled garment manufacturing; there is no row representing this virgin garment manufacture process.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Left-hand system | Box label 'Virgin pure wool garment manufacture'",
+      "suggested_fix": "Add a high-level flow 'Virgin pure wool garment manufacture' (A3) with a reference to [15], or clarify that only the recycled garment manufacturing inventory is extracted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycled wool blend garment manufacture'",
+      "issue": "Figure 1 includes 'Recycled wool blend garment manufacture' as a process, but the extracted tables only list sub-processes (pre-treatment, over-dyeing, spinning, knitting, finishing) and do not include an aggregated garment-manufacture flow matching this label.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Right-hand system | Box label 'Recycled wool blend garment manufacture'",
+      "suggested_fix": "Add an aggregated flow 'Recycled wool blend garment manufacture' (A3) that either sums the sub-processes or clearly references them, to mirror the process box in Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Collection and sorting of garments'",
+      "issue": "Figure 1 shows 'Collection and sorting' as a process, and Section 2.2 discusses collection and sorting of donated garments, but the extracted tables only have 'Collection and sorting of textile waste' at end-of-life, not the upstream collection and sorting of garments for recycling.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Central lower boxes | Snippet: 'Collection and sorting'",
+      "suggested_fix": "Add a separate flow for 'Collection and sorting of garments' associated with the recycling input side (likely A1–A3 or C1–C4 per CFF logic), or clarify that it is included within another aggregated flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Landfill of garments'",
+      "issue": "The frozen list includes 'Landfill of garments' from Figure 1, but the extracted tables only have 'Garment to landfill' as a mass flow; there is no explicit process flow named 'Landfill of garments'. However, the mass flow effectively represents this, so coverage is acceptable; no real miss.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Boxes labelled 'Landfill'",
+      "suggested_fix": "Optionally rename 'Garment to landfill' to 'Landfill of garments' or add an alias to make the correspondence explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Incineration of garments'",
+      "issue": "Similarly, Figure 1 has 'Incineration (avoids energy production)', while the extracted tables include 'Garment to incineration' and incineration energy/CO2 flows; this adequately covers the concept, so no coverage gap exists.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Boxes labelled 'Incineration (avoids energy production)'",
+      "suggested_fix": "No fix needed; ensure metadata links 'Garment to incineration' to the Figure 1 process label."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycled wool pre-treatment'",
+      "issue": "Figure 1 shows 'Recycled wool pre-treatment (avoids virgin wool)', but while the extracted tables include detailed pre-treatment inventory (Table 1), there is no explicit process-level flow with this label; however, the Table 1 process effectively covers it, so coverage is acceptable.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Right-hand lower box | Snippet: 'Recycled wool pre-treatment (avoids virgin wool)'",
+      "suggested_fix": "Optionally add a process-level flow 'Recycled wool pre-treatment' that references Table 1 to make the mapping explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Open loop recycling to insulation'",
+      "issue": "The frozen list includes 'Open loop recycling to insulation' from Figure 1, but the extracted tables only have 'Garment to open-loop recycling' and 'Avoided mineral wool production'; the specific process label is not present as a flow name, though the concept is represented.",
+      "paper_locator": "Figure 1: Processes within the system boundary ... | Bottom central box | Snippet: 'Open loop recycling (avoids insulation)'",
+      "suggested_fix": "Optionally add a process flow 'Open loop recycling to insulation' (C3/D) that links the mass to recycling with the avoided mineral wool production, to mirror Figure 1."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Wool rags' (A1)",
+      "issue": "The pre-treatment process in Table 1 is a manufacturing operation at the recycling facility. Under the taxonomy, on-site manufacturing and associated inputs are A3, not A1. Classifying wool rags and other inputs as A1 (raw material supply) is inconsistent with the process description.",
+      "paper_locator": "Section 2.2 Inventory Data | Paragraph 1 | Snippet: 'Processing data for the mechanical recycling of wool sweaters were collected ... providing inventory for pre-treatment (Table 1)...' and Table 1 title 'Pre-treatment process inventory ... per tonne of pre-treated fibre from recycled wool.'",
+      "suggested_fix": "Reassign Table 1 inputs and outputs (including 'Wool rags') to A3 (Manufacturing & Assembly) or, if you wish to distinguish upstream collection, use A1–A3 aggregated rather than pure A1."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity, high voltage' (Table 1, A1)",
+      "issue": "As above, electricity used in pre-treatment is process energy at the recycling facility and should be A3. Assigning it to A1 (raw material supply) misplaces manufacturing energy.",
+      "paper_locator": "Table 1 Pre-treatment process inventory | Row 'Electricity,high voltage' | Snippet: 'Input ... kWh 1372.6'",
+      "suggested_fix": "Change the module for this and other Table 1 energy and material inputs from A1 to A3 (or A1–A3 if you keep an aggregated product stage)."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Freight transport, lorry' (Table 1, A2)",
+      "issue": "Freight transport in Table 1 is described as an input to the pre-treatment process, i.e., transport of rags to the recycling facility. This is inbound transport to manufacturing and correctly A2; however, the rationale text says 'transport of raw materials ... to the first manufacturing process, assigned to A2 per taxonomy', which is consistent. No issue here; included for completeness.",
+      "paper_locator": "Table 1 Pre-treatment process inventory | Row 'Freight transport,lorry' | Snippet: 'Input ... tkm 987'",
+      "suggested_fix": "No change needed; the A2 assignment is appropriate."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Freight transport' (Table 2, A3)",
+      "issue": "Table 2 lists 'Freight transport' as an output of the over-dyeing process in tkm, which represents outbound transport to the next manufacturing step. Under the taxonomy, outbound transport from one manufacturing site to another is still part of manufacturing logistics and can reasonably be A3; however, the rationale claims it is 'transport to the next manufacturing step', which is correct. No major inconsistency.",
+      "paper_locator": "Table 2 Over-dyeing inventory process | Output row 'Freight transport' | Snippet: 'tkm 31'",
+      "suggested_fix": "Optionally clarify in the rationale that this is intra-manufacturing transport (A3), distinct from A4 distribution to retail."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Freight transport' (Table 3, A2)",
+      "issue": "In Table 3, 'HDPE,film Freight transport' includes a tkm value representing transport associated with packaging film. This is transport of an input to the spinning facility and should be A2 (inbound to manufacturer), which matches the assignment. However, the rationale says 'transport of raw materials to a manufacturing process', which is consistent. No issue.",
+      "paper_locator": "Table 3 Yarn spinning process inventory | Row 'HDPE,film Freight transport' | Snippet: 'kg 10.9 27.1'",
+      "suggested_fix": "No change needed; A2 is appropriate here."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Collection and sorting of textile waste' (C1–C4)",
+      "issue": "The paper allocates 'Impacts associated with the collection and sorting of textile waste (E_recyclingEoL)' to end-of-life processes. Collection and sorting are pre-treatment steps before recycling or disposal and fit within C1–C3. Using the aggregated C1–C4 label is acceptable given lack of detail; no inconsistency.",
+      "paper_locator": "Section 2.2 Inventory Data | Paragraph on CFF terms | Snippet: 'Impacts associated with the collection and sorting of textile waste (E_recyclingEoL) were allocated to the end of life processes on a mass basis.'",
+      "suggested_fix": "No fix required; the aggregated C1–C4 assignment is consistent with the taxonomy guidance."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Knitted fabric' (output of knitting)",
+      "issue": "The flow name is changed from the table’s 'Woven fabric' based on narrative text about a knitted sweater, but the evidence only cites Table 4. An auditor cannot reconcile the new name with the table label, reducing traceability.",
+      "paper_locator": "Table 4 Knitting process inventory | Output row 'Woven fabric' | Snippet: 'Woven fabric ... 1000.0' and Section 2.1 | Snippet: 'a knitted wool sweater ...'",
+      "suggested_fix": "Either keep the table’s original name 'Woven fabric' in the LCI or explicitly document both sources in the evidence field, explaining the naming adjustment; avoid silent renaming."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity, high voltage' (Table 5)",
+      "issue": "The evidence cites 'Table 5, row \"Woven fabric\"' for the 990.3 kWh electricity value, but the association between that value and 'Electricity, high voltage' is only implicit via the following row label 'Electricity, high voltage Coal'. Without mentioning this, the link is hard to verify.",
+      "paper_locator": "Table 5 Finishing process inventory | First two input rows | Snippet: 'Woven fabric ... kg kWh ... 1035.7 990.3' and 'Electricity, high voltage Coal'",
+      "suggested_fix": "Update the evidence to reference both the 'Woven fabric' row (for the numeric value) and the 'Electricity, high voltage Coal' row (for the flow name), explaining that 990.3 kWh corresponds to electricity."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Coal' (Table 5)",
+      "issue": "The evidence for coal points to the 'Water' row, which actually contains the 171.7 kg water value; there is no explicit coal quantity in the table. This makes the coal quantity non-reproducible from the cited source.",
+      "paper_locator": "Table 5 Finishing process inventory | Rows 'Electricity, high voltage Coal' and 'Water' | Snippet: 'Water ... kg ... 171.7'",
+      "suggested_fix": "Either remove the coal quantity or clearly state that the coal amount is not reported in Table 5; do not cite the water row as evidence for coal."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Water' (Table 5)",
+      "issue": "The evidence for 3092.6 L water cites the 'Water, steam' row but assigns the value to 'Water'; this misalignment between flow name and evidence row makes it difficult to verify which quantity belongs to which flow.",
+      "paper_locator": "Table 5 Finishing process inventory | Rows 'Water' and 'Water, steam' | Snippet: 'Water ... kg ... 171.7' and 'Water, steam ... L ... 3092.6 56.0'",
+      "suggested_fix": "Correct the evidence so that 'Water' cites the 'Water' row (171.7 kg) and 'Water, steam' cites the 'Water, steam' row (3092.6 L, 56.0 L), aligning names and sources."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity (for garment make-up)'",
+      "issue": "The evidence is 'not reported' and only references a general statement that garment make-up was modelled using a pre-existing inventory. Without a table, figure, or parameter citation, this flow is not verifiable from the paper.",
+      "paper_locator": "Section 2.2 Inventory Data | Paragraph after Table 5 | Snippet: 'A pre-existing inventory [15] was used to model ... garment make-up ...'",
+      "suggested_fix": "Either remove this flow from the extracted table set or add a precise reference to the external inventory [15]; within this paper alone, mark it clearly as 'not available in this article' rather than as a quantified flow."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Warehousing'",
+      "issue": "The evidence field is 'not reported' and only cites a general statement that warehousing was modelled via a pre-existing inventory. There is no way to locate a specific warehousing quantity or parameter in this paper.",
+      "paper_locator": "Section 2.2 Inventory Data | Paragraph after Table 5 | Snippet: 'A pre-existing inventory [15] was used to model ... warehousing and use phase of the recycled garment...'",
+      "suggested_fix": "Clarify in the evidence that warehousing data are taken from [15] and not detailed here, or omit the flow from the LCI extraction if the goal is to capture only data explicitly reported in this article."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Energy for incineration'",
+      "issue": "The calculation uses several parameters (mass to incineration, energy content, efficiency, electricity/heat split) all from the same paragraph, but the evidence only cites the 19.32 J/kg input. Without listing all parameter sources, reproducing the 2.347 J (or MJ) value is cumbersome.",
+      "paper_locator": "Section 2.2 Inventory Data | Paragraph on incineration | Snippet: 'textile energy content of 24 MJ kg-1, heat:electricity production of 38:62, process input of 19.32 J kg-1 mass (E_ER)...' and earlier calculation of mass to incineration",
+      "suggested_fix": "Expand the evidence to reference all relevant parameters (24 MJ/kg, 30% efficiency, 38:62 split, 19.32 MJ/kg) and the garment mass calculation, and explicitly show the formula used to derive the final energy value."
+    }
+  ],
+  "notes": "Overall, the extraction closely follows Tables 1–5 and the CFF-based end-of-life modelling, with good stage mapping for most manufacturing and EoL flows.All flows in the extracted tables are supported by explicit mentions in the paper text, tables, or Figures, so no hallucinated flows were identified. Main weaknesses are: (1) mis-parsing of some combined rows in Table 5 leading to incorrect quantities and weak evidence; and (2) limited traceability for flows derived from pre-existing inventories ([15]) that are only mentioned qualitatively here. Coverage of the frozen list is generally good, with only high-level process boxes from Figure 1 not represented as explicit flows.",
+  "metadata": {
+    "paper_name": "paper75",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper75/refined_tables.md",
+    "paper_md_path": "outputs/paper75/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 135517,
+    "response_length": 31475,
+    "images_count": 3,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper75/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 58
+  }
+}

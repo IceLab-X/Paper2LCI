@@ -1,0 +1,6 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| PAG | Figure 1: Simplified flowchart of the overall structural adhesive production process, arrow from box "Poly-Acrylated Glycerin (PAG)" to box "Structural adhesive production process". This indicates PAG is an input to the final production step, which is not captured in the Preliminary Tables. | A1-A3 | 1 | kg | Table 1, row "PAG", column "Output (kg)", cell text: "1". This output from the PAG process serves as the input for the final structural adhesive production step. |
+| Acetone (loss) | Section 2.2, paragraph 7: "The whole CTA production process happens in an acetone solution, and the acetone recycle rate suggested by polymerization professionals is assumed to be 97%." This implies a 3% loss of the acetone solvent as a waste or emission flow from the manufacturing process. | A1-A3 | | | not reported |

@@ -1,0 +1,140 @@
+{
+  "total_flows": 15,
+  "flows": [
+    {
+      "flow_name": "Cross-laminated timber panel",
+      "aliases": [
+        "CLT",
+        "Primary Product: CLT"
+      ],
+      "locator": "Table 3. Primary components of 1 m3 of CLT, including wood and resin portions | Row: \"CLT\" | Col: \"Unit\" / \"Amount\" | Snippet: \"CLT / m3 / 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood portion of CLT",
+      "aliases": [
+        "Wood Portion"
+      ],
+      "locator": "Table 3. Primary components of 1 m3 of CLT, including wood and resin portions | Row: \"Wood Portion\" | Col: \"Amount\" | Snippet: \"odkg / 466\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resin",
+      "aliases": [
+        "Resin",
+        "kg of Resin"
+      ],
+      "locator": "Table 4. Amount of energy inputs during on-site manufacturing of 1 m3 of CLT | Row: \"Finger Jointing\" and \"Lay Up and Adhesive Application\" | Col: \"kg of Resin\" | Snippet: \"1.61\" and \"4.83\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Shavings",
+      "aliases": [
+        "Shavings"
+      ],
+      "locator": "Table 3. Primary components of 1 m3 of CLT, including wood and resin portions | Section: \"Co-Products\" | Row: \"Shavings\" | Snippet: \"odkg / 19.45\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Finger joint waste",
+      "aliases": [
+        "Finger Joint Waste"
+      ],
+      "locator": "Table 3. Primary components of 1 m3 of CLT, including wood and resin portions | Section: \"Co-Products\" | Row: \"Finger Joint Waste\" | Snippet: \"odkg / 5.25\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CNC waste and end cuts",
+      "aliases": [
+        "CNC Waste and End Cuts"
+      ],
+      "locator": "Table 3. Primary components of 1 m3 of CLT, including wood and resin portions | Section: \"Co-Products\" | Row: \"CNC Waste and End Cuts\" | Snippet: \"odkg / 72.06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity",
+        "kWh"
+      ],
+      "locator": "Table 4. Amount of energy inputs during on-site manufacturing of 1 m3 of CLT | Rows: \"Lumber Preparation\", \"Finger Jointing\", \"Lay Up and Adhesive Application\", \"Pressing\", \"Panel Finishing\" | Col: \"kWh\" | Snippet: \"44\", \"32\", \"3\", \"18\", \"31.75\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural Gas",
+        "m3 of Natural Gas"
+      ],
+      "locator": "Table 4. Amount of energy inputs during on-site manufacturing of 1 m3 of CLT | Row: \"Lumber Preparation\" (second line) | Col: \"m3 of Natural Gas\" | Snippet: \"2.63\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lumber",
+      "aliases": [
+        "lumber",
+        "lamstock",
+        "lumber input requirement",
+        "lumbers"
+      ],
+      "locator": "Section 2.4. Lumber Inputs | Snippet: \"1.21 m3 of lumber was assumed for every m3 of CLT\" | Extra anchor: \"lumber input requirement for CLT manufacturing\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Truck transport",
+      "aliases": [
+        "Truck",
+        "Combination trucks"
+      ],
+      "locator": "Table 2. Transportation distances from selected sawmills to potential CLT mills, and from CLT mills to the construction site | Col: \"Mode\" | Rows: \"To Forks CLT Mill\", \"To Darrington CLT Mill\", \"To Construction Site\" | Snippet: \"Truck\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seedlings",
+      "aliases": [
+        "Seedling"
+      ],
+      "locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Anchor: left-hand process boxes | Snippet: \"Seedling\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Anchor: top grey input box | Snippet: \"Inputs: Fuel, Electricity, Water, Resin, etc.\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel",
+      "aliases": [
+        "Fuel"
+      ],
+      "locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Anchor: top grey input box | Snippet: \"Inputs: Fuel, Electricity, Water, Resin, etc.\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to air"
+      ],
+      "locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Anchor: bottom grey output box | Snippet: \"Output: Emissions to air, water and land\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water and land (residue, water, ash, greenhouse gases)",
+      "aliases": [
+        "Emissions to ... water and land: residue, water, ash, GHGs, etc."
+      ],
+      "locator": "Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA | Anchor: bottom grey output box | Snippet: \"water and land: residue, water, ash, GHGs, etc.\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper8/paper.md",
+    "generated_at": "2026-02-13T00:16:56.460250",
+    "cache_path": "outputs/paper8/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

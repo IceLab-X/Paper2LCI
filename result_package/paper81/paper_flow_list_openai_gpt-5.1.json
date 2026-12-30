@@ -1,0 +1,287 @@
+{
+  "total_flows": 34,
+  "flows": [
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Electricity (kWh)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Electricity (kWh)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bottom ash",
+      "aliases": [
+        "Bottom ash (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Bottom ash (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Bottom ash (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Slag",
+      "aliases": [
+        "Slag (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Slag (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Slag (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Metals",
+      "aliases": [
+        "Metals (kg)",
+        "Primary metals"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Metals (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Metals (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fly ash",
+      "aliases": [
+        "Fly ash (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Fly ash (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Fly ash (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "APC residues",
+      "aliases": [
+        "APC residues (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"APC residues (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"APC residues (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, biogenic",
+      "aliases": [
+        "Emission into air: carbon dioxide, biogenic (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: carbon dioxide, biogenic (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"carbon dioxide, biogenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, fossil",
+      "aliases": [
+        "Emission into air: carbon dioxide, fossil (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: carbon dioxide, fossil (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"carbon dioxide, fossil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Emission into air: carbon monoxide (g)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: carbon monoxide (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"carbon monoxide (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Emission into air: oxygen (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: oxygen (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"oxygen (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Emission into air: nitrogen (kg)"
+      ],
+      "locator": "Table 1. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: nitrogen (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Emission into air: nitrogen\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides, as NO2",
+      "aliases": [
+        "Emission into air: nitrogen oxides,as NO2 (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: nitrogen oxides,as NO2 (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"nitrogen oxides,as NO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Emission into air: ammonia (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: ammonia (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"ammonia (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur dioxide",
+      "aliases": [
+        "Emission into air: sulphur dioxide (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: sulphur dioxide (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"sulphur dioxide (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "VOC",
+      "aliases": [
+        "Emission into air: VOC (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: VOC (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"VOC (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury",
+      "aliases": [
+        "Emission into air: mercury (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: mercury (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"mercury (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [
+        "Emission into air: cadmium (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: cadmium (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"cadmium (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [
+        "Emission into air: lead (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: lead (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"lead (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc",
+      "aliases": [
+        "Emission into air: zinc (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: zinc (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"zinc (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Emission into air: aluminium (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: aluminium (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"aluminium (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Emission into air: copper (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: copper (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"copper (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy metals, unspecified",
+      "aliases": [
+        "Emission into air: heavy metals, unspecified (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: heavy metals, unspecified (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"heavy metals, unspecified\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrofluoric acid",
+      "aliases": [
+        "Emission into air: hydrofluoric acid (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: hydrofluoric acid (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"hydrofluoric acid (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [
+        "Emission into air: hydrochloric acid (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: hydrochloric acid (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"hydrochloric acid (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust",
+      "aliases": [
+        "Emission into air: dust (g)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: dust (g)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"dust (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dioxins and furans",
+      "aliases": [
+        "Emission into air: dioxins and furans (ng)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Emission into air: dioxins and furans (ng)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"dioxins and furans (ng)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Municipal solid waste",
+      "aliases": [
+        "Municipal solid waste (t)",
+        "MSW"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Municipal solid waste (t)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Municipal solid waste (t)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urea",
+      "aliases": [
+        "Urea (kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Urea (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Urea (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrated lime",
+      "aliases": [
+        "Hydrated lime (kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Hydrated lime (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Hydrated lime (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [
+        "Sodium bicarbonate(kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Sodium bicarbonate(kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Sodium bicarbonate(kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Activated carbon",
+      "aliases": [
+        "Activated carbon (kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Activated carbon (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Activated carbon (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Auxiliary fuels",
+      "aliases": [
+        "Auxiliary fuels (kg)",
+        "Fuels"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Auxiliary fuels (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Auxiliary fuels (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke",
+      "aliases": [
+        "Coke (kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Coke (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Coke (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone",
+      "aliases": [
+        "Limestone (kg)"
+      ],
+      "locator": "Table 1. Cont. Life cycle inventory of the production of electricity through the incineration and the gasification WtE technologies | Row: \"Limestone (kg)\" | Col: \"Flow (Unit of Measure)\" | Snippet: \"Limestone (kg)\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper81/paper.md",
+    "generated_at": "2026-03-07T01:16:51.329314",
+    "cache_path": "outputs/paper81/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

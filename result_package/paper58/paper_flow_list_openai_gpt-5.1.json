@@ -1,0 +1,598 @@
+{
+  "total_flows": 65,
+  "flows": [
+    {
+      "flow_name": "Linear low density polyethylene granulates",
+      "aliases": [
+        "LLDPE granulates",
+        "LLDPE pellets",
+        "Polyethylene Linear Low Density"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Transportation LLDPE\" / Flows: \"LLDPE granulates\" | Snippet: \"LLDPE granulates Transport with lorry EURO 6, payload: 17.3 tons\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High density polyethylene granulates",
+      "aliases": [
+        "HDPE granulates",
+        "HDPE pellets",
+        "Polyethylene High density granulate"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Transportation HDPE\" / Flows: \"HDPE granulates\" | Snippet: \"HDPE granulates Transport A with lorry EURO 6, payload: 17.3 tons Transport B with container ship\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport with lorry EURO 6, payload: 17.3 tons",
+      "aliases": [
+        "Transport with lorry EURO 6, payload: 17.3 tons",
+        "EU-28: Lorry transportation, incl. fuel"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Transportation LLDPE\" / Flows column | Snippet: \"Transport with lorry EURO 6, payload: 17.3 tons\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport with container ship",
+      "aliases": [
+        "Transport B with container ship",
+        "EU-28: Container ship"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Transportation HDPE\" / Flows column | Snippet: \"Transport B with container ship\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity grid mix",
+        "Electricity for sensing film",
+        "Electricity for Substrate A",
+        "Electricity grid mix 1 kV–60 kV",
+        "Electricity (various rows)"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Transportation HDPE\" / Outputs: \"Electricity\" | Snippet: \"Electricity 5.37 × 10-1 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic (grinded) waste for recovery",
+      "aliases": [
+        "Plastic (grinded) [Waste for recoveryl"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Film production\" / Inputs | Snippet: \"Plastic (grinded) [Waste for recoveryl\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Color pigment",
+      "aliases": [
+        "Color pigment",
+        "Pigment"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Film production\" / Inputs | Snippet: \"Color pigment 3.88 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Film blow",
+      "aliases": [
+        "Film Blow",
+        "Film production (extruder)"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Recycling\" / Output | Snippet: \"Film Blow 1.61 × 10-1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scraps",
+      "aliases": [
+        "Scraps",
+        "Scrap",
+        "Scraps recycled within ACHAIKA PLASTICS S.A."
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Recycling\" / Output | Snippet: \"Scraps 9.68 × 10-2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic packaging container",
+      "aliases": [
+        "Plastic packaging container",
+        "Plastic packaging",
+        "Conventional bag",
+        "Bag",
+        "New smart bag",
+        "Innovative packaging container"
+      ],
+      "locator": "Table 1. Life cycle inventory (LCI) including input and output data for the production of the conventional packaging | Row: \"Packaging production\" / Output | Snippet: \"Plastic packaging container 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oregano essential oil",
+      "aliases": [
+        "Oregano Essential oil",
+        "Oregano essential oil (OEO)",
+        "Essential oil",
+        "OEO"
+      ],
+      "locator": "Table 2. Life cycle inventory (LCI) including input and output data for the production of the oregano essential oil (OEO) | Row: Outputs / Flows: \"Oregano Essential oil\" | Snippet: \"Oregano Essential oil 1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Herbs",
+      "aliases": [
+        "Herbs weight",
+        "Oregano raw material",
+        "Oregano"
+      ],
+      "locator": "Table 2. Life cycle inventory (LCI) including input and output data for the production of the oregano essential oil (OEO) | Row: Inputs / Flows: \"Herbs weight\" | Snippet: \"Herbs weight 115.47 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lake water to turbine",
+      "aliases": [
+        "Lake water to turbine",
+        "Water"
+      ],
+      "locator": "Table 2. Life cycle inventory (LCI) including input and output data for the production of the oregano essential oil (OEO) | Row: Inputs / Flows: \"Lake water to turbine\" | Snippet: \"Lake water to turbine 59.12 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal energy",
+      "aliases": [
+        "Thermal energy",
+        "Thermal energy from natural gas"
+      ],
+      "locator": "Table 2. Life cycle inventory (LCI) including input and output data for the production of the oregano essential oil (OEO) | Row: Inputs / Flows: \"Thermal energy\" | Snippet: \"Thermal energy 4.98 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste for disposal to incineration",
+      "aliases": [
+        "Waste for disposal (to incineration)",
+        "Wood (natural) in municipal waste"
+      ],
+      "locator": "Table 2. Life cycle inventory (LCI) including input and output data for the production of the oregano essential oil (OEO) | Row: Outputs / Flows: \"Waste for disposal (to incineration)\" | Snippet: \"Waste for disposal (to incineration) 114.47 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanolamine",
+      "aliases": [
+        "Ethanolamine"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Spin coating / Inputs | Snippet: \"Ethanolamine 2.10×10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "2-methoxyethanol",
+      "aliases": [
+        "2-methoxyethanol"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Spin coating / Inputs | Snippet: \"2-methoxyethanol 6.76 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc acetate",
+      "aliases": [
+        "Zinc acetate"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Spin coating / Inputs | Snippet: \"Zinc acetate 7.70 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium acetate",
+      "aliases": [
+        "Sodium acetate"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Spin coating / Inputs | Snippet: \"Sodium acetate 1.00 × 10-5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensor spin-coated film",
+      "aliases": [
+        "Sensor—Spin coating",
+        "Sensor 1 – Spin coating"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Spin coating / Output | Snippet: \"Sensor—Spin coating 7.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensor after vacuum pump",
+      "aliases": [
+        "Sensor-Vacuum pump",
+        "Sensor 1- Vacuum pump"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Vacuum pump / Output | Snippet: \"Sensor-Vacuum pump 7.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensor after hotplate drying",
+      "aliases": [
+        "Sensor-Hotplate",
+        "Sensor 1- Hotplate"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Drying (hotplate) / Output | Snippet: \"Sensor-Hotplate 7.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensor after oven annealing",
+      "aliases": [
+        "Sensor-Oven",
+        "Sensor 1 – Oven"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Annealing (oven) / Output | Snippet: \"Sensor-Oven 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [
+        "Hydrogen peroxide"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Substrate A / Oven / Inputs | Snippet: \"Hydrogen peroxide 2.18 × 10-6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicon",
+      "aliases": [
+        "Silicon",
+        "Silicon wafer"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Substrate A / Oven / Inputs | Snippet: \"Silicon 1.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric acid"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Substrate A / Oven / Inputs | Snippet: \"Sulfuric acid 2.75 × 10-6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Substrate A after oven oxidation",
+      "aliases": [
+        "Substrate A-Oven",
+        "Substrate A – Oven"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Substrate A / Oven / Output | Snippet: \"Substrate A-Oven 1.80× 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resin",
+      "aliases": [
+        "Resin",
+        "AZ-5214E photoresist",
+        "Epoxy resin"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Negative Lithography / Inputs | Snippet: \"Resin Substrate A-Oven 2.00 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Substrate A after negative lithography",
+      "aliases": [
+        "Substrate A-Negative lithography",
+        "Substrate A – Negative Lithography"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Negative Lithography / Output | Snippet: \"Substrate A-Negative lithography 1.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Substrate A after sputtering",
+      "aliases": [
+        "substrate A-Sputtering",
+        "Substrate A – Sputtering"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Sputtering / Output | Snippet: \"substrate A-Sputtering 1.80 × 10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Cleaning / Inputs | Snippet: \"Acetone 7.80×10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Isopropanol",
+      "aliases": [
+        "Isopropanol"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Cleaning / Inputs | Snippet: \"Isopropanol 8.00 ×10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Substrate A cleaned",
+      "aliases": [
+        "Substrate A",
+        "Substrate A-Sputtering (input to Cleaning)",
+        "Substrate A (output of Cleaning)"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Cleaning / Output | Snippet: \"Substrate A 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "Polyethylene terephthalate (PET)",
+        "PET"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Production of Substrate B / Input | Snippet: \"Polyethylene terephthalate (PET) 1.80 × 10-3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Substrate B",
+      "aliases": [
+        "Substrate B",
+        "PET flexible PCB",
+        "Flexible Printed Circuit Board (PCB) from a polyethylene terephthalate (PET) film"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Production of Substrate B / Output | Snippet: \"Substrate B 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Integrated CO2 sensor",
+      "aliases": [
+        "Integrated CO2 Sensor",
+        "CO2 Sensor",
+        "CO2 chemical sensor",
+        "Chemical sensor"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Integrated CO2 Sensor / Output | Snippet: \"Integrated CO2 Sensor 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensor unit",
+      "aliases": [
+        "Sensor",
+        "Sensor 1"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) including input and output data for the production of the integrated CO2 sensor | Section: Integrated CO2 Sensor / Inputs | Snippet: \"Sensor 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Innovative packaging container",
+      "aliases": [
+        "Innovative packaging container",
+        "New smart bag",
+        "Smart packaging (SP)",
+        "Active bag"
+      ],
+      "locator": "Table 4. Life cycle inventory (LCI) including input and output data to produce the innovative packaging | Row: Output | Snippet: \"Innovative packaging container 1 pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sensitive food product",
+      "aliases": [
+        "Sensitive food product",
+        "Contained sensitive food product",
+        "Sensitive food product (e.g., fruits, vegetables and meat)"
+      ],
+      "locator": "Section 2.1.2 Functional Unit | Snippet: \"can contain about 10 kg of sensitive food product\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic waste",
+      "aliases": [
+        "Organic waste derived from the packaged food product",
+        "Organic waste EoL"
+      ],
+      "locator": "Section 2.1.3 System Boundaries | Snippet: \"the EoL of the organic waste, comprising of landfiling and composting\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic waste",
+      "aliases": [
+        "Plastic waste",
+        "Plastic packaging waste",
+        "Plastic waste EoL"
+      ],
+      "locator": "Section 2.1.3 System Boundaries | Snippet: \"the EoL of the plastic waste, comprising of recycling, landfilling and incineration\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycled water",
+      "aliases": [
+        "Recycled Water",
+        "Water recycled and re-used in the process"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: right-hand loop label | Snippet: \"Recycled Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Purged water",
+      "aliases": [
+        "Purged Water"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: outlet stream label | Snippet: \"Purged Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam of approximately 100 °C"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: stream entering distillation column | Snippet: \"Steam\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid fraction",
+      "aliases": [
+        "Liquid fraction"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: stream from distillation column to cooler | Snippet: \"Liquid fraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid fraction",
+      "aliases": [
+        "Solid fraction"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: bottom stream of distillation column | Snippet: \"Solid fraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water",
+        "Lake water",
+        "Water to turbine"
+      ],
+      "locator": "Figure 3a: Proces flowchart of the production of the oregano essential oil (OEO) | Anchor: stream from pump to boiler | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Residual grid mix electricity",
+      "aliases": [
+        "Residual grid mix",
+        "EU-28: Electricity grid mix"
+      ],
+      "locator": "Figure 4a: GABI flows of the fabrication of the ZnO sensing film | Anchor: top box | Snippet: \"Residual grid mix\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc oxide sensing film",
+      "aliases": [
+        "ZnO based sensing film",
+        "Z n O sensing film",
+        "2.5% Na-doped ZnO spin-coated films"
+      ],
+      "locator": "Section 2.1.1 Product System | Snippet: \"2.5% Na- doped ZnO spin-coated films are deposited via sol-gel method\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium dopant",
+      "aliases": [
+        "Na-doped",
+        "Sodium dopant material"
+      ],
+      "locator": "Section 2.1.1 Product System | Snippet: \"using zinc acetate and sodium acetate as source and dopant material\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Piranha solution",
+      "aliases": [
+        "Piranha solution (H2O2/H2SO4, 1:1 vol.)"
+      ],
+      "locator": "Section 2.1.1 Product System | Snippet: \"cleaned using piranha solution (H2O2/H2SO4, 1:1 vol.)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Titanium adhesion layer",
+      "aliases": [
+        "Titanium (Ti) adhesion layer"
+      ],
+      "locator": "Section 2.1.1 Product System | Snippet: \"deposit a 10 nm thick titanium (Ti) adhesion layer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gold metal layer",
+      "aliases": [
+        "Gold (Au) metal layer"
+      ],
+      "locator": "Section 2.1.1 Product System | Snippet: \"and a 50 nm thick gold (Au) metal layer (negligible quantities)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oregano essential oil in innovative packaging",
+      "aliases": [
+        "Oregano Essential oil (input to innovative packaging)",
+        "Oregano Essential oil 6.45 ×10-4 kg"
+      ],
+      "locator": "Table 4. Life cycle inventory (LCI) including input and output data to produce the innovative packaging | Row: \"Production of innovative packaging\" / Inputs | Snippet: \"Oregano Essential oil 6.45 ×10-4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO2 emission to air",
+      "aliases": [
+        "CO2 emissions",
+        "Carbon dioxide emissions",
+        "kg CO2 eq."
+      ],
+      "locator": "Figure 6. Environmental effects of the production of conventional and innovative packagings on climate change impact category | Anchor: y-axis label | Snippet: \"Climate change [kg CO2 eq.]\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Methane emission to air",
+      "aliases": [
+        "Methane emissions"
+      ],
+      "locator": "Section 3.1 Life Cycle Impact Assessment | Snippet: \"to a lesser extent to methane and nitrous oxide (N2O) emissions from combustion of gas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrous oxide emission to air",
+      "aliases": [
+        "Nitrous oxide (N2O) emissions"
+      ],
+      "locator": "Section 3.1 Life Cycle Impact Assessment | Snippet: \"methane and nitrous oxide (N2O) emissions from combustion of gas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gas for thermal processes",
+      "aliases": [
+        "Combustion of gas for thermal processes"
+      ],
+      "locator": "Section 3.1 Life Cycle Impact Assessment | Snippet: \"from combustion of gas for thermal processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lignite for electricity generation",
+      "aliases": [
+        "Combustion of lignite for electricity generation"
+      ],
+      "locator": "Section 3.1 Life Cycle Impact Assessment | Snippet: \"and lignite for electricity generation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Food retail energy and resources",
+      "aliases": [
+        "Food retail",
+        "All the relevant process steps/technologies over the supply chain of a grocery and a non-food store"
+      ],
+      "locator": "Section 2.1.3 System Boundaries | Snippet: \"the food retail, which covers all the relevant process steps/technologies over the supply chain\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of plastic waste",
+      "aliases": [
+        "Recycling at the rate of 37%",
+        "Recycle"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory Analysis | Snippet: \"the EoL of the plastic waste includes recycling at the rate of 37%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Incineration of plastic waste",
+      "aliases": [
+        "Incineration at the rate of 40%"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory Analysis | Snippet: \"incineration at the rate of 40%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfilling of plastic waste",
+      "aliases": [
+        "Landfilling at the rate of 23%"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory Analysis | Snippet: \"landfilling at the rate of 23%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Composting of organic waste",
+      "aliases": [
+        "Composting 40% of organic waste"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory Analysis | Snippet: \"organic waste derived from the packaged food product consists of 40% composting\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfilling of organic waste",
+      "aliases": [
+        "Landfilling 60% of organic waste"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory Analysis | Snippet: \"and 60% landfilling\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper58/paper.md",
+    "generated_at": "2026-03-09T17:12:44.984347",
+    "cache_path": "outputs/paper58/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

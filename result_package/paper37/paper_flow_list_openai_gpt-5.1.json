@@ -1,0 +1,329 @@
+{
+  "total_flows": 44,
+  "flows": [
+    {
+      "flow_name": "Reinforcing steel",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Reinforcing steel; steel;aluminum; copper;polyethylene,HDPE;...\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Reinforcing steel; steel;aluminum; copper;polyethylene,HDPE;...\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"steel;aluminum; copper;polyethylene,HDPE;...\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"aluminum; copper;polyethylene,HDPE;...\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene, HDPE",
+      "aliases": [
+        "polyethylene,HDPE"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"copper;polyethylene,HDPE;tempering,flat glass;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tempering, flat glass",
+      "aliases": [
+        "tempering,flat glass"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"polyethylene,HDPE;tempering,flat glass; flat glass;alkyd paint;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flat glass",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"tempering,flat glass; flat glass;alkyd paint;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alkyd paint",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" and \"Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"flat glass;alkyd paint; transport,lorry 32t;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, lorry 32t",
+      "aliases": [
+        "transport,lorry 32t"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" and \"Maintenance\" and \"Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"alkyd paint; transport,lorry 32t; transport,freight,rail;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, freight, rail",
+      "aliases": [
+        "transport,freight,rail"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" and \"Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"transport,lorry 32t; transport,freight,rail; electricity,medium voltage;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "electricity,medium voltage"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" and \"Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"transport,freight,rail; electricity,medium voltage; heat, light fuel oil;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, light fuel oil",
+      "aliases": [
+        "heat, light fuel oil"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"electricity,medium voltage; heat, light fuel oil;heat, natural gas;heat,waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, natural gas",
+      "aliases": [
+        "heat, natural gas"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"heat, light fuel oil;heat, natural gas;heat,waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, waste",
+      "aliases": [
+        "heat,waste"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Manufacturing\" | Col: \"Inputs,processes and emissions\" | Snippet: \"heat, natural gas;heat,waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Reinforcing steel; aluminum;copper;alkyd paint;sodium hydroxide;transport,lorry 32t;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, at cogen 1 MWe lean burn",
+      "aliases": [
+        "heat,at cogen 1 MWe lean burn"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"sodium hydroxide;transport,lorry 32t; transport,freight,rail; heat,at cogen 1 MWe lean burn;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"heat,at cogen 1 MWe lean burn; electricity,medium voltage;tap water; paper;solvents,organic;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"electricity,medium voltage;tap water; paper;solvents,organic; lubricating oil;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solvents, organic",
+      "aliases": [
+        "solvents,organic"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"tap water; paper;solvents,organic; lubricating oil;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricating oil",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"solvents,organic; lubricating oil; treatment,sewage;disposal, emulsion paint;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Treatment, sewage",
+      "aliases": [
+        "treatment,sewage"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" | Col: \"Inputs,processes and emissions\" | Snippet: \"lubricating oil; treatment,sewage;disposal, emulsion paint; heat,\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, emulsion paint",
+      "aliases": [
+        "disposal, emulsion paint",
+        "disposal,emulsion paint"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Vehicle manufacturing, maintenance,and disposal – Maintenance\" and \"Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"treatment,sewage;disposal, emulsion paint; heat,\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste",
+      "aliases": [
+        "waste"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Disposal waste;NMVOC, non-methane volatile organic compounds Transport,lorry 32t;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NMVOC, non-methane volatile organic compounds",
+      "aliases": [
+        "NMVOC, non-methane volatile organic compounds"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"waste;NMVOC, non-methane volatile organic compounds Transport,lorry 32t;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, glass",
+      "aliases": [
+        "disposal,glass"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Transport,lorry 32t; disposal,emulsion paint;disposal,glass;disposal, plastics,mixture\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, plastics, mixture",
+      "aliases": [
+        "disposal, plastics,mixture"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle manufacturing, maintenance,and disposal – Disposal\" | Col: \"Inputs,processes and emissions\" | Snippet: \"disposal,emulsion paint;disposal,glass;disposal, plastics,mixture\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete C60",
+      "aliases": [
+        "Concrete C60"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Ballasted track\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Ballasted track ... Concrete C60;stone;steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Stone",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Infrastructure construction – Ballasted track\" and \"Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Concrete C60;stone;steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete C30",
+      "aliases": [
+        "concrete C3O",
+        "concrete C30"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Non-ballasted track\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Concrete C6O;concrete C3O;steel;cement; sand\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cement",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Infrastructure construction – Non-ballasted track\" and \"Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"steel;cement; sand\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Rows: \"Infrastructure construction – Non-ballasted track\" and \"Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"cement; sand\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"stone; sand; steel; copper; lime; concrete C5O;concrete C25;concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete C50",
+      "aliases": [
+        "concrete C5O",
+        "C5O Concrete"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"copper; lime; concrete C5O;concrete C25;concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete C25",
+      "aliases": [
+        "concrete C25",
+        "C25 Concrete"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Main project/infrastructure\" | Col: \"Inputs,processes and emissions\" | Snippet: \"concrete C5O;concrete C25;concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete C15",
+      "aliases": [
+        "concrete C15"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"C15;concrete CFG Electricity;gasoline;diesel fuel; coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete CFG",
+      "aliases": [
+        "concrete CFG"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"concrete C15;concrete CFG Electricity;gasoline;diesel fuel;\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity;gasoline;diesel fuel; coke;coal; firewood;water"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"concrete CFG Electricity;gasoline;diesel fuel; coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gasoline",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"Electricity;gasoline;diesel fuel; coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel fuel",
+      "aliases": [
+        "diesel fuel",
+        "Diesel"
+      ],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"gasoline;diesel fuel; coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coke",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"diesel fuel; coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"coke;coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Firewood",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"coal; firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Infrastructure construction – Others\" | Col: \"Inputs,processes and emissions\" | Snippet: \"firewood;water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "National average electric utility network mix and transmission",
+      "aliases": [],
+      "locator": "Table 1 The inputs,processes and emissions of each stage for the CLCD | Row: \"Vehicle operation\" | Col: \"Sub-components or stage / Inputs,processes and emissions\" | Snippet: \"Vehicle operation – National average electric utility network mix and transmission\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper37/paper.md",
+    "generated_at": "2026-03-01T13:19:38.863286",
+    "cache_path": "outputs/paper37/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "total_flows": 89,
+  "flows": [
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [
+        "Hydrochloric acid"
+      ],
+      "locator": "Table 1 Examples of unit process data | Row: \"Hydrochloric acid\" | Col: \"per m²\" under section a: Gold plating of 1 m² of nickel surface | Snippet: \"Hydrochloric acid 22 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, deionized",
+      "aliases": [
+        "Water,deionized",
+        "Water, deionized"
+      ],
+      "locator": "Table 1 Examples of unit process data | Row: \"Water,deionized\" / \"Water, deionized\" | Cols: \"per m²\" in a, \"per m²\" and \"per m²\" in b, \"per m²\" in c | Snippet: \"Water,deionized 16 kg\"; \"Water, deionized 24 kg\"; \"Water, deionized 6.6 kg\"; \"Water, deionized 0.32 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gold",
+      "aliases": [
+        "Gold"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section a: Gold plating | Row: \"Gold\" | Col: \"per kg\" | Snippet: \"Gold 1010 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 1 Examples of unit process data | Multiple sections a, b, c | Rows: \"Electricity\" | Cols: \"per kg\" and \"per m²\" | Snippet: \"Electricity 0.7 kWh\"; \"Electricity 13 kWh\"; \"Electricity 0.2 kWh\"; \"Electricity 46 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cyanide",
+      "aliases": [
+        "Cyanide"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section a: Gold plating | Rows: under \"Emissions to air\" and \"Emissions to water\" | Cols: \"per kg\" and \"Per m²\" | Snippet: \"Cyanide 56 mg\"; \"Cyanide 22 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section a: Gold plating | Row: \"Wastewater\" under \"Liquid waste\" | Col: \"per m²\" | Snippet: \"Wastewater 16 dm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge, dry content",
+      "aliases": [
+        "Sludgea,dry content"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section a: Gold plating | Row: \"Sludgea,dry content\" under \"Solid waste\" | Col: \"per kg\" | Snippet: \"Sludgea,dry content 10 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Acetone\" | Col: \"per m²\" | Snippet: \"Acetone 0.6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium carbonate",
+      "aliases": [
+        "Potassium carbonate"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Potassium carbonate\" | Col: \"per m²\" | Snippet: \"Potassium carbonate 1.3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Isopropanol",
+      "aliases": [
+        "Isopropanol"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Isopropanol\" | Col: \"per m²\" | Snippet: \"Isopropanol 0.6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Photoresist",
+      "aliases": [
+        "Photoresist"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Photoresist\" | Col: \"per m²\" | Snippet: \"Photoresist 0.45 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "Potassium hydroxide"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Potassium hydroxide\" | Col: \"per m²\" | Snippet: \"Potassium hydroxide 1.3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorine gas",
+      "aliases": [
+        "Chlorine gas"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Chlorine gas\" | Col: \"per kg\" | Snippet: \"Chlorine gas 1.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cupric chloride",
+      "aliases": [
+        "Cupric chloride"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Cupric chloride\" under \"Solid waste\" | Col: \"per kg\" | Snippet: \"Cupric chloride 2.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Volatile organic compounds",
+      "aliases": [
+        "VOC"
+      ],
+      "locator": "Table 1 Examples of unit process data | Sections b and c | Row: \"VOC\" under \"Emissions to air\" | Col: \"per m²\" | Snippet: \"VOC 0.23 kg\"; \"VOC 0.16 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alkoxypropanol",
+      "aliases": [
+        "Alkoxypropanol (clean)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Alkoxypropanol (clean)\" | Col: \"per m²\" | Snippet: \"Alkoxypropanol (clean) 65 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Amino alcohol",
+      "aliases": [
+        "Amino alcohol (clean)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Amino alcohol (clean)\" | Col: \"per m²\" | Snippet: \"Amino alcohol (clean) 10 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Isoparaffin",
+      "aliases": [
+        "Isoparaffin (coat)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Isoparaffin (coat)\" | Col: \"per m²\" | Snippet: \"Isoparaffin (coat) 0.13 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Nitrogen\" | Col: \"per m²\" | Snippet: \"Nitrogen 64 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solder paste, lead-free",
+      "aliases": [
+        "Solder paste,lead-free"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Solder paste,lead-free\" | Col: \"per m²\" | Snippet: \"Solder paste,lead-free 94 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyaldehyd",
+      "aliases": [
+        "Polyaldehyd (coat)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Polyaldehyd (coat)\" | Col: \"per m²\" | Snippet: \"Polyaldehyd (coat) 12 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polycarbamate",
+      "aliases": [
+        "Polycarbamate (coat)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Polycarbamate (coat)\" | Col: \"per m²\" | Snippet: \"Polycarbamate (coat) 70 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thinner",
+      "aliases": [
+        "Thinner (coat)"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Thinner (coat)\" | Col: \"per m²\" | Snippet: \"Thinner (coat) 24 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "Ethanol"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Ethanol\" under \"Emissions to air\" | Col: \"per m²\" | Snippet: \"Ethanol 4 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cleaning liquid, concentrated",
+      "aliases": [
+        "Cleaning liquid, conc."
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Cleaning liquid, conc.\" under \"Liquid waste\" | Col: \"per m²\" | Snippet: \"Cleaning liquid, conc. 75 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Filter waste",
+      "aliases": [
+        "Filter waste"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Filter waste\" under \"Solid waste\" | Col: \"per m²\" | Snippet: \"Filter waste 3 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solder paste waste",
+      "aliases": [
+        "Solder paste waste"
+      ],
+      "locator": "Table 1 Examples of unit process data | Section c: Assembly of PCB | Row: \"Solder paste waste\" under \"Solid waste\" | Col: \"per m²\" | Snippet: \"Solder paste waste 7 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Spent solvents, concentrated",
+      "aliases": [
+        "Spent solvents, conc."
+      ],
+      "locator": "Table 1 Examples of unit process data | Section b: Photoimaging and regenerative etching | Row: \"Spent solvents, conc.\" under \"Liquid waste\" | Col: \"per m²\" | Snippet: \"Spent solvents, conc. 4.3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Slurry waste",
+      "aliases": [
+        "Slurry waste"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Boxes \"Slurry mixing and milling\", \"Tape casting and stamping\" | Snippet: Arrows labeled \"Slurry waste\" leaving these process boxes",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to air"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Box \"Drying and sintering\" | Snippet: Output arrow labeled \"Emissions to air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid waste",
+      "aliases": [
+        "Liquid waste"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Boxes \"Ultrasonic cleaning\", \"Cleaning\", \"UV light exposure and developing\", \"Stripping\" | Snippet: Output arrows labeled \"Liquid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminum oxide powder",
+      "aliases": [
+        "Aluminum oxide powder"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Top-left input arrow | Snippet: Arrow labeled \"Aluminum oxide powder\" entering \"Slurry mixing and milling\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Slurry mixing and milling\" and several etching steps | Snippet: Arrows labeled \"Water\" entering process boxes",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acrylic binder",
+      "aliases": [
+        "Acrylic binder"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Slurry mixing and milling\" | Snippet: Arrow labeled \"Acrylic binder\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acrylic dispersion",
+      "aliases": [
+        "Acrylic dispersion"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Slurry mixing and milling\" | Snippet: Arrow labeled \"Acrylic dispersion\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Glycerin",
+      "aliases": [
+        "Glycerin"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Slurry mixing and milling\" | Snippet: Arrow labeled \"Glycerin\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Ultrasonic cleaning\" and \"Cleaning\" in DCB plant | Snippet: Arrows labeled \"Acetone\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Isopropanol",
+      "aliases": [
+        "Isopropanol"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Ultrasonic cleaning\" and \"Cleaning\" | Snippet: Arrows labeled \"Isopropanol\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Organic resist",
+      "aliases": [
+        "Organic resist"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Resist coating and drying\" | Snippet: Arrow labeled \"Organic resist\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Potassium carbonate",
+      "aliases": [
+        "Potassium carbonate"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"UV light exposure and developing\" | Snippet: Arrow labeled \"Potassium carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chlorine gas",
+      "aliases": [
+        "Chlorine gas"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Continuous etching and etchant regeneration\" | Snippet: Arrow labeled \"Chlorine gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "Potassium hydroxide"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Stripping\" | Snippet: Arrow labeled \"Potassium hydroxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cupric chloride waste",
+      "aliases": [
+        "Cupric chloride waste by-product"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Output from \"Continuous etching and etchant regeneration\" | Snippet: Arrow labeled \"Cupric chloride waste by-product\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper foils",
+      "aliases": [
+        "Copper foils"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Input arrow to DCB plant | Snippet: Arrow labeled \"Copper foils\" entering \"Ultrasonic cleaning\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Figure 3: Overview of the DCB manufacturing steps | Anchor: Inputs to \"Direct bonding of copper\" | Snippet: Arrow labeled \"Nitrogen\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cleaning liquid",
+      "aliases": [
+        "Cleaning liquid"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Inputs to \"Pre-solder ultrasonic cleaning\" and \"Stencil printing and cleaning\" | Snippet: Arrows labeled \"Cleaning liquid\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solder paste",
+      "aliases": [
+        "Solder paste"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input arrow labeled \"Solder paste\" into \"Stencil printing and cleaning\" processes | Snippet: \"Solder paste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "IGBT chips",
+      "aliases": [
+        "IGBT chips"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input arrow labeled \"IGBT chips\" into \"Chip placement\" | Snippet: \"IGBT chips\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Inputs to \"Post-solder solvent cleaning\" | Snippet: Arrow labeled \"Acetone\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Isopropanol",
+      "aliases": [
+        "Isopropanol"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Inputs to \"Post-solder solvent cleaning\" | Snippet: Arrow labeled \"Isopropanol\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Plastic frame with anchored contacts and terminals; screws",
+      "aliases": [
+        "Plastic frame with anchored contacts and terminals; screws"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Inputs to \"Attachment of plastic frame\" | Snippet: Arrow labeled \"Plastic frame with anchored contacts and terminals; screws\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silicone adhesive",
+      "aliases": [
+        "Silicone adhesive"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Inputs to \"Attachment of plastic frame\" and \"Attachment of plastic lid\" | Snippet: Arrows labeled \"Silicone adhesive\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Argon",
+      "aliases": [
+        "Argon"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input to \"Plasma cleaning\" | Snippet: Arrow labeled \"Argon\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper bondwire",
+      "aliases": [
+        "Copper bondwire"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input to \"Ultrasonic wire and terminal bonding\" | Snippet: Arrow labeled \"Copper bondwire\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silicone gel",
+      "aliases": [
+        "Silicone gel"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input to \"Potting and curing with UV light\" | Snippet: Arrow labeled \"Silicone gel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Plastic lid",
+      "aliases": [
+        "Plastic lid"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Input to \"Attachment of plastic lid\" | Snippet: Arrow labeled \"Plastic lid\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to air"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Outputs from \"Vacuum VPS diffusion soldering for chip attach\" and \"Reflow system soldering using fixture\" | Snippet: Arrows labeled \"Emissions to air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid waste",
+      "aliases": [
+        "Liquid waste"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Outputs from \"Pre-solder ultrasonic cleaning\" and \"Stencil printing and cleaning\" | Snippet: Arrows labeled \"Liquid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Solid waste"
+      ],
+      "locator": "Figure 4: The power module assembly | Anchor: Output from \"Stencil printing and cleaning\" on baseplate side | Snippet: Arrow labeled \"Solid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Alumina powder",
+      "aliases": [
+        "Alumina powder"
+      ],
+      "locator": "Figure 1: Overview of the technical system boundaries | Anchor: Input arrow to \"Ceramic substrate factory\" | Snippet: Arrow labeled \"Alumina powder\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "Aluminum"
+      ],
+      "locator": "Figure 1: Overview of the technical system boundaries | Anchor: Input arrow to \"Die casting\" | Snippet: Arrow labeled \"Aluminum\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solder paste",
+      "aliases": [
+        "Solder paste"
+      ],
+      "locator": "Figure 1: Overview of the technical system boundaries | Anchor: Input arrow labeled \"Solder paste\" entering assembly factory region near PCB assembly | Snippet: \"Solder paste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chips",
+      "aliases": [
+        "Chips"
+      ],
+      "locator": "Figure 1: Overview of the technical system boundaries | Anchor: Input arrow labeled \"Chips\" into power module assembly | Snippet: \"Chips\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper, slab",
+      "aliases": [
+        "Copper, slab"
+      ],
+      "locator": "Figure 2: Production activities for copper | Anchor: Left-hand labels | Snippet: \"Copper, slab\" feeding wire drawing and sheet rolling",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pure copper wire",
+      "aliases": [
+        "Pure copper wire"
+      ],
+      "locator": "Figure 2: Production activities for copper | Anchor: Middle-right output | Snippet: \"Pure copper wire\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Bus bar shapes",
+      "aliases": [
+        "Bus bar shapes"
+      ],
+      "locator": "Figure 2: Production activities for copper | Anchor: Right-hand illustration | Snippet: Label \"Bus bar shapes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Contacts",
+      "aliases": [
+        "Contacts"
+      ],
+      "locator": "Figure 2: Production activities for copper | Anchor: Right-hand illustration | Snippet: Label \"Contacts\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Plates and foils",
+      "aliases": [
+        "Plates and foils"
+      ],
+      "locator": "Figure 2: Production activities for copper | Anchor: Right-hand illustration | Snippet: Label \"Plates and foils\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polyphenylene sulfide powder",
+      "aliases": [
+        "polyphenylene sulfide (PPS) powder"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"polyphenylene sulfide (PPS) powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide\" | Extra anchor: description of frame and lid molding",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glass fiber",
+      "aliases": [
+        "glass fiber"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"PPS powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide\" | Extra anchor: frame and lid molding",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diantimony trioxide",
+      "aliases": [
+        "diantimony trioxide"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"a small amount of flame retardant diantimony trioxide\" | Extra anchor: approximation with pure antimony metal",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate foils",
+      "aliases": [
+        "PET (polyethylene terephthalate) foils"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"Extrusion is used for making the PET (polyethylene terephthalate) foils of the laminated bus bar\" | Extra anchor: mention of spacers and o-rings",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nylon spacers",
+      "aliases": [
+        "hard nylon spacers"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"hard nylon spacers\" | Extra anchor: extrusion description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silicone rubber o-rings and gland seals",
+      "aliases": [
+        "soft silicone rubber o-rings and gland seals"
+      ],
+      "locator": "Section 4.2 The making of plastic parts and foils | Snippet: \"soft silicone rubber o-rings and gland seals\" | Extra anchor: extrusion",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Thermal interface material",
+      "aliases": [
+        "thermal interface material (a mix of aluminum oxide, zinc oxide,and silicone oil)"
+      ],
+      "locator": "Section 6.2 Complete inverter unit assembly | Snippet: \"The thermal interface material (a mix of aluminum oxide, zinc oxide,and silicone oil) is dispensed on the bottom of the casing\" | Extra anchor: final assembly description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum oxide",
+      "aliases": [
+        "aluminum oxide"
+      ],
+      "locator": "Section 6.2 Complete inverter unit assembly | Snippet: \"a mix of aluminum oxide, zinc oxide,and silicone oil\" | Extra anchor: thermal interface material composition",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Zinc oxide",
+      "aliases": [
+        "zinc oxide"
+      ],
+      "locator": "Section 6.2 Complete inverter unit assembly | Snippet: \"a mix of aluminum oxide, zinc oxide,and silicone oil\" | Extra anchor: thermal interface material composition",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silicone oil",
+      "aliases": [
+        "silicone oil"
+      ],
+      "locator": "Section 6.2 Complete inverter unit assembly | Snippet: \"a mix of aluminum oxide, zinc oxide,and silicone oil\" | Extra anchor: thermal interface material composition",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyurethane lacquer",
+      "aliases": [
+        "polyurethane lacquer"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"a polyurethane lacquer or a silicone coating is applied to protect against mechanical wear\" | Extra anchor: conformal coating description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Silicone coating",
+      "aliases": [
+        "silicone coating"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"a polyurethane lacquer or a silicone coating is applied\" | Extra anchor: conformal coating",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Flux",
+      "aliases": [
+        "flux"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"The paste is a mixture of solder metal alloy powder and 'flux' with the role to remove impurities\" | Extra anchor: description of solder paste",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Denatured alcohol",
+      "aliases": [
+        "denatured alcohol"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"flux of no-clean type is used at Aros (with 45% denatured alcohol and 55% natural rosin)\" | Extra anchor: solder paste composition",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural rosin",
+      "aliases": [
+        "natural rosin"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"45% denatured alcohol and 55% natural rosin\" | Extra anchor: flux composition",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lead-free Sn95.5Ag3.9Cu0.6 solder",
+      "aliases": [
+        "lead-free Sn95.5Ag3.9Cu0.6 solder"
+      ],
+      "locator": "Section 6.1 Surface mounted assembly of the printed circuit board | Snippet: \"modeled to consist of 89% lead-free Sn95.5Ag3.9Cu0.6 solder and 11% flux\" | Extra anchor: solder paste modeling",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyurethane potting resin",
+      "aliases": [
+        "polyurethane potting resin"
+      ],
+      "locator": "Section 3.2 DC link capacitor fabrication | Snippet: \"sealed with a polyurethane potting resin\" | Extra anchor: description of DC link capacitor elements",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polypropylene dielectric films",
+      "aliases": [
+        "polypropylene dielectric films"
+      ],
+      "locator": "Section 3.2 DC link capacitor fabrication | Snippet: \"Power film capacitors are made by stacking or rolling polypropylene dielectric films with a layer of metal\" | Extra anchor: capacitor fabrication",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Aluminum electrode material",
+      "aliases": [
+        "aluminum ... vacuum deposited on one side"
+      ],
+      "locator": "Section 3.2 DC link capacitor fabrication | Snippet: \"a thin layer of electrode material, aluminum or zinc, is vacuum deposited on one side\" | Extra anchor: film capacitor description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Zinc electrode material",
+      "aliases": [
+        "zinc ... vacuum deposited on one side"
+      ],
+      "locator": "Section 3.2 DC link capacitor fabrication | Snippet: \"electrode material, aluminum or zinc, is vacuum deposited\" | Extra anchor: film capacitor description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tin-copper spray metal",
+      "aliases": [
+        "tin-copper mixture"
+      ],
+      "locator": "Section 3.2 DC link capacitor fabrication | Snippet: \"The capacitor end faces are sprayed with a metal, for example, a tin-copper mixture\" | Extra anchor: connection of electrode layers",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper100/paper.md",
+    "generated_at": "2026-03-07T21:02:17.241615",
+    "cache_path": "outputs/paper100/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

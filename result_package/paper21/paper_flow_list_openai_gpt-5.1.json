@@ -1,0 +1,196 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Steel structure",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Steel structure\" under \"Structural frame\" | Col: \"Item\" | Snippet: \"Steel structure\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel rebar",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Steel rebar\" under \"Structural frame\" | Col: \"Item\" | Snippet: \"Steel rebar\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete with cement CPIII-32 fck 30",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Concrete with cement CPIII-32 fck 30\" | Col: \"Item\" | Snippet: \"Concrete with cement CPIII-32 fck 30\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete with cement CPII-32 fck 60",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Concrete with cement CPII-32 fck 60\" | Col: \"Item\" | Snippet: \"Concrete with cement CPII-32 fck 60\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel panel",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Steel panel\" under \"Facade\" | Col: \"Item\" | Snippet: \"Steel panel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Poliurethane",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Poliurethane\" under \"Facade\" | Col: \"Item\" | Snippet: \"Poliurethane\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glazing",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Glazing\" under \"Facade\" | Col: \"Item\" | Snippet: \"Glazing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Green roof",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Green roof\" under \"Roof\" | Col: \"Item\" | Snippet: \"Green roof\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waterproofing system",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Waterproofing system\" under \"Roof\" | Col: \"Item\" | Snippet: \"Waterproofing system\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum board",
+      "aliases": [
+        "Gypsum board (Internal partitions)",
+        "Gypsum board (Ceiling)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Rows: \"Gypsum board\" under \"Internal partitions\" and under \"Ceiling\" | Col: \"Item\" | Snippet: \"Gypsum board\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood laminated board",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Wood laminated board\" under \"Internal partitions\" | Col: \"Item\" | Snippet: \"Wood laminated board\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Wood\" under \"Internal partitions\" | Col: \"Item\" | Snippet: \"Wood\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Aluminum\" under \"Internal partitions\" | Col: \"Item\" | Snippet: \"Aluminum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pervious concrete",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Pervious concrete\" under \"External paving\" | Col: \"Item\" | Snippet: \"Pervious concrete\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper pipes for domestic hot water",
+      "aliases": [
+        "Copper pipes (domestic hot water)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Copper pipes (domestic hot water)\" under \"Pumping\" | Col: \"Item\" | Snippet: \"Copper pipes (domestic hot water)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Galvanized steel pipes for water",
+      "aliases": [
+        "Galvanized steel pipes (water)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Galvanized steel pipes (water)\" under \"Pumping\" | Col: \"Item\" | Snippet: \"Galvanized steel pipes (water)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVC pipe for water",
+      "aliases": [
+        "PVC pipe (water)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"PVC pipe (water)\" under \"Pumping\" | Col: \"Item\" | Snippet: \"PVC pipe (water)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVC pipe for sewage",
+      "aliases": [
+        "PVC pipe (sewage)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"PVC pipe (sewage)\" under \"Pumping\" | Col: \"Item\" | Snippet: \"PVC pipe (sewage)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PPR pipe for water and sewage",
+      "aliases": [
+        "PPR pipe (water and sewage)"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"PPR pipe (water and sewage)\" under \"Pumping\" | Col: \"Item\" | Snippet: \"PPR pipe (water and sewage)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Galvanized steel duct",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Galvanized steel duct\" under \"HVAC\" | Col: \"Item\" | Snippet: \"Galvanized steel duct\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass wool",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Glass wool\" under \"HVAC\" | Col: \"Item\" | Snippet: \"Glass wool\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Galvanized steel conduit",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Galvanized steel conduit\" under \"Electrical\" | Col: \"Item\" | Snippet: \"Galvanized steel conduit\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PVC insulation and protection layer for copper wire",
+      "aliases": [
+        "PVC insulation + protection layer for copper wire"
+      ],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"PVC insulation + protection layer for copper wire\" under \"Electrical\" | Col: \"Item\" | Snippet: \"PVC insulation + protection layer for copper wire\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper wire",
+      "aliases": [],
+      "locator": "Table 2. Automatically extracted (BIM) vs. baseline (manual) material quantification | Row: \"Copper wire\" under \"Electrical\" | Col: \"Item\" | Snippet: \"Copper wire\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Raw material supply",
+      "aliases": [
+        "A1 - Raw material supply"
+      ],
+      "locator": "Figure 1: Life cycle stages within our study boundary | Anchor: Product stage A1–3 | Snippet: \"A1 - Raw material supply\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transport",
+      "aliases": [
+        "A2 - Transport",
+        "C2 - Transport"
+      ],
+      "locator": "Figure 1: Life cycle stages within our study boundary | Anchors: \"A2 - Transport\" and \"C2 - Transport\" | Snippet: \"Transport\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Manufacture",
+      "aliases": [
+        "A3 - Manufacture"
+      ],
+      "locator": "Figure 1: Life cycle stages within our study boundary | Anchor: Product stage A1–3 | Snippet: \"A3 - Manufacture\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper21/paper.md",
+    "generated_at": "2026-02-10T16:31:18.250867",
+    "cache_path": "outputs/paper21/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

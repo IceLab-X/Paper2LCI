@@ -1,0 +1,578 @@
+{
+  "total_flows": 66,
+  "flows": [
+    {
+      "flow_name": "Durum wheat",
+      "aliases": [
+        "Durum wheat 9 tons"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat semolina mill (production of 6.8 tons of semolina and 2.1 tons of subproducts)\" | Col: \"Inputs\" | Snippet: \"Durum wheat 9 tons\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wheat seeds",
+      "aliases": [
+        "Wheat seeds 200 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat (production of 7.4 tons of wheat)\" | Col: \"Inputs\" | Snippet: \"Wheat seeds 200 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Atrazine",
+      "aliases": [
+        "Atrazine (C8Hi4CIN5) 1.5 kg",
+        "Atrazine (C8Hi4CIN5) 0.6 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat (production of 7.4 tons of wheat)\" | Col: \"Inputs / Specific emissions\" | Snippet: \"Atrazine (C8Hi4CIN5) 1.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer",
+      "aliases": [
+        "Fertilizer(N) 500 kg=ammonic nitrate 34.3% (NH4NO3)+urea 45% CO(NH2)2"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Inputs\" | Snippet: \"Fertilizer(N) 500 kg=ammonic nitrate 34.3% (NH4NO3)+urea 45% CO(NH2)2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus fertilizer",
+      "aliases": [
+        "Fertilizer(P) l50 kg=biammonic phosphate 18-46([NH4]2HPO4)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Inputs\" | Snippet: \"Fertilizer(P) l50 kg=biammonic phosphate 18-46([NH4]2HPO4)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport",
+      "aliases": [
+        "Truck127.5 tons×km",
+        "Truck 450 tons×km",
+        "Truck 10l tons ×km",
+        "Truck 50 tons × km",
+        "Truck1.24ton×km"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Truck127.5 tons×km=average trip of150 km to transport input materials\" | Col: \"Inputs\" | Snippet: \"Truck127.5 tons×km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tractor use",
+      "aliases": [
+        "TractorI(135kW)14 km",
+        "TractorII(80 kW)42 km"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"TractorI(135kW)14 km= ploughing\" | Col: \"Inputs\" | Snippet: \"TractorI(135kW)14 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Combine harvester use",
+      "aliases": [
+        "Combine harvester 2h=harvesting"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Combine harvester 2h=harvesting Water 1.5 m³\" | Col: \"Inputs\" | Snippet: \"Combine harvester 2h=harvesting\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water 1.5 m³",
+        "Water 310L",
+        "Water 4L"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Combine harvester 2h=harvesting Water 1.5 m³\" | Col: \"Inputs\" | Snippet: \"Water 1.5 m³\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia (NH3) 27.3 kg (air compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat (production of 7.4 tons of wheat)\" | Col: \"Specific emissions\" | Snippet: \"Ammonia (NH3) 27.3 kg (air compartment)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen oxides (NOx) 0.51 kg (air compartment)",
+        "Nitrogen oxides (NOx) 65 mg (air compartment)",
+        "Nitrogen oxides (NOx) 200 mg (air compartment)",
+        "Nitrogen oxides (NOx) 11 mg (air compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Specific emissions\" | Snippet: \"Nitrogen oxides (NOx) 0.51 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "Nitrous oxide (NO) 2.1 kg (air compartment)",
+        "Nitrous oxide (NO) 55 mg (air compartment)",
+        "Nitrous oxide (NzO) 78 mg (air compartment)",
+        "Nitrous oxide (NO) 0.9 mg (air compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Specific emissions\" | Snippet: \"Nitrous oxide (NO) 2.1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrite",
+      "aliases": [
+        "Nitrite (NO2-) 2.5 kg (soil water compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Specific emissions\" | Snippet: \"Nitrite (NO2-) 2.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter PM2.5",
+      "aliases": [
+        "Particulate mater (PM 2.5) 1.4 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Specific emissions\" | Snippet: \"Particulate mater (PM 2.5) 1.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Occupation as conventional arable land",
+      "aliases": [
+        "Occupation as conventional arable land 10.000 m²/year"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average yield of an intensive field is equal to 7.4 tons/ha\" | Col: \"Specific emissions\" | Snippet: \"Occupation as conventional arable land 10.000 m²/year\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Semolina",
+      "aliases": [
+        "Semolina 1,010 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat pasta (production of 1,000 kg of durum wheat pasta)\" | Col: \"Inputs\" | Snippet: \"Semolina 1,010 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Subproducts for cattle feed",
+      "aliases": [
+        "subproducts,with a relative proportion of 76 and 24% . Semolina is used to produce durum wheat pasta, while subproducts are used as the input materials for cattle feed."
+      ],
+      "locator": "Heading: \"Durum Wheat Semolina Mill\" | Snippet: \"subproducts... used as the input materials for cattle feed\" | Extra anchor: \"6.8 tons of semolina and 2.1 tons of subproducts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas17kg(780 MJ)",
+        "Natural gas22 kg(1,012MJ)",
+        "Natural gas2.4MJ"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Inputs\" | Snippet: \"Natural gas17kg(780 MJ)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity 5.8MWh",
+        "Electricity 40 kWh",
+        "Electricity120kWh",
+        "Electricity 570kWh",
+        "Electricity26kWh",
+        "Electricity 10 kWh",
+        "Electricity 0.48MJ",
+        "Electricity 90 kW"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Inputs\" | Snippet: \"Electricity 5.8MWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon monoxide (CO) 12 mg",
+        "Carbon monoxide (CO) 13.8 mg",
+        "Carbon monoxide (CO) 0.4 mg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Specific emissions\" | Snippet: \"Carbon monoxide (CO) 12 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide (CO2) 40 kg",
+        "Carbon dioxide(CO2) 106 kg",
+        "Carbon dioxide (CO2) 4.8 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Specific emissions\" | Snippet: \"Carbon dioxide (CO2) 40 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrocarbons CxHy",
+      "aliases": [
+        "Hydrocarbons CxHy8 mg",
+        "Hydrocarbons CxHy 16 mg",
+        "Hydrocarbons CxHy 8 g"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Specific emissions\" | Snippet: \"Hydrocarbons CxHy8 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compostable waste",
+      "aliases": [
+        "0.1-ton compostable waste",
+        "Compostable waste 10 kg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Specific emissions\" | Snippet: \"0.1-ton compostable waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Occupation as industrial area",
+      "aliases": [
+        "Occupation as industrial area 28.5m²/year",
+        "Occupation as industrial area 1.5 m²/year"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"The average productivity is 68,000 tons/year\" | Col: \"Specific emissions\" | Snippet: \"Occupation as industrial area 28.5m²/year\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Durum wheat pasta",
+      "aliases": [
+        "Durum wheat pasta (production of 1,000 kg of durum wheat pasta)",
+        "Pasta 500 kg"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta packaging (packaging of 1,000 0.5-kg packages of pasta)\" | Col: \"Input\" | Snippet: \"Pasta 500 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat gas",
+      "aliases": [
+        "Heat gasl36MJ=heat for services"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat pasta (production of 1,000 kg of durum wheat pasta)\" | Col: \"Inputs\" | Snippet: \"Heat gasl36MJ=heat for services\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [
+        "Crudeoil17kg (700MJ)=thermal energy for drying",
+        "Crude oil1.5 kg (62 MJ)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat pasta (production of 1,000 kg of durum wheat pasta)\" | Col: \"Inputs\" | Snippet: \"Crudeoil17kg (700MJ)=thermal energy for drying\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Vapor",
+      "aliases": [
+        "Vapor 245 kg (air compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat pasta (production of 1,000 kg of durum wheat pasta)\" | Col: \"Specific emissions\" | Snippet: \"Vapor 245 kg (air compartment)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "Sulfur dioxide (SOz) 1.5 mg (air compartment)",
+        "Sulfur dioxide (SO2) 460 mg (air compartment)",
+        "Sulfur dioxide (SO2) 40 mg (air compartment)"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat (production of 7.4 tons of wheat)\" | Col: \"Specific emissions\" | Snippet: \"Sulfur dioxide (SOz) 1.5 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter PM",
+      "aliases": [
+        "Particulate matter (PM) 15 mg",
+        "Particulate matter (PM) 1.5 mg"
+      ],
+      "locator": "Table 2: INPUTS AND OUTPUTS OF THE MAIN UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Durum wheat pasta (production of 1,000 kg of durum wheat pasta)\" | Col: \"Specific emissions\" | Snippet: \"Particulate matter (PM) 15 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Expandable polystyrene",
+      "aliases": [
+        "Expandablepolystyrenel,008 kg"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Inputs\" | Snippet: \"Expandablepolystyrenel,008 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ink",
+      "aliases": [
+        "Ink 8kg",
+        "Ink 0.6kg"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Inputs\" | Snippet: \"Ink 8kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat oil",
+      "aliases": [
+        "Heat oil 60.7 GJ"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Inputs\" | Snippet: \"Heat oil 60.7 GJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pentane",
+      "aliases": [
+        "Pentane (C5H12) 37.4 kg (air compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Pentane (C5H12) 37.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron (Fe) 32 mg (water compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Iron (Fe) 32 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium ion",
+      "aliases": [
+        "Ammonium ion (NH4+)19 mg (water compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Ammonium ion (NH4+)19 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate",
+      "aliases": [
+        "Nitrate (NO3) 16 mg (water compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Nitrate (NO3) 16 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate",
+      "aliases": [
+        "Phosphate (PO4-) 259 mg (water compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Phosphate (PO4-) 259 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphate",
+      "aliases": [
+        "Sulphate (SO4²-) 207 mg (water compartment)"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Sulphate (SO4²-) 207 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard duplex",
+      "aliases": [
+        "Cardboard duplex170 kg"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Cardboard packages (production of 167 kg of cardboard packages)\" | Col: \"Inputs\" | Snippet: \"Cardboard duplex170 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glue",
+      "aliases": [
+        "Glue 1.6 kg"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Cardboard packages (production of 167 kg of cardboard packages)\" | Col: \"Inputs\" | Snippet: \"Glue 1.6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste paper",
+      "aliases": [
+        "Waste (paper) 5 kg"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Cardboard packages (production of 167 kg of cardboard packages)\" | Col: \"Specific emissions\" | Snippet: \"Waste (paper) 5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Occupation as rail/road area",
+      "aliases": [
+        "Occupation as rail/road area 0.2 m²/year"
+      ],
+      "locator": "Table 2: CONTINUED | Row: \"Plastic packages (production of 1,000 kg of plastic packages)\" | Col: \"Specific emissions\" | Snippet: \"Occupation as rail/road area 0.2 m²/year\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pasta cardboard packaging",
+      "aliases": [
+        "Pasta cardboard packaging 26 kg"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta packaging (packaging of 1,000 0.5-kg packages of pasta)\" | Col: \"Input\" | Snippet: \"Pasta cardboard packaging 26 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pasta plastic packaging",
+      "aliases": [
+        "Pasta plastic packaging 10.5 kg"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta packaging (packaging of 1,000 0.5-kg packages of pasta)\" | Col: \"Input\" | Snippet: \"Pasta plastic packaging 10.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Salt",
+      "aliases": [
+        "Salt 30 g"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta use (cooking of 0.5 kg of pasta)\" | Col: \"Input\" | Snippet: \"Salt 30 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas for cooking",
+      "aliases": [
+        "Natural gas2.4MJ"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta use (cooking of 0.5 kg of pasta)\" | Col: \"Input\" | Snippet: \"Natural gas2.4MJ Energy for cooking with a gas\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel car transport",
+      "aliases": [
+        "Diesel car 0.175 km"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta use (cooking of 0.5 kg of pasta)\" | Col: \"Input\" | Snippet: \"Diesel car 0.175 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petrol car transport",
+      "aliases": [
+        "Petrol car 0.325 km"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pasta use (cooking of 0.5 kg of pasta)\" | Col: \"Input\" | Snippet: \"Petrol car 0.325 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated cardboard",
+      "aliases": [
+        "Corrugatedcardboard12.45kg"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pallet life cycle\" | Col: \"Input\" | Snippet: \"Corrugatedcardboard12.45kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper ETH",
+      "aliases": [
+        "Paper ETH 66 g"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pallet life cycle\" | Col: \"Input\" | Snippet: \"Paper ETH 66 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PP-oriented film",
+      "aliases": [
+        "PP-oriented film 170 g"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pallet life cycle\" | Col: \"Input\" | Snippet: \"PP-oriented film 170 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Timber",
+      "aliases": [
+        "Timber 25 g"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pallet life cycle\" | Col: \"Input\" | Snippet: \"Timber 25 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fork lift use",
+      "aliases": [
+        "Fork lift5min"
+      ],
+      "locator": "Table 3: INPUTS USED FOR THE DEFINITION OF THE ADDITIONAL UNIT PROCESSES OF THE PASTA LIFE CYCLE | Row: \"Pallet life cycle\" | Col: \"Input\" | Snippet: \"Fork lift5min\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seeds for wheat cultivation",
+      "aliases": [
+        "Seeds"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow into \"Wheat Cultivation\" | Snippet: \"Seeds, K-P-N Fertilizers, Pesticides\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "K-P-N fertilizers",
+      "aliases": [
+        "K-P-N Fertilizers"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: input to \"Wheat Cultivation\" | Snippet: \"K-P-N Fertilizers\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "Pesticides"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: input to \"Wheat Cultivation\" | Snippet: \"Pesticides\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cattle feed",
+      "aliases": [
+        "Cattle Feed Production",
+        "Subproducts"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: box \"Cattle Feed Production\" | Snippet: \"Subproducts\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Compostable fraction",
+      "aliases": [
+        "Compostable Fraction"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow to \"Compost Production\" | Snippet: \"Compostable Fraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cardboard duplex for packages",
+      "aliases": [
+        "Cardboard duplex"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: input to \"Packages Production\" | Snippet: \"Cardboard duplex, Ink, Glue, Water, Polypropylene, Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "Polypropylene"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: input list near \"Packages Production\" | Snippet: \"Polypropylene\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Packages",
+      "aliases": [
+        "Packages"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow from \"Packages Production\" | Snippet: \"Packages\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pallets",
+      "aliases": [
+        "Pallets"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow from \"Packages Production\" to \"Supermarket\" | Snippet: \"Pallets\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wooden fraction of pallet",
+      "aliases": [
+        "Wooden fraction"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow from \"Supermarket\" to \"Incinerator\" | Snippet: \"Wooden fraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Plastic fraction of pallet",
+      "aliases": [
+        "Plastic Fraction"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow from \"Supermarket\" to \"Recycling\" | Snippet: \"Plastic Fraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste fraction",
+      "aliases": [
+        "Waste Fraction"
+      ],
+      "locator": "Figure 1: PASTA LIFE CYCLE MODEL SHOWING ALL THE UNITPROCESSES CONSIDERED IN THE ANALYSIS AND THE MAINFLOWS OF ENERGY AND MATERIAL | Anchor: arrow from \"Use\" to \"Waste scenario\" | Snippet: \"Waste Fraction\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper18/paper.md",
+    "generated_at": "2026-02-07T22:03:46.904955",
+    "cache_path": "outputs/paper18/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

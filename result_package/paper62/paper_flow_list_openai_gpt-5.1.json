@@ -1,0 +1,132 @@
+{
+  "total_flows": 15,
+  "flows": [
+    {
+      "flow_name": "Palm oil",
+      "aliases": [
+        "Palm Oil"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Palm Oil\" | Col: \"Unit per kg PHA\" | Snippet: \"2kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Steam\" (Sterilization section) | Col: \"Unit per kg PHA\" | Snippet: \"0.77 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium sulfate",
+      "aliases": [
+        "Potassium sulfate"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Potassium sulfate\" | Col: \"Unit per kg PHA\" | Snippet: \"0.065 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Sodium hydroxide\" (Fermentation section) | Col: \"Unit per kg PHA\" | Snippet: \"0.57 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "Phosphoric acid"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Phosphoric acid\" | Col: \"Unit per kg PHA\" | Snippet: \"0.94 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urea",
+      "aliases": [
+        "Urea"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Urea\" | Col: \"Unit per kg PHA\" | Snippet: \"0.064 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium chloride",
+      "aliases": [
+        "Calcium chloride"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Calcium chloride\" | Col: \"Unit per kg PHA\" | Snippet: \"0.021kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Water\" (Fermentation section) | Col: \"Unit per kg PHA\" | Snippet: \"0.15m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Electricity\" (Fermentation section) | Col: \"Unit per kg PHA\" | Snippet: \"0.72 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hypochlorite",
+      "aliases": [
+        "Sodium hypochlorite"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Sodium hypochlorite\" | Col: \"Unit per kg PHA\" | Snippet: \"0.13 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 1: Data inventory for PHA production using biological extraction | Row: \"Wastewater\" | Col: \"Unit per kg PHA\" | Snippet: \"1.13 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat"
+      ],
+      "locator": "Figure 1: Flowchart of the biological extraction process | Anchor: input arrow to \"Sterilization of Feedstock\" | Snippet: \"Heat\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals",
+      "aliases": [
+        "Chemicals"
+      ],
+      "locator": "Figure 1: Flowchart of the biological extraction process | Anchor: input arrow to \"PHA production (build-up of biomass and fermentation)\" | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "PHA",
+      "aliases": [
+        "1 kg PHA"
+      ],
+      "locator": "Figure 1: Flowchart of the biological extraction process | Anchor: system output at far right | Snippet: \"1 kg PHA\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sterilized palm oil",
+      "aliases": [
+        "Sterilized Palm oil"
+      ],
+      "locator": "Figure 1: Flowchart of the biological extraction process | Anchor: output arrow from \"Sterilization of Feedstock\" | Snippet: \"Sterilized Palm oil\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper62/paper.md",
+    "generated_at": "2026-03-07T00:52:26.707954",
+    "cache_path": "outputs/paper62/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

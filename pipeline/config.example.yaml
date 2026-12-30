@@ -1,0 +1,102 @@
+# Gemini API
+gemini:
+  auth_mode: "api_key"  # "api_key" or "vertex_ai"
+  api_key: "YOUR_GEMINI_API_KEY"  # https://aistudio.google.com/apikey
+  vertex_ai:
+    project_id: "YOUR_GCP_PROJECT_ID"  # only needed when auth_mode = "vertex_ai"
+    location: "us-central1"
+  model: "gemini-2.5-pro"
+  temperature: 0
+  top_p: 1.0
+  max_output_tokens: 65536
+
+# OpenRouter API
+openrouter:
+  api_key: "YOUR_OPENROUTER_API_KEY"  # https://openrouter.ai/keys
+  base_url: "https://openrouter.ai/api/v1"
+  model: "google/gemini-2.5-pro"
+  temperature: 0
+  top_p: 1.0
+  max_output_tokens: 65536
+
+# OpenAI API
+openai:
+  api_key: "YOUR_OPENAI_API_KEY"  # https://platform.openai.com/api-keys
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-5.1"
+  temperature: 0
+  top_p: 1.0
+  max_tokens: 65536
+
+# Extraction pipeline (Stage 1-4)
+extraction:
+  provider: "openrouter"  # "gemini", "openai", or "openrouter"
+  model: "gemini-2.5-pro"
+  temperature: 0
+  top_p: 1.0
+  max_output_tokens: 65536
+  gemini_api_key: ""  # leave empty to use gemini.api_key
+  openai_api_key: ""  # leave empty to use openai.api_key
+
+# Table organization
+organize:
+  provider: "openrouter"
+  model: "gemini-2.5-pro"
+  temperature: 0
+  top_p: 1.0
+  max_output_tokens: 65536
+
+# Evaluation (Stage 5)
+evaluation:
+  provider: "openai"  # "gemini" or "openai"
+  model: "gpt-5.1"
+  temperature: 0
+  gemini_api_key: ""  # leave empty to use gemini.api_key
+  openai_api_key: ""  # leave empty to use openai.api_key
+  top_p: 1.0
+  max_output_tokens: 65536
+  audit_output_mode: "compact"
+  use_frozen_flow_list: true
+  use_structured_output: true
+
+# Paper flow list
+flow_list:
+  provider: "openai"  # leave empty to follow evaluation.provider
+  model: "gpt-5.1"     # leave empty to follow evaluation.model
+  temperature: 0
+  top_p: 1.0
+  gemini_api_key: ""  # leave empty to use gemini.api_key
+  openai_api_key: ""  # leave empty to use openai.api_key
+  max_output_tokens: 65536
+  use_structured_output: true
+
+# PDF parsing (MinerU)
+mineru:
+  api_key: "YOUR_MINERU_API_KEY"  # https://mineru.net
+  base_url: "https://mineru.net/api/v4/extract"
+  timeout: 300
+
+# Supabase storage (required for Stage 0: used to host PDFs for MinerU)
+supabase:
+  url: "YOUR_SUPABASE_URL"
+  service_key: "YOUR_SUPABASE_SERVICE_KEY"
+  bucket_name: "agent_project"
+  s3_endpoint: "YOUR_SUPABASE_S3_ENDPOINT"
+  s3_access_key: "YOUR_S3_ACCESS_KEY"
+  s3_secret_key: "YOUR_S3_SECRET_KEY"
+  s3_region: "us-east-2"
+
+# Output
+output:
+  default_dir: "outputs"
+  base_path: "."
+  examples_dir: "examples"
+  outputs_dir: "outputs"
+  codes_dir: "codes"
+  save_intermediate: true
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  save_to_file: true
+  log_dir: "logs"

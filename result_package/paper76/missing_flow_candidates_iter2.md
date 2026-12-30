@@ -1,0 +1,6 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| By-product wood | Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary, process diagram, box labeled "By-product" is an input to the "Fine grinding" process. Also supported by Section "Inventory of raw material procurement stage", paragraph 1: "The primary raw material, wood flour, was assumed to be the byproduct of the sawmills as its raw material...". | A1 | 2.94E+00 | kg | Derived by assuming no mass loss during the "Fine grinding" process. The output mass is given in Table 2, row "Wood powder production", column "Numerical value", cell text: "2.94E+00" and column "Unit", cell text: "kg". |
+| steam | Table 1, row "Drying", column "Equipment conditions", cell text: "The heating source is steam with a drying heat efficiency of 50%." | A3 | | | not reported |

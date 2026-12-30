@@ -1,0 +1,530 @@
+{
+  "total_flows": 66,
+  "flows": [
+    {
+      "flow_name": "Acrylonitrile",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Acrylonitrile\" | Col: \"Amount\" | Snippet: \"Acrylonitrile 0.91 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Vinyl acetate",
+      "aliases": [
+        "Vinyl acetate"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Vinyl acetate\" | Col: \"Amount\" | Snippet: \"Vinyl acetate 0.09 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chlorate",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Sodium chlorate\" | Col: \"Amount\" | Snippet: \"Sodium chlorate 0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium metabisulfite",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Sodium metabisulfite\" | Col: \"Amount\" | Snippet: \"Sodium metabisulfite 0.018 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "sulfuric acid"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Sulfuric acid\" | Col: \"Amount\" | Snippet: \"Sulfuric acid 0.0003 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide, 50%",
+      "aliases": [
+        "Sodium hydroxide (50 %)"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Sodium hydroxide (50 %)\" | Col: \"Amount\" | Snippet: \"Sodium hydroxide (50 %) 0.019 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium dioxide",
+      "aliases": [
+        "TiO2",
+        "T2O production"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Titanium dioxide\" | Col: \"Amount\" | Snippet: \"Titanium dioxide 0.0042 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfate",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Sodium sulfate\" | Col: \"Amount\" | Snippet: \"Sodium sulfate 0.007 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitric acid",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Nitric acid\" | Col: \"Amount\" | Snippet: \"Nitric acid 0.0024 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Demineralized water",
+      "aliases": [
+        "Water",
+        "treated water for production process"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Demineralized water\" | Col: \"Amount\" | Snippet: \"Demineralized water 0.144 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Power",
+        "Electrical energy"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Electricity\" | Col: \"Amount\" | Snippet: \"Electricity 1.32 kWh Africa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam Production"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Steam\" | Col: \"Amount\" | Snippet: \"Steam 9.8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylic fiber",
+      "aliases": [
+        "Acrylic Fiber",
+        "End Product (1 Ton Acrylic fiber)"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Acrylic Fiber\" | Col: \"Amount\" | Snippet: \"Acrylic Fiber 1 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste effluent",
+      "aliases": [
+        "Liquid discharge",
+        "liquid waste"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Waste effluent\" | Col: \"Amount\" | Snippet: \"Waste effluent 0.069 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hazardous waste from process",
+      "aliases": [
+        "hazardous wastes",
+        "hazardous waste"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Hazardous waste from process\" | Col: \"Amount\" | Snippet: \"Hazardous waste from process 0.001 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical sludge",
+      "aliases": [],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Chemical sludge\" | Col: \"Amount\" | Snippet: \"Chemical sludge 0.0012 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Reused mixed plastics containers",
+      "aliases": [
+        "Reused mixed plastics containers (non-hazardous solids)"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Reused mixed plastics containers\" | Col: \"Amount\" | Snippet: \"Reused mixed plastics containers 0.001 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled textiles",
+      "aliases": [
+        "Recycled textiles (filter cloth and waste fiber)",
+        "Solid wastes recycling and reuse"
+      ],
+      "locator": "Table 1 Input/output data for acrylic fiber production | Row: \"Recycled textiles\" | Col: \"Amount\" | Snippet: \"Recycled textiles 0.004 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water vapor",
+      "aliases": [
+        "water vapor emissions"
+      ],
+      "locator": "Section 3 Case study | Snippet: \"Nonhazardous wastes include water vapor emissions which are vented to air\" | Extra anchor: \"vented to air\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Non-hazardous solid waste",
+      "aliases": [
+        "non-hazardous solid waste such as papers, empty cans, and filter cloth"
+      ],
+      "locator": "Section 3 Case study | Snippet: \"non-hazardous solid waste such as papers,empty cans,and filter cloth\" | Extra anchor: \"which are reused\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Solid waste fiber",
+      "aliases": [
+        "solid waste fiber which is dissolved and reused in the process"
+      ],
+      "locator": "Section 3 Case study | Snippet: \"solid waste fiber which is dissolved and reused in the process\" | Extra anchor: \"hazardous wastes consist of (a)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chemicals in hazardous waste",
+      "aliases": [
+        "chemicals, collected and disposed of into a landfill for hazardous waste"
+      ],
+      "locator": "Section 3 Case study | Snippet: \"(b) chemicals,collected and disposed of into a landfill for hazardous waste\" | Extra anchor: \"hazardous wastes consist of\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "CO2",
+      "aliases": [
+        "CO2 equivalent",
+        "carbon dioxide"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"CO2\" | Col: \"Amount (kg)\" | Snippet: \"CO2 kg 5.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO",
+      "aliases": [
+        "Coa"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Coa\" | Col: \"Amount (kg)\" | Snippet: \"Coa kg 1.3 × 10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CH4",
+      "aliases": [
+        "CH"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"CH\" | Col: \"Amount (kg)\" | Snippet: \"CH kg 0.260\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "SO2",
+      "aliases": [
+        "SO2 equivalent"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"SO2\" | Col: \"Amount (kg)\" | Snippet: \"SO2 kg 0.013\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NH3",
+      "aliases": [
+        "NHb"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"NHb\" | Col: \"Amount (kg)\" | Snippet: \"NHb kg 3.0×10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NO2 (air emission)",
+      "aliases": [
+        "NO2"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"NO2\" | Col: \"Amount (kg)\" | Snippet: \"NO2 kg 0.007\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium to air",
+      "aliases": [
+        "Cd (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Cd\" under \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"Cd kg 2.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel to air",
+      "aliases": [
+        "Ni (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Ni\" under \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"Ni kg 4.0×10-6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N2O",
+      "aliases": [
+        "NO"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"NO\" | Col: \"Amount (kg)\" | Snippet: \"NO kg 6.0×10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates <10 µm",
+      "aliases": [
+        "Particulates,<10 um"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Particulates,<10 um\" | Col: \"Amount (kg)\" | Snippet: \"0.001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates <2.5 µm",
+      "aliases": [
+        "Particulates,<2.5 um"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Particulates,<2.5 um\" | Col: \"Amount (kg)\" | Snippet: \"3.9×10-4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic to air",
+      "aliases": [
+        "As (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"As\" under \"Minor elements\" in \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"As kg 1.4×10-9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Benzo(a)pyrene to air",
+      "aliases": [
+        "Benzo(a)pyrene"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Benzo(a)pyrene\" | Col: \"Amount (kg)\" | Snippet: \"6.5×10-10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phenol to air",
+      "aliases": [
+        "Phenol"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Phenol\" | Col: \"Amount (kg)\" | Snippet: \"2.8×10-10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc to air",
+      "aliases": [
+        "Zn (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Zn\" under \"Minor elements\" in \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"8.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead to air",
+      "aliases": [
+        "Pb (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Pb\" | Col: \"Amount (kg)\" | Snippet: \"Pb kg 6.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium to air",
+      "aliases": [
+        "Cr (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Cr\" under \"Minor elements\" in \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"Cr kg 5.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper to air",
+      "aliases": [
+        "Cu (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Cu\" under \"Minor elements\" in \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"Cu kg 5.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury to air",
+      "aliases": [
+        "Hg (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Hg\" | Col: \"Amount (kg)\" | Snippet: \"Hg kg 5.3×10-10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium VI to air",
+      "aliases": [
+        "Cr VI (air)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Cr VI\" under \"Emissions to air\" | Col: \"Amount (kg)\" | Snippet: \"Cr VI kg 1.1 ×10-10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic in liquid effluent",
+      "aliases": [
+        "As (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"As\" | Snippet: \"As kg 5.0×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium in liquid effluent",
+      "aliases": [
+        "Cd (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"Cd\" | Snippet: \"Cd kg 4×10-8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium in liquid effluent",
+      "aliases": [
+        "Cr (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"Cr\" | Snippet: \"Cr kg 1×10-15\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc in liquid effluent",
+      "aliases": [
+        "Zn (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"Zn\" | Snippet: \"Zn kg 12.8×10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper in liquid effluent",
+      "aliases": [
+        "Cu (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"Cu\" | Snippet: \"Cu kg 2.0×10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel in liquid effluent",
+      "aliases": [
+        "Ni (liquid effluent)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Major elements\" | Row: \"Ni\" | Snippet: \"Ni kg 4.0×10-5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PAH in liquid effluent",
+      "aliases": [
+        "PAH"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Liquid effluent Minor elements\" | Row: \"PAH\" | Snippet: \"PAH kg 7.9×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium in solid waste",
+      "aliases": [
+        "Cd (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Major elements\" | Row: \"Cd\" | Snippet: \"Cd kg 6×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium in solid waste",
+      "aliases": [
+        "Cr (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Major elements\" | Row: \"Cr\" | Snippet: \"Cr kg 6×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium VI in solid waste",
+      "aliases": [
+        "Cr VI (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Major elements\" | Row: \"Cr VI\" | Snippet: \"Cr VI kg 1×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc in solid waste",
+      "aliases": [
+        "Zn (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Major elements\" | Row: \"Zn\" | Snippet: \"Zn kg 3×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic in solid waste",
+      "aliases": [
+        "As (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Minor elements\" | Row: \"As\" | Snippet: \"As kg 4.5×10-6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper in solid waste",
+      "aliases": [
+        "Cu (solid wastes)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Section: \"Solid wastes Minor elements\" | Row: \"Cu\" | Snippet: \"Cu kg 7.7×10-7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy",
+      "aliases": [
+        "Energy (MJ)",
+        "total energy consumed"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Energy\" under \"Resources consumption\" | Col: \"Amount (kg)\" | Snippet: \"Energy MJ 133\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption",
+      "aliases": [
+        "Water m3.6",
+        "water"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Water\" under \"Resources consumption\" | Col: \"Amount (kg)\" | Snippet: \"Water m 3.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Sodium chloride\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Sodium chloride kg 0.027\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel as raw material",
+      "aliases": [
+        "Ni (major raw materials)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Ni\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Ni kg 0.0004\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium",
+      "aliases": [
+        "Mg"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Mg\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Mg kg 0.0002\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron (major raw materials)"
+      ],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Iron\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Iron kg 0.010\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Crude oil\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Crude oil kg 0.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Natural gas\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Natural gas m 0.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Table 3 Life cycle inventory of acrylic fiber manufacturing | Row: \"Coal\" under \"Major raw materials\" | Col: \"Amount (kg)\" | Snippet: \"Coal kg 0.11\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile production",
+      "aliases": [
+        "Acrylonitrile production"
+      ],
+      "locator": "Figure 2: Impact assessment of acrylic fiber production | Anchor: legend item \"Acrylonitrile production\" | Snippet: \"Acrylonitrile production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vinyl acetate production",
+      "aliases": [
+        "VA production"
+      ],
+      "locator": "Figure 2: Impact assessment of acrylic fiber production | Anchor: legend item \"VA production\" | Snippet: \"VA production\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper45/paper.md",
+    "generated_at": "2026-03-01T13:27:27.142207",
+    "cache_path": "outputs/paper45/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

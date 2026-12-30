@@ -1,0 +1,166 @@
+{
+  "total_flows": 20,
+  "flows": [
+    {
+      "flow_name": "Wood fibre",
+      "aliases": [
+        "Wood fibre (with 5-8 % moisture content)",
+        "Cellulose fibres from MDF Processing (30%)",
+        "Wood fibre (MDF)"
+      ],
+      "locator": "Table 3 LCI flows for the manufacture of the two biocomposite formulations | Row: \"Wood fibre (with 5-8 % moisture content)\" | Col: \"Unit\" / \"Formulation 1\" | Snippet: \"Wood fibre (with 5-8 % moisture content) – kg – 0.30\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polylactic acid",
+      "aliases": [
+        "PLA",
+        "Polylactic acid (PLA)"
+      ],
+      "locator": "Table 3 LCI flows for the manufacture of the two biocomposite formulations | Row: \"PLA\" | Col: \"Unit\" / \"Formulation 1\" | Snippet: \"PLA – kg – 0.35\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermoplastic starch",
+      "aliases": [
+        "TPS",
+        "Thermoplastic starch"
+      ],
+      "locator": "Table 3 LCI flows for the manufacture of the two biocomposite formulations | Row: \"TPS\" | Col: \"Unit\" / \"Formulation 1\" | Snippet: \"TPS – kg – 0.35\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Maize starch",
+      "aliases": [],
+      "locator": "Table 2 Secondary LCI data sources | Row: \"TPS – Maize starch\" | Col: \"Input/process\" / \"Data sources\" | Snippet: \"TPS Maize starch\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerin",
+      "aliases": [],
+      "locator": "Table 2 Secondary LCI data sources | Row: \"Glycerin\" | Col: \"Input/process\" | Snippet: \"Glycerin – US-EI\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity—input processing",
+        "Electricity— biocomposite manufacture",
+        "Electricity, Quebec grid"
+      ],
+      "locator": "Table 3 LCI flows for the manufacture of the two biocomposite formulations | Rows under \"Electricity\" (MDF fibre preparation, Fibre granulation, Drying, Compounding, Grinding, Drying, Injection molding) | Snippet: \"Electricity – Raw material processing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy resources",
+      "aliases": [
+        "Energy Resources (electricity, natural gas etc.)"
+      ],
+      "locator": "Figure 1: System boundary for formulation 1 | Anchor: left-hand box label | Snippet: \"Energy Resources (electricity, natural gas etc.)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Figure 1: System boundary for formulation 1 | Anchor: left-hand box label | Snippet: \"Energy Resources (electricity, natural gas etc.)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Waste (defective product)"
+      ],
+      "locator": "Table 3 LCI flows for the manufacture of the two biocomposite formulations | Row: \"Solid waste\" | Col: \"Unit\" / \"Formulation 1\" | Snippet: \"Solid waste – kg – 0.02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfilling",
+      "aliases": [],
+      "locator": "Table 2 Secondary LCI data sources | Row: \"Landfilling\" | Col: \"Input/process\" | Snippet: \"Landfilling – US-EI\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Material transport",
+      "aliases": [
+        "Material transport (diesel combination trucks)"
+      ],
+      "locator": "Table 2 Secondary LCI data sources | Row: \"Material transport\" | Col: \"Input/process\" | Snippet: \"Material transport – North American truck transport data\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport, diesel",
+      "aliases": [
+        "Diesel combination trucks"
+      ],
+      "locator": "Heading: \"3.1 Inventory analysis\" | Snippet: \"Diesel combination trucks were the mode of transport used\" | Extra anchor: \"bulk transport of materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood fibre transport",
+      "aliases": [
+        "Wood fibre (MDF) transport"
+      ],
+      "locator": "Table 4 Raw material and waste transportation distances | Row: \"Wood fibre (MDF)\" | Col: \"Distance\" | Snippet: \"Wood fibre (MDF) – km – 260\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PLA transport",
+      "aliases": [],
+      "locator": "Table 4 Raw material and waste transportation distances | Row: \"PLA\" | Col: \"Distance\" | Snippet: \"PLA – km – 2,100\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Maize starch transport",
+      "aliases": [],
+      "locator": "Table 4 Raw material and waste transportation distances | Row: \"Maize starch\" | Col: \"Distance\" | Snippet: \"Maize starch – km – 10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerin transport",
+      "aliases": [],
+      "locator": "Table 4 Raw material and waste transportation distances | Row: \"Glycerin\" | Col: \"Distance\" | Snippet: \"Glycerin – km – 10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste transport to landfill",
+      "aliases": [
+        "Waste (defective product) transport"
+      ],
+      "locator": "Table 4 Raw material and waste transportation distances | Row: \"Waste (defective product)\" | Col: \"Distance\" | Snippet: \"Waste (defective product) – km – 32\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, fossil",
+      "aliases": [
+        "CO2 emissions",
+        "kg CO2 eq"
+      ],
+      "locator": "Table 5 Results of contribution analysis performed for biocomposite formulation 1 | Row: \"Global warming\" | Col: \"Unit\" | Snippet: \"kg CO2 eq\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane, fossil",
+      "aliases": [
+        "methane emissions from decaying biocomposite manufacturing waste"
+      ],
+      "locator": "Heading: \"2.1.6 Background data sources for energy and ancillary material inputs\" | Snippet: \"estimate the potential greenhouse gas (GHG) emissions (carbon dioxide and methane) from decaying biocomposite manufacturing waste in landfills\" | Extra anchor: \"Skog (2008), about 23 % of solid wood decomposes in landfills\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Volatile organic compounds",
+      "aliases": [
+        "VOC emissions",
+        "process emissions (VoC)"
+      ],
+      "locator": "Heading: \"4.3 Uncertainty surrounding missing data and scale of manufacture\" | Snippet: \"processing emissions (i.e. volatile organic compounds or VOCs) from biocomposite manufacture\" | Extra anchor: \"VOC emissions from PLA manufacturing\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper65/paper.md",
+    "generated_at": "2026-03-07T00:55:03.403804",
+    "cache_path": "outputs/paper65/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cloth bag'",
+      "issue": "The reusable cloth bag used during draining of the soaked substrate is listed in the frozen flow list but does not appear as a separate flow in any extracted table.",
+      "paper_locator": "Section 2.2 Description of the technology | Snippet: 'manually draining the excess water by placing the wet material into a cloth bag, which can be reused as many times as needed (S4)'",
+      "suggested_fix": "Add a Product Stage row for the cloth bag (likely A3 as a reusable ancillary item, or explicitly note its cut-off if intentionally excluded) and document that its production was excluded per Section 2.1 if that is the case."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Rye grains'",
+      "issue": "Rye grains used to grow the mycelium in the pre-culture stage are mentioned as an important agricultural driver in the comparison section but are not represented as a distinct flow in the extracted tables (only the inoculated grain spawn is).",
+      "paper_locator": "Section 3.2 Comparison with traditional technologies | Snippet: 'the rye grains used to grow the mycelium in the pre-culture stage'",
+      "suggested_fix": "Add a Product Stage flow for rye grains used in the pre-culture (likely A1 raw material) with appropriate evidence from the LCI in SI, or clarify in a note that this contribution is aggregated within the 'Mycelium-inoculated rye grain' dataset."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plastic moulds'",
+      "issue": "Low-quality plastic moulds (lab-scale) that can be reused four times are described in the industrial scale-up section but are not listed as a separate flow in the extracted tables; only PVC/PE foil and a generic 'Mould (lab scale)' component are present.",
+      "paper_locator": "Section 2.3.2 Industrial scale-up: scenarios | Snippet: 'Instead of low-quality plastic moulds which could only be reused four times, we assumed the use of glass fibre-reinforced plastic moulds...'",
+      "suggested_fix": "Add a Product Stage row for 'Plastic moulds' (lab-scale, limited reuse) or explicitly link the existing 'Mould (lab scale)' row’s evidence to this text so that the frozen-list flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plastic bags'",
+      "issue": "Laboratory plastic bags are explicitly mentioned as modelled LCI items but do not appear as a separate flow in the extracted Product Stage table.",
+      "paper_locator": "Section 2.3.1 Lab-scale production | Snippet: 'laboratory material such as plastic bags and gloves were modelled'",
+      "suggested_fix": "Add a Product Stage A3 row for 'Plastic bags' with quantity and evidence from the SI, or clarify if they are intentionally aggregated into another plastic/ethylene flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wooden pallets'",
+      "issue": "Wooden pallets used for transport are in the frozen list but only 'Wooden pallets' as an A4 flow is present without explicit linkage to biogenic carbon treatment; however, for coverage they are present, so no issue. (Note: this entry is not needed—remove if keeping strict per-flow rule.)",
+      "paper_locator": "Section 2.3.3 Further processing, transport and installation | Snippet: 'Wooden pallets were assumed to be used to transport the blocks'",
+      "suggested_fix": "No change needed for coverage; ensure linkage to biogenic carbon treatment in A4–A5 if desired."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Plastic wrapping'",
+      "issue": "Plastic wrapping of pallets is mentioned qualitatively but appears only as 'Plastic wrapping for pallets' without explicit connection to the frozen-list alias 'wrapped in plastic'; coverage is effectively satisfied. (This row can be omitted as a critique if strict interpretation is applied.)",
+      "paper_locator": "Section 2.3.3 Further processing, transport and installation | Snippet: 'the loaded pellets would be wrapped in plastic to prevent their possible degradation'",
+      "suggested_fix": "Ensure the existing A4 'Plastic wrapping for pallets' row explicitly cites this sentence as evidence so the mapping to the frozen-list flow is unambiguous."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport, lorry'",
+      "issue": "Transport by lorry is represented generically as 'Transport to construction site' and 'Transport to waste processing facility', but there is no explicit flow named 'Transport, lorry' or equivalent vehicle type as in the frozen list.",
+      "paper_locator": "Section 2.3.3 Further processing, transport and installation | Snippet: 'an average transport distance of 150 km was considered'",
+      "suggested_fix": "Clarify in the A4 and C2 transport rows that the transport mode is lorry (as per the modelling in SI) so that they clearly cover the 'Transport, lorry' frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mycelium-based composite block'",
+      "issue": "The functional unit flow 'Mycelium-based composite block' (10×10×10 cm, 0.212 kg) is not explicitly listed as a product output in any stage table.",
+      "paper_locator": "Section 2.1 Goal and scope definition | Snippet: 'one 10 × 10 × 10-cm block of insulation material... equivalent to 0.212 kg of mycelium-based material'",
+      "suggested_fix": "Add a Product Stage output flow for 'Mycelium-based composite block' with 0.212 kg per FU, referencing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mycelium-based composite insulation, per square metre'",
+      "issue": "The second functional unit (11 kg MBC per m² with R=1 m²K/W) is not represented as a separate output flow in the extracted tables.",
+      "paper_locator": "Section 2.1 Goal and scope definition | Snippet: 'A mass of insulation material for an area of 1 m2 which has a thermal resistance value of 1 m2 K/W... is equivalent to 11 kg of MBC material'",
+      "suggested_fix": "Add an additional output flow under Product Stage or a separate FU table for 'Mycelium-based composite insulation, per square metre' with 11 kg MBC, citing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mycelium respiration CO2 emissions'",
+      "issue": "Metabolic biogenic CO2 emissions during growth are conceptually represented as 'CO2, biogenic (metabolic emission)' in A1–A3, but the flow name does not clearly match the frozen-list wording and could be overlooked.",
+      "paper_locator": "Section 2.4 Biogenic carbon | Snippet: 'The CO2 emissions occurring due to the biological respiration process of the mycelium in A1-A3... Those metabolic biogenic CO2 emissions are booked out of the system'",
+      "suggested_fix": "Rename or alias the existing A1–A3 biogenic emission row to 'Mycelium respiration CO2 emissions' and explicitly reference Section 2.4 to ensure clear coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biogenic CO2 from incineration of mycelium-based composites'",
+      "issue": "Biogenic CO2 from incineration appears in A5 and C1 rows, but there is no single generic flow matching the frozen-list name; coverage is split and may be ambiguous.",
+      "paper_locator": "Section 2.4 Biogenic carbon | Snippet: 'This installation waste is assumed to be incinerated, thus emitting biogenic CO2 to the atmosphere' and '10% of the biogenic carbon content in the block is emitted to the atmosphere as biogenic CO2 in C1'",
+      "suggested_fix": "Ensure that both A5 and C1 CO2 biogenic emission rows include the alias 'Biogenic CO2 from incineration of mycelium-based composites' so that the frozen-list flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Thermal energy from incineration of mycelium-based composites'",
+      "issue": "The benefit from thermal energy at incineration is represented as 'Avoided district heating (Incineration Scenario)' in Module D, but the flow name does not explicitly mention thermal energy from incineration as in the frozen list.",
+      "paper_locator": "Section 2.3.5 End of life and module D | Snippet: 'we assumed that the MBCs would have an upper calorific value of 17.3 MJ/kg... and that average emissions from district heating would be avoided through their incineration'",
+      "suggested_fix": "Clarify in the D-stage row name or notes that the avoided district heating is due to 'Thermal energy from incineration of mycelium-based composites', explicitly citing the 17.3 MJ/kg assumption."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Beech sawdust (Fagus sylvatica)'",
+      "issue": "Quantity and unit are left as 'not reported', although the mass of substrate per 10×10×10 cm block is available in the LCI (SI) and the biogenic carbon calculation in Section 2.4 implies a definite mass per block.",
+      "paper_locator": "Section 2.4 Biogenic carbon | Snippet: 'This C-factor wood is multiplied by the used substrate mass and the factor 3.67, which results in the biogenic CO2 sequestered in the block'",
+      "suggested_fix": "Populate the quantity and unit for beech sawdust per functional unit using the LCI values from the SI, and reference the specific SI table along with Section 2.4."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of wood-based products'",
+      "issue": "The quantity is given as '100 km' without specifying the transported mass or functional unit basis, which can be misleading as a complete transport inventory entry.",
+      "paper_locator": "Section 2.3.1 Lab-scale production | Snippet: 'For the wood-based products constituting the substrate (sawdust), an average 100-km transportation distance was considered'",
+      "suggested_fix": "Clarify the transport quantity as '100 km per FU for sawdust mass X kg' or provide tonne-km if available from the SI, citing the relevant LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of mycelium-inoculated rye grain'",
+      "issue": "Similar to sawdust transport, only the distance (70 km) is reported without the associated mass or tonne-km, which under-specifies the transport flow.",
+      "paper_locator": "Section 2.3.1 Lab-scale production | Snippet: 'the mycelium-inoculated rye grain was directly bought from a local provider situated 70-km away from Graz'",
+      "suggested_fix": "Add the transported mass per FU and, if possible, convert to tonne-km, referencing the SI LCI table for the rye grain."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water (for industrial autoclave)'",
+      "issue": "The unit is given as 'kg/cycle' without linking to the number of cycles per FU, so the effective water use per block is not derivable from the table alone.",
+      "paper_locator": "Section 2.3.2 Industrial scale-up: scenarios | Snippet: 'We also included additional water inputs of 600 kg/cycle, as specified in the technical data'",
+      "suggested_fix": "Either convert 600 kg/cycle to a per-block quantity using the assumed autoclave loading (e.g., 80% capacity and number of blocks per cycle) or explicitly state the number of blocks per cycle in the evidence field."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Ethylene'",
+      "issue": "The quantity and unit fields are blank, although Figure 6 and Section 3.1.1 indicate that ethylene contributes 27% of lab-scale GHG emissions and is clearly quantified in the underlying LCI.",
+      "paper_locator": "Section 3.1.1 Lab scale and industrial scale: cradle-to-gate | Snippet: 'The remaining emissions mostly come from the ethylene (27%) and its disposal (19%)' and Figure 6",
+      "suggested_fix": "Fill in the ethylene mass per FU (and associated waste) from the SI LCI tables, and reference those tables along with Section 3.1.1/Figure 6."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Material loss from sawing'",
+      "issue": "The 5% material loss is correctly reported, but the table does not indicate whether this percentage is applied to the 11 kg/m² FU or the 0.212 kg block FU, which may cause ambiguity.",
+      "paper_locator": "Section 2.3.3 Further processing, transport and installation | Snippet: 'a material loss of 5% was assumed on site from sawing the blocks'",
+      "suggested_fix": "Specify in the unit or notes that 5% refers to the installed MBC mass per chosen functional unit (block or m²), and, if possible, provide the corresponding absolute mass loss."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Material loss from deconstruction'",
+      "issue": "The 10% loss is correctly captured, but again the reference mass (per block or per m²) is not specified, limiting quantitative usability.",
+      "paper_locator": "Section 2.3.5 End of life and module D | Snippet: 'a material loss of 10% was considered'",
+      "suggested_fix": "Clarify the reference mass for the 10% loss (e.g., of total installed MBC mass per FU) and, if available, provide the corresponding mass in kg."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Rapeseed oil'",
+      "issue": "Rapeseed oil is assigned to A3 (Product Stage), but the text places this coating in 'Further processing, transport and installation', which in EN 15804 corresponds more closely to A5 (installation) or possibly B-stage if applied in use.",
+      "paper_locator": "Section 2.3.3 Further processing, transport and installation | Snippet: 'For this work, a coating from rapeseed oil was used as a proxy for linseed oil'",
+      "suggested_fix": "Reconsider the module assignment: if the coating is applied on-site as part of installation, move this flow to A5; if it is factory-applied before the product leaves the gate, keep it in A3 but justify explicitly with a citation."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Polyethylene waste'",
+      "issue": "Polyethylene waste is assigned to aggregated A1–A3, but the text and Figure 6 suggest that waste polyethylene arises from packaging and mould-related waste during manufacturing; assigning it to A3 alone might be more precise, though A1–A3 is acceptable as an aggregate.",
+      "paper_locator": "Section 3.1.1 Lab scale and industrial scale: cradle-to-gate | Snippet: 'Ethylene and waste polyethylene are only responsible for 7% and 5% of the emissions, respectively' and Figure 6",
+      "suggested_fix": "Either keep the aggregated A1–A3 assignment but note explicitly that the source does not separate modules, or, if the SI clarifies that waste treatment is on-site, reassign to A3 in line with the taxonomy rule for factory waste."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Passive solar heating'",
+      "issue": "The flow 'Passive solar heating' is justified only by a general reference to Section 2.2 and Figure 3; there is no explicit quantitative evidence or clear LCI reference, making it hard to verify.",
+      "paper_locator": "Section 2.2 Description of the technology | Snippet: 'Currently, passive solar heating is being used for this step' and Figure 3: 'Drying LAB: passive solar heating'",
+      "suggested_fix": "Clarify in the evidence field that no quantitative energy input is modelled (passive process) and explicitly state that this is a qualitative flow with zero or negligible energy, or remove it from the quantitative LCI table and document it in narrative form only."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Mould (lab scale)'",
+      "issue": "The component-level 'Mould (lab scale)' row cites Figure 2 item M2 and Section 2.3.2, but there is no direct LCI table reference or quantity, making it difficult to trace how this component is quantified separately from its material (PVC/PE foil).",
+      "paper_locator": "Figure 2: Mycelium-based composite production process diagram | Anchor: 'M2' mould; Section 2.3.2 Industrial scale-up: 'low-quality plastic moulds which could only be reused four times'",
+      "suggested_fix": "Add a reference to the specific SI LCI table where the mass and reuse rate of the lab-scale mould are quantified, and clarify how this component-level flow relates to the PVC/PE foil material flow to avoid double counting."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond System Boundary | Flow Name='Grinding of waste MBC (Recycling Scenario)'",
+      "issue": "The D-stage grinding flow has no quantity and only a generic reference to Section 2.3.5; without a pointer to the SI or a process parameter (e.g., kWh/kg), it is not verifiable.",
+      "paper_locator": "Section 2.3.5 End of life and module D | Snippet: 'In module D, we accounted for grinding the waste mycelium block'",
+      "suggested_fix": "Include the specific grinding energy per kg (from SI) and cite the exact SI table or figure where this value is given so that reviewers can reproduce the modelling."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond System Boundary | Flow Name='CO2, biogenic (re-entry into subsequent system, Recycling Scenario)'",
+      "issue": "The evidence field paraphrases Section 2.4 but does not specify the amount of CO2 or how it is calculated from the C-factor, making it hard to reconstruct the credit.",
+      "paper_locator": "Section 2.4 Biogenic carbon | Snippet: 'The remaining biogenic carbon for recycling is thus once again booked into module D as biogenic CO2 with the factor of “−1”'",
+      "suggested_fix": "Add the calculated mass of biogenic CO2 credited per FU (using the C-factor and 70% recycled fraction) and reference the intermediate calculation steps or SI table where this is documented."
+    }
+  ],
+  "notes": "Overall, the extracted tables align well with the paper’s flows and stage logic. No flows appear to be fabricated; most issues concern partial coverage of the frozen list (especially functional-unit outputs and some lab consumables) and missing quantitative detail that is available in the SI but not carried into the table. Module assignments are generally consistent with EN 15804 and the provided taxonomy, with only minor arguable cases (e.g., rapeseed oil coating).",
+  "metadata": {
+    "paper_name": "paper84",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper84/refined_tables.md",
+    "paper_md_path": "outputs/paper84/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 145106,
+    "response_length": 18020,
+    "images_count": 8,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper84/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 25
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "total_flows": 43,
+  "flows": [
+    {
+      "flow_name": "Land surface",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Land surface\" | Col: \"Parameter\" / \"Unit\" | Snippet: \"Land surface\" \"ha\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seeding rate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Seeding rate\" | Col: \"Parameter\" | Snippet: \"Seeding rate\" \"kg/ha\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Field operations",
+      "aliases": [
+        "Field operations (tillage, plowing, sowing, fertilizing, plant protection application, hoeing, manure distribution, and harvesting)"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Field operations (tillage, plowing, sowing, fertilizing, plant protection application, hoeing, manure distribution,and harvesting)\" | Col: \"Parameter\" | Snippet: \"Field operations (tillage, plowing, sowing, fertilizing, plant protection application, hoeing, manure distribution,and harvesting)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer, inorganic",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Nitrogen fertilizer, inorganic\" | Col: \"Parameter\" | Snippet: \"Nitrogen fertilizer, inorganic\" \"kg N\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer, digestate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Nitrogen fertilizer, digestate\" | Col: \"Parameter\" | Snippet: \"Nitrogen fertilizer, digestate\" \"kgN\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus fertilizer",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Phosphorus fertilizer\" | Col: \"Parameter\" | Snippet: \"Phosphorus fertilizer\" \"kg P2O5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus fertilizer, digestate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Phosphorus fertilizer,digestate\" | Col: \"Parameter\" | Snippet: \"Phosphorus fertilizer,digestate\" \"kgP\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium fertilizer",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Potassium fertilizer\" | Col: \"Parameter\" | Snippet: \"Potassium fertilizer\" \"kg K2O\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid digestate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Solid digestate\" | Col: \"Parameter\" | Snippet: \"Solid digestate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquid digestate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Liquid digestate\" | Col: \"Parameter\" | Snippet: \"Liquid digestate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium nitrate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Calcium nitrate\" | Col: \"Parameter\" | Snippet: \"Calcium nitrate\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper sulfate",
+      "aliases": [
+        "Copper sulfate Zinc oxide"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Copper sulfate Zinc oxide\" | Col: first \"kg\" column | Snippet: \"Copper sulfate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc oxide",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Copper sulfate Zinc oxide\" | Col: second \"kg\" column | Snippet: \"Zinc oxide\" \"0.0033\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfyl urea",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Sulfyl urea\" | Col: \"Parameter\" | Snippet: \"Sulfyl urea\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrethroid",
+      "aliases": [
+        "Pyrethroid Thiocarbamate"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Pyrethroid Thiocarbamate\" | Col: first \"kg\" column | Snippet: \"Pyrethroid\" \"0.0025\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thiocarbamate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Pyrethroid Thiocarbamate\" | Col: second \"kg\" column | Snippet: \"Thiocarbamate\" \"0.14\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pendimethalin",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Pendimethalin\" | Col: \"Parameter\" | Snippet: \"Pendimethalin\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aclonifen",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Aclonifen\" | Col: \"Parameter\" | Snippet: \"Aclonifen\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Benzothiodiazole",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Benzothiodiazole\" | Col: \"Parameter\" | Snippet: \"Benzothiodiazole\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phenoxy compound",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Phenoxy compound\" | Col: \"Parameter\" | Snippet: \"Phenoxy compound\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glyphosate",
+      "aliases": [
+        "Gylphosate"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Gylphosate\" | Col: \"Parameter\" | Snippet: \"Gylphosate\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Spinosad",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Spinosad Mineral oil\" | Col: first \"kg\" column | Snippet: \"Spinosad\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mineral oil",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Spinosad Mineral oil\" | Col: second \"kg\" column | Snippet: \"Mineral oil\" \"0.001\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NH3-N to air",
+      "aliases": [
+        "NH3-N-air"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"NH3-N-air\" | Col: \"Parameter\" | Snippet: \"NH3-N-air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N2O to air",
+      "aliases": [
+        "N2O-air"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"N2O-air\" | Col: \"Parameter\" | Snippet: \"N2O-air\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NO to air",
+      "aliases": [
+        "NO-air"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"NO-air\" | Col: \"Parameter\" | Snippet: \"NO-air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NO3 to groundwater",
+      "aliases": [
+        "NO3-ground water"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"NO3-ground water\" | Col: \"Parameter\" | Snippet: \"NO3-ground water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus leaching to groundwater",
+      "aliases": [
+        "P leaching-ground water"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"P leaching-ground water\" | Col: \"Parameter\" | Snippet: \"P leaching-ground water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Indirect N2O from NH3-N to air",
+      "aliases": [
+        "Indirect emissions N2O-NH3-N-air"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"Indirect emissions N2O-NH3-N-air\" | Col: \"Parameter\" | Snippet: \"Indirect emissions N2O-NH3-N-air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Indirect N2O from NO3-N to air",
+      "aliases": [
+        "N2O-NO3-N-air"
+      ],
+      "locator": "Table 1. Life cycle inventory for the cultivation phase of the two cultivation systems expressed per tonne of fresh peas. | Row: \"N2O-NO3-N-air\" | Col: \"Parameter\" | Snippet: \"N2O-NO3-N-air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fresh peas",
+      "aliases": [
+        "Fresh peas (from the farm)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Fresh peas (from the farm)\" | Col: \"Parameter\" | Snippet: \"Fresh peas (from the farm)\" \"kg\" \"1.18\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, farm to factory",
+      "aliases": [
+        "Transport (farm to factory)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Transport (farm to factory)\" | Col: \"Parameter\" | Snippet: \"Transport (farm to factory)\" \"kg-km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, grid",
+      "aliases": [
+        "Electricity (grid)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Electricity (grid)\" | Col: \"Parameter\" | Snippet: \"Electricity (grid)\" \"kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, co-generator",
+      "aliases": [
+        "Electricity (co-generator)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Electricity (co-generator)\" | Col: \"Parameter\" | Snippet: \"Electricity (co-generator)\" \"kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Natural gas\" | Col: \"Parameter\" | Snippet: \"Natural gas\" \"MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Water\" | Col: \"Parameter\" | Snippet: \"Water\" \"kg\" \"17.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refrigerant, ammonia",
+      "aliases": [
+        "Refrigerant (NH3)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Refrigerant (NH3)\" | Col: \"Parameter\" | Snippet: \"Refrigerant (NH3)\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic packaging, low density polyethylene",
+      "aliases": [
+        "Plastic packaging (LDPE)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Plastic packaging (LDPE)\" | Col: \"Parameter\" | Snippet: \"Plastic packaging (LDPE)\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic bin, polypropylene",
+      "aliases": [
+        "Plastic bin (polypropylene)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Plastic bin (polypropylene)\" | Col: \"Parameter\" | Snippet: \"Plastic bin (polypropylene)\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Corrugated board box",
+      "aliases": [],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Corrugated board box\" | Col: \"Parameter\" | Snippet: \"Corrugated board box\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pallet",
+      "aliases": [],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Pallet\" | Col: \"Parameter\" | Snippet: \"Pallet\" \"p\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron mesh cage",
+      "aliases": [],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row: \"Iron mesh cage\" | Col: \"Parameter\" | Snippet: \"Iron mesh cage\" \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refrigerant emission, ammonia",
+      "aliases": [
+        "Refrigerant (NH3)"
+      ],
+      "locator": "Table 2. Reference flow of raw materials used to produce 1 kg of frozen peas at the processing facility. | Row group: under \"Emissions\" with row \"Refrigerant (NH3)\" | Col: \"Quantity\" | Snippet: \"Emissions\" \"Refrigerant (NH3)\" \"3.28×10-6\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper82/paper.md",
+    "generated_at": "2026-03-07T01:18:05.300447",
+    "cache_path": "outputs/paper82/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

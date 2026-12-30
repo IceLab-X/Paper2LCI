@@ -1,0 +1,13 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Heat | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, process box "Deproteination", input arrow labeled "Sodium hydroxide and heat" | A1-A3 | | | not reported |
+| Green liquor | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, process box "Digester", output arrow cluster text: "Wastewater, green liquor, limestone residue, digester sludge, air emissions, etc." | A1-A3 | | | not reported |
+| Limestone residue (from Digester) | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, process box "Digester", output arrow cluster text: "Wastewater, green liquor, limestone residue, digester sludge, air emissions, etc." | A1-A3 | | | not reported |
+| Digester sludge | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, process box "Digester", output arrow cluster text: "Wastewater, green liquor, limestone residue, digester sludge, air emissions, etc." | A1-A3 | | | not reported |
+| Air emissions (from Digester) | Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment, process box "Digester", output arrow cluster text: "Wastewater, green liquor, limestone residue, digester sludge, air emissions, etc.". Note: This is a general category, possibly partially covered by "Ammonia (from pulping)". | A1-A3 | | | not reported |
+| excess lignin | Section 2.2, paragraph 3: "The kraft/sulfate pulp was bleached and washed to remove excess lignin." | A1-A3 | | | not reported |
+| sodium sulfide | Section 2.3, paragraph 2: "The softwood chips are digested in sodium sulfide and sodium hydroxide aqueous solution to produce kraft pulp.". Note: Figure 1 and Preliminary Tables list "sodium sulfite". | A1-A3 | | | not reported |
+| black liquor | Section 2.4, paragraph 2: "The kraft pulping process includes a recovery process to treat the black liquor and to recover chemicals." | A1-A3 | | | not reported |
+| smelt | Section 2.4, paragraph 2: "About $2 0 \%$ of nitrogen exits the recovery process in the smelt." | A1-A3 | | | not reported |

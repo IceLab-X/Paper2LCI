@@ -1,0 +1,566 @@
+{
+  "total_flows": 72,
+  "flows": [
+    {
+      "flow_name": "Rapeseed oil",
+      "aliases": [
+        "Rapeseed oil (from SS1)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Rapeseed oil (from SS1)\" | Col: \"Materials SS2.2\" | Snippet: \"Rapeseed oil (from SS1) 1.02 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide (SS2.2)",
+        "Sodium hydroxide (SS2.3)",
+        "Sodium hydroxide (SS2.4)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Sodium hydroxide\" | Col: \"SS2.2\" | Snippet: \"Sodium hydroxide 1.91 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Phosphoric acid\" | Col: \"SS2.2\" | Snippet: \"Phosphoric acid 1.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bentonite",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Bentonite\" | Col: \"SS2.2\" | Snippet: \"Bentonite 0.80 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Citric acid\" | Col: \"SS2.2\" | Snippet: \"Citric acid 0.42 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica gel",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Silica gel\" | Col: \"SS2.2\" | Snippet: \"Silica gel 2.50 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam (from SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Steam (from SS2.6)\" | Col: \"SS2.2\" | Snippet: \"Steam (from SS2.6) 194.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Natural gas\" | Col: \"SS2.2\" | Snippet: \"Natural gas 0.58 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Tap water\" | Col: \"SS2.2\" | Snippet: \"Tap water 160.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Deionized water",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Deionized water\" | Col: \"SS2.2\" | Snippet: \"Deionized water 8.30 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methanol",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Methanol\" | Col: \"SS2.3\" | Snippet: \"Methanol 98.3 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Sulfuric acid\" | Col: \"SS2.3\" | Snippet: \"Sulfuric acid 0.30 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorhydric acid",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Chlorhydric acid\" | Col: \"SS2.3\" | Snippet: \"Chlorhydric acid 13.24 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen (SS2.1)",
+        "Nitrogen (SS2.3)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Nitrogen\" | Col: \"SS2.1\" | Snippet: \"Nitrogen 0.77 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ureum",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Ureum\" | Col: \"SS2.4\" | Snippet: \"Ureum 0.23 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coagulant",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Coagulant\" | Col: \"SS2.4\" | Snippet: \"Coagulant 0.56 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone cyanohydrin",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Acetone cyanohydrin\" | Col: \"SS2.5\" | Snippet: \"Acetone cyanohydrin 0.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Helium",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Helium\" | Col: \"SS2.5\" | Snippet: \"Helium 0.047 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heptane",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Heptane\" | Col: \"SS2.5\" | Snippet: \"Heptane 0.008 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ultrapure water",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Ultrapure water\" | Col: \"SS2.5\" | Snippet: \"Ultrapure water 0.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging materials",
+      "aliases": [
+        "Packaging materials SS2.6"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Packaging materials SS2.6\" | Col: \"Inputs from technosphere\" | Snippet: \"Packaging materials SS2.6 0.122 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Sodium chloride\" | Col: \"SS2.6\" | Snippet: \"Sodium chloride 0.037 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (SS2.1)",
+        "Electricity (SS2.2)",
+        "Electricity (SS2.3)",
+        "Electricity (SS2.4)",
+        "Electricity (SS2.5)",
+        "Electricity (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Electricity (SS2.1)\" | Col: \"Energy\" | Snippet: \"Electricity (SS2.1) 50 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport, 16-32 t",
+      "aliases": [
+        "Truck 16-32 t (SS2.1)",
+        "Truck 16-32 t (SS2.2)",
+        "Truck 16-32 t (SS2.3)",
+        "Truck 16-32 t (SS2.4)",
+        "Truck 16-32 t (SS2.5)",
+        "Truck 16-32 t (SS2.6)",
+        "Truck 16-32 t (SS2.7)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Truck 16-32 t (SS2.1)\" | Col: \"Transport\" | Snippet: \"Truck 16-32 t (SS2.1) 222.5 kg km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transoceanic tanker transport",
+      "aliases": [
+        "Transoceanic tanker (SS2.2)",
+        "Transoceanic tanker (SS2.3)",
+        "Transoceanic tanker (SS2.7)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Transoceanic tanker (SS2.2)\" | Col: \"Transport\" | Snippet: \"Transoceanic tanker (SS2.2) 5,151 t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transoceanic freight ship transport",
+      "aliases": [
+        "Transoceanic freight ship (SS2.7)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Transoceanic freight ship (SS2.7)\" | Col: \"Transport\" | Snippet: \"Transoceanic freight ship (SS2.7) 14.0 t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biodiesel",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Biodiesel\" | Col: \"Product\" | Snippet: \"Biodiesel 1 t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerine",
+      "aliases": [
+        "Glycerine (coproduct)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Glycerine\" | Col: \"Coproducts\" | Snippet: \"Glycerine 110 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gums",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Gums\" | Col: \"Coproducts\" | Snippet: \"Gums 20 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen emission to air",
+      "aliases": [
+        "Nitrogen (SS2.1) air emission"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Nitrogen (SS2.1)\" | Col: \"Air emissions\" | Snippet: \"Nitrogen (SS2.1) 0.77 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide emission to air",
+      "aliases": [
+        "Carbon dioxide (SS2.2)",
+        "Carbon dioxide (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Carbon dioxide (SS2.2)\" | Col: \"Air emissions\" | Snippet: \"Carbon dioxide (SS2.2) 13.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen emission to air",
+      "aliases": [
+        "Oxygen (SS2.2)",
+        "Oxygen (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Oxygen (SS2.2)\" | Col: \"Air emissions\" | Snippet: \"Oxygen (SS2.2) 12.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide emission to air",
+      "aliases": [
+        "Sulfur dioxide (SS2.2)",
+        "Sulfur dioxide (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Sulfur dioxide (SS2.2)\" | Col: \"Air emissions\" | Snippet: \"Sulfur dioxide (SS2.2) 0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide emission to air",
+      "aliases": [
+        "Carbon monoxide (SS2.2)",
+        "Carbon monoxide (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Carbon monoxide (SS2.2)\" | Col: \"Air emissions\" | Snippet: \"Carbon monoxide (SS2.2) 0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides emission to air",
+      "aliases": [
+        "Nitrogen oxides (SS2.2)",
+        "Nitrogen oxides (SS2.6)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Nitrogen oxides (SS2.2)\" | Col: \"Air emissions\" | Snippet: \"Nitrogen oxides (SS2.2) 0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lands from pretreatment",
+      "aliases": [
+        "Lands (from SS2.2)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Lands (from SS2.2)\" | Col: \"Waste to treatment\" | Snippet: \"Lands (from SS2.2) 3.30 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge from WWTP",
+      "aliases": [
+        "Sludge (from SS2.4)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Sludge (from SS2.4)\" | Col: \"Waste to treatment\" | Snippet: \"Sludge (from SS2.4) 1.55 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hazardous waste to incineration",
+      "aliases": [
+        "Waste to incineration (from SS2.5)"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Waste to incineration (from SS2.5)\" | Col: \"Waste to treatment\" | Snippet: \"Waste to incineration (from SS2.5) 0.292 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids in water",
+      "aliases": [
+        "Suspended solids"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Suspended solids\" | Col: \"Water emissions\" | Snippet: \"Suspended solids 1.72 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia in water",
+      "aliases": [
+        "Ammonia"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Ammonia\" | Col: \"Water emissions\" | Snippet: \"Ammonia 2.18 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand in water",
+      "aliases": [
+        "Chemical oxygen demand"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Chemical oxygen demand\" | Col: \"Water emissions\" | Snippet: \"Chemical oxygen demand 15.78 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorous in water",
+      "aliases": [
+        "Phosphorous"
+      ],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Phosphorous\" | Col: \"Water emissions\" | Snippet: \"Phosphorous 0.033 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rapeseed oil transport by ship",
+      "aliases": [
+        "Rapeseed oil - Ship"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Rapeseed oil\" | Col: \"Transport mode\"/\"Distance (km)\" | Snippet: \"Rapeseed oil Ship 5,050\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methanol transport by ship",
+      "aliases": [
+        "Methanol - Ship"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Methanol\" | Col: \"Transport mode\"/\"Distance (km)\" | Snippet: \"Methanol Ship 7,200\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica gel transport by truck",
+      "aliases": [
+        "Silica gel - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Silica gel\" | Col: \"Transport mode\" | Snippet: \"Silica gel Truck 2,328\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium methylate",
+      "aliases": [],
+      "locator": "Table 2 Global average inventory for the rapeseed-derived biodiesel production | Row: \"Potassium methylate\" | Col: \"SS2.3\" | Snippet: \"Potassium methylate 16.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium methylate transport by truck",
+      "aliases": [
+        "Potassium methylate - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Potassium methylate\" | Col: \"Transport mode\" | Snippet: \"Potassium methylate Truck 2,328\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid transport by truck",
+      "aliases": [
+        "Citric acid - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Citric acid\" | Col: \"Transport mode\" | Snippet: \"Citric acid Truck 1,121\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid transport by truck",
+      "aliases": [
+        "Phosphoric acid - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Phosphoric acid\" | Col: \"Transport mode\" | Snippet: \"Phosphoric acid Truck 1,121\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bentonite transport by truck",
+      "aliases": [
+        "Bentonite - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Bentonite\" | Col: \"Transport mode\" | Snippet: \"Bentonite Truck 688\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solvents and absorbents transport by truck",
+      "aliases": [
+        "Solvents, absorbents - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Solvents,absorbents\" | Col: \"Transport mode\" | Snippet: \"Solvents,absorbents Truck 440\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Filtration materials transport by truck",
+      "aliases": [
+        "Filtration materials - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Filtration materials\" | Col: \"Transport mode\" | Snippet: \"Filtration materials Truck 440\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nonchloride oils transport by truck",
+      "aliases": [
+        "Nonchloride oils - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Nonchloride oils\" | Col: \"Transport mode\" | Snippet: \"Nonchloride oils Truck 440\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid transport by truck",
+      "aliases": [
+        "Sulfuric acid - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Sulfuric acid\" | Col: \"Transport mode\" | Snippet: \"Sulfuric acid Truck 289\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen transport by truck",
+      "aliases": [
+        "Nitrogen - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Nitrogen\" | Col: \"Transport mode\" | Snippet: \"Nitrogen Truck 289\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorhydric acid transport by truck",
+      "aliases": [
+        "Chlorhydric acid - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Chlorhydric acid\" | Col: \"Transport mode\" | Snippet: \"Chlorhydric acid Truck 154\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide transport by truck",
+      "aliases": [
+        "Sodium hydroxide - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Sodium hydroxide\" | Col: \"Transport mode\" | Snippet: \"Sodium hydroxide Truck 154\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge transport by truck",
+      "aliases": [
+        "Sludge from WWTP - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Sludge from WWTP\" | Col: \"Transport mode\" | Snippet: \"Sludge from WWTP Truck 120\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic and glass wastes transport by truck",
+      "aliases": [
+        "Plastic and glass wastes - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Plastic and glass wastes\" | Col: \"Transport mode\" | Snippet: \"Plastic and glass wastes Truck 120\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride transport by truck",
+      "aliases": [
+        "Sodium chloride - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Sodium chloride\" | Col: \"Transport mode\" | Snippet: \"Sodium chloride Truck 54\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lab wastes transport by truck",
+      "aliases": [
+        "Lab wastes - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Lab wastes\" | Col: \"Transport mode\" | Snippet: \"Lab wastes Truck 54\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lands from pretreatment transport by truck",
+      "aliases": [
+        "Lands from pretreatment - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Lands from pretreatment\" | Col: \"Transport mode\" | Snippet: \"Lands from pretreatment Truck 41\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas transport by truck",
+      "aliases": [
+        "Natural gas - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Natural gas\" | Col: \"Transport mode\" | Snippet: \"Natural gas Truck 14\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biodiesel transport by ship",
+      "aliases": [
+        "Biodiesel - Ship"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Biodiesel\" | Col: \"Transport mode\" | Snippet: \"Biodiesel Ship 14.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerine transport by ship",
+      "aliases": [
+        "Glycerine - Ship"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Glycerine\" | Col: \"Transport mode\" | Snippet: \"Glycerine Ship 2,078\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gums transport by truck",
+      "aliases": [
+        "Gums - Truck"
+      ],
+      "locator": "Table 1 Average distances and transport mode considered for the inputs to the biorefinery | Row: \"Gums\" | Col: \"Transport mode\" | Snippet: \"Gums Truck 18.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fertilizers",
+      "aliases": [
+        "NPK-based fertilizers"
+      ],
+      "locator": "Heading: \"4.1 Characterization results\" | Snippet: \"include the application of fertilizers (NPK-based fertilizers) and pesticides\" | Extra anchor: \"agricultural activities represent 58 % ADP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [],
+      "locator": "Heading: \"4.1 Characterization results\" | Snippet: \"include the application of fertilizers (NPK-based fertilizers) and pesticides\" | Extra anchor: \"intensive conditions of the cultivation of the rape\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonia emission to air",
+      "aliases": [
+        "Diffuse emissions of ammonia to the air"
+      ],
+      "locator": "Heading: \"4.1 Characterization results\" | Snippet: \"Diffuse emissions of ammonia to the air and nitrate to the water\" | Extra anchor: \"showed a remarkable contribution to EP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrate emission to water",
+      "aliases": [
+        "nitrate to the water"
+      ],
+      "locator": "Heading: \"4.1 Characterization results\" | Snippet: \"Diffuse emissions of ammonia to the air and nitrate to the water\" | Extra anchor: \"showed a remarkable contribution to EP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "petroleum-based diesel",
+        "conventional diesel"
+      ],
+      "locator": "Heading: \"5.3 Comparison of rapeseed oil-derived biodiesel with diesel\" | Snippet: \"Operation of a 28-t truck with conventional diesel is also taken\" | Extra anchor: \"Fuel economy assumed was 0.27 kg km−1 and 0.25 kg km−1 for biodiesel and diesel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phosphate-based fertilizer",
+      "aliases": [],
+      "locator": "Table 3 Summary of data sources | Row: \"Phosphate-based fertilizer\" | Col: \"Avoided product\" | Snippet: \"Phosphate-based fertilizer\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper72/paper.md",
+    "generated_at": "2026-03-07T01:02:30.961079",
+    "cache_path": "outputs/paper72/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

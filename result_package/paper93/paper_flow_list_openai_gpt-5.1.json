@@ -1,0 +1,243 @@
+{
+  "total_flows": 38,
+  "flows": [
+    {
+      "flow_name": "Fruit",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Inspection and Grading' (In) | Col: 'Flow' | Snippet: 'Fruit'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Inspection and Grading' (In) | Col: 'Flow' | Snippet: 'Electricity'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste 1 (rejected fruits)",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Inspection and Grading' (Out) | Col: 'Flow' | Snippet: 'Solid waste 1 (rejected fruits)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hot water",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Washing' (In) | Col: 'Flow' | Snippet: 'Hot water'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater 1",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Washing' (Out) | Col: 'Flow' | Snippet: 'Wastewater1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (In) | Col: 'Flow' | Snippet: 'Steam'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lye",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (In) | Col: 'Flow' | Snippet: 'Lye'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Peeled fruits",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (Out) | Col: 'Flow' | Snippet: 'Peeled fruits'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste 2 (peels)",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (Out) | Col: 'Flow' | Snippet: 'Solid waste 2 (peels)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater 2",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (Out) | Col: 'Flow' | Snippet: 'Wastewater 2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Condensate",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Peeling' (Out) | Col: 'Flow' | Snippet: 'Condensate'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater 3",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Washing and Grading' (Out) | Col: 'Flow' | Snippet: 'Wastewater 3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water vapor (to atmosphere)",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Cooking' (Out) | Col: 'Flow' | Snippet: 'Water vapor (to atmosphere)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glucose",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Syrup Heater' (In) | Col: 'Flow' | Snippet: 'Glucose'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Syrup Heater' (In) | Col: 'Flow' | Snippet: 'Water'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Syrup",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Syrup Heater' (Out) | Col: 'Flow' | Snippet: 'Syrup'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Vapor",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Syrup Heater' (Out) | Col: 'Flow' | Snippet: 'Vapor'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cans",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Filling' (In) | Col: 'Flow' | Snippet: 'Cans'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sealed cans",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Sealing' (Out) | Col: 'Flow' | Snippet: 'Sealed cans'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cold water",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Cooling' (In) | Col: 'Flow' | Snippet: 'Cold water'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard box",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Packaging' (In) | Col: 'Flow' | Snippet: 'Cardboard box'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaged can fruits",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Packaging' (Out) | Col: 'Flow' | Snippet: 'Packaged can fruits'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water (make up)",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Boiler' (In) | Col: 'Flow' | Snippet: 'Water (make up)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Boiler' (In) | Col: 'Flow' | Snippet: 'Air'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fuel",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Boiler' (In) | Col: 'Flow' | Snippet: 'Fuel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater 4",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Boiler' (Out) | Col: 'Flow' | Snippet: 'Wastewater 4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Stack",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Boiler' (Out) | Col: 'Flow' | Snippet: 'Stack'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater 5",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Can washing' (Out) | Col: 'Flow' | Snippet: 'Wastewater 5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Wastewater collection' (Out) | Col: 'Flow' | Snippet: 'Wastewater'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid wastes",
+      "aliases": [],
+      "locator": "Table 1. Life cycle inventory (LCI) of a conventional canned peaches industry | Row: 'Solid wastes collection' (Out) | Col: 'Flow' | Snippet: 'Solid wastes'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Municipal wastewater",
+      "aliases": [],
+      "locator": "Table 2. Life cycle inventory (LCI) of conventional scenario | Row: 'Municipal wastewater treatment' (In) | Col: 'Flow' | Snippet: 'Wastewater'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biodegradable waste in landfill",
+      "aliases": [],
+      "locator": "Table 2. Life cycle inventory (LCI) of conventional scenario | Row: 'Biodegradable waste in landfill' (In) | Col: 'Flow' | Snippet: 'Solid wastes'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Clean water",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'UV treatment' (Out) | Col: 'Flow' | Snippet: 'Clean water'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solids from screening",
+      "aliases": [
+        "Solids",
+        "Solid wastes from screening"
+      ],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'Screening' (Out) | Col: 'Flow' | Snippet: 'Solids'; Row: 'Anaerobic' (In) | Snippet: 'Solid wastes from screening'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'Anaerobic' (Out) | Col: 'Flow' | Snippet: 'Biogas'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Digestate",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'Anaerobic' (Out) | Col: 'Flow' | Snippet: 'Digestate'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'CHP' (Out) | Col: 'Flow' | Snippet: 'Heat'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "To compost",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory (LCI) of alternative scenario | Row: 'Digestate thickening' (Out) | Col: 'Flow' | Snippet: 'To compost'",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper93/paper.md",
+    "generated_at": "2026-03-07T01:33:00.674403",
+    "cache_path": "outputs/paper93/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

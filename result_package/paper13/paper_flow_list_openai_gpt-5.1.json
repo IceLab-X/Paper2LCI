@@ -1,0 +1,475 @@
+{
+  "total_flows": 55,
+  "flows": [
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"water\" under category \"Material combustion\" | Col: \"Substance\" | Snippet: \"water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compressed air",
+      "aliases": [
+        "compressed air"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"compressed air\" | Col: \"Substance\" | Snippet: \"compressed air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur",
+      "aliases": [
+        "sulfur"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"sulfur\" under category \"Material combustion\" | Col: \"Substance\" | Snippet: \"sulfur\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "steam"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"steam\" | Col: \"Substance\" | Snippet: \"steam\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquid ammonia",
+      "aliases": [
+        "liquid ammonia"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"liquid ammonia\" | Col: \"Substance\" | Snippet: \"liquid ammonia\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorite",
+      "aliases": [
+        "phosphorite"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"phosphorite\" | Col: \"Substance\" | Snippet: \"phosphorite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium hydroxide",
+      "aliases": [
+        "Calcium hydroxide"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"Calcium hydroxide\" | Col: \"Substance\" | Snippet: \"Calcium hydroxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyacrylamide",
+      "aliases": [
+        "Polyacrylamide"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"Polyacrylamide\" | Col: \"Substance\" | Snippet: \"Polyacrylamide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [
+        "coal"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"coal\" | Col: \"Substance\" | Snippet: \"coal\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light diesel",
+      "aliases": [
+        "light diesel"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"light diesel\" | Col: \"Substance\" | Snippet: \"light diesel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"electricity\" | Col: \"Substance\" | Snippet: \"electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2",
+        "Sulfuric acid mist",
+        "sulfur dioxide"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"SO2\" under category \"Energy combustion\" | Col: \"Substance\" | Snippet: \"SO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "NH3",
+        "ammonia"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"NH3\" | Col: \"Substance\" | Snippet: \"NH3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust",
+      "aliases": [
+        "dust",
+        "Particulates",
+        "particulates"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"dust\" | Col: \"Substance\" | Snippet: \"dust\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NO2",
+        "nitrogen oxides"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"NO2\" | Col: \"Substance\" | Snippet: \"NO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [
+        "HF"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"HF\" | Col: \"Substance\" | Snippet: \"HF\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid mist",
+      "aliases": [
+        "Sulfuric acid mist"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"Sulfuric acid mist\" | Col: \"Substance\" | Snippet: \"Sulfuric acid mist\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Catalyst",
+      "aliases": [
+        "catalyst"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"catalyst\" under category \"Solid waste\" | Col: \"Substance\" | Snippet: \"catalyst\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cinder",
+      "aliases": [
+        "cinder"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"cinder\" | Col: \"Substance\" | Snippet: \"cinder\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphogypsum",
+      "aliases": [
+        "phosphogypsum"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"phosphogypsum\" | Col: \"Substance\" | Snippet: \"phosphogypsum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "sludge"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"sludge\" | Col: \"Substance\" | Snippet: \"sludge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Garbage",
+      "aliases": [
+        "garbage"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"garbage\" | Col: \"Substance\" | Snippet: \"garbage\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater"
+      ],
+      "locator": "Table 1 Life cycle inventory | Row: \"wastewater\" under category \"Wastewater\" | Col: \"Substance\" | Snippet: \"wastewater\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diammonium phosphate",
+      "aliases": [
+        "Diammonium phosphate (1 t)",
+        "DAP"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: central product box in panel a | Snippet: \"Diammonium phosphate (1 t)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Monoammonium phosphate",
+      "aliases": [
+        "Monoammonium phosphate (1 t)",
+        "MAP"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: central product box in panel b | Snippet: \"Monoammonium phosphate (1 t)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "H2SO4 (98%, 1.32 t)",
+        "H2SO4 (98%, 1.53 t)",
+        "sulfuric acid"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: first process box in both panels | Snippet: \"H2SO4 (98%, 1.32 t)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "H3PO4 (50%, 0.5 t)",
+        "H3PO4 (22%, 2.27 t)",
+        "phosphoric acid"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: second process box in both panels | Snippet: \"H3PO4 (50%, 0.5 t)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphate rock",
+      "aliases": [
+        "Phosphate rock",
+        "phosphate rock"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: left input arrow to H3PO4 box in both panels | Snippet: \"Phosphate rock 2.05 t\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Byproduct sodium hexafluorosilicate",
+      "aliases": [
+        "Byproduct: Na2SiF6 52.00 kg",
+        "Na2SiF6"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: byproduct arrow from H3PO4 box in panel a | Snippet: \"Byproduct : Na2SiF6 52.00 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfur residue",
+      "aliases": [
+        "Sulfur residue reuse (1.66 kg)",
+        "Sulfur residue reuse (3.40 kg)"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: rightward arrow from H2SO4 box in both panels | Snippet: \"Sulfur residue reuse (1.66 kg)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recovered electricity",
+      "aliases": [
+        "Electricity recovery (41.60 kWh)",
+        "Electricity recovery (299.88 kWh)"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: box to the right of H2SO4 in both panels | Snippet: \"Electricity recovery (41.60 kWh)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recovered steam",
+      "aliases": [
+        "Steam recovery (2.24 t)",
+        "Steam recovery (1.69 t)"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: box to the right of H2SO4 in both panels | Snippet: \"Steam recovery (2.24 t)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water recycle",
+      "aliases": [
+        "Water recycle (7.27 × 10-1 m3)",
+        "Water recycle (0.18 m3)"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow from wastewater treatment box in both panels | Snippet: \"Water recycle (7.27 × 10-1 m3)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater to treatment",
+      "aliases": [
+        "Wastewater treatment (0.73 m3)",
+        "Wastewater treatment (0.24 m3)"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: bottom process box in both panels | Snippet: \"Wastewater treatment (0.73 m3)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sludge to landfill",
+      "aliases": [
+        "Sludge 5.44 kg to landfill",
+        "Sludge 1.50 kg to landfill"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow from wastewater treatment box in both panels | Snippet: \"Sludge 5.44 kg to landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Garbage to landfill",
+      "aliases": [
+        "Garbage 0.43 kg to landfill",
+        "Garbage 2.60 kg to landfill"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow labeled \"Garbage\" from product box in both panels | Snippet: \"Garbage 0.43 kg to landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cinder to brick making",
+      "aliases": [
+        "Cinder 2.36 kg to making brick"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow labeled \"Cinder\" from product box in panel a | Snippet: \"Cinder 2.36 kg to making brick\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphogypsum to brick making",
+      "aliases": [
+        "0.75 t to making brick Phosphogypsum"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow from H3PO4 box in panel a | Snippet: \"0.75 t to making brick Phosphogypsum\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphogypsum to landfill",
+      "aliases": [
+        "1.00 t to landfill Phosphogypsum",
+        "3.00 t to landfill Phosphogypsum"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: arrow labeled \"Phosphogypsum\" to right in both panels | Snippet: \"1.00 t to landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions of fluorine",
+      "aliases": [
+        "Emissions, F"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: emissions arrow from product box in both panels | Snippet: \"Emissions, F, SO2, NH3,...\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions of sulfur dioxide",
+      "aliases": [
+        "Emissions, SO2"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: emissions arrow from product box in both panels | Snippet: \"Emissions, F, SO2, NH3,...\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions of ammonia",
+      "aliases": [
+        "Emissions, NH3"
+      ],
+      "locator": "Figure 1: System boundary and materials flows | Anchor: emissions arrow from product box in both panels | Snippet: \"Emissions, F, SO2, NH3,...\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Road transport",
+      "aliases": [
+        "road transport",
+        "Transport"
+      ],
+      "locator": "Section 2.3 Data sources | Snippet: \"road transport (Chen et al., 2015) were used to adapt to the inventory\" | Extra anchor: \"Chinese data on national coal-based electricity generation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "copper"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel d (human toxicity) | Snippet: \"Copper\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vanadium",
+      "aliases": [
+        "vanadium"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panels b and d | Snippet: \"Vanadium\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [
+        "nickel"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panels b and d | Snippet: \"Nickel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt",
+      "aliases": [
+        "cobalt"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel d | Snippet: \"Cobalt\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Mercury",
+      "aliases": [
+        "mercury"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panels b and d | Snippet: \"Mercury\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc",
+      "aliases": [
+        "zinc"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel d | Snippet: \"Zinc\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Beryllium",
+      "aliases": [
+        "Beryllium"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel d | Snippet: \"Beryllium\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Bromine",
+      "aliases": [
+        "Bromine"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel d | Snippet: \"Bromine\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [
+        "lead"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel b | Snippet: \"Lead\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel b | Snippet: \"Cadmium\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Barium",
+      "aliases": [
+        "Barium"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panel b | Snippet: \"Barium\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Arsenic",
+      "aliases": [
+        "arsenic"
+      ],
+      "locator": "Figure 4: tratrt | Anchor: legend in panels b and d | Snippet: \"Arsenic\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper13/paper.md",
+    "generated_at": "2026-02-13T00:18:49.104480",
+    "cache_path": "outputs/paper13/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

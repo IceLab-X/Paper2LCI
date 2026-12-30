@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 94 frozen-list flows are present in the extracted tables, either directly or via clear aliases (e.g. NMVOC/NMCOV/COV, NH interpreted as NH3, etc.). No flows appear that are not attested in the paper. Stage assignments follow the Universal LCA Taxonomy and the paper’s own column structure (raw materials, electricity, transports, production process, installation, maintenance, disposal). Quantities and units match the cited tables and text; where the extractor chose between alternative sources (e.g. epoxy dust mass from Table 6 vs Table 1, thermal fluid mixture split), the calculations are explicitly documented and consistent with the paper. Evidence fields systematically point to specific tables, rows, columns, figures, or text sections, making verification straightforward. No concrete issues were found that warranted individual critique items under any dimension.",
+  "metadata": {
+    "paper_name": "paper9",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper9/refined_tables.md",
+    "paper_md_path": "outputs/paper9/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 175759,
+    "response_length": 1009,
+    "images_count": 8,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper9/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 94
+  }
+}

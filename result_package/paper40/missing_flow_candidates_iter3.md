@@ -1,0 +1,12 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| PBAT After Loss | Table 1, row "PBAT After Loss (kg)", column "PerFU" | A3 | 0.852 | kg | Table 1, row "PBAT After Loss (kg)", column "PerFU", cell text: "0.852". Unit from row header "(kg)". |
+| Talc (Powder) After Loss | Table 1, row "Talc (Powder) After Loss (kg)", column "PerFU" | A3 | 0.148 | kg | Table 1, row "Talc (Powder) After Loss (kg)", column "PerFU", cell text: "0.148". Unit from row header "(kg)". |
+| PBAT-Talc (material input to Blown Film) | Table 1, row "PBAT-Talc", under section header "Blown Film" | A3 | 0.100 | kg | Table 1, row "PBAT-Talc", column "PerFU", under section header "Blown Film", cell text: "0.100". Unit from row header "Material (kg)" in Preparation section. |
+| Talc (in EoL waste stream) | Table 1, row "Talc", under section header "End of Life" | C1-C4 | ~0.15 | kg | Table 1, row "Talc", column "PerFU", under section header "End of Life", cell text: "~0.15". Unit assumed to be kg based on FU. |
+| PBAT (in EoL waste stream) | Table 1, row "PBAT", under section header "End of Life" | C1-C4 | ~0.85 | kg | Table 1, row "PBAT", column "PerFU", under section header "End of Life", cell text: "~0.85". Unit assumed to be kg based on FU. |
+| Rapeseed oil | Section 3.3, paragraph 2: "For the PBAT proxy materials, the replacement of AA, BDO, and TPA with proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse, respectively, was applied" | A1 | | | not reported |
+| Ethanol from fermented sugar cane | Section 3.3, paragraph 2: "For the PBAT proxy materials, the replacement of AA, BDO, and TPA with proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse, respectively, was applied" | A1 | | | not reported |
+| Sugar cane bagasse | Section 3.3, paragraph 2: "For the PBAT proxy materials, the replacement of AA, BDO, and TPA with proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse, respectively, was applied" | A1 | | | not reported |

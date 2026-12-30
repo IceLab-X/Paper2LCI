@@ -1,0 +1,363 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lettuce'",
+      "issue": "The functional unit output flow 'Lettuce' (1 kg per 40 days, total 164.25 kg over 15 years) is not represented in any extracted table, so the main product flow is missing from the inventory tables.",
+      "paper_locator": "Section 3.1.1 Goal and Scope | Snippet: 'The functional unit selected was 1 kg of lettuce produced in a human-powered hydroponic system every 40 days' and 'Throughout the lifespan ... producing 164.25 kg of lettuce.'",
+      "suggested_fix": "Add a product-stage or separate output table row for 'Lettuce' with quantity 1 kg per functional unit (and optionally 164.25 kg over system life), citing Section 3.1.1 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for LED lighting'",
+      "issue": "'Energy demand for lighting' (0.09 kWh/day) is not explicitly listed as a flow; only a generic 'Energy for lighting' row exists without clear linkage to the frozen flow name.",
+      "paper_locator": "Section 3.1.2 Life Cycle Inventory (LCI) | 'the energy demand for lighting is 0.09 kWh/day.'",
+      "suggested_fix": "Ensure the existing 'Energy for lighting' B6 row is explicitly named 'Electricity for LED lighting' or add an alias in the flow name, and confirm the quantity 0.09 kWh/day with the cited sentence so it clearly covers this frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for water pump'",
+      "issue": "The frozen list includes 'Electricity for water pump' (0.072 kWh/day), but the extracted tables only have 'Energy for water pump' without explicitly tying it to this flow name; coverage should be explicit.",
+      "paper_locator": "Section 3.1.2 Life Cycle Inventory (LCI) | 'The water pump uses 3 W and is operational 24 h a day, resulting in an energy consumption of 0.072 kWh/day.'",
+      "suggested_fix": "Rename or annotate the 'Energy for water pump' B6 row as 'Electricity for water pump' and keep the 0.072 kWh/day value so that it unambiguously covers the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for human-powered hydroponic system'",
+      "issue": "The total operational electricity demand of the system (0.162 kWh/d) is not represented as a separate flow; only its components (lighting and pump) and human pedalling time are listed.",
+      "paper_locator": "Section 3.1.2 Life Cycle Inventory (LCI) | 'Consequently, the total energy consumption of the human-powered hydroponic system is 0.162 kWh/d...'",
+      "suggested_fix": "Add a B6 row 'Electricity for human-powered hydroponic system' with quantity 0.162 kWh/day, citing Section 3.1.2, or clearly state in the evidence for the component rows that they sum to the total so the aggregate flow is covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Human mechanical power'",
+      "issue": "The frozen list includes 'Human mechanical power' (energy generated from pedalling the generator for 1.5 h), but the extracted tables only list 'Human power' with unit h/day and no explicit energy linkage.",
+      "paper_locator": "Section 3.1.2 Life Cycle Inventory (LCI) | '...equivalent to the energy generated from pedalling the \"generator\" for 1.5 h (Fig. 1).'",
+      "suggested_fix": "Either rename the 'Human power' B6 row to 'Human mechanical power' and add the equivalent energy (0.162 kWh/day) or add a separate flow 'Human mechanical power' with that quantity, citing Section 3.1.2 and Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tap water'",
+      "issue": "The general operating tap water input (10 L initial + 1.4 L every 40 days) is split into 'Water (initial fill)' and 'Water (refill)' but never explicitly named 'Tap water', which is the term used in the system boundary and cost discussion.",
+      "paper_locator": "Section 3.2.3.2 Operating cost | 'The initial volume of water used to fill the container was 10 l. An amount of 1.4 l every 40 days was necessary...' and 'Considering a rate of £3.08 per m³' (tap water tariff). Figure 2 'Tap water' box in OPERATION.",
+      "suggested_fix": "Clarify in the two water rows that the flow is 'Tap water' (e.g., rename to 'Tap water (initial fill)' and 'Tap water (refill)'), so they clearly cover the frozen-list 'Tap water' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fertiliser, NPK'",
+      "issue": "Although there is a B2 row 'NPK', the frozen flow name is 'Fertiliser, NPK'; the current naming may be ambiguous without the fertiliser qualifier.",
+      "paper_locator": "Table 2 Nutrient requirements and fertilisers per each cycle | Row 'NPK' | Column 'Unit' = 'g/cycle'.",
+      "suggested_fix": "Rename the B2 row to 'Fertiliser, NPK' or 'NPK fertiliser' to clearly match the frozen-list flow while keeping the same quantity and evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Calcium ammonium nitrate'",
+      "issue": "The nutrient fertiliser 'Calcium ammonium nitrate' appears in Table 2 but is not clearly matched by any extracted flow name beyond a generic 'Calcium ammonium nitrate' without the fertiliser context.",
+      "paper_locator": "Table 2 Nutrient requirements and fertilisers per each cycle | Row 'Calcium ammonium nitrate' | 'Amount' 1.45 g/cycle.",
+      "suggested_fix": "Ensure the B2 row is explicitly named 'Calcium ammonium nitrate fertiliser' or similar and confirm it is intended to represent this Table 2 fertiliser input."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Inorganic potassium fertiliser'",
+      "issue": "The frozen list specifies 'Inorganic potassium fertiliser', but the extracted row is named only 'Inorganic potassium', which could be interpreted as a nutrient rather than a fertiliser product.",
+      "paper_locator": "Table 2 Nutrient requirements and fertilisers per each cycle | Row 'Inorganic potassium' | 'Amount' 2.02 g/cycle.",
+      "suggested_fix": "Rename the B2 row to 'Inorganic potassium fertiliser' to align with the frozen-list flow while keeping the same quantity and evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Urea fertiliser'",
+      "issue": "The frozen list uses 'Urea fertiliser', but the extracted row is named 'Urea' only, which may be ambiguous.",
+      "paper_locator": "Table 2 Nutrient requirements and fertilisers per each cycle | Row 'Urea' | 'Amount' 0.09 g/cycle.",
+      "suggested_fix": "Rename the B2 row to 'Urea fertiliser' or 'Urea (fertiliser)' to clearly match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen nutrient'",
+      "issue": "The nutrient requirement 'N' (0.79 g/cycle) from Table 2 is not represented as a separate flow; only fertiliser products are listed.",
+      "paper_locator": "Table 2 Nutrient requirements and fertilisers per each cycle | Row 'Requirements nutrient' | Column 'N' = 0.79.",
+      "suggested_fix": "Add a B2 row for 'Nitrogen nutrient' (0.79 g/cycle) or explicitly state in the fertiliser rows that they collectively satisfy the N requirement, citing the 'Requirements nutrient' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphorus nutrient'",
+      "issue": "The P nutrient requirement (0.36 g/cycle) from Table 2 is not explicitly represented as a flow; only fertiliser products are listed.",
+      "paper_locator": "Table 2 | Row 'Requirements nutrient' | Column 'P' = 0.36.",
+      "suggested_fix": "Add a 'Phosphorus nutrient' B2 row with 0.36 g/cycle or document in the NPK fertiliser row that it covers the P requirement, referencing the 'Requirements nutrient' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Potassium nutrient'",
+      "issue": "The K nutrient requirement (2.04 g/cycle) is not separately listed; only 'Inorganic potassium' fertiliser is present.",
+      "paper_locator": "Table 2 | Row 'Requirements nutrient' | Column 'K' = 2.04.",
+      "suggested_fix": "Add a 'Potassium nutrient' B2 row with 2.04 g/cycle or clarify in the 'Inorganic potassium fertiliser' row that it provides this K requirement, citing Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Calcium nutrient'",
+      "issue": "The Ca nutrient requirement (0.48 g/cycle) is not represented as a separate flow; only fertiliser products are listed.",
+      "paper_locator": "Table 2 | Row 'Requirements nutrient' | Column 'Ca' = 0.48.",
+      "suggested_fix": "Add a 'Calcium nutrient' B2 row with 0.48 g/cycle or explicitly link the 'Calcium ammonium nitrate' fertiliser row to this requirement, citing Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Generator'",
+      "issue": "The generator assembly is shown in Figure 1 and Table 1 (as part of the power system) and appears in Table 3 as 'Pedal generator', but there is no explicit 'Generator' component flow in the extracted product-stage table aside from 'Pedal generator'. The frozen list distinguishes 'Generator' as a separate flow.",
+      "paper_locator": "Table 1 Life cycle inventory | Section 'Power system' | Row group 'Generator'; Figure 1 caption and labels 'Generator'.",
+      "suggested_fix": "Add a product-stage component row named 'Generator' (distinct from 'Pedal generator' if needed) with quantity 1 pcs, citing Table 1 and Figure 1, or clarify that 'Pedal generator' is the same physical generator and adjust aliases accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='LED strip'",
+      "issue": "The frozen list includes 'LED strip', but the extracted tables only have 'LED Light' and 'LED' material; the strip as a component is not explicitly named.",
+      "paper_locator": "Table 1 | Row 'LED Light' | Material 'LED'; Figure 1 label 'LED Strip'.",
+      "suggested_fix": "Add a component row 'LED strip' (alias 'LED Light') with quantity 3 pcs, citing Table 1 and Figure 1, or update the existing 'LED Light' row name to 'LED strip' / 'LED Light (strip)' so it clearly covers the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='LED cable connector'",
+      "issue": "Although there is a component row 'LED Cable connector (30 cm)' in the product-stage table, the frozen list also expects a material-level flow 'LED cable connector' (from Table 1) which is not clearly separated.",
+      "paper_locator": "Table 1 | Row 'LED cable connector' | 'Total weight' 13.2 g; Table 3 | Row 'LED Cable connector (30 cm)'.",
+      "suggested_fix": "Ensure that one of the product-stage rows is explicitly named 'LED cable connector' and, if possible, include both quantity (pcs) and mass (g) to cover both Table 1 and Table 3 evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='LED power adaptor'",
+      "issue": "The frozen list includes 'LED power adaptor' as a component and material; the extracted table has a component row but no separate material-level flow beyond 'LED power adaptor' mass. If the frozen list treats them as one, this may be acceptable, but the evidence should be explicit.",
+      "paper_locator": "Table 1 | Row 'LED power adaptor' | 'Total weight' 756.6 g; Table 3 | Row 'LED Power adaptor'.",
+      "suggested_fix": "Clarify in the existing 'LED power adaptor' row that it covers both the component and its material mass, citing both Table 1 and Table 3, so the frozen-list flow is clearly represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood plate'",
+      "issue": "The frozen list includes 'Wood plate' as a component and 'Medium-density fibreboard' as its material; the extracted tables have both, but the linkage is not explicit in the evidence.",
+      "paper_locator": "Table 1 | Row 'Wood plate' | Material 'MDF'; Table 3 | Row 'Wood plate'.",
+      "suggested_fix": "In the 'Wood plate' component row, explicitly reference Table 1 as well as Table 3 to show that this row covers the frozen-list 'Wood plate' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sponge'",
+      "issue": "The frozen list has a generic 'Sponge' flow with aliases including 'Sponge (large)', 'Sponges (112cell)', and 'Mini sponges (110 cells)'. The extracted tables include three separate component rows but no aggregated 'Sponge' flow.",
+      "paper_locator": "Table 1 | Row 'Sponge (large)' | Material 'PUR'; Table 3 | Rows 'Sponges (112cell)' and 'Mini sponges (110 cells)'.",
+      "suggested_fix": "Either add an aggregated 'Sponge' flow that references all three rows or clearly document in each sponge-related row’s evidence that together they represent the frozen-list 'Sponge' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Bucket'",
+      "issue": "The frozen list includes 'Bucket' as both a component and a PP material; the extracted tables have a component row and a PP material row, but the connection to the frozen-list flow is not explicitly stated.",
+      "paper_locator": "Table 1 | Row 'Bucket' | Material 'PP'; Table 3 | Row 'Bucket'.",
+      "suggested_fix": "In the 'Bucket' component row, explicitly cite Table 1 as well as Table 3 to show that this row covers the frozen-list 'Bucket' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Screws'",
+      "issue": "The frozen list includes 'Screws' as a generic component flow (steel and aluminium). The extracted tables have a 'Screws' component row (Aluminium) and multiple 'Screw (steel)' material entries, but there is no explicit aggregated 'Screws' flow.",
+      "paper_locator": "Table 1 | Multiple rows 'Screw (steel)' and 'Screws' | Materials 'steel', 'Aluminium'.",
+      "suggested_fix": "Add an aggregated 'Screws' component row that references all screw-related entries in Table 1, or clarify in the existing 'Screws' row that it represents all screws in the system."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hollow screw'",
+      "issue": "The frozen list includes 'Hollow screw' (ABS and brass variants). The extracted tables only mention 'Hollow screw (ABS)' and 'Hollow screw (brass)' implicitly via material aggregation; there is no explicit component-level 'Hollow screw' flow.",
+      "paper_locator": "Table 1 | Rows 'Hollow screw (ABS)' and 'Hollow screw (brass)'.",
+      "suggested_fix": "Add a component row 'Hollow screw' with sub-entries or notes for ABS and brass variants, citing the two Table 1 rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel bar'",
+      "issue": "The frozen list includes 'Steel bar' (Bar (steel)); the extracted tables aggregate steel mass but do not have a distinct 'Bar (steel)' component row beyond the material aggregation.",
+      "paper_locator": "Table 1 | Rows 'Bar (steel)' with total weights 76.7 g and 30.0 g.",
+      "suggested_fix": "Add a component row 'Steel bar' or 'Bar (steel)' with quantity 2 pcs, citing the relevant Table 1 rows, to cover this frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel gears'",
+      "issue": "'Gears (steel)' appears in Table 1 and the frozen list, but the extracted tables only include its mass within the aggregated 'Steel' material flow; there is no separate component-level 'Steel gears' row.",
+      "paper_locator": "Table 1 | Row 'Gears (steel)' | Material 'steel' | Total weight 505.3 g.",
+      "suggested_fix": "Add a component row 'Steel gears' with quantity 1 pcs and 505.3 g, citing Table 1, to represent this frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Other steel parts'",
+      "issue": "The frozen list includes 'Other steel parts' from Table 1; the extracted tables only include its mass within the aggregated 'Steel' material flow, not as a separate component.",
+      "paper_locator": "Table 1 | Row 'Other parts (steel)' | Total weight 2336.4 g.",
+      "suggested_fix": "Add a component row 'Other steel parts' with quantity 1 and 2336.4 g, citing Table 1, to cover this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pedal'",
+      "issue": "The frozen list includes 'Pedal (ABS)' as a component; the extracted tables have a 'Pedal (ABS)' component row, but the linkage to the frozen-list 'Pedal' flow is not explicitly stated.",
+      "paper_locator": "Table 1 | Row 'Pedal (ABS)' | Material 'ABS'; Table 3 | Pedal generator context.",
+      "suggested_fix": "Clarify in the 'Pedal (ABS)' row that it covers the frozen-list 'Pedal' flow, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Rubber parts'",
+      "issue": "The frozen list includes 'Rubber parts' as a component; the extracted tables have a 'Rubber parts' component row and a 'Rubber' material row, but the connection to the frozen-list flow is not explicit.",
+      "paper_locator": "Table 1 | Row 'Rubber parts' and sub-row 'Rubber' under 'Pump'.",
+      "suggested_fix": "In the 'Rubber parts' component row, explicitly reference both the dedicated row and the pump sub-row to show that this row covers the frozen-list 'Rubber parts' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium'",
+      "issue": "The frozen list includes 'Aluminium' as a material flow; the extracted tables aggregate aluminium mass (37.9 g) but do not explicitly state that this row covers all aluminium uses (pump and screws) as per the frozen list.",
+      "paper_locator": "Table 1 | Sub-row 'Aluminium' under 'Pump' and row 'Screws' with material 'Aluminium'.",
+      "suggested_fix": "Clarify in the 'Aluminium' material row that it aggregates all aluminium entries from Table 1, citing both pump and screws rows, to match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cast iron'",
+      "issue": "The frozen list includes 'Cast iron' as a material; the extracted tables have a 'Cast iron' material row, but the linkage to the frozen-list flow is not explicitly stated.",
+      "paper_locator": "Table 1 | Sub-row 'Cast iron' under 'Pump'.",
+      "suggested_fix": "Confirm in the 'Cast iron' row that it represents the frozen-list 'Cast iron' material flow, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper'",
+      "issue": "The frozen list includes 'Copper' as a material; the extracted tables have a 'Copper' material row, but the connection to the frozen-list flow is not explicitly stated.",
+      "paper_locator": "Table 1 | Sub-row 'Copper' under 'Pump'.",
+      "suggested_fix": "Clarify in the 'Copper' row that it covers the frozen-list 'Copper' material flow, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chromium steel'",
+      "issue": "The frozen list includes 'Chromium steel'; the extracted tables have a 'Chromium steel' material row, but the linkage to the frozen-list flow is not explicitly stated.",
+      "paper_locator": "Table 1 | Sub-row 'Chromium steel' under 'Pump'.",
+      "suggested_fix": "Confirm in the 'Chromium steel' row that it represents the frozen-list 'Chromium steel' material flow, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polypropylene'",
+      "issue": "The frozen list includes 'Polypropylene (PP)'; the extracted tables have a 'PP' material row and component rows for 'Small white planting pot' and 'Bucket', but the mapping to the frozen-list 'Polypropylene' flow is not explicit.",
+      "paper_locator": "Table 1 | Rows with Material 'PP' (Small white planting pot, Bucket).",
+      "suggested_fix": "In the 'PP' material row, explicitly state that it represents 'Polypropylene' and aggregates all PP uses from Table 1, citing the relevant rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Acrylonitrile butadiene styrene'",
+      "issue": "The frozen list includes 'Acrylonitrile butadiene styrene (ABS)'; the extracted tables have an 'ABS' material row and several ABS components, but the mapping to the frozen-list flow is not explicit.",
+      "paper_locator": "Table 1 | Rows with Material 'ABS' (Hose-pipe connector, Pedal (ABS), Hollow screw (ABS)).",
+      "suggested_fix": "In the 'ABS' material row, explicitly state that it represents 'Acrylonitrile butadiene styrene' and aggregates all ABS uses from Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyvinyl chloride'",
+      "issue": "The frozen list includes 'Polyvinyl chloride (PVC)'; the extracted tables have a 'PVC' material row and several PVC components, but the mapping to the frozen-list flow is not explicit.",
+      "paper_locator": "Table 1 | Rows with Material 'PVC' (Pipe (60 cm), Pipe cap (black), Hose connector, Pump casing).",
+      "suggested_fix": "In the 'PVC' material row, explicitly state that it represents 'Polyvinyl chloride' and aggregates all PVC uses from Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyurethane'",
+      "issue": "The frozen list includes 'Polyurethane (PUR)'; the extracted tables have a 'PUR' material row and PUR components, but the mapping to the frozen-list flow is not explicit.",
+      "paper_locator": "Table 1 | Rows with Material 'PUR' (Hose (large), Sponge (large)).",
+      "suggested_fix": "In the 'PUR' material row, explicitly state that it represents 'Polyurethane' and aggregates all PUR uses from Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Medium-density fibreboard'",
+      "issue": "The frozen list includes 'Medium-density fibreboard (MDF)'; the extracted tables have an 'MDF' material row and 'Wood plate' component, but the mapping to the frozen-list flow is not explicit.",
+      "paper_locator": "Table 1 | Row 'Wood plate' | Material 'MDF'.",
+      "suggested_fix": "In the 'MDF' material row, explicitly state that it represents 'Medium-density fibreboard' and is linked to the 'Wood plate' component, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Perilla seeds'",
+      "issue": "'Perilla seeds' appears in Table 3 and the frozen list, but the extracted tables rename it to 'Lettuce seeds', so the original 'Perilla seeds' flow is effectively missing.",
+      "paper_locator": "Table 3 Human-powered hydroponic system prototype cost | Row 'Perilla seeds'.",
+      "suggested_fix": "Add a component/consumable row 'Perilla seeds' with quantity 1 (as per Table 3) and remove or relabel the 'Lettuce seeds' row to avoid double counting and ensure coverage of the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tap water for cleaning'",
+      "issue": "The frozen list includes a specific flow 'Tap water for cleaning' (annual emptying and refilling of the container). The extracted tables have 'Water for cleaning' but do not explicitly state that it is tap water, nor do they clearly link to the frozen-list locator.",
+      "paper_locator": "Section 3.2.3.2 Operating cost | 'The container was assumed to be emptied and refilled once a year for cleaning purposes.' and 'The initial volume of water used to fill the container was 10 l.'",
+      "suggested_fix": "Rename 'Water for cleaning' to 'Tap water for cleaning' and keep the 10 l/year quantity, citing Section 3.2.3.2, so it clearly covers the frozen-list flow."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Water (initial fill)'",
+      "issue": "Classifying the initial 10 L of water as A5 (installation) is arguable but consistent with taxonomy, since it is a one-off setup input. No inconsistency found; no change strictly required, but rationale could better distinguish from operational water (B7).",
+      "paper_locator": "Section 3.2.3.2 Operating cost | 'The initial volume of water used to fill the container was 10 l.'",
+      "suggested_fix": "Optionally clarify in the rationale that this 10 L is a one-time setup input distinct from recurring operational water, justifying its A5 assignment per taxonomy."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Lettuce seeds'",
+      "issue": "The row assumes that the 'Perilla seeds' cost item corresponds to lettuce seeds and keeps quantity 1 without any evidence that this is per cycle or per system. This both renames the flow and leaves the functional quantity ambiguous relative to the LCI.",
+      "paper_locator": "Table 3 Human-powered hydroponic system prototype cost | Row 'Perilla seeds' | Quantity '1'. Section 3.1.1 | functional unit description (lettuce).",
+      "suggested_fix": "Revert the name to 'Perilla seeds' and keep the quantity as a one-off acquisition cost item, or, if modelling lettuce seeds, derive and document the number of seeds or seed packs per cycle from explicit paper data (if available); otherwise omit from quantitative LCI."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Water for cleaning'",
+      "issue": "The quantity 10 l/year is assumed by equating the annual cleaning refill volume to the initial 10 l container volume; the paper does not explicitly state that the cleaning refill volume equals 10 l, only that the container is emptied and refilled once a year.",
+      "paper_locator": "Section 3.2.3.2 Operating cost | 'The container was assumed to be emptied and refilled once a year for cleaning purposes.' and earlier 'The initial volume of water used to fill the container was 10 l.'",
+      "suggested_fix": "Flag the 10 l/year as an assumption in the Quantification Evidence (e.g., 'assumed equal to initial 10 l container volume') or, if the authors elsewhere specify the container volume for cleaning, update the quantity to that explicit value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Human power'",
+      "issue": "The row reports '1.5 h/day' without converting to energy units, while Section 3.1.2 states that 1.5 h of pedalling corresponds to 0.162 kWh/day. Without the energy quantity, the LCI is incomplete and inconsistent with how other energy flows are reported.",
+      "paper_locator": "Section 3.1.2 Life Cycle Inventory | '...total energy consumption ... 0.162 kWh/d which is equivalent to the energy generated from pedalling the \"generator\" for 1.5 h.'",
+      "suggested_fix": "Either change the unit to kWh/day and set quantity 0.162 (with a note that this corresponds to 1.5 h pedalling) or add a second row for 'Human mechanical power (energy)' with 0.162 kWh/day, citing Section 3.1.2."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Other materials'",
+      "issue": "The row cites Figure 2 note '* Other raw materials encompass all materials utilised in component manufacturing but are not inherently integrated into the system...' but provides no quantitative evidence or way to reconstruct a value; the quantity and unit are left blank, making the flow non-verifiable.",
+      "paper_locator": "Figure 2: System boundaries of the LCA | RAW MATERIAL column | Box 'Other materials*' and footnote text.",
+      "suggested_fix": "Either remove this row from the quantitative LCI (treat it as a qualitative boundary note) or explicitly state that no quantity is reported in the paper and that the flow is not quantified, so users do not expect a numeric value."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Waterway pipe'",
+      "issue": "'Waterway pipe' is taken from Figure 2 only; no table provides mass or quantity. The row has empty quantity and 'not reported' evidence, so it cannot be used quantitatively and its role in the LCI is unclear.",
+      "paper_locator": "Figure 2: System boundaries of the LCA | FABRICATION → Piping and Pump | Box 'Waterway pipe'.",
+      "suggested_fix": "Clarify in the Quantification Evidence that the paper does not report any numeric data for 'Waterway pipe' and that the row is included only as a qualitative component, or remove it from the quantitative LCI table set."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Manual assembly'",
+      "issue": "The row has no quantity and 'not reported' evidence; while the rationale cites Section 3.2.3.1, there is no indication whether any energy, time, or cost is associated, so the flow is not verifiable as an LCI input.",
+      "paper_locator": "Section 3.2.3.1 Acquisition cost | 'For this assessment, it was assumed that the prototype human-powered hydroponic system was manually assembled by the end user.'",
+      "suggested_fix": "Explicitly state that no quantitative data (time, energy, cost) are provided in the paper and that the flow is therefore unquantified, or remove it from the LCI tables if only quantified flows are desired."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Replacement or repair of components'",
+      "issue": "The row cites Section 3.2.3.3, which gives only a lump-sum annual cost (5% of inventory cost) and examples of components; no physical quantities or frequencies are provided, so the flow cannot be traced to specific LCI amounts.",
+      "paper_locator": "Section 3.2.3.3 Maintenance, repair, and replacement costs | '...it was assumed that the maintenance and repair costs were approximately 5% of the total inventory cost...' and 'components that eventually require replacement or repair (e.g. generator parts or the small DC motor used in the water pump).'",
+      "suggested_fix": "Clarify that this row represents an aggregated cost-based assumption without physical LCI quantities, or, if physical replacements are to be modelled, derive and document explicit replacement frequencies and masses from additional data (not currently in the paper)."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Water for cleaning'",
+      "issue": "The evidence combines two sentences and infers the 10 l/year quantity without explicitly stating that the refill volume equals 10 l; this inference is not clearly labelled as an assumption, which reduces transparency.",
+      "paper_locator": "Section 3.2.3.2 Operating cost | 'The initial volume of water used to fill the container was 10 l.' and 'The container was assumed to be emptied and refilled once a year for cleaning purposes.'",
+      "suggested_fix": "Amend the Quantification Evidence text to state explicitly that the 10 l/year is assumed equal to the initial container volume, so reviewers can see and evaluate the assumption."
+    }
+  ],
+  "notes": "Overall, the extracted tables closely follow Tables 1–3 and key text passages, with good stage assignments (A1–A3 for fabrication materials/components, B6/B7 for operational energy/water, B2 for maintenance inputs). The main weaknesses are: (1) renaming 'Perilla seeds' to 'Lettuce seeds' (a hallucinated flow), (2) incomplete coverage of some frozen-list flows (especially the functional unit output and nutrient requirement rows), and (3) several qualitative or assumed flows without clearly labelled assumptions in the evidence. Addressing these issues would raise groundedness and coverage scores and improve traceability.",
+  "metadata": {
+    "paper_name": "paper3",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper3/refined_tables.md",
+    "paper_md_path": "outputs/paper3/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 147398,
+    "response_length": 31332,
+    "images_count": 11,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper3/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 46
+  }
+}

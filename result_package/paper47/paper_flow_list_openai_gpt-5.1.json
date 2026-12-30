@@ -1,0 +1,293 @@
+{
+  "total_flows": 33,
+  "flows": [
+    {
+      "flow_name": "Paper roll transport capacity",
+      "aliases": [
+        "Paper RollTransport Capacity",
+        "Paper RollTransportCapacity"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Paper RollTransport Capacity\" | Cols: \"Input\" and \"Output\" | Snippet: \"0,46 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Diesel\" | Col: \"Input\" | Snippet: \"0,32 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen Oxide(NOx)",
+        "Nitrogen Oxide (NOx)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Nitrogen Oxide(NOx)\" | Col: \"Output\" | Snippet: \"0,0050592 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "Methane (CH4)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Methane (CH4)\" | Col: \"Output\" | Snippet: \"0,0000128 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane volatile organic compounds",
+      "aliases": [
+        "Non-Metal VolatilOrganicCompound(NMVOC)",
+        "Non-Metal Volatil Organic Compound (NMVOC)",
+        "Non-MetalVolatilOrganicCompound(NMVOC)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Non-Metal VolatilOrganicCompound(NMVOC)\" | Col: \"Output\" | Snippet: \"0,001264 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon Monoxide(CO)",
+        "CarbonMonoxide(CO)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Carbon Monoxide(CO)\" | Col: \"Output\" | Snippet: \"0,0050592 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "Dinitrogen Oxide(N2O)",
+        "DinitrogenMonoxide(N2O)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Dinitrogen Oxide(N2O)\" | Col: \"Output\" | Snippet: \"0,0000512 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon Dioxide(CO2)",
+        "CarbonDioxide (CO2)",
+        "CarbonDioxide(CO2)"
+      ],
+      "locator": "Table 1. Life Cycle Inventory of the Raw Material Retrieval from Warehouse to Production Area Stage | Row: \"Carbon Dioxide(CO2)\" | Col: \"Output\" | Snippet: \"0,935968 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Kraft liner paper",
+      "aliases": [
+        "Kraft Liner Paper",
+        "Linerboard"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Kraft Liner Paper\" | Col: \"Input\" | Snippet: \"575 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluting medium paper",
+      "aliases": [
+        "Fluting MediumPaper",
+        "Fluting medium roll paper"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Fluting MediumPaper\" | Col: \"Input\" | Snippet: \"575 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Starch",
+      "aliases": [
+        "Stratch"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Stratch\" | Col: \"Input\" | Snippet: \"2.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Borax",
+      "aliases": [
+        "Borax (Na2B4O7)"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Borax (Na2B4O7)\" | Col: \"Input\" | Snippet: \"0.075 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Caustic soda",
+      "aliases": [
+        "Caustic Soda(NaOH)"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Caustic Soda(NaOH)\" | Col: \"Input\" | Snippet: \"0,03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinyl alcohol",
+      "aliases": [
+        "Polyvinyl Alcohol"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Polyvinyl Alcohol\" | Col: \"Input\" | Snippet: \"0,15 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity, medium voltage",
+        "Electricity as an energy source"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Electricity\" | Col: \"Input\" | Snippet: \"58,19 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row group: \"Water\" | Col: \"Input\" | Snippet: \"200 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Single-wall corrugated carton box sheets",
+      "aliases": [
+        "Single-WallCorrugatedCarton BoxSheets",
+        "Single-Wall Corrugated Carton Box Sheets"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Single-WallCorrugatedCarton BoxSheets\" | Col: \"Output\" | Snippet: \"1150 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Waste Water",
+        "Limbah Cair"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Waste Water\" | Col: \"Output\" | Snippet: \"160 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand",
+      "aliases": [
+        "BiochemicalOxygenDemand (BOD5)",
+        "BiochemicalOxygen Demand(BOD5)"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"BiochemicalOxygenDemand (BOD5)\" | Col: \"Output\" | Snippet: \"0,10416 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "ChemicalOxygenDemand(CODr)",
+        "Chemical OxygenDemand (CODr)"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"ChemicalOxygenDemand(CODr)\" | Col: \"Output\" | Snippet: \"0,20768 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total suspended solids",
+      "aliases": [
+        "Total SuspendedSolids (TSS)",
+        "Total SuspendedSolids (TSS)"
+      ],
+      "locator": "Table 2. Life Cycle Inventory of the Corrugating Stage | Row: \"Total SuspendedSolids (TSS)\" | Col: \"Output\" | Snippet: \"0,07096 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed colored corrugated carton box sheets",
+      "aliases": [
+        "Printed ColoredCorrugated CartonBox Sheets",
+        "Printed Colored Corrugated Carton Box Sheets"
+      ],
+      "locator": "Table 3. Life Cycle Inventory of the Printing Stage | Row: \"Printed ColoredCorrugated CartonBox Sheets\" | Col: \"Output\" | Snippet: \"1150 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flexographic ink",
+      "aliases": [
+        "Flexo-Ink"
+      ],
+      "locator": "Table 3. Life Cycle Inventory of the Printing Stage | Row: \"Flexo-Ink\" | Col: \"Input\" | Snippet: \"6 liter\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cut and fold-line marked corrugated carton box",
+      "aliases": [
+        "Cut and Fold-Line MarkedCorrugatedCarton Box"
+      ],
+      "locator": "Table 3. Life Cycle Inventory of the Creasing Stage | Row: \"Cut and Fold-Line MarkedCorrugatedCarton Box\" | Col: \"Output\" | Snippet: \"1000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Trim waste",
+      "aliases": [
+        "Trim Waste"
+      ],
+      "locator": "Table 3. Life Cycle Inventory of the Creasing Stage | Row: \"Trim Waste\" | Col: \"Output\" | Snippet: \"150 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Creased corrugated carton box",
+      "aliases": [
+        "CreasedCorrugated CartonBox"
+      ],
+      "locator": "Table 4. Life Cycle Inventory of the Folding Stage | Row: \"CreasedCorrugated CartonBox\" | Col: \"Input\" | Snippet: \"1000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Adhesive",
+      "aliases": [
+        "Lem"
+      ],
+      "locator": "Table 4. Life Cycle Inventory of the Folding Stage | Row: \"Lem\" | Col: \"Input\" | Snippet: \"6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carton box",
+      "aliases": [
+        "Carton Box"
+      ],
+      "locator": "Table 4. Life Cycle Inventory of the Folding Stage | Row: \"Carton Box\" | Col: \"Output\" | Snippet: \"1000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Strapping band",
+      "aliases": [
+        "StrappingBand"
+      ],
+      "locator": "Table 5. Life Cycle Inventory of the Finished Goods Storage Stage | Row: \"StrappingBand\" | Col: \"Input\" | Snippet: \"2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Strapping band waste trimmings",
+      "aliases": [
+        "StrappingBand WasteTrimmings"
+      ],
+      "locator": "Table 5. Life Cycle Inventory of the Finished Goods Storage Stage | Row: \"StrappingBand WasteTrimmings\" | Col: \"Output\" | Snippet: \"200 gr\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Finished goods transport capacity",
+      "aliases": [
+        "FinishedGoodsTransportCapacity"
+      ],
+      "locator": "Table 5. Life Cycle Inventory of the Finished Goods Storage Stage | Row: \"FinishedGoodsTransportCapacity\" | Cols: \"Input\" and \"Output\" | Snippet: \"0,4 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Forklift transport capacity",
+      "aliases": [
+        "Forklift TransportCapacity"
+      ],
+      "locator": "Table 6. Life Cycle Inventory of the Finished Goods Delivery to Customer Stage | Row: \"Forklift TransportCapacity\" | Cols: \"Input\" and \"Output\" | Snippet: \"0,1 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport capacity",
+      "aliases": [
+        "Truck TransportCapacity"
+      ],
+      "locator": "Table 6. Life Cycle Inventory of the Finished Goods Delivery to Customer Stage | Row: \"Truck TransportCapacity\" | Cols: \"Input\" and \"Output\" | Snippet: \"184 tkm\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper47/paper.md",
+    "generated_at": "2026-03-04T22:29:12.416044",
+    "cache_path": "outputs/paper47/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

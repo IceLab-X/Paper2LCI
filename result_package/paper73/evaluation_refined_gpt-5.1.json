@@ -1,0 +1,272 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Heat'",
+      "issue": "Generic Heat flow from Table 1 (Pretreatment, Hydrolysis, Purification, Anaerobic digestion) is not represented as a single aggregated Heat flow in the extracted tables; only some individual heat items are captured, and the frozen-list generic Heat flow is absent.",
+      "paper_locator": "Table 1 Life cycle inventory data used in Sc.1 | Rows: Pretreatment, Hydrolysis, Purification, Anaerobic digestion | Col: 'Heat*' with unit 'kWhth'",
+      "suggested_fix": "Add a representative Product Stage row for the generic Heat flow (e.g., summarised or clearly linked to the multiple Heat* entries) so that the frozen-list 'Heat' item is explicitly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon dioxide'",
+      "issue": "The frozen list includes a generic Carbon dioxide flow (covering CO2 from swing adsorption, anaerobic digestion, and sedimentation), but the extracted tables only include CO2 from swing adsorption (0.53 kg) and anaerobic digestion/sedimentation separately as 'Carbon dioxide, biogenic'. The generic Carbon dioxide flow itself is not explicitly represented.",
+      "paper_locator": "Table 1 Life cycle inventory data used in Sc.1 | Rows: Swing adsorption, Anaerobic digestion, Sedimentation | Col: 'CO2'",
+      "suggested_fix": "Add a generic Carbon dioxide flow row (e.g., Product Stage, A1–A3) that clearly represents the combined CO2 emissions listed in Table 1, or explicitly map each CO2 line item to the frozen-list flow using aliases."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Birch wood powder'",
+      "issue": "The frozen list includes 'Birch wood powder' (wood powder) as a distinct flow from Figure 2, but the extracted tables only include 'Birch wood' as a raw material and do not list the intermediate 'Wood powder' stream.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Label 'Wood powder (4.85 kg)'",
+      "suggested_fix": "Add a Product Stage row for 'Birch wood powder' (or 'Wood powder') with its 4.85 kg quantity from Figure 2, or explicitly state that it is not inventoried separately from Birch wood and justify that aggregation."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Slurry'",
+      "issue": "Multiple slurry streams are shown in Figure 2, but no 'Slurry' flow appears in the extracted tables, so this frozen-list flow is missing.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Streams labeled 'Slurry (69.5 kg)', 'Slurry (17.6 kg)', 'Slurry (17.31 kg)', 'Slurry (80.56 kg)'",
+      "suggested_fix": "Add one or more Product Stage rows for 'Slurry' streams with quantities read from Figure 2, or document why slurry is not inventoried as a separate flow (e.g., internal process stream not tracked in LCI)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Liquid process stream'",
+      "issue": "Figure 2 shows several 'Liquid' process streams, but the extracted tables do not include any 'Liquid' or equivalent internal liquid stream flow, leaving this frozen-list item uncovered.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Streams labeled 'Liquid (66.66 kg)', 'Liquid (65.02 kg)', 'Liquid (16.74 kg)'",
+      "suggested_fix": "Include at least one representative 'Liquid' process stream row in the Product Stage table with quantities estimated from Figure 2, or explain that these internal recycles are not part of the reported LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solid process stream'",
+      "issue": "The frozen list includes 'Solid process stream' based on Figure 2, but the extracted tables do not contain any 'Solid' internal stream entries.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Streams labeled 'Solid (2.89 kg)' and 'Solid (0.57 kg)'",
+      "suggested_fix": "Add Product Stage rows for 'Solid' process streams with quantities from Figure 2, or clarify that these solids are not inventoried separately in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Stillage'",
+      "issue": "Stillage is a distinct process stream in Figure 2, but no corresponding flow appears in the extracted tables.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Label 'Stillage (15.77 kg)'",
+      "suggested_fix": "Add a Product Stage row for 'Stillage' with the 15.77 kg quantity from Figure 2, or justify its omission if treated as an internal stream not tracked in the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biogas'",
+      "issue": "Biogas is shown as a stream in Figure 2 and discussed in Section 2.3.7, but the extracted tables only include its upgraded product methane and do not list 'Biogas' as a separate flow.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | Streams labeled 'Biogas (0.8 kg)' and 'Biogas (0.76 kg)'; Section 2.3.7 Wastewater treatment, paragraph 1 'to produce biogas'",
+      "suggested_fix": "Add a Product Stage row for 'Biogas' with the mass flow from Figure 2, or explicitly state that biogas is not inventoried separately because only the upgraded methane is modeled."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen from water electrolysis'",
+      "issue": "The frozen list distinguishes 'Hydrogen from water electrolysis' as a specific flow, but the extracted tables only include a generic 'Hydrogen (H2)' output from fermentation and do not separately represent hydrogen from electrolysis.",
+      "paper_locator": "Section 2.3.7 Wastewater treatment | Snippet: 'hydrogen produced from the fermentation and water electrolysis processes' | Extra anchor: 'upgrading reactor'",
+      "suggested_fix": "Add a Product Stage row for 'Hydrogen from water electrolysis' with a quantity estimated from Figure 2 or text, or clarify that all hydrogen is aggregated into a single H2 flow and adjust aliases accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Digestate'",
+      "issue": "Digestate (fertilizer) is shown in Figure 1(a) as a coproduct, but the extracted tables only include 'Fertilizer' from dewatering and do not explicitly list 'Digestate' as a flow, leaving this frozen-list item uncovered.",
+      "paper_locator": "Figure 1: Scenario description and system boundary (a) Sc1, wood-based BDO | Box labeled 'Digestate (fertilizer)' after Anaerobic digestion",
+      "suggested_fix": "Add a Product Stage row for 'Digestate (fertilizer)' with an appropriate quantity (e.g., linked to the fertilizer mass in Figure 2) or explicitly map the existing 'Fertilizer' row as representing digestate and update aliases to ensure coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Butane'",
+      "issue": "The fossil-based scenario input 'Butane from petroleum' is in the frozen list, but the extracted tables contain no flows for the fossil-based BDO system, so this butane input is missing.",
+      "paper_locator": "Figure 1: Scenario description and system boundary (b) Sc2 fossil-based BDO | Leftmost input box 'Butane from petroleum' feeding 'Oxidation'",
+      "suggested_fix": "Extend the LCI extraction to include at least key foreground flows for the fossil-based BDO scenario, starting with a Product Stage row for 'Butane from petroleum' with quantity from Ecoinvent or text if available."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Maleic anhydride'",
+      "issue": "Maleic anhydride is a key intermediate in the fossil-based BDO route (Section 2.2), but no corresponding flow appears in the extracted tables.",
+      "paper_locator": "Section 2.2 Scenario development Sc 2 | Snippet: 'oxidation of butane to maleic anhydride, double stage esterification of maleic anhydride with methanol'",
+      "suggested_fix": "Add Product Stage rows for the main fossil-based intermediates, including 'Maleic anhydride', with quantities from Ecoinvent or the referenced process description."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methanol'",
+      "issue": "Methanol is used in the fossil-based BDO scenario (Section 2.2), but the extracted tables do not include any methanol flow.",
+      "paper_locator": "Section 2.2 Scenario development Sc 2 | Snippet: 'double stage esterification of maleic anhydride with methanol to form dimethyl maleate'",
+      "suggested_fix": "Add a Product Stage row for 'Methanol' consumption in the fossil-based BDO route with quantity from the underlying inventory (Ecoinvent/Table S3) if available."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Dimethyl maleate'",
+      "issue": "Dimethyl maleate is an intermediate in the fossil-based BDO route, but no corresponding flow is present in the extracted tables.",
+      "paper_locator": "Section 2.2 Scenario development Sc 2 | Snippet: 'to form dimethyl maleate, and hydrogenation of dimethyl maleate to yield BDO'",
+      "suggested_fix": "Include a Product Stage row for 'Dimethyl maleate' in the fossil-based scenario, or document that intermediates are not inventoried separately and adjust the frozen list if appropriate."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium hydroxide'",
+      "issue": "Sodium hydroxide appears in Figure 4’s legend as a contributing flow, but the extracted tables do not contain any sodium hydroxide flow, so this frozen-list item is missing.",
+      "paper_locator": "Figure 4: Contributions of fossil-based and wood-based BDO in human health, ecosystem quality, climate change, and resources | Legend entry 'Sodium hydroxide'",
+      "suggested_fix": "Identify where sodium hydroxide is used in the underlying inventories (likely background processes) and add a corresponding flow row, or clarify that it is only part of aggregated background datasets and not inventoried explicitly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen'",
+      "issue": "Nitrogen is listed in Figure 4’s legend as a contributing flow, but no 'Nitrogen' flow appears in the extracted tables.",
+      "paper_locator": "Figure 4: Contributions ... | Legend entry 'Nitrogen' in all panels",
+      "suggested_fix": "Add a flow row for 'Nitrogen' (e.g., as a background input or emission) with quantity derived from the LCIA contribution analysis or underlying inventory, or explain why it is not represented in the LCI tables."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nickel'",
+      "issue": "Nickel is a contributor in Figure 4 but is absent from the extracted LCI tables.",
+      "paper_locator": "Figure 4: Contributions ... | Legend entry 'Nickel'",
+      "suggested_fix": "Include a flow row for 'Nickel' (likely as a catalyst or background metal input) with quantity from the underlying datasets, or justify its omission if only implicitly included in aggregated background processes."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Formaldehyde'",
+      "issue": "Formaldehyde appears in Figure 4’s legend but is not present in the extracted tables.",
+      "paper_locator": "Figure 4: Contributions ... | Legend entry 'Formaldehyde'",
+      "suggested_fix": "Add a flow row for 'Formaldehyde' (probably as an emission or background chemical) with quantity from the inventory, or clarify that it is only part of aggregated background emissions and not inventoried explicitly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper'",
+      "issue": "Copper is listed as a contributing flow in Figure 4 but is missing from the extracted LCI tables.",
+      "paper_locator": "Figure 4: Contributions ... | Legend entry 'Copper'",
+      "suggested_fix": "Add a flow row for 'Copper' (e.g., catalyst or material input) with quantity from the underlying datasets, or document that it is only implicitly included in background processes."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Acetylene'",
+      "issue": "Acetylene is present in Figure 4’s legend but not in the extracted tables.",
+      "paper_locator": "Figure 4: Contributions ... | Legend entry 'Acetylene'",
+      "suggested_fix": "Include an LCI row for 'Acetylene' with quantity from the fossil-based BDO inventory, or explain that it is only part of aggregated background datasets and not inventoried separately."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Butane (resource contribution)'",
+      "issue": "The frozen list includes 'Butane (resource contribution)' from Figure 4’s resources panel, but the extracted tables do not contain any butane-related resource flow.",
+      "paper_locator": "Figure 4: Contributions ... | Resources panel legend entry 'Butane'",
+      "suggested_fix": "Add a Beyond-the-system or Product Stage row for 'Butane' resource use consistent with the fossil-based BDO inventory, or clarify that this contribution is embedded in background datasets and cannot be disaggregated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glucan in birch wood'",
+      "issue": "Wood composition components (Glucan) from Table 2 are in the frozen list, but the extracted tables do not include any flows for these compositional fractions.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'Glucan' | Col 'Content' 40.3 %w/w",
+      "suggested_fix": "Either add informational flows for wood composition (e.g., 'Glucan in birch wood') linked to the Birch wood input, or document that composition is not represented as separate LCI flows and adjust the frozen list accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Xylan in birch wood'",
+      "issue": "Xylan content of birch wood from Table 2 is not represented in the extracted tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'Xylan' | Col 'Content' 16.9 %w/w",
+      "suggested_fix": "Add an informational flow for 'Xylan in birch wood' or clarify that such compositional details are not modeled as separate LCI flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignin in birch wood'",
+      "issue": "Lignin fraction from Table 2 is absent from the extracted LCI tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'Lignin' | Col 'Content' 20.3 %w/w",
+      "suggested_fix": "Include a flow row for 'Lignin in birch wood' if composition is to be inventoried, or state that composition is only background information and not part of the LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Extractives in birch wood'",
+      "issue": "Extractives content from Table 2 is not represented in the extracted tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'Extractives' | Col 'Content' 1.4 %w/w",
+      "suggested_fix": "Add an informational flow for 'Extractives in birch wood' or clarify that such fractions are not modeled as separate flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ash in birch wood'",
+      "issue": "Ash fraction from Table 2 is missing from the extracted LCI tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'Ash' | Col 'Content' 0.4 %w/w",
+      "suggested_fix": "Include a flow row for 'Ash in birch wood' if wood composition is to be part of the inventory, or document that it is only descriptive information."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen in birch wood'",
+      "issue": "Nitrogen content (N) in birch wood from Table 2 is not represented in the extracted tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'N' | Col 'Content' 9.7 mg/g",
+      "suggested_fix": "Add a flow row for 'Nitrogen in birch wood' or clarify that elemental composition is not inventoried separately."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phosphorus in birch wood'",
+      "issue": "Phosphorus content (P) in birch wood from Table 2 is not present in the extracted tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'P' | Col 'Content' 0.86 mg/g",
+      "suggested_fix": "Include a flow row for 'Phosphorus in birch wood' if such detail is desired, or state that it is outside the scope of the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Potassium in birch wood'",
+      "issue": "Potassium content (K) in birch wood from Table 2 is not represented in the extracted tables.",
+      "paper_locator": "Table 2 Composition of birch wood crown | Row 'K' | Col 'Content' 3.08 mg/g",
+      "suggested_fix": "Add a flow row for 'Potassium in birch wood' or clarify that wood composition is not modeled as separate flows in the LCI."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Carbon dioxide, biogenic' (Swing adsorption)",
+      "issue": "The extracted table replaces the Table 1 CO2 value of 0.89 kg with 0.53 kg based on Figure 2. While Figure 2 indeed shows 'CO2 (0.53 kg)', overriding a tabulated LCI value without explicit author correction may misrepresent the published inventory.",
+      "paper_locator": "Table 1 Life cycle inventory data used in Sc.1 | Row 'Swing adsorption' | Item 'CO2' value 0.89 kg; Figure 2: Process flow diagram | arrow from Swing adsorption labeled 'CO2 (0.53 kg)'",
+      "suggested_fix": "Either keep the 0.89 kg value from Table 1 and note the discrepancy with Figure 2 in the evidence field, or explicitly flag 0.53 kg as an estimate from Figure 2 and retain the original table value in a separate column for transparency."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Oxygen (O2)'",
+      "issue": "The Oxygen flow is listed with no quantity and 'not reported' as evidence; the rationale only cites Figure 2 qualitatively. This makes the flow hard to verify or use quantitatively.",
+      "paper_locator": "Figure 2: Process flow diagram for the production of 1 kg wood-based BDO with material and energy flows | O2 label near water electrolysis and biogas upgrading",
+      "suggested_fix": "Either estimate a quantity for O2 from the mass balance or clearly state that O2 is only qualitatively indicated and therefore excluded from quantitative LCI, removing the incomplete row from the numeric table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Yeast extract'",
+      "issue": "Yeast extract is included with no quantity and 'not reported' as evidence, even though Section 2.3.4 provides concentration data that could be used to derive a per-kg-BDO amount. As-is, the row is not quantitatively traceable.",
+      "paper_locator": "Section 2.3.4 Fermentation | Snippet: 'supplemented with nutrients to contain 5 g/L yeast extract ... It was assumed that the total nutrient of 0.27 g is required for the production of each kilogram BDO'",
+      "suggested_fix": "Either calculate an approximate yeast extract mass per kg BDO from the given concentrations and total nutrient assumption, documenting the calculation, or mark the flow as qualitative-only and move it out of the quantitative LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='MgSO4'",
+      "issue": "The MgSO4 row has no quantity and 'not reported' evidence, despite Section 2.3.4 giving a concentration (0.4 g/L) and total nutrient mass. This limits verifiability.",
+      "paper_locator": "Section 2.3.4 Fermentation | Snippet: '0.4 g/L MgSO4' and 'total nutrient of 0.27 g is required for the production of each kilogram BDO'",
+      "suggested_fix": "Estimate the MgSO4 mass per kg BDO using the nutrient composition and total nutrient assumption, and record the calculation in the evidence field, or remove the incomplete numeric row and treat MgSO4 as part of the aggregated 'Nutrients' flow only."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='KH2PO4'",
+      "issue": "KH2PO4 is listed without quantity or quantitative evidence, though Section 2.3.4 provides 6 g/L concentration. The current entry is not verifiable as a numeric LCI flow.",
+      "paper_locator": "Section 2.3.4 Fermentation | Snippet: '6 g/L KH2PO4'",
+      "suggested_fix": "Derive an approximate KH2PO4 mass per kg BDO from the given concentrations and total nutrient mass, documenting the method, or omit the numeric row and keep KH2PO4 only implicitly within the 'Nutrients' aggregate."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='(NH4)2SO4'",
+      "issue": "The ammonium sulfate row has no quantity and 'not reported' evidence, despite concentration data in Section 2.3.4. This weakens traceability.",
+      "paper_locator": "Section 2.3.4 Fermentation | Snippet: '2 g/L (NH4)2SO4' and 'total nutrient of 0.27 g is required for the production of each kilogram BDO'",
+      "suggested_fix": "Compute an approximate (NH4)2SO4 mass per kg BDO using the nutrient composition and total nutrient assumption, and record the calculation, or remove the incomplete numeric row and rely on the aggregated 'Nutrients' flow."
+    }
+  ],
+  "notes": "Groundedness score is high because every extracted flow concept is clearly attested in the paper (tables or figures); no fabricated flow types were found. Coverage is moderate (~40–50% of the 51 frozen-list flows are missing), mainly due to omission of internal process streams, fossil-based scenario flows, and wood composition components. Module assignments are consistent with the Universal LCA Taxonomy: all foreground production flows are grouped under A1–A3, and avoided products are correctly placed in Module D, with no unjustified splitting of A1–A3 or C-stages. Accuracy is generally good; numeric values match Table 1 and Figure 2, with the main concern being the choice to override the tabulated CO2 value for swing adsorption. Traceability is mostly solid where quantities are given, but several rows list important sub-flows without quantities or calculational evidence, which reduces verifiability for those items.",
+  "metadata": {
+    "paper_name": "paper73",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper73/refined_tables.md",
+    "paper_md_path": "outputs/paper73/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 130560,
+    "response_length": 22005,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper73/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 51
+  }
+}

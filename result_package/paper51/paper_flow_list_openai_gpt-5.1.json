@@ -1,0 +1,354 @@
+{
+  "total_flows": 41,
+  "flows": [
+    {
+      "flow_name": "Saccharina latissima biomass",
+      "aliases": [
+        "S. latissima biomass",
+        "Saccharina biomass for biorefinery"
+      ],
+      "locator": "Figure 1: The seaweed biorefinery concept | Anchor: left block flow diagram | Snippet: \"Saccharina biomass for biorefinery\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium alginate",
+      "aliases": [
+        "Na-alginate",
+        "Na-alginate formation (NaCl+el)",
+        "1 kg sodium alginate",
+        "1 kg Na-alginate"
+      ],
+      "locator": "Table 2 Product yields in biorefinery from processing 1ooo kg DW S.latissima biomass | Row: \"Alginate\" | Col: \"Product\" | Snippet: \"Alginate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulosic film",
+      "aliases": [
+        "Cellulosic film",
+        "seaweed-based film",
+        "Biomaterials",
+        "Preparation of biomaterials",
+        "Production of film"
+      ],
+      "locator": "Table 2 Product yields in biorefinery from processing 1ooo kg DW S.latissima biomass | Row: \"Cellulosic film\" | Col: \"Product\" | Snippet: \"Cellulosic film\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [],
+      "locator": "Figure 1: The seaweed biorefinery concept | Anchor: right-hand block under \"Anaerobic digestion\" | Snippet: \"Biogas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fertilizer",
+      "aliases": [
+        "Fertilizer (NH3)",
+        "Fertilizer based on N-content"
+      ],
+      "locator": "Table 2 Product yields in biorefinery from processing 1ooo kg DW S.latissima biomass | Row: \"Fertilizer (NH3)\" | Col: \"Product\" | Snippet: \"Fertilizer (NH3)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity, Irish market mix",
+        "Electricity,Irish market mix (MJ)",
+        "Electricity (ultrasound treatment)",
+        "Electricity, extraction",
+        "Electricity, pretreatment",
+        "Electricity, separation",
+        "Electricity, US",
+        "Electricity,Irish market",
+        "Electricity (kWh)"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Electricity\" (under Alginate extraction / Film production / Anaerobic digestion) | Col: \"Input\" | Snippet: \"Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat (MJ)"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Heat\" (multiple occurrences) | Col: \"Input\" | Snippet: \"Heat\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid, concentrated",
+      "aliases": [
+        "Hydrochloric acid (HCl), concentrated (pre-treatment)",
+        "Hydrochloric acid (HCl),concentrated (purification)",
+        "HCl, pretreatment"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Hydrochloric acid (HCl),concentrated (pre-treatment)\" | Col: \"Input\" | Snippet: \"Hydrochloric acid (HCl),concentrated\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [
+        "Sodium bicarbonate (NaHCO3)",
+        "NaHCO3, extraction",
+        "0.1 M NaHCO3"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Sodium bicarbonate (NaHCO3)\" | Col: \"Input\" | Snippet: \"Sodium bicarbonate (NaHCO3)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [
+        "Sodium chloride (NaCl)",
+        "NaCl"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Sodium chloride (NaCl)\" | Col: \"Input\" | Snippet: \"(NaCl)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "Ethanol (lost ethanol when 95% recovery is assumed)",
+        "EtOH instead of IPA"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Ethanol\" | Col: \"Input\" | Snippet: \"Ethanol\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium chloride",
+      "aliases": [
+        "Calcium chloride (CaCl2)",
+        "CaCl2 and HCl, separation"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Calcium chloride (CaCl2)\" | Col: \"Input\" | Snippet: \"Calcium chloride (CaCl2)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydroxide",
+      "aliases": [
+        "Potassium hydroxide (KOH)",
+        "KOH"
+      ],
+      "locator": "Table 3 Inputs used in biorefinery processing per looo kg DW S. latissima biomass | Row: \"Potassium hydroxide (KOH)\" | Col: \"Input\" | Snippet: \"Potassium hydroxide (KOH)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic bags",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Plastic bags\" | Col: \"Activities and inputs\" | Snippet: \"Plastic bags\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "Polypropylene (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Plastic bags\" | Col: \"Input type\" | Snippet: \"Polypropylene (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fabric cloths",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Fabric cloths\" | Col: \"Activities and inputs\" | Snippet: \"Fabric cloths\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Woven cotton",
+      "aliases": [
+        "Woven cotton (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Fabric cloths\" | Col: \"Input type\" | Snippet: \"Woven cotton (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport",
+      "aliases": [
+        "Lorry transport (tkm)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Transportation to hatchery\" | Col: \"Input type\" | Snippet: \"Lorry transport (tkm)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bucket for cultivation",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Bucket for cultivationa\" | Col: \"Activities and inputs\" | Snippet: \"Bucket for cultivationa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "Polyethylene (kg)",
+        "Polyethylene (kg)a"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Bucket for cultivationa\" | Col: \"Input type\" | Snippet: \"Polyethylene (kg)a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seawater filters, plastic part",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Seawater filters, plastic parta\" | Col: \"Activities and inputs\" | Snippet: \"Seawater filters, plastic parta\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seawater filters, metal part",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Seawater filters,metal parta\" | Col: \"Activities and inputs\" | Snippet: \"Seawater filters,metal parta\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium steel",
+      "aliases": [
+        "Chromium steel (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Seawater filters,metal parta\" | Col: \"Input type\" | Snippet: \"Chromium steel (kg)a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate and ammonium nitrate fertilizer",
+      "aliases": [
+        "Phosphate (25%) and ammonium nitrate (75%) (kg)",
+        "Nutrientsa"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Nutrientsa\" | Col: \"Input type\" | Snippet: \"Phosphate (25%) and ammonium nitrate (75%) (kg)b\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polymethyl methacrylate",
+      "aliases": [
+        "Polymethyl methacrylate (kg）a"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Aquariaa\" | Col: \"Input type\" | Snippet: \"Polymethyl methacrylate (kg）a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aquaria",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Aquariaa\" | Col: \"Activities and inputs\" | Snippet: \"Aquariaa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Collectors",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Collectorsa\" | Col: \"Activities and inputs\" | Snippet: \"Collectorsa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylchloride",
+      "aliases": [
+        "Polyvinylchloride (kg)a"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Collectorsa\" | Col: \"Input type\" | Snippet: \"Polyvinylchloride (kg)a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thin cultivation line",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Thin cultivation line\" | Col: \"Activities and inputs\" | Snippet: \"Thin cultivation line\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon",
+      "aliases": [
+        "Nylon (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Thin cultivation line\" | Col: \"Input type\" | Snippet: \"Nylon (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic container for storage at farm",
+      "aliases": [],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Plastic container for storage at farm prior deployment\" | Col: \"Activities and inputs\" | Snippet: \"Plastic container for storage at farm prior\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Storage in refrigerator",
+      "aliases": [
+        "Cold storage at farm prior to deployment (day)",
+        "Storage in refrigerator (day)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Cold storage at farm prior to deployment\" | Col: \"Input type\" | Snippet: \"Storage in refrigerator (day)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete blocks",
+      "aliases": [
+        "Concrete blocks (kg)",
+        "Concrete anchors"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Anchors and mooring block\" / \"Concrete blocks (kg)\" | Col: \"Input type\" | Snippet: \"Concrete blocks (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Unalloyed steel",
+      "aliases": [
+        "Unalloyed steel (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Base shackles and hooks\" | Col: \"Input type\" | Snippet: \"Unalloyed steel (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Buoys",
+      "aliases": [
+        "Buoysc"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Buoysc\" | Col: \"Activities and inputs\" | Snippet: \"Buoysc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (kg)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Boat operation for setting permanent frame up\" | Col: \"Input type\" | Snippet: \"Diesel (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petrol",
+      "aliases": [
+        "Petrol (kg)",
+        "Petrol (l)"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Boat operation for seeding\" / \"Boat operation for harvesting incl. collection of fertile algae\" | Col: \"Input type\" | Snippet: \"Petrol (l)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Big bags for harvest",
+      "aliases": [
+        "Big bags for harvest"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Big bags for harvest\" | Col: \"Activities and inputs\" | Snippet: \"Big bags for harvest\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy for drying of seaweed",
+      "aliases": [
+        "Energy for drying",
+        "Drying of Na-alginate",
+        "Drying of alginate"
+      ],
+      "locator": "Table 1 Inventory data per 1 tdry seaweed | Row: \"Energy for drying\" | Col: \"Activities and inputs\" | Snippet: \"Energy for drying\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste-water",
+      "aliases": [
+        "Waste-water treatment",
+        "Waste-water (output)"
+      ],
+      "locator": "Figure 1: The seaweed biorefinery concept | Anchor: right-hand boxes \"Waste-water treatment\" and \"Waste-water\" | Snippet: \"Waste-water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Liquid residue from alginate extraction",
+      "aliases": [
+        "Liquid residue from alginate extraction",
+        "Liquid fraction"
+      ],
+      "locator": "Table 2 Product yields in biorefinery from processing 1ooo kg DW S.latissima biomass | Row: \"Liquid residue from alginate extraction\" | Col: \"Product\" | Snippet: \"Liquid residue from alginate extraction\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper51/paper.md",
+    "generated_at": "2026-03-07T00:36:34.524617",
+    "cache_path": "outputs/paper51/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

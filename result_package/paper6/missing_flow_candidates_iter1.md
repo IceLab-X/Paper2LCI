@@ -1,0 +1,10 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Transport, truck (30 t load) - port to mill | Section 2.2.1, paragraph 1: "Greasy wool was then transported by road transportation (30-t load, truck) from the port in China to mills for processing." | A2 | | | not reported |
+| Process chemicals (dyes, etc.) | Table 2, note a: "An inventory of chemicals used during the processing stages is included in the supplementary material" | A3 | | | not reported |
+| Treated wastewater discharge (from processing) | Section 4.3, paragraph 2: "There were water discharges from the system during processing... where the output quality was not quantified." | A3 | 0.381 | l per wear | Section 4.3, paragraph 2: "This reduced water consumption within the value chain by 0.381 per wear for wool processing...". Unit 'l' is inferred from context of other water flows (e.g., Table 3). |
+| Carbon sequestration in soil and vegetation | Section 2.1.2, paragraph 4: "GHG emissions arising from land use (LU), including change to soil carbon stocks, and direct land-use change (dLUC), including changes to vegetation carbon stocks, were considered using the analysis of Wiedemann et al. (2016), but were reported separately." | A1 | | | not reported |
+| Perchloroethylene | Section 2.2.3, paragraph 10: "The energy required for dry cleaning using perchloroethylene, the most commonly utilised solvent, was 0.59 kWh per kg (Troynikov et al., 2016)." | B2 | | | not reported |
+| Treated wastewater discharge (from garment care) | Section 4.3, paragraph 2: "There were water discharges from the system during... garment care where the output quality was not quantified." | B2 | 0.701 | l per wear | Section 4.3, paragraph 2: "This reduced water consumption within the value chain by... 0.701 per wear for garment care." Unit 'l' is inferred from context of other water flows (e.g., Table 3). |

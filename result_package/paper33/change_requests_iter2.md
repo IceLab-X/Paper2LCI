@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Manual dismantling | | DEST=End-of-Life Stage / C1 ; MODULE=C1 ; FLOW NAME=Manual dismantling ; MODULE ASSIGNMENT RATIONALE=The flow is identified in Section 2.2, paragraph 4: "The end-of-life phase was modelled with the application of manual dismantling...". Per the LCA Taxonomy, dismantling is assigned to module C1 ("Deconstruction & Dismantling"). ; QUANTITY= ; UNIT= ; QUANTIFICATION EVIDENCE=not reported | Section 2.2, paragraph 4: "The end-of-life phase was modelled with the application of manual dismantling at a plant module found in the ecoinvent database." |
+| CR-002 | DELETE | Waste disposal | End-of-Life Stage ; Flow Name=Waste disposal ; Module=C1-C4 ; snippet=Figure 1: The boundaries of the system... | | This flow, sourced from Figure 1, box "Waste disposal", is a generic representation of the end-of-life stage. A more specific LCI process, "Manual dismantling", is identified in Section 2.2, paragraph 4: "The end-of-life phase was modelled with the application of manual dismantling...". Adding the specific flow (CR-001) makes this generic entry redundant. |

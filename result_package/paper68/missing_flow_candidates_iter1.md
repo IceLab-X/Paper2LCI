@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| delivery to manufacturing site (A2) | Section 3.2, paragraph 1: "...system boundary of this study which includes four modules of A1-A4: extraction of raw materials (A1); delivery to manufacturing site (A2); fabrication of construction materials (A3); and transportation to the construction site (A4)..." | A2 | | | not reported |
+| basalt sand | Section 3.3, paragraph 3: "Icelandic stone wool is mainly made of local basalt sand and crushed sea shells (for CaO)..." | A1-A3 | | | not reported |
+| dust binding oil | Section 3.3, paragraph 3: "Icelandic stone wool is mainly made of local basalt sand and crushed sea shells (for CaO), including the insignificant volume of dust binding oil and other elements." | A1-A3 | | | not reported |
+| cement imported from Germany | Section 4.2, paragraph 2: "...two cases were compared for concrete production. In the base case, the cement was produced in Iceland and in the second case, it was imported from Germany." | A1-A3 | 761132.4 | kg | Quantity is assumed to be the same as the domestic cement it replaces. Domestic cement quantity is derived from Table 1, row "Concrete", column "Quantities", cell text: "2505.0"; Table 1, row "Concrete", column "Density (kg/m³)", cell text: "2278"; and Table 2, row "Cement (CEMI32.5)", column "Amount", cell text: "0.1334". Calculation: 2505.0 * 2278 * 0.1334 = 761132.4 kg. |
+| transportation of cement (from Germany) | Section 4.2, paragraph 2: "The additional impacts were all due to the transportation of cement, while other ingredients for concrete were domestic." | A2 | | | not reported |

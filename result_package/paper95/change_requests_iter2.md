@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | DELETE | Energy | "Product Stage ; Flow Name=Energy ; Module=A1-A3 ; snippet=15 MWh" | | Table 1, row "Three blades", column "Energy", cell text: "20, 15 MWh". The source value is ambiguous. Creating two separate flows for "20" and "15" is an unsupported interpretation. This row is being deleted as part of a correction in CR-002. |
+| CR-002 | MODIFY | Energy | "Product Stage ; Flow Name=Energy ; Module=A1-A3 ; snippet=20 MWh" | SET=QUANTITY=20.15 ; MODULE ASSIGNMENT RATIONALE=Table 1, row "Three blades", column "Energy", cell text: "20, 15 MWh". This is an energy input for manufacturing, assigned to A1-A3. The ambiguous value "20, 15" is interpreted as a single value of 20.15, assuming the comma is a decimal separator. ; QUANTIFICATION EVIDENCE=Table 1, row "Three blades", column "Energy", cell text: "20, 15 MWh". Interpreted as 20.15 MWh. | Table 1, row "Three blades", column "Energy", cell text: "20, 15 MWh". The original text is ambiguous. Interpreting the comma as a decimal separator to form a single value (20.15) is a plausible resolution, consistent with notation styles and creating a reasonable energy value for the component's mass. |

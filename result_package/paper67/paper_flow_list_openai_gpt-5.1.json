@@ -1,0 +1,373 @@
+{
+  "total_flows": 47,
+  "flows": [
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Figure 11: Life cycle cost input distribution diagram for a coal IGCC power plant with and w/o CCS | Anchor: left side labels | Snippet: \"Coal Mining & Washing\" and arrows labelled \"Coal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Biomass",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: streams entering fuel reactor/combustion unit | Snippet: input arrows labelled \"Biomass/Coal\" and \"Biomass\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wood",
+      "aliases": [],
+      "locator": "Section 2.2 Life Cycle Inventory | Snippet: \"Woody biomass is initially harvested and often chipped\" | Extra anchor: \"wood harvesting and transport\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood pellets",
+      "aliases": [],
+      "locator": "Section 2.2 Life Cycle Inventory | Snippet: \"pellets are transported via rail for 149 km\" | Extra anchor: \"wood pellets\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Iron ore",
+      "aliases": [
+        "iron ores"
+      ],
+      "locator": "Section 2.2 Life Cycle Inventory | Snippet: \"iron ores is essentially iron mining and transport\" | Extra anchor: \"iron mines in the UK\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Syngas",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: streams between gasification/fuel reactor and combined cycle | Snippet: arrows labelled \"Syngas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combined cycle/steam turbine | Snippet: dashed arrows labelled \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Flue gas",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combined cycle/combustion unit | Snippet: arrows labelled \"Flue gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: inputs to air reactor, ASU, combustion unit | Snippet: arrows labelled \"Air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "N2"
+      ],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from ASU | Snippet: stream labelled \"N2\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ash",
+      "aliases": [],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from gasification/combustion units | Snippet: labels \"Ash/H2S/CO2\" and \"Ash/H2S/NOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen sulfide",
+      "aliases": [
+        "H2S"
+      ],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from gasification/combustion units | Snippet: labels \"Ash/H2S/CO2\" and \"Ash/H2S/NOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combustion units | Snippet: label \"Ash/H2S/NOx\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "kg-CO2/MWh",
+        "t CO2"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: multiple rows with CO2 | Col: Units and descriptions | Snippet: \"kgCO2/t km\", \"kWh/t CO2\", \"tCO2/km/yr\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "H2O"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"producing CO2 and H2O, whereas gasification is the partial combustion\" | Extra anchor: description of combustion products",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "CO"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"to produce CO and H2 (syngas)\" | Extra anchor: explanation of gasification products",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "H2"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"to produce CO and H2 (syngas)\" | Extra anchor: explanation of gasification products",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"with some CH4, CO2 and H2O\" | Extra anchor: description of products from chemical looping gasification",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "O2"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"using air or enriched O2 air with steam as the gasifying agent\" | Extra anchor: discussion of gasification media",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Section 1 Introduction | Snippet: \"air or enriched O2 air with steam as the gasifying agent\" | Extra anchor: description of conventional gasification processes",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tar",
+      "aliases": [],
+      "locator": "Section 1 Introduction | Snippet: \"The high amount of tar formed in conventional gasification\" | Extra anchor: discussion of tar formation and cracking",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lattice oxygen in metal oxide oxygen carrier",
+      "aliases": [
+        "Me_xO_y",
+        "oxygen carrier",
+        "OC"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"lattice oxygen in the form of a metal oxide (MexOy) as the oxidizing agent\" | Extra anchor: description of chemical-looping gasification",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biomass pellets",
+      "aliases": [],
+      "locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: \"The biomass pellets will be supplied from a pellet manufacturer in America\" | Extra anchor: description of biomass supply",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Bituminous coal",
+      "aliases": [],
+      "locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: \"bituminous coal is domestically mined in the UK\" | Extra anchor: coal sourcing description",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biomass pellets transport by rail",
+      "aliases": [
+        "Transport to port (by rail)",
+        "Wood pellets transport to port (by rail)"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Transport to port (by rail) - 145 km\" and \"Wood pellets transport to port (by rail)\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"MJ/MWh(biomass)\" and \"kgCO2/t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass pellets ocean transport by ship",
+      "aliases": [
+        "Ocean Transport - 7500 km",
+        "Wood pellets ocean transport"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Ocean Transport - 7500 km\" and \"Wood pellets ocean transport\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"0.03 MJ/t km\" and \"0.004 kgCO2/t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass pellets transport by truck",
+      "aliases": [
+        "Transport to power plant (by truck)",
+        "Wood pellets transport to power plant (by truck)"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Transport to power plant (by truck) - 50 km\" and \"Wood pellets transport to power plant (by truck)\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"2.3 MJ/t km\" and \"0.12 kgCO2/t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal transport by rail",
+      "aliases": [
+        "Coal Transport (100 km)",
+        "Coal transport (by rail)"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Coal Transport (100 km)\" and \"Coal transport (by rail)\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"0.281 MJ/t km\" and \"0.0830 kg/t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron ore transport",
+      "aliases": [
+        "Iron Transport (200 - 300km)"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Iron Transport (200 - 300km)\" (energy) and \"Iron Transport (200 -300km)\" (CO2) | Col: Value/Unit | Snippet: \"20.9 MJ/t km\" and \"1.3 kgCO2/t ore\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal mining and washing",
+      "aliases": [],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Coal mining and washing\" | Col: Energy Consumption and CO2 Emissions | Snippet: \"1.8 MJ/kg\" and \"49.74 kg/t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood harvesting and transport",
+      "aliases": [
+        "Wood Harvesting & Transport",
+        "Wood production harvest and transport"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Wood Harvesting & Transport\" and \"Wood production harvest and transport\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"9.9 MJ/MWh(biomass)\" and \"1.6 kgCO2/t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood processing in pellet plant",
+      "aliases": [
+        "Wood Processing",
+        "Wood processing in pellet plant"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Wood Processing\" and \"Wood processing in pellet plant\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"573.3 MJ/MWh(biomass)\" and \"12.2 kgCO2/MWh(biomass)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pellet handling and storage",
+      "aliases": [
+        "Pellet Handling & Storage",
+        "Handling and storage"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Pellet Handling & Storage\" and \"Handling and storage\" | Col: Energy Consumption / CO2 Emissions | Snippet: \"3.8 MJ/MWh(biomass)\" and \"0.28 kgCO2/MWh(biomass)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron ore mining",
+      "aliases": [
+        "Iron mining"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Iron mining\" (energy) and \"Iron mining\" (CO2) | Col: Value/Unit | Snippet: \"124.4 MJ/t\" and \"9.8 kgCO2/t ore\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO2 capture energy use",
+      "aliases": [
+        "CO2 Capture"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2 Capture\" | Col: Unit | Snippet: \"Calculated\" under Energy Consumption",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO2 compression for storage",
+      "aliases": [
+        "CO2 storage (Injection compression)",
+        "CO2 compression"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2 storage (Injection compression)\" and \"CO2 compression (fugitive CO2 emission compressor)\" | Col: Value/Unit | Snippet: \"7 kWh/t CO2\" and \"23.2 tCO2/MW/yr\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO2 pipeline transport",
+      "aliases": [
+        "CO2transport",
+        "CO2 transport (fugitive CO2 emissions pipeline)"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2transport\" and \"CO2 transport (fugitive CO2 emissions pipeline)\" | Col: Value/Unit | Snippet: \"2.4 kWh/t CO2\" and \"2.32 tCO2/km/yr\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fugitive CO2 emissions from storage",
+      "aliases": [
+        "Fugitive CO2 emission from CO2 storage"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Fugitive CO2 emission from CO2 storage\" | Col: Value/Unit | Snippet: \"7.01 kgCO2/tCO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for CO2 storage",
+      "aliases": [
+        "CO2 storage (Injection compression) energy"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2 storage (Injection compression)\" | Col: Energy Consumption | Snippet: \"7 kWh/t CO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for CO2 transport",
+      "aliases": [
+        "CO2transport energy"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2transport\" | Col: Energy Consumption | Snippet: \"2.4 kWh/t CO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biomass lower heating value",
+      "aliases": [
+        "biomass LHV"
+      ],
+      "locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: \"with the lower heating value (LHV) equal to 18.7 MJ.kg−1\" | Extra anchor: elemental composition of biomass pellets",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Coal lower heating value",
+      "aliases": [
+        "coal LHV"
+      ],
+      "locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: \"with the lower heating value (LHV) equal to 24.61 MJ.kg−1\" | Extra anchor: elemental composition of coal",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood harvesting and transport cost",
+      "aliases": [
+        "Wood production harvest and transport cost"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Wood production harvest and transport\" | Col: Cost | Snippet: \"10.97 £/MWh(biomass)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood processing cost",
+      "aliases": [
+        "Wood processing in pellet plant cost"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Wood processing in pellet plant\" | Col: Cost | Snippet: \"8.47 £/MWh(biomass)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Loading port handling and storage of biomass",
+      "aliases": [
+        "Loading port handling and storage"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Loading port handling and storage\" | Col: Cost | Snippet: \"4.5 £/t\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Receiving port handling and storage of biomass",
+      "aliases": [
+        "Receiving port handling and storage"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"Receiving port handling and storage\" | Col: Cost | Snippet: \"4.5 £/t CO2\" (noting label but used as handling/storage cost)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "CO2 transport and storage cost",
+      "aliases": [
+        "CO2 transport & storage"
+      ],
+      "locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: \"CO2 transport & storage\" | Col: Cost | Snippet: \"25.275 £/tCO2\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper67/paper.md",
+    "generated_at": "2026-03-07T00:57:08.200862",
+    "cache_path": "outputs/paper67/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

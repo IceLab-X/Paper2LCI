@@ -1,0 +1,276 @@
+{
+  "total_flows": 29,
+  "flows": [
+    {
+      "flow_name": "Bayer Liquor",
+      "aliases": [
+        "Bayer Liquor",
+        "Bayer Liquor after adsorption"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"UP1: ingredient preparation Bayer Liquor\" and row \"W1 Bayer Liquor after adsorption (for ton aluminum production)\" | Cols: \"Material and energy\" / \"Unit\" / \"Consumption Waste\" | Snippet: \"Bayer Liquor\" with unit \"ton\" and amount \"16.03\" and waste \"16.03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity",
+        "Electricity (cooling for water softening)",
+        "Electricity (cooling for acid dilution）",
+        "Electricity (cooling for leaching)",
+        "Electricity (cooling for alkali dilution）",
+        "Total electricity"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Multiple rows with \"Electricity\" under \"Material and energy\" including \"Electricity kWh 17.23\" in UP1 and \"Total electricity kWh 102.28\" | Snippet: \"Total electricity kWh 102.28\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Filtration residue",
+      "aliases": [
+        "S1 filtration residue (Al(OH)3)",
+        "S1: Filtration residue (mainly containing aluminum hydroxide)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"S1 filtration residue (Al(OH)3)\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"S1 filtration residue (Al(OH)3) kg 32.08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chelating resin",
+      "aliases": [
+        "Chelate resin",
+        "chelating resin",
+        "Chelating Resins"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"Chelate resin\" under \"UP2: resin adsorption\" | Col: \"Material and energy\" | Snippet: \"Chelate resin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water",
+        "fresh water"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"Water\" under \"UP3: resin washing\" | Cols: \"Material and energy\" / \"Unit\" / \"Consumption\" | Snippet: \"Water ton 1.86\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from resin washing",
+      "aliases": [
+        "W2 wastewater"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W2 wastewater\" under \"UP3: resin washing\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W2 wastewater ton 1.86\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concentrated sulfuric acid, 98%",
+      "aliases": [
+        "98% sulfuric acid",
+        "98% industrial-grade concentrated sulfuric acid"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"98% sulfuric acid\" under \"UP4: acid making\" | Cols: \"Material and energy\" / \"Unit\" / \"Consumption\" | Snippet: \"98% sulfuric acid kg 56\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid mist",
+      "aliases": [
+        "G1 Acid mist",
+        "sulfuric acid mist (G1)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"G1 Acid mist\" under \"UP4: acid making\" | Cols: \"Material and energy\" / \"Unit\" | Snippet: \"G1 Acid mist kg 6.88 ×10-4 sulfuric acid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Salty water",
+      "aliases": [
+        "W3 Salty water"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W3 Salty water\" under \"UP4: acid making\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W3 Salty water kg 329\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from adsorption",
+      "aliases": [
+        "W1 Bayer Liquor after adsorption (for ton aluminum production)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W1 Bayer Liquor after adsorption (for ton aluminum production)\" under \"UP2: resin adsorption\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W1 Bayer Liquor after adsorption ... 16.03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from acid making",
+      "aliases": [
+        "W3: Salty water"
+      ],
+      "locator": "Figure 2: Primary gallium production processes from Bayer Liquor | Anchor: left box \"UP4\" showing \"W3: Salty water\" leaving softening | Snippet: \"W3: Salty water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater from leaching and precipitation (centrifugate solution)",
+      "aliases": [
+        "W4: Centrifugation solution",
+        "W4 centrifugate solution"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W4 centrifugate solution\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W4 centrifugate solution ton 1.25\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam",
+        "exhausted steam from the plant's evaporator station"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"Steam\" under \"UP8: purification\" | Cols: \"Material and energy\" / \"Unit\" / \"Consumption\" | Snippet: \"Steam kg 32.25\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium oxide",
+      "aliases": [
+        "CaO",
+        "calcium oxide (CaO)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"CaO\" under \"UP8: purification\" | Cols: \"Material and energy\" / \"Unit\" / \"Consumption\" | Snippet: \"CaO kg 2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "NaOH",
+        "32% NaOH solution",
+        "sodium hydroxide (NaOH)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Rows: \"NaOH\" under \"UP7: precipitation\" and \"UP8: purification\" | Cols: \"Material and energy\" / \"Consumption\" | Snippet: \"NaOH 44.16\" and text \"89 kg of NaOH required per kg of gallium produced\" in Sect. 3.1",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Condensate water",
+      "aliases": [
+        "W5 condensate water"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W5 condensate water\" under \"UP8: purification\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W5 condensate water kg 32.25\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Filter cake, mainly calcium carbonate",
+      "aliases": [
+        "S3 filter cake (CaCO3)",
+        "filter cake (S3), primarily composed of calcium carbonate (CaCO3)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"S3 filter cake (CaCO3)\" under \"UP8: purification\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"S3 filter cake (CaCO3) kg 2.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Used resin",
+      "aliases": [
+        "S2 used resin",
+        "used chelating resins"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"S2 used resin\" under \"UP6: resin regeneration\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"S2 used resin kg 1.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from purification (condensate water)",
+      "aliases": [
+        "W5: Condensate water"
+      ],
+      "locator": "Figure 2: Primary gallium production processes from Bayer Liquor | Anchor: UP8 Purification box showing output \"W5: Condensate water\" | Snippet: \"W5: Condensate water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electrolysis gas hydrogen",
+      "aliases": [
+        "G2 electrolysis gas H2",
+        "hydrogen gas (G2)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"G2 electrolysis gas H2\" under \"UP9: electrolysis\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"G2 electrolysis gas H2 kg 0.011\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrolysis gas oxygen",
+      "aliases": [
+        "G2 electrolysis gas O2",
+        "oxygen gas (G2)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"G2 electrolysis gas O2\" under \"UP9: electrolysis\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"G2 electrolysis gas O2 kg 0.095\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrolytic effluent",
+      "aliases": [
+        "W6 electrolysis waste",
+        "electrolytic effluent (W6)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W6 electrolysis waste\" under \"UP9: electrolysis\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W6 electrolysis waste kg 263.3\" and text \"electrolytic effluent, comprising about 15% NaOH\" in Sect. 2.2.1",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid solution",
+      "aliases": [
+        "36% HCl",
+        "hydrochloric acid",
+        "hydrochloric acid, without water, in 30% solution state"
+      ],
+      "locator": "Figure 2: Primary gallium production processes from Bayer Liquor | Anchor: UP10 Refining box with input label \"36% HCl\" | Snippet: \"36% HCl\" and Table 1 row \"market for hydrochloric acid, without water, in 30% solution state\" under UP10",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Refining effluent",
+      "aliases": [
+        "W7 refining waste",
+        "W7: Refining effluent (12% HCl)"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"W7 refining waste\" under \"UP10: refining\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"W7 refining waste kg 0.018\" and Figure 2 label \"W7: Refining effluent (12% HCl)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater from leaching and other processes",
+      "aliases": [
+        "W1- W7 wastewater streams",
+        "wastewater streams (W1- W7)"
+      ],
+      "locator": "Section 2.2.3 Waste treatment | Snippet: \"all wastewater streams (W1- W7) produced from the processes ... are collected and piped to the facility's onsite wastewater treatment plant\" | Extra anchor: \"W1- W7\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gas waste",
+      "aliases": [
+        "Gas waste",
+        "gas waste"
+      ],
+      "locator": "Figure 1: System boundary of primary gallum production | Anchor: bottom red box inside system boundary labeled \"Gas waste\" | Snippet: \"Gas waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater",
+        "wastewater"
+      ],
+      "locator": "Figure 1: System boundary of primary gallum production | Anchor: bottom red box inside system boundary labeled \"Wastewater\" | Snippet: \"Wastewater\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Solid waste",
+        "solid waste"
+      ],
+      "locator": "Figure 1: System boundary of primary gallum production | Anchor: bottom red box inside system boundary labeled \"Solid waste\" | Snippet: \"Solid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gallium metal, 4N",
+      "aliases": [
+        "Ga metal (99.99%)",
+        "gallium metal (4 N)",
+        "99.99% Gallium metal",
+        "primary gallium metal"
+      ],
+      "locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: \"Final product Ga metal (99.99%)\" | Cols: \"Material and energy\" / \"Unit\" / \"Waste\" | Snippet: \"Ga metal (99.99%) kg 1\" and Figure 2 bottom label \"99.99% Gallium metal\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper46/paper.md",
+    "generated_at": "2026-03-01T13:28:21.646956",
+    "cache_path": "outputs/paper46/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

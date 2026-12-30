@@ -1,0 +1,352 @@
+{
+  "total_flows": 41,
+  "flows": [
+    {
+      "flow_name": "Stainless steel",
+      "aliases": [
+        "Stainless steel"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Rows: 'Positive cap', 'Negative cap', 'Spring', 'Thin spacer', 'Thick spacer' | Col: 'Materials' | Snippet: 'Stainless steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene gasket",
+      "aliases": [
+        "PP gasket"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Negative cap' | Col: 'Materials' | Snippet: 'PP gasket'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene separator",
+      "aliases": [
+        "PP"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Separator' | Col: 'Materials' | Snippet: 'PP'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene cathode binder",
+      "aliases": [
+        "PE"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'PE'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium nickel manganese cobalt oxide",
+      "aliases": [
+        "NMC"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'NMC'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LATP inorganic solid electrolyte",
+      "aliases": [
+        "LATP ISE",
+        "LATP"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Rows: 'Cathode', 'LATP ISE' | Col: 'Materials' | Snippet: 'LATP ISE', 'LATP'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [
+        "Carbon black"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'Carbon black'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylidene fluoride binder",
+      "aliases": [
+        "PVDF binder"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'PVDF binder'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N-methyl-2-pyrrolidone",
+      "aliases": [
+        "NMP"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'NMP'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium foil",
+      "aliases": [
+        "Al foil"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Cathode' | Col: 'Materials' | Snippet: 'Al foil'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium-metal foil",
+      "aliases": [
+        "Lithium-metal foil"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Anode' | Col: 'Materials' | Snippet: 'Lithium-metal foil'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium hexafluorophosphate",
+      "aliases": [
+        "LiPF6"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'LiPF6 EC/DMC-based liquid electrolyte' | Col: 'Materials' | Snippet: 'LiPF6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene carbonate",
+      "aliases": [
+        "Ethylene carbonate (EC)",
+        "EC"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'LiPF6 EC/DMC-based liquid electrolyte' | Col: 'Materials' | Snippet: 'Ethylene carbonate (EC)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dimethyl carbonate",
+      "aliases": [
+        "Dimethyl carbonate (DMC)",
+        "DMC"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'LiPF6 EC/DMC-based liquid electrolyte' | Col: 'Materials' | Snippet: 'Dimethyl carbonate (DMC)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for drying at 80 °C overnight (oven)",
+      "aliases": [
+        "Dried at 80 C overnight (oven)"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Dried at 80 C overnight (oven)' | Col: 'Energy consumption (kWh)' | Snippet: '9.24E-03'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for coating NMC onto aluminium foil",
+      "aliases": [
+        "Coating NMC onto Al foil"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Coating NMC onto Al foil' | Col: 'Energy consumption (kWh)' | Snippet: '3.65E-06'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for pressing NMC cathode",
+      "aliases": [
+        "Pressing NMC cathode"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Pressing NMC cathode' | Col: 'Energy consumption (kWh)' | Snippet: '3.97E-06'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for stirring and heating LATP precursor at 80 °C for 12 h (hot plate)",
+      "aliases": [
+        "Stirring and heating at 80 C for 12 h (hot plate)"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Stirring and heating at 80 C for 12 h (hot plate)' | Col: 'Energy consumption (kWh)' | Snippet: '3.07E-01'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for annealing at 80 °C for 12 h",
+      "aliases": [
+        "Annealing at 80o C for 12 h"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Annealing at 80o C for 12 h' | Col: 'Energy consumption (kWh)' | Snippet: '2.22E-03'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for annealing LATP pellets at 800 °C for 12 h",
+      "aliases": [
+        "Annealing at 800 C for 12 h (LATP pellets)"
+      ],
+      "locator": "Table 1 Material and energy inputs inventory of CR2032 coin cells with LATP ISE and LiPF6 EC/DMC-based liquid electrolyte | Row: 'Annealing at 800 C for 12 h (LATP pellets)' | Col: 'Energy consumption (kWh)' | Snippet: '2.22E-03'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, US average grid",
+      "aliases": [
+        "US average electric grid",
+        "electricity usage",
+        "manufacturing electricity"
+      ],
+      "locator": "Section 2.4 Life cycle inventory analysis | Snippet: 'it is noticeable that in this study, the US average electric grid is considered for electricity generation.' | Extra anchor: 'electricity usage takes up the majority total mass flow'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "H2[TiO(C2O4)2] precursor",
+      "aliases": [
+        "H2[TiO(C2O4)2]",
+        "H2[TiO(C2O4)2] precursor"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: 'H2[TiO(C2O4)2] is one of the precursors to prepare LATP ISE' | Extra anchor: 'To produce 1 kg of H2[TiO(C2O4)2], 305 MJ of primary energy is consumed.'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Al(NO3)3·9H2O solution",
+      "aliases": [
+        "Al(NO3)3.9H2O"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: 'Al(NO3)3.9H2O, and (NH4)2HPO4 solutions in a stoichiometric ratio.' | Extra anchor: 'LATP ISE was prepared by mixing H2[TiO(C2O4)2], Al(NO3)3.9H2O, and (NH4)2HPO4 solutions'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "(NH4)2HPO4 solution",
+      "aliases": [
+        "(NH4)2HPO4"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: 'Al(NO3)3.9H2O, and (NH4)2HPO4 solutions in a stoichiometric ratio.' | Extra anchor: 'LATP ISE was prepared by mixing H2[TiO(C2O4)2], Al(NO3)3.9H2O, and (NH4)2HPO4 solutions'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium hydroxide solution",
+      "aliases": [
+        "NH4OH (22.9%) solution",
+        "ammonium hydroxide NH4OH, 22.9%"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: 'it was prepared by adding NH4OH (22.9%) solution into titanium isopropoxide (Ti(OC3H8)4).' | Extra anchor: 'To produce 1 kg of H2[TiO(C2O4)2] consumes 2.4 kg ammonium hydroxide NH4OH, 22.9%'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Titanium isopropoxide",
+      "aliases": [
+        "Ti(OC3H8)4",
+        "TTIP",
+        "titanium isopropoxide (TTIP)"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: 'titanium isopropoxide (Ti(OC3H8)4).' | Extra anchor: '1.3 kg titanium isopropoxide (TTIP)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Deionized water",
+      "aliases": [
+        "deionized (DI) water",
+        "De-ionized Water"
+      ],
+      "locator": "Figure 2 Synthesis procedure of NASICON LATP ISE by “sol-gel” method | Anchor: left-hand input label | Snippet: 'De-ionized Water' and 'washed with deionized (DI) water'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oxalic acid",
+      "aliases": [
+        "oxalic acid"
+      ],
+      "locator": "Section 2.3.2 LATP ISE manufacturing process | Snippet: '1.4 kg oxalic acid. To produce 1 kg oxalic acid, it consumes 0.75 kg of ethylene glycol and 2.03 kg of nitric acid' | Extra anchor: 'preparation of oxalic acid used as a precursor to produce H2[TiO(C2O4)2]'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ethylene glycol",
+      "aliases": [
+        "ethylene glycol"
+      ],
+      "locator": "Section 3.1 Life cycle assessment results | Snippet: 'To produce 1 kg of oxalic acid, it consumes 0.75 kg of ethylene glycol and 2.03 kg of nitric acid' | Extra anchor: 'The production of 1 kg of ethylene glycol generates 2.13 kg CO2 of GWP'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitric acid (50% solution, without water)",
+      "aliases": [
+        "nitric acid (without water, 50% solute state)",
+        "nitric acid"
+      ],
+      "locator": "Section 3.1 Life cycle assessment results | Snippet: '2.03 kg of nitric acid (without water, 50% solute state).' | Extra anchor: 'The production of 1 kg of nitric acid (without water, 50% solute state) generates 3.18 kg CO2'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lithium nitrate",
+      "aliases": [
+        "LiNO3"
+      ],
+      "locator": "Figure 2 Synthesis procedure of NASICON LATP ISE by “sol-gel” method | Anchor: left-hand input label | Snippet: 'LiNO3'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste water from washing step",
+      "aliases": [
+        "Waste Water"
+      ],
+      "locator": "Figure 2 Synthesis procedure of NASICON LATP ISE by “sol-gel” method | Anchor: right-hand output from 'Washing' box | Snippet: 'Waste Water'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lithium metal",
+      "aliases": [
+        "lithium metal"
+      ],
+      "locator": "Section 3.1 Life cycle assessment results | Snippet: 'The production of lithium metal is a material- and energy-intensive process, and it consumes 1.1×10^6 kg of material inputs and 2.8×10^3 MJ of embodied energy to manufacture 1 kg of lithium metal.' | Extra anchor: 'anode made of lithium metal foil'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transportation by sea freight",
+      "aliases": [
+        "transported from Japan (9,700 km by sea)"
+      ],
+      "locator": "Section 2.2 Goal and scope definition | Snippet: 'NMC precursor materials are obtained from Japan (9,700 km by sea), and then are transported domestically.' | Extra anchor: 'Transportation between life cycle phases is included'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transportation by truck",
+      "aliases": [
+        "95% of mass is transported by truck with an average distance of 418 km"
+      ],
+      "locator": "Section 2.2 Goal and scope definition | Snippet: 'For domestic transportation, it is assumed that 95% of mass is transported by truck with an average distance of 418 km' | Extra anchor: '5% of mass is transported by rail'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transportation by rail",
+      "aliases": [
+        "5% of mass is transported by rail with an average distance of 1,373 km"
+      ],
+      "locator": "Section 2.2 Goal and scope definition | Snippet: 'and 5% of mass is transported by rail with an average distance of 1,373 km' | Extra anchor: 'For domestic transportation, it is assumed that 95% of mass is transported by truck'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ball milling electricity for LATP thin-film electrolyte",
+      "aliases": [
+        "additional 352 MJ of electricity is required for ball milling and sintering"
+      ],
+      "locator": "Section 3.2 Sensitivity analysis | Snippet: 'To prepare 1 kg of LATP thin-film electrolyte by tape casting method, additional 352 MJ of electricity is required for ball milling and sintering' | Extra anchor: 'tape casting method'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organic materials for tape casting LATP thin-film electrolyte",
+      "aliases": [
+        "extra organic materials are needed to obtain LATP thin-film from LATP powder"
+      ],
+      "locator": "Section 3.2 Sensitivity analysis | Snippet: 'and extra organic materials are needed to obtain LATP thin-film from LATP powder.' | Extra anchor: 'tape casting method'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Argon gas for glove box",
+      "aliases": [
+        "Ar gas",
+        "filled Ar gas"
+      ],
+      "locator": "Section 2.3.1 CR2032 ASSLIB fabrication process | Snippet: 'coin cells were assembled under Ar-filled glove box. It is also worth noting that the electricity used to pump Ar and vacuum glove box is quite small' | Extra anchor: 'Ar-filled glove box'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Primary energy for manufacturing CR2032 ASSLIB with LATP ISE",
+      "aliases": [
+        "2.6 MJ primary energy"
+      ],
+      "locator": "Abstract | Snippet: 'manufacturing one CR2032 ASSLIB requires 2.6 MJ primary energy' | Extra anchor: 'generates 0.1 kg CO2 eq. global warming potential'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Primary energy for manufacturing CR2032 LIB with LiPF6 EC/DMC-based liquid electrolyte",
+      "aliases": [
+        "1.1 MJ primary energy"
+      ],
+      "locator": "Abstract | Snippet: 'a conventional LiPF6 EC/DMC-based liquid LIBs which requires 1.1 MJ primary energy' | Extra anchor: 'generates 0.05 kg CO2 eq. GWP'",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper92/paper.md",
+    "generated_at": "2026-03-07T01:32:05.440986",
+    "cache_path": "outputs/paper92/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

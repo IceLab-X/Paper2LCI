@@ -1,0 +1,25 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Corrugated cardboard box | Table 2 Cont., row "Corrugated cardboard box", column "Input/Output", text: "Products and co-products Corrugated cardboard box" | A3 | 1.0 | kg | Table 2 Cont., row "Corrugated cardboard box", column "Quantity", value "1.0"; column "Unit", value "kg". |
+| liner board | Section 2.1.1, paragraph 3: "This includes the transportation of paper to converting operations, the converting operation, which includes converting the liner board and corrugated medium into a corrugated box, and all the other supporting operations." | A1-A3 | | | not reported |
+| corrugated medium | Section 2.1.1, paragraph 3: "This includes the transportation of paper to converting operations, the converting operation, which includes converting the liner board and corrugated medium into a corrugated box, and all the other supporting operations." | A1-A3 | | | not reported |
+| Coal (for Pulp-Making Operations) | Table 6, row "Coal", column "Pulp-Making Operations (10.98 MJ)" | A3 | 2.24 | MJ | Table 6, row "Coal", column "Pulp-Making Operations (10.98 MJ)", value "2.24". Unit from column header. |
+| Petroleum (for Pulp-Making Operations) | Table 6, row "Petroleum", column "Pulp-Making Operations (10.98 MJ)" | A3 | 0.05 | MJ | Table 6, row "Petroleum", column "Pulp-Making Operations (10.98 MJ)", value "0.05". Unit from column header. |
+| Natural gas (for Pulp-Making Operations) | Table 6, row "Natural gas", column "Pulp-Making Operations (10.98 MJ)" | A3 | 3.92 | MJ | Table 6, row "Natural gas", column "Pulp-Making Operations (10.98 MJ)", value "3.92". Unit from column header. |
+| Nuclear (for Pulp-Making Operations) | Table 6, row "Nuclear", column "Pulp-Making Operations (10.98 MJ)" | A3 | 1.93 | MJ | Table 6, row "Nuclear", column "Pulp-Making Operations (10.98 MJ)", value "1.93". Unit from column header. |
+| Wind (for Pulp-Making Operations) | Table 6, row "Wind", column "Pulp-Making Operations (10.98 MJ)" | A3 | 0.94 | MJ | Table 6, row "Wind", column "Pulp-Making Operations (10.98 MJ)", value "0.94". Unit from column header. |
+| Hydropower (for Pulp-Making Operations) | Table 6, row "Hydropower", column "Pulp-Making Operations (10.98 MJ)" | A3 | 0.62 | MJ | Table 6, row "Hydropower", column "Pulp-Making Operations (10.98 MJ)", value "0.62". Unit from column header. |
+| Biomass (for Pulp-Making Operations) | Table 6, row "Biomass", column "Pulp-Making Operations (10.98 MJ)" | A3 | 0.13 | MJ | Table 6, row "Biomass", column "Pulp-Making Operations (10.98 MJ)", value "0.13". Unit from column header. |
+| Average Electricity mix (for Pulp-Making Operations) | Table 6, row "Average Electricity mix", column "Pulp-Making Operations (10.98 MJ)" | A3 | 0.39 | MJ | Table 6, row "Average Electricity mix", column "Pulp-Making Operations (10.98 MJ)", value "0.39". Unit from column header. |
+| Coal (for Converting) | Table 6, row "Coal", column "Converting (1.544 MJ)" | A3 | 0.42 | MJ | Table 6, row "Coal", column "Converting (1.544 MJ)", value "0.42". Unit from column header. |
+| Petroleum (for Converting) | Table 6, row "Petroleum", column "Converting (1.544 MJ)" | A3 | 0.01 | MJ | Table 6, row "Petroleum", column "Converting (1.544 MJ)", value "0.01". Unit from column header. |
+| Natural gas (for Converting) | Table 6, row "Natural gas", column "Converting (1.544 MJ)" | A3 | 0.73 | MJ | Table 6, row "Natural gas", column "Converting (1.544 MJ)", value "0.73". Unit from column header. |
+| Nuclear (for Converting) | Table 6, row "Nuclear", column "Converting (1.544 MJ)" | A3 | 0.36 | MJ | Table 6, row "Nuclear", column "Converting (1.544 MJ)", value "0.36". Unit from column header. |
+| Wind (for Converting) | Table 6, row "Wind", column "Converting (1.544 MJ)" | A3 | 0.18 | MJ | Table 6, row "Wind", column "Converting (1.544 MJ)", value "0.18". Unit from column header. |
+| Hydropower (for Converting) | Table 6, row "Hydropower", column "Converting (1.544 MJ)" | A3 | 0.12 | MJ | Table 6, row "Hydropower", column "Converting (1.544 MJ)", value "0.12". Unit from column header. |
+| Biomass (for Converting) | Table 6, row "Biomass", column "Converting (1.544 MJ)" | A3 | 0.02 | MJ | Table 6, row "Biomass", column "Converting (1.544 MJ)", value "0.02". Unit from column header. |
+| Average Electricity mix (for Converting) | Table 6, row "Average Electricity mix", column "Converting (1.544 MJ)" | A3 | 0.07 | MJ | Table 6, row "Average Electricity mix", column "Converting (1.544 MJ)", value "0.07". Unit from column header. |
+| Chemicals (for pulp-making) | Table 10, row "Chemicals (0.04656 kg)", column "Material" | A1-A3 | 0.04656 | kg | Table 10, row "Chemicals (0.04656 kg)", column "Material", text: "Chemicals (0.04656 kg)" |
+| Chemicals (for converting) | Table 11, row "Chemicals (0.0283 kg)", column "Material" | A1-A3 | 0.0283 | kg | Table 11, row "Chemicals (0.0283 kg)", column "Material", text: "Chemicals (0.0283 kg)" |

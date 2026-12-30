@@ -1,0 +1,800 @@
+{
+  "total_flows": 97,
+  "flows": [
+    {
+      "flow_name": "Zinc ore",
+      "aliases": [
+        "Zinc ore"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Mining and benefaction\" | Col: \"Inputs/outputs\" | Snippet: \"Zinc ore\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process materials",
+      "aliases": [
+        "Process materials"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Inputs/outputs\" | Snippet: \"Process materials,water,energy,wastes,emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Inputs/outputs\" | Snippet: \"Process materials,water,energy,wastes,emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy",
+      "aliases": [
+        "energy"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Inputs/outputs\" | Snippet: \"Process materials,water,energy,wastes,emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastes",
+      "aliases": [
+        "wastes"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Inputs/outputs\" | Snippet: \"Process materials,water,energy,wastes,emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Emissions",
+      "aliases": [
+        "emissions"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Inputs/outputs\" | Snippet: \"Process materials,water,energy,wastes,emissions\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc concentrate",
+      "aliases": [
+        "Zn concentrates",
+        "zinc concentrate"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Mining and benefaction\" | Col: \"Co-products\" | Snippet: \"Zn,Pb, Cu concentrates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead concentrate",
+      "aliases": [
+        "Pb concentrates"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Mining and benefaction\" | Col: \"Co-products\" | Snippet: \"Zn,Pb, Cu concentrates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate",
+      "aliases": [
+        "Cu concentrates"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Mining and benefaction\" | Col: \"Co-products\" | Snippet: \"Zn,Pb, Cu concentrates\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Agricultural lime",
+      "aliases": [
+        "Agricultural lime"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Agricultural lime\" | Col: \"Co-products\" | Snippet: \"Agricultural lime\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Special high-grade zinc",
+      "aliases": [
+        "Special high-grade Zn",
+        "SHG zinc",
+        "Special high-grade zinc (SHG)"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Special high-grade Zn, Cu cement, Cd, Co cement, Mn sludge, Zn\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper cement",
+      "aliases": [
+        "Cu cement"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Cu cement\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [
+        "Cd"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Cd\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt cement",
+      "aliases": [
+        "Co cement"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Co cement\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese sludge",
+      "aliases": [
+        "Mn sludge"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Mn sludge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc alloys",
+      "aliases": [
+        "Zn alloys"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Zn alloys\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc dross",
+      "aliases": [
+        "Zn dross"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Zn dross\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium dross",
+      "aliases": [
+        "Al dross"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Al dross\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric acid"
+      ],
+      "locator": "Table 1 Co-products of zinc mining and smelting | Row: \"Smelting\" | Col: \"Co-products\" | Snippet: \"Sulfuric acid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrical energy",
+      "aliases": [
+        "Electrical Energy"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: left-side input arrows | Snippet: \"Electrical Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fuel",
+      "aliases": [
+        "Fuel"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: left-side input arrows | Snippet: \"Fuel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ore",
+      "aliases": [
+        "Ore"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: arrow from \"Ore Mining\" to \"Ore Comminution\" | Snippet: \"Ore\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Mine waste rock",
+      "aliases": [
+        "Mine Waste Stock"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: output from \"Ore Mining\" | Snippet: \"Mine Waste Stock\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Effluents",
+      "aliases": [
+        "Effluents"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: outputs from \"Ore Mining\" and \"Flotation\" | Snippet: \"Effluents\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ore slurry",
+      "aliases": [
+        "Ore Slurry"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: arrow from \"Ore Comminution\" to \"Flotation\" | Snippet: \"Ore Slurry\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water (process water in flotation)",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: left-side input to \"Flotation\" | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tailings",
+      "aliases": [
+        "Tailings"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: output from \"Flotation\" | Snippet: \"Tailings\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead sulfide concentrate",
+      "aliases": [
+        "PbS Concentrate (to Lead Smelter)"
+      ],
+      "locator": "Figure 1: Flowchart of zinc concentrate production | Anchor: output from \"Flotation\" | Snippet: \"PbS Concentrate (to Lead Smelter)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [
+        "Air"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side input to \"Roasting\" | Snippet: \"Air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc concentrate feed",
+      "aliases": [
+        "Zinc Concentrate"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: top input arrow | Snippet: \"Zinc Concentrate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "Sulfur Dioxide"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: output from \"Roasting\" to \"Gas Treatment\" | Snippet: \"Sulfur Dioxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Dust",
+      "aliases": [
+        "Dust"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: output from \"Roasting\" to \"Gas Treatment\" | Snippet: \"Dust\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to Air"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: outputs from \"Gas Treatment\", \"Leaching\", \"Purification\", \"Electrolysis\", \"Melting\" | Snippet: \"Emissions to Air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calcine",
+      "aliases": [
+        "Calcine"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: arrow from \"Roasting\" to \"Leaching\" | Snippet: \"Calcine\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfuric acid input to leaching",
+      "aliases": [
+        "Sulfuric Acid"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side inputs to \"Leaching\" | Snippet: \"Sulfuric Acid, Zinc Oxide, Spent Electrolyte\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc oxide",
+      "aliases": [
+        "Zinc Oxide"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side inputs to \"Leaching\" | Snippet: \"Zinc Oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Spent electrolyte",
+      "aliases": [
+        "Spent Electrolyte"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side inputs to \"Leaching\" | Snippet: \"Spent Electrolyte\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silver and lead residue",
+      "aliases": [
+        "Silver/Lead Residue"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: outputs from \"Leaching\" | Snippet: \"Silver/Lead Residue\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Iron residue",
+      "aliases": [
+        "Iron Residue"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: outputs from \"Leaching\" | Snippet: \"Iron Residue\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Leach solution",
+      "aliases": [
+        "Leach Solution"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: arrow from \"Leaching\" to \"Purification\" | Snippet: \"Leach Solution\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Purifying additives",
+      "aliases": [
+        "Purifying Additives"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side input to \"Purification\" | Snippet: \"Purifying Additives\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper, cadmium and cobalt precipitates",
+      "aliases": [
+        "Copper/Cadmium/Cobalt"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: outputs from \"Purification\" | Snippet: \"Copper/Cadmium/Cobalt\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc sulfate solution",
+      "aliases": [
+        "Zinc Sulfate Solution"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: arrow from \"Purification\" to \"Electrolysis\" | Snippet: \"Zinc Sulfate Solution\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Colloidal additives",
+      "aliases": [
+        "Colloidal Additives"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: left-side input to \"Electrolysis\" | Snippet: \"Sulfuric Acid, Colloidal Additives\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cathode zinc",
+      "aliases": [
+        "Cathode Zinc"
+      ],
+      "locator": "Figure 2: Flowchart of SHG zinc production via electrometallurgical smelting | Anchor: arrow from \"Electrolysis\" to \"Melting\" | Snippet: \"Cathode Zinc\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc concentrate feed to pyrometallurgical smelting",
+      "aliases": [
+        "Zinc Concentrate"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: top input arrow | Snippet: \"Zinc Concentrate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [
+        "Sand"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: left-side inputs to \"Sintering\" | Snippet: \"Sand, Zinc Sulfate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc sulfate",
+      "aliases": [
+        "Zinc Sulfate"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: left-side inputs to \"Sintering\" | Snippet: \"Zinc Sulfate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sinter",
+      "aliases": [
+        "Sinter"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: arrow from \"Sintering\" to \"Leaching\" | Snippet: \"Sinter\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled blue powder",
+      "aliases": [
+        "Recycled Blue Power"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: left-side inputs to \"Leaching\" | Snippet: \"Recycled Blue Power, Silica\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Silica",
+      "aliases": [
+        "Silica"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: left-side inputs to \"Leaching\" | Snippet: \"Silica\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper dross",
+      "aliases": [
+        "Copper Dross"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: outputs from \"Leaching\" | Snippet: \"Copper Dross\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lead bullion",
+      "aliases": [
+        "Lead Bullion"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: outputs from \"Leaching\" | Snippet: \"Lead Bullion\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Molten zinc",
+      "aliases": [
+        "Molten Zinc"
+      ],
+      "locator": "Figure 3: Flowchart of SHG zinc production via pyro-metallurgical smelting | Anchor: arrow from \"Leaching\" to \"Refining\" | Snippet: \"Molten Zinc\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Non-renewable energy resources",
+      "aliases": [
+        "Non-renewable energy resources"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Non-renewable energy resources\" | Col: \"Inventory measure\" | Snippet: \"Non-renewable energy resources\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [
+        "Crude oil (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Crude oil (resource)\" | Col: \"Inventory measure\" | Snippet: \"Crude oil (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hard coal",
+      "aliases": [
+        "Hard coal (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Hard coal (resource)\" | Col: \"Inventory measure\" | Snippet: \"Hard coal (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignite",
+      "aliases": [
+        "Lignite (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Lignite (resource)\" | Col: \"Inventory measure\" | Snippet: \"Lignite (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Natural gas (resource)\" | Col: \"Inventory measure\" | Snippet: \"Natural gas (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Peat",
+      "aliases": [
+        "Peat (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Peat (resource)\" | Col: \"Inventory measure\" | Snippet: \"Peat (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Uranium",
+      "aliases": [
+        "Uranium (resource)"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Uranium (resource)\" | Col: \"Inventory measure\" | Snippet: \"Uranium (resource)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Renewable energy resources",
+      "aliases": [
+        "Renewable energy resources"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Renewable energy resources\" | Col: \"Inventory measure\" | Snippet: \"Renewable energy resources\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary energy from geothermics",
+      "aliases": [
+        "Primary energy from geothermics"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Primary energy from geothermics\" | Col: \"Inventory measure\" | Snippet: \"Primary energy from geothermics\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary energy from hydro power",
+      "aliases": [
+        "Primary energy from hydro power"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Primary energy from hydro power\" | Col: \"Inventory measure\" | Snippet: \"Primary energy from hydro power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary energy from solar energy",
+      "aliases": [
+        "Primary energy from solar energy"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Primary energy from solar energy\" | Col: \"Inventory measure\" | Snippet: \"Primary energy from solar energy\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Primary energy from wind power",
+      "aliases": [
+        "Primary energy from wind power"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Primary energy from wind power\" | Col: \"Inventory measure\" | Snippet: \"Primary energy from wind power\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Elemental zinc",
+      "aliases": [
+        "Elemental zinc"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Elemental zinc\" | Col: \"Inventory measure\" | Snippet: \"Elemental zinc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide (CO2)",
+        "CO2"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Carbon dioxide (CO2)\" | Col: \"Inventory measure\" | Snippet: \"Carbon dioxide (CO2)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "Methane (CH4)",
+        "CH4"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Methane (CH4)\" | Col: \"Inventory measure\" | Snippet: \"Methane (CH4)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "Nitrous Oxide (N2O)",
+        "N2O"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Nitrous Oxide (N2O)\" | Col: \"Inventory measure\" | Snippet: \"Nitrous Oxide (N2O)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxides of sulfur",
+      "aliases": [
+        "Oxides of sulfur (SOx)",
+        "SOx"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Oxides of sulfur (SOx)\" | Col: \"Inventory measure\" | Snippet: \"Oxides of sulfur (SOx)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxides of nitrogen",
+      "aliases": [
+        "Oxides of nitrogen (NOx)",
+        "NOx"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Oxides of nitrogen (NOx)\" | Col: \"Inventory measure\" | Snippet: \"Oxides of nitrogen (NOx)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter (PM10)",
+      "aliases": [
+        "Particulate matter (PM1o)",
+        "PM10"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Particulate matter (PM1o)\" | Col: \"Inventory measure\" | Snippet: \"Particulate matter (PM1o)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon monoxide (CO)",
+        "CO"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Carbon monoxide (CO)\" | Col: \"Inventory measure\" | Snippet: \"Carbon monoxide (CO)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Antimony",
+      "aliases": [
+        "Antimony"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Metals Antimony\" | Col: \"Inventory measure\" | Snippet: \"Antimony\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Arsenic\" | Col: \"Inventory measure\" | Snippet: \"Arsenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium",
+      "aliases": [
+        "Chromium"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Chromium\" | Col: \"Inventory measure\" | Snippet: \"Chromium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt",
+      "aliases": [
+        "Cobalt"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Cobalt\" | Col: \"Inventory measure\" | Snippet: \"Cobalt\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Copper\" | Col: \"Inventory measure\" | Snippet: \"Copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Iron\" | Col: \"Inventory measure\" | Snippet: \"Iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [
+        "Lead"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Lead\" | Col: \"Inventory measure\" | Snippet: \"Lead\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese",
+      "aliases": [
+        "Manganese"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Manganese\" | Col: \"Inventory measure\" | Snippet: \"Manganese\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury",
+      "aliases": [
+        "Mercury"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Mercury\" | Col: \"Inventory measure\" | Snippet: \"Mercury\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Nickel\" | Col: \"Inventory measure\" | Snippet: \"Nickel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Selenium",
+      "aliases": [
+        "Selenium"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Selenium\" | Col: \"Inventory measure\" | Snippet: \"Selenium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [
+        "Silver"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Silver\" | Col: \"Inventory measure\" | Snippet: \"Silver\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thallium",
+      "aliases": [
+        "Thallium"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Thallium\" | Col: \"Inventory measure\" | Snippet: \"Thallium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tin",
+      "aliases": [
+        "Tin"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Tin\" | Col: \"Inventory measure\" | Snippet: \"Tin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Vanadium",
+      "aliases": [
+        "Vanadium"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Vanadium\" | Col: \"Inventory measure\" | Snippet: \"Vanadium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc (emission)",
+      "aliases": [
+        "Zinc"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Zinc\" | Col: \"Inventory measure\" | Snippet: \"Zinc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biological oxygen demand",
+      "aliases": [
+        "Biological oxygen demand (BOD)",
+        "BOD"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Biological oxygen demand (BOD)\" | Col: \"Inventory measure\" | Snippet: \"Biological oxygen demand (BOD)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "Chemical oxygen demand (COD)",
+        "COD"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Chemical oxygen demand (COD)\" | Col: \"Inventory measure\" | Snippet: \"Chemical oxygen demand (COD)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium and ammonia",
+      "aliases": [
+        "Ammonium/ammonia"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Ammonium/ammonia\" | Col: \"Inventory measure\" | Snippet: \"Ammonium/ammonia\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate",
+      "aliases": [
+        "Nitrate"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Nitrate\" | Col: \"Inventory measure\" | Snippet: \"Nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen (in water)",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton | Row: \"Nitrogen\" | Col: \"Inventory measure\" | Snippet: \"Nitrogen\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus (in water)",
+      "aliases": [
+        "Phosphorus"
+      ],
+      "locator": "Table 2 Selected inventory results, per metric ton (continued) | Row: \"Phosphorus\" | Col: \"Inventory measure\" | Snippet: \"Phosphorus\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water withdrawal",
+      "aliases": [
+        "total water withdrawals"
+      ],
+      "locator": "Section 4.5 Water usage | Snippet: \"For SHG zinc, the total water withdrawals are approximately 8 m3/kg of zinc.\" | Extra anchor: \"8 m3/kg of zinc\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper64/paper.md",
+    "generated_at": "2026-03-07T00:54:07.868023",
+    "cache_path": "outputs/paper64/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

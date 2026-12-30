@@ -1,0 +1,8 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Electricity (for garment make-up) | Section 2.2, paragraph 2: "A pre-existing inventory [15] was used to model knitting (fabric manufacture), garment make-up, warehousing and use phase of the recycled garment..." | A3 | | | not reported |
+| Fabric waste (from garment make-up) | Section 2.2, paragraph 2: "A pre-existing inventory [15] was used to model knitting (fabric manufacture), garment make-up, warehousing and use phase of the recycled garment..." This process converts fabric to a garment, which generates off-cut waste not listed in the Preliminary Tables. | A3 | | | not reported |
+| Electricity for washing (standard scenario) | Section 3.1, paragraph 2: "Most GHG emissions were from energy production during the fibre processing and garment care phases..." This refers to the standard scenario, for which use phase LCI is not provided, unlike the best-practice scenario. | B2 | | | not reported |
+| Water for washing (standard scenario) | Section 3.1, paragraph 2: "Most GHG emissions were from energy production during the fibre processing and garment care phases..." and "The use phase accounted for ... 81% of freshwater consumption." This refers to the standard scenario, for which use phase LCI is not provided. | B2 | | | not reported |

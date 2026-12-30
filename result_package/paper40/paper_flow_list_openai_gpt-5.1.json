@@ -1,0 +1,304 @@
+{
+  "total_flows": 34,
+  "flows": [
+    {
+      "flow_name": "PBAT",
+      "aliases": [
+        "PBAT (AA+BDO + TPA)",
+        "PBAT (kg)",
+        "PBAT material"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Material (kg) PBAT (AA+BDO + TPA)' and row 'PBAT (kg)' | Col: 'Per FU' / quantity column | Snippet: 'PBAT (AA+BDO + TPA) 0.952' and 'PBAT (kg) 0.952'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Adipic acid",
+      "aliases": [
+        "AA"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'AA' | Col: 'Per FU' | Snippet: 'AA 0.266'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "1,4-Butanediol",
+      "aliases": [
+        "BDO"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'BDO' | Col: 'Per FU' | Snippet: 'BDO 0.420'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Terephthalic acid",
+      "aliases": [
+        "TPA"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'TPA' | Col: 'Per FU' | Snippet: 'TPA 0.266'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Talc powder",
+      "aliases": [
+        "Talc (Powder)",
+        "Talc (Powder) (kg)",
+        "Talc"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Rows: 'Talc (Powder)' and 'Talc (Powder) (kg)' | Col: 'Per FU' | Snippet: 'Talc (Powder) 0.168' and 'Talc (Powder) (kg) 0.168'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, kitchen mixer",
+      "aliases": [
+        "Kitchen Mixer (kWh)"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Kitchen Mixer (kWh)' | Col: 'Per FU' | Snippet: 'Kitchen Mixer (kWh) 0.03'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ship transport, PBAT",
+      "aliases": [
+        "Ship (tkm) - PBAT"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Ship (tkm) - PBAT' | Col: 'Per FU' | Snippet: 'Ship (tkm) - PBAT 9.75'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport, PBAT",
+      "aliases": [
+        "Lorry (tkm) - PBAT"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Lorry (tkm) - PBAT' | Col: 'Per FU' | Snippet: 'Lorry (tkm) - PBAT 0.08'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport, talc",
+      "aliases": [
+        "Lorry (tkm) - Talc"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Lorry (tkm) - Talc' | Col: 'Per FU' | Snippet: 'Lorry (tkm) - Talc 0.71'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PBAT after loss",
+      "aliases": [
+        "PBAT After Loss (kg)"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'PBAT After Loss (kg)' | Col: 'Per FU' | Snippet: 'PBAT After Loss (kg) 0.852'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Talc powder after loss",
+      "aliases": [
+        "Talc (Powder) After Loss (kg)"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Talc (Powder) After Loss (kg)' | Col: 'Per FU' | Snippet: 'Talc (Powder) After Loss (kg) 0.148'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2 (0.12 kg PBAT-Talc,~0.10 kg PBAT) (kg)",
+        "CO2"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'CO2 (0.12 kg PBAT-Talc,~0.10 kg PBAT) (kg)' | Col: 'Per FU' | Snippet: 'CO2 ... 0.12'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cold water",
+      "aliases": [
+        "Cold Water (L)",
+        "Water"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Cold Water (L)' | Col: 'Per FU' | Snippet: 'Cold Water (L) 0.156'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ziplock bag",
+      "aliases": [
+        "Ziplock Bag (g)",
+        "Bag"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Rows: 'Ziplock Bag (g)' under Extrusion-Palletization and Disposal | Col: 'Per FU' | Snippet: 'Ziplock Bag (g) 10.0'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, extrusion-pelletization",
+      "aliases": [
+        "Extrusion-Palletization (kWh)",
+        "Extrusion-Palletization (kWh) 2.84"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Extrusion-Palletization (kWh)' | Col: 'Per FU' | Snippet: 'Extrusion-Palletization (kWh) 2.84'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport, PBAT-talc wastes",
+      "aliases": [
+        "Lorry (PBAT Talc Wastes) (tkm)"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Lorry (PBAT Talc Wastes) (tkm)' | Col: 'Per FU' | Snippet: '0.616'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PBAT-talc pellets",
+      "aliases": [
+        "PBAT-Talc",
+        "PBAT-Talc 1.008"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'PBAT-Talc' under 'Drying Material' | Col: 'Per FU' | Snippet: 'PBAT-Talc 1.008'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water loss from PBAT-talc",
+      "aliases": [
+        "WaterLoss fromPBAT/Talc"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'WaterLoss fromPBAT/Talc' | Col: 'Per FU' | Snippet: 'WaterLoss fromPBAT/Talc 0.008'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, drying PBAT-talc",
+      "aliases": [
+        "Drying PBAT-Talc (kWh)",
+        "Oven 0.230 kWh"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Drying PBAT-Talc (kWh)' | Col: 'Per FU' | Snippet: '0.21' and Figure 1 'Oven 0.230 kWh' on Drying arrow",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfilling of ziplock bag",
+      "aliases": [
+        "Landfilling Ziplock Bag (tkm)",
+        "Bag Disposal"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Landfilling Ziplock Bag (tkm)' | Col: 'Per FU' | Snippet: '0.0014'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PBAT-talc film",
+      "aliases": [
+        "PBAT-Talc 0.100",
+        "1 kg PBAT/Talc Film"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'PBAT-Talc' under 'Blown Film Material' | Col: 'Per FU' | Snippet: 'PBAT-Talc 0.100' and Figure 1 right side '1kg PBAT/Talc Film'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, blown film technology",
+      "aliases": [
+        "Blown Film Technology (kWh)",
+        "Blown Film Line 10.3 kWh",
+        "10.27 kWh"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Blown Film Technology (kWh)' | Col: 'Per FU' | Snippet: '10.27' and Figure 1 'Blown Film Line 10.3 kWh'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport, end-of-life",
+      "aliases": [
+        "Truck",
+        "Truck 0.0054"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Truck' under 'End of Life' | Col: 'Per FU' | Snippet: 'Truck 0.0054'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfilling, end-of-life",
+      "aliases": [
+        "Landfilling 200 km",
+        "Landfill"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row: 'Landfilling' under 'End of Life' | Col: 'Per FU' | Snippet: 'Landfilling 200 km'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Composting and incineration transport",
+      "aliases": [
+        "Composting and incineration 5.4 km",
+        "Compost"
+      ],
+      "locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Last row: 'Composting and incineration' | Col: 'Per FU' | Snippet: 'Composting and incineration 5.4 km'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Emission to air from bio-material loss",
+      "aliases": [
+        "Bio-Material Loss",
+        "Emission to Air"
+      ],
+      "locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Anchor: dashed arrow from Blown Film to End-of-Life labelled 'Bio-Material Loss' and upward arrow 'Emission to Air' | Snippet: 'Bio-Material Loss -0.120 kg' and 'Emission to Air'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, extrusion line",
+      "aliases": [
+        "Extrusion Line 2.84 kWh"
+      ],
+      "locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Anchor: right side of Material Processing to Extrusion/Pelletization | Snippet: 'Extrusion Line 2.84 kWh'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, oven",
+      "aliases": [
+        "Oven 0.230 kWh"
+      ],
+      "locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Anchor: left side arrow labelled 'Oven' into Drying | Snippet: 'Oven 0.230 kWh'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water for drying",
+      "aliases": [
+        "Water ~0.009 kg",
+        "Water 0.156 kg"
+      ],
+      "locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Anchor: left side arrow into Drying labelled 'Water 0.156 kg' and text near Drying '~0.009 kg' | Snippet: 'Water 0.156 kg'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ontario grid electricity",
+      "aliases": [
+        "Electricity in unit processes is from the Ontario Grid",
+        "Ontario energy mix 59% nuclear, 24% hydro, 8% wind/turbine, 1% photovoltaic (solar), and 8% natural gas"
+      ],
+      "locator": "Section 2.2 Life cycle inventory | Snippet: 'The electricity in unit processes is from the Ontario Grid, which has a specific energy mix of 59% nuclear, 24% hydro, 8% wind/turbine, 1% photovoltaic (solar), and 8% natural gas' | Extra anchor: 'unit processes is from the Ontario Grid'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sustainable energy mix electricity",
+      "aliases": [
+        "Sustainable energy mix, comprising 1% photovoltaic, 95% hydro, and 4% natural gas"
+      ],
+      "locator": "Section 3.3 Sensitivity analysis | Snippet: 'A sustainable energy mix, comprising 1% photovoltaic, 95% hydro, and 4% natural gas, was considered' | Extra anchor: 'evaluated in the blown film process'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Rapeseed oil",
+      "aliases": [
+        "rapeseed oil"
+      ],
+      "locator": "Section 3.3 Sensitivity analysis | Snippet: 'replacement of AA, BDO, and TPA with proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse, respectively' | Extra anchor: 'proxy materials'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ethanol from fermented sugar cane",
+      "aliases": [
+        "ethanol from fermented sugar cane"
+      ],
+      "locator": "Section 3.3 Sensitivity analysis | Snippet: 'proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse' | Extra anchor: 'replacement of AA, BDO, and TPA'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sugar cane bagasse",
+      "aliases": [
+        "sugar cane bagasse"
+      ],
+      "locator": "Section 3.3 Sensitivity analysis | Snippet: 'ethanol from fermented sugar cane, and sugar cane bagasse, respectively, was applied' | Extra anchor: 'proxy PBAT materials'",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper40/paper.md",
+    "generated_at": "2026-03-01T13:22:32.572813",
+    "cache_path": "outputs/paper40/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

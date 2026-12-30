@@ -1,0 +1,595 @@
+{
+  "total_flows": 70,
+  "flows": [
+    {
+      "flow_name": "Cotton",
+      "aliases": [
+        "cotton"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Starting from the‘cotton production’ as the raw material of a‘T-Shirt'\" | Extra anchor: \"cotton cultivation needs irrigation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Cotton production needswater，land,energy and potential nutrients\" | Extra anchor: \"Water as an indicator, is extensively needed for cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Land",
+      "aliases": [
+        "land"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Cotton production needswater，land,energy\" | Extra anchor: \"Land use assessment for cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Energy",
+      "aliases": [
+        "energy",
+        "energy use"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Applying‘energyuse’indicatorduringcotton production\" | Extra anchor: \"Energy is needed for running tractor and water-pump\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fertilizer",
+      "aliases": [
+        "fertilizer",
+        "fertilizer application"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Reference [1O] found that fertilizer application has the 33%\" | Extra anchor: \"Insufficient soil nutrients are lead to use of fertilizer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "pesticides"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"the applied pesticidesand herbicides during the cotton production\" | Extra anchor: \"have adverse effects on environment\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Herbicides",
+      "aliases": [
+        "herbicides"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"the applied pesticidesand herbicides during the cotton production\" | Extra anchor: \"have adverse effects on environment\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer",
+      "aliases": [
+        "applied nitrogen fertilizer"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The applied nitrogen fertilizer emits green house gas N2O\" | Extra anchor: \"Intensive energy is needed during its production process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phosphorus in soil",
+      "aliases": [
+        "nutrients such as P"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"nutrients such as P, K, N, S and the soil organisms\" | Extra anchor: \"could be taken as the indicator to evaluate the land use impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Potassium in soil",
+      "aliases": [
+        "nutrients such as K"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"nutrients such as P, K, N, S\" | Extra anchor: \"indicator to evaluate the land use impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrogen in soil",
+      "aliases": [
+        "nutrients such as N"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"nutrients such as P, K, N, S\" | Extra anchor: \"indicator to evaluate the land use impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfur in soil",
+      "aliases": [
+        "nutrients such as S"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"nutrients such as P, K, N, S\" | Extra anchor: \"indicator to evaluate the land use impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Irrigation water",
+      "aliases": [
+        "irrigation"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The cotton cultivation needs irrigation especially in the dried regions\" | Extra anchor: \"excessive irrigation from surface water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Surface water",
+      "aliases": [
+        "surface water"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The excessive irrigation from surface water could alter the hydro-morphological characteristics\" | Extra anchor: \"contaminationandtransportationof pollutants\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Groundwater",
+      "aliases": [
+        "ground water"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Besides,ground water withdrawal could lead to lowering the water table\" | Extra anchor: \"contamination of heavy metals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tractor use",
+      "aliases": [
+        "tractor",
+        "power-tiller"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Energy is needed for running tractor and water-pump during ploughing and irrigation\" | Extra anchor: \"tractor or power-tiller is run by fossil fuels\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water pump use",
+      "aliases": [
+        "water-pump"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Energy is needed for running tractor and water-pump during ploughing and irrigation\" | Extra anchor: \"water-pump is run by electricity\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fossil fuels",
+      "aliases": [
+        "fossil fuels",
+        "hydrocarbon products",
+        "burning fossil fuel"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"Generally, tractor or power-tiller is run by fossil fuels i.e., hydrocarbon products\" | Extra anchor: \"The combustion of fossil fuels emit the CO2\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"water-pump is run by electricity\" | Extra anchor: \"If the electricity produces from renewable sources\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Solar energy",
+      "aliases": [
+        "solar"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"If the electricity produces from renewable sources such as solar,wind, geothermal,wave, hydro or biomass\" | Extra anchor: \"could be considered as the clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wind energy",
+      "aliases": [
+        "wind"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"renewable sources such as solar,wind, geothermal,wave, hydro or biomass\" | Extra anchor: \"clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Geothermal energy",
+      "aliases": [
+        "geothermal"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"renewable sources such as solar,wind, geothermal,wave, hydro or biomass\" | Extra anchor: \"clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wave energy",
+      "aliases": [
+        "wave"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"renewable sources such as solar,wind, geothermal,wave, hydro or biomass\" | Extra anchor: \"clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydropower",
+      "aliases": [
+        "hydro"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"renewable sources such as solar,wind, geothermal,wave, hydro or biomass\" | Extra anchor: \"clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biomass energy",
+      "aliases": [
+        "biomass sources"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"renewable sources such as solar,wind, geothermal,wave, hydro or biomass sources\" | Extra anchor: \"clean energy\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "CO2 emissions"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The combustion of fossil fuels emit the CO2 that has the potential contribution to the global warming\" | Extra anchor: \"burning fossil fuel also emit some other gases\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"burning fossil fuel also emit some other gases such as SO2， NOx etc cause for acid rain\" | Extra anchor: \"emit some other gases\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"burning fossil fuel also emit some other gases such as SO2， NOx etc cause for acid rain\" | Extra anchor: \"emit some other gases\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"the biomass produce from the cotton tree has the potential to green house gas such as CH4 emission\" | Extra anchor: \"potential to green house gas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "N2O"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The applied nitrogen fertilizer emits green house gas N2O to the atmosphere\" | Extra anchor: \"field emission or leached from plant's root\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrate",
+      "aliases": [
+        "nitrate"
+      ],
+      "locator": "Heading: \"2.1. Production Phase\" | Snippet: \"The leaching excessive N moves down to the ground water contamination to form nitrate\" | Extra anchor: \"commonly in taking by human during drinking water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood-based fibre",
+      "aliases": [
+        "wood-based fiber"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Reference [22] reported that wood-based fiber needs 20 m3 water during processing\" | Extra anchor: \"per metric tons fibers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Standard coal equivalent",
+      "aliases": [
+        "standard coal equivalent energy"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"thisindustry annually consumes significant amount 68.67 million tons of standard coal equivalent energy\" | Extra anchor: \"dyeing industry\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gasoline",
+      "aliases": [
+        "Using gasoline for heating"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Using gasoline for heating to produce high temperature emits extensive amounts of SO2 and NOx\" | Extra anchor: \"heating to produce high temperature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium sulphate",
+      "aliases": [
+        "Sodium sulphate (Na2SO4)",
+        "Na2SO4"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"The used dyes and chemicals such as Sodium sulphate (Na2SO4)，Soda ash (Na2CO3)，Caustic soda (NaOH), Reactive Black 5, NaCl\" | Extra anchor: \"highly polluting compounds\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Soda ash",
+      "aliases": [
+        "Soda ash (Na2CO3)",
+        "Na2CO3"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Soda ash (Na2CO3)\" | Extra anchor: \"The used dyes and chemicals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Caustic soda",
+      "aliases": [
+        "Caustic soda (NaOH)",
+        "NaOH"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Caustic soda (NaOH)\" | Extra anchor: \"The used dyes and chemicals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Reactive Black 5",
+      "aliases": [
+        "Reactive Black 5"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Reactive Black 5\" | Extra anchor: \"The used dyes and chemicals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [
+        "NaCl"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Reactive Black 5, NaCl are highly polluting compounds\" | Extra anchor: \"used dyes and chemicals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater",
+        "effluents"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"untreated metal and dyes effluents greatly influence on Biological Oxygen Demand\" | Extra anchor: \"highly contaminated wastewater\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biological Oxygen Demand",
+      "aliases": [
+        "Biological Oxygen Demand (BOD)",
+        "BOD"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"influence on Biological Oxygen Demand (BOD)，Dissolved Oxygen (DO)，Chemical Oxygen Demand (COD)\" | Extra anchor: \"untreated metal and dyes effluents\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dissolved Oxygen",
+      "aliases": [
+        "Dissolved Oxygen (DO)",
+        "DO"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Dissolved Oxygen (DO)\" | Extra anchor: \"untreated metal and dyes effluents\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chemical Oxygen Demand",
+      "aliases": [
+        "Chemical Oxygen Demand (COD)",
+        "COD"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Chemical Oxygen Demand (COD)\" | Extra anchor: \"untreated metal and dyes effluents\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Volatile organic compounds",
+      "aliases": [
+        "Volatile Organic Compounds (VOC)",
+        "VOC"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Temperature and Volatile Organic Compounds (VOC） those severely inhibit the metabolic activities\" | Extra anchor: \"untreated metal and dyes effluents\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Organochlorines",
+      "aliases": [
+        "organochlorines"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"application of bleach and enzyme for a‘T-Shirt’ ... produces organochlorines,persistent pollutants and dioxin gas\" | Extra anchor: \"scouring to bio-polishing\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dioxin",
+      "aliases": [
+        "dioxin gas",
+        "dioxin gases"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"produces organochlorines,persistent pollutants and dioxin gas\" | Extra anchor: \"have adverse impacts on natural aquatic and soil environment\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Packaging materials",
+      "aliases": [
+        "packaging",
+        "packaging system",
+        "packaging materials"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"Packaging is a major source of environmental burden, waste generation\" | Extra anchor: \"used raw materials in packaging system\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Detergent",
+      "aliases": [
+        "detergent"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"automobile washing water is contaminated with petroleum and detergent cause the water pollution\" | Extra anchor: \"eutrophication\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Petroleum in washing water",
+      "aliases": [
+        "petroleum"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"automobile washing water is contaminated with petroleum and detergent\" | Extra anchor: \"cause the water pollution and eutrophication\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Automobile fuel",
+      "aliases": [
+        "fuel types of vehicles",
+        "fossil fuel burning in automobiles"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"The fuel types of vehicles used for transporting finished ‘T-Shirt'are also a considerable indicator\" | Extra anchor: \"fossil fuel burning and air conditioning in automobiles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chlorofluorocarbons",
+      "aliases": [
+        "CFC",
+        "CFCs"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"fossil fuel burning and air conditioning in automobiles have the GW and OD potential for emitting green house gas CO2 and CFC\" | Extra anchor: \"air conditioning in automobiles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "CO"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"The toxic CO,NOx，hydrocarbon，particles and metals are also released during the emission\" | Extra anchor: \"automobiles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrocarbons in exhaust",
+      "aliases": [
+        "hydrocarbon"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"The toxic CO,NOx，hydrocarbon，particles and metals are also released during the emission\" | Extra anchor: \"automobiles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Particulate matter",
+      "aliases": [
+        "particles",
+        "fine particles"
+      ],
+      "locator": "Heading: \"2.2. Industrial Phase\" | Snippet: \"The toxic CO,NOx，hydrocarbon，particles and metals are also released\" | Extra anchor: \"fine particles etc\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Textile waste",
+      "aliases": [
+        "textile wastes",
+        "clothing wastes",
+        "clothing materials"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"Globally there are many millions of tons textile wastes are generating every year\" | Extra anchor: \"clothing wastes are sent to landfill\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill of clothing",
+      "aliases": [
+        "land filling of Clothing materials",
+        "landfill"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"Land filling of Clothing materials has different detrimental effects on environment\" | Extra anchor: \"Methane (CH4) and CO2 are the major GHGs emitted\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Incineration of clothing waste",
+      "aliases": [
+        "incineration"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"Incineration the most prominent another types clothing waste treatment process also emit furan and dioxin gases\" | Extra anchor: \"residual flying ash\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Furan",
+      "aliases": [
+        "furan gases"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"incineration ... also emit furan and dioxin gases\" | Extra anchor: \"SO2，HCl,fine particles\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen chloride",
+      "aliases": [
+        "HCl"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"emit furan and dioxin gases, SO2，HCl,fine particles etc\" | Extra anchor: \"incineration\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mercury in fly ash",
+      "aliases": [
+        "Mercury (Hg)",
+        "Hg"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"residual flying ash is contaminated with different sorts of heavy metals such as Mercury (Hg),Lead (Pb), Cadmium (Cd)\" | Extra anchor: \"incineration\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lead in fly ash",
+      "aliases": [
+        "Lead (Pb)",
+        "Pb"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"Lead (Pb)\" | Extra anchor: \"residual flying ash is contaminated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cadmium in fly ash",
+      "aliases": [
+        "Cadmium (Cd)",
+        "Cd"
+      ],
+      "locator": "Heading: \"2.4. Recycling Phase\" | Snippet: \"Cadmium (Cd) etc\" | Extra anchor: \"residual flying ash is contaminated\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cultivation",
+      "aliases": [],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"PRODUCTION PHASE\" under WATER input | Snippet: \"Cultivation\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fertilization",
+      "aliases": [],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"PRODUCTION PHASE\" under WATER input | Snippet: \"Fertilization\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Washing",
+      "aliases": [],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"CONSUMER PHASE\" under CHEMICALS input | Snippet: \"Washing\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ironing",
+      "aliases": [],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"CONSUMER PHASE\" under CHEMICALS input | Snippet: \"Ironing\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Collection of clothing waste",
+      "aliases": [
+        "Collection"
+      ],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"RECYCLING PHASE\" under LABOR input | Snippet: \"Collection\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Landfilling of clothing waste",
+      "aliases": [
+        "Land-filling"
+      ],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"RECYCLING PHASE\" under LABOR input | Snippet: \"Land-filling\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Industrial processing energy use",
+      "aliases": [
+        "Processing",
+        "Manufacturing",
+        "Packaging",
+        "Transportation",
+        "Distribution"
+      ],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"INDUSTRIAL PHASE\" under ENERGY input | Snippet: \"Processing\", \"Manufacturing\", \"Packaging\", \"Transportation\", \"Distribution\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Phosphate emissions",
+      "aliases": [
+        "PO4−",
+        "PO4"
+      ],
+      "locator": "Figure 1: Sustainability assessment of a‘T-Shirt’by using LCA framework | Anchor: \"CONSUMER PHASE\" outputs | Snippet: \"PO4− ; Detergent, CO2 emissions\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper107/paper.md",
+    "generated_at": "2026-03-07T01:43:57.913318",
+    "cache_path": "outputs/paper107/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

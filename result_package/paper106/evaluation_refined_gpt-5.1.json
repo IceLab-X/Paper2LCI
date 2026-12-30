@@ -1,0 +1,139 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Logs'",
+      "issue": "The paper’s wood mass balance lists an input flow 'Logs' (1336.4 kg OD) to the sawing process, but there is no corresponding 'Logs' (or clear alias such as 'Logs (OD mass)') flow in the extracted tables. Only 'Roundwood' in m³ is present, which does not explicitly cover the OD-mass inventory flow from Table 4.",
+      "paper_locator": "Table 4. Wood mass balance for 1 m³ of rough green lumber | Row 'Logs' | Col 'Input (kg)' | Snippet: 'Logs ... 1336.4'",
+      "suggested_fix": "Add a Product Stage A3 row for the OD-mass input 'Logs' (or clearly aliased name) with quantity 1336.4 kg per 1 m³ rough green lumber, citing Table 4 as quantification evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Log at log yard (including bark)'",
+      "issue": "The log yard unit process has an output 'Log at log yard (including bark)' (1 m³), but this flow is not represented in the extracted tables. The current tables only include 'Log at forest road (including bark)' (A1) and 'Log at mill (including bark)' (A2).",
+      "paper_locator": "Table 5. Unit process inputs/outputs for log yard activities | Row 'Log at log yard (including bark)' | Col 'Output' | Snippet: 'Output ... Log at log yard (including bark) ... 1 m3'",
+      "suggested_fix": "Add an A3 row for 'Log at log yard (including bark)' as the output of the log yard process with quantity 2.75 m³ per functional unit (scaled from 1 m³ per log yard unit), citing Table 5 and Section 2.2.5 for the 2.75 scaling."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, New Brunswick mix'",
+      "issue": "The secondary data source for electricity 'Electricity mix, New Brunswick/CA U' is listed in Table 7, but the extracted tables only have a generic 'Electricity' flow and do not include a separate background LCI flow for 'Electricity, New Brunswick mix' or an alias that clearly references the Table 7 dataset.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Electricity' | Col 'LCI Data Source' | Snippet: 'Electricity mix, New Brunswick/CA U'",
+      "suggested_fix": "Add a Product Stage A3 row for the background electricity dataset (e.g., 'Electricity, New Brunswick mix') linked to the foreground 'Electricity' consumption, with evidence from Table 7 and a note that it is the LCI dataset for the electricity input."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diesel, combusted in industrial equipment'",
+      "issue": "The DATASMART secondary dataset 'diesel, combusted in industrial equipment NREL/US U' is reported in Table 7, but there is no corresponding background flow in the extracted tables; only foreground diesel volumes are listed.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Diesel' | Col 'LCI Data Source' | Snippet: 'diesel, combusted in industrial equipment NREL/US U'",
+      "suggested_fix": "Add a Product Stage A1–A3 background flow row for 'Diesel, combusted in industrial equipment' (or equivalent alias) referencing Table 7, and link it conceptually to the summed diesel consumption in A1–A3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gasoline, combusted in industrial equipment'",
+      "issue": "The secondary dataset 'gasoline, combusted in industrial equipment/US' is listed in Table 7, but the extracted tables do not include a corresponding background LCI flow; only foreground gasoline volumes are present.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Gasoline' | Col 'LCI Data Source' | Snippet: 'gasoline, combusted in industrial equipment/US'",
+      "suggested_fix": "Add a Product Stage A1–A3 background flow row for 'Gasoline, combusted in industrial equipment' referencing Table 7, linked to the gasoline use in harvesting and manufacturing."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Liquefied petroleum gas, combusted in industrial boiler'",
+      "issue": "The propane-related secondary dataset 'liquefied petroleum gas, combusted in industrial boiler/US' appears in Table 7, but there is no explicit background flow row for this dataset in the extracted tables.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Propane' | Col 'LCI Data Source' | Snippet: 'liquefied petroleum gas, combusted in industrial boiler/US'",
+      "suggested_fix": "Add a Product Stage A1 background flow row for 'Liquefied petroleum gas, combusted in industrial boiler' (or equivalent alias) with Table 7 as evidence, associated with the foreground propane consumption."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lubricating oil'",
+      "issue": "The secondary dataset 'lubricating oil, at plant/US-US-EI U' is reported in Table 7 for hydraulic fluid and lubricant oil, but the extracted tables do not include a separate background flow for 'Lubricating oil'.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Hydraulic fluid, Lubricant oil' | Col 'LCI Data Source' | Snippet: 'lubricating oil, at plant/US-US-EI U'",
+      "suggested_fix": "Add a Product Stage A1–A3 background flow row for 'Lubricating oil' referencing Table 7, clarifying that it is the LCI dataset used for hydraulic and lubricant oils."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ethylene glycol'",
+      "issue": "The antifreeze-related secondary dataset 'ethylene glycol, at plant/US-US-EI U' is listed in Table 7, but there is no explicit background flow row for 'Ethylene glycol' in the extracted tables.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Antifreeze' | Col 'LCI Data Source' | Snippet: 'ethylene glycol, at plant/US-US-EI U'",
+      "suggested_fix": "Add a Product Stage A1–A3 background flow row for 'Ethylene glycol' referencing Table 7, linked to the antifreeze consumption in harvesting and manufacturing."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene, HDPE, granulate'",
+      "issue": "The packaging-related dataset 'polyethylene, HDPE, granulate, at plant/US-US-EI U' is reported in Table 7 for 'Plastic strap', but the extracted tables only include the foreground 'Plastic strapping' mass and not the background material dataset as a separate flow.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Plastic strap' | Col 'LCI Data Source' | Snippet: 'polyethylene, HDPE, granulate, at plant/US-US-EI U'",
+      "suggested_fix": "Add a Product Stage A3 background flow row for 'Polyethylene, HDPE, granulate' referencing Table 7, indicating it is the LCI dataset for the plastic strapping material."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport, combination truck, diesel-powered'",
+      "issue": "The secondary dataset 'transport, combination truck, diesel-powered NREL/US U' is listed in Table 7 under 'Trucking', but the extracted tables only include the foreground 'Transport, combination truck' tkm and not the background transport dataset as a separate flow.",
+      "paper_locator": "Table 7. Secondary data sources | Row 'Trucking' | Col 'LCI Data Source' | Snippet: 'transport, combination truck, diesel-powered NREL/US U'",
+      "suggested_fix": "Add a Product Stage A2 background flow row for 'Transport, combination truck, diesel-powered' referencing Table 7, associated with the 286 tkm foreground transport."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Yellow birch logs'",
+      "issue": "The species-specific flow 'yellow birch logs' (yellow birch (Betula alleghaniensis)) is described in the resource extraction section as part of the harvested mix, but there is no corresponding species-differentiated log flow in the extracted tables.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'four hardwood species, namely, yellow birch (Betula alleghaniensis)... represented 70% of the species mix harvested'",
+      "suggested_fix": "Add an A1 flow row for 'Yellow birch logs' (or equivalent alias) with an appropriate qualitative or calculated quantity per functional unit, citing Section 2.2.1 and any supporting mass/volume data; if not quantified, include it with blank quantity but clear evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='White birch logs'",
+      "issue": "White birch logs (white birch (Betula papyrifera)) are part of the harvested species mix in Section 2.2.1, but no species-specific 'White birch logs' flow appears in the extracted tables.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'white birch (Betula papyrifera)' | Anchor: 'four hardwood species'",
+      "suggested_fix": "Add an A1 flow row for 'White birch logs' (or alias) with evidence from Section 2.2.1; if no numeric data are available, include it qualitatively with empty quantity and unit but clear citation."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sugar maple logs'",
+      "issue": "Sugar maple logs (sugar maple (Acer saccharum)) are explicitly mentioned as part of the harvested mix, but there is no corresponding flow in the extracted tables.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'sugar maple (Acer saccharum)' | Anchor: 'represented 70% of the species mix harvested'",
+      "suggested_fix": "Add an A1 flow row for 'Sugar maple logs' with Section 2.2.1 as evidence; if the paper does not provide a separate quantity, leave quantity blank but document the qualitative presence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Red maple logs'",
+      "issue": "Red maple logs (red maple (Acer rubrum)) are part of the harvested species mix in Section 2.2.1, but the extracted tables do not include a species-specific 'Red maple logs' flow.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'red maple (Acer rubrum)' | Anchor: 'represented 70% of the species mix harvested'",
+      "suggested_fix": "Add an A1 flow row for 'Red maple logs' with evidence from Section 2.2.1; quantity may be left blank if not explicitly quantified, but the flow should be represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aspen logs'",
+      "issue": "Aspen logs (aspen (Populus tremuloides)) are reported as 20% of the harvested species mix, but there is no explicit 'Aspen logs' flow in the extracted tables.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'Twenty percent was aspen (Populus tremuloides)' | Anchor: 'species mix harvested'",
+      "suggested_fix": "Add an A1 flow row for 'Aspen logs' with Section 2.2.1 as evidence; if no numeric breakdown is given, include the flow qualitatively with empty quantity and unit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Non-merchantable slash'",
+      "issue": "The co-product 'non-merchantable slash' (residues left to decay during harvesting, 0.165 m³ per m³ of roundwood) is described in Section 2.2.1, but the extracted tables only include 'Residues (decaying)' scaled to 0.45375 m³ without explicitly naming it as 'Non-merchantable slash'. Given the frozen list, this should be represented under that name or a clear alias.",
+      "paper_locator": "Section 2.2.1 Resource Extraction | Snippet: 'The co-product, non-merchantable slash, was generally recovered or left on the ground... residues left to decay during harvesting ... 0.165 m³ per m³ of roundwood.'",
+      "suggested_fix": "Rename or alias the existing A1 'Residues (decaying)' row to 'Non-merchantable slash' (with 'residues left to decay during harvesting' as an alias) so that it clearly matches the paper terminology and frozen flow list."
+    }
+  ],
+  "notes": "Scoring rationale:\n- Groundedness (5): All flows in the extracted tables are supported by explicit mentions in Tables 1–7 or Section 2.2.x; no fabricated concepts were found.\n- Coverage (4): Most of the 33 frozen-list flows are represented, but several are missing or only implicitly covered, especially species-specific log flows and multiple secondary (background) datasets from Table 7, plus the OD-mass 'Logs' and 'Log at log yard (including bark)'. This corresponds to a small-to-moderate fraction of missing flows.\n- Consistency (5): Module assignments align well with the Universal LCA Taxonomy and the paper’s A1–A3 boundary: harvesting inputs and slash in A1, log transport and its output in A2, log yard and sawing inputs/outputs in A3. No clear misclassifications were identified.\n- Accuracy (5): Checked numeric entries (e.g., scaling of Table 1 and 2 values by 2.75, direct copies from Tables 5 and 6) are correct and consistent with the paper. Units match the source tables. Where quantities are left blank (e.g., wood wastes for heating, lubricating fluid in A1), the paper explicitly states that data were not reported, so no error is introduced.\n- Traceability (5): Each row includes precise table/section references and, where applicable, the calculation logic (e.g., multiplication by 2.75 m³ logs per 1 m³ lumber). This makes verification straightforward and reproducible.",
+  "metadata": {
+    "paper_name": "paper106",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper106/refined_tables.md",
+    "paper_md_path": "outputs/paper106/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 126256,
+    "response_length": 12972,
+    "images_count": 3,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper106/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 33
+  }
+}

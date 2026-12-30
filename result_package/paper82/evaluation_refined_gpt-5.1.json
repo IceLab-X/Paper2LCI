@@ -1,0 +1,244 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Liquid digestate (Conventional)'",
+      "issue": "Unit is left blank in the extracted table, while Table 1 provides a unit column (though poorly formatted). Treating the unit explicitly as missing rather than attempting an interpretation is correct, but the evidence text should clarify that the unit is unknown/ambiguous rather than simply 'not reported'.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'Liquid digestate' | Col 'Unit' and 'Conventional Peas' | Snippet: 'Liquid digestate' '' '3.81'",
+      "suggested_fix": "Amend Quantification Evidence to state that the unit is ambiguous in Table 1 (empty/unclear) and explicitly mark the unit as 'unknown' or 'not specified' instead of leaving it blank, to avoid implying that the unit is truly absent from the table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Liquid digestate (Organic)'",
+      "issue": "Same issue as for conventional: the unit is left blank although Table 1 has a unit column; the evidence should clarify that the unit is unclear rather than simply 'not reported'.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'Liquid digestate' | Col 'Unit' and 'Organic Peas' | Snippet: 'Liquid digestate' '' '3.68'",
+      "suggested_fix": "Clarify in Quantification Evidence that the unit is ambiguous/unclear in Table 1 and explicitly record the unit as 'unknown' or 'not specified' to reflect the source more transparently."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Solid digestate (Conventional)'",
+      "issue": "The unit is interpreted as 'kg' from a truncated 'k' in Table 1. While this is likely correct, the current wording in Quantification Evidence does not clearly flag this as an interpretation rather than an exact transcription.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'Solid digestate' | Col 'Unit' | Snippet: 'Solid digestate' 'k' '3658.6'",
+      "suggested_fix": "Revise Quantification Evidence to state explicitly that the unit appears as 'k' in Table 1 and is interpreted as 'kg' (e.g., 'unit string truncated to \"k\"; interpreted as kg'), so that reviewers can see the underlying ambiguity."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Solid digestate (Organic)'",
+      "issue": "Same as for conventional: the unit is interpreted as 'kg' from 'k' in Table 1 without clearly flagging this as an interpretation.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'Solid digestate' | Col 'Unit' | Snippet: 'Solid digestate' 'k' '2696.3'",
+      "suggested_fix": "Update Quantification Evidence to note that the unit appears as 'k' in the paper and is interpreted as 'kg', marking this as an informed interpretation rather than an exact transcription."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='NO-air (Conventional)'",
+      "issue": "The unit is interpreted as 'kg' from a capital 'K' in the unit column. This is reasonable but currently presented as if the paper explicitly states 'kg'.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'NO-air' and following row | Col 'Unit' | Snippet: 'NO-air' 'kg' row below: 'K' '0.27' '0.21'",
+      "suggested_fix": "Modify Quantification Evidence to explain that the unit appears as 'K' in the table and is interpreted as 'kg', so that the small ambiguity is transparent to users."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='NO-air (Organic)'",
+      "issue": "Same as for conventional NO-air: the unit is interpreted from 'K' without being flagged as such.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row 'NO-air' and following row | Col 'Unit' | Snippet: 'NO-air' 'kg' row below: 'K' '0.27' '0.21'",
+      "suggested_fix": "Clarify in Quantification Evidence that the unit appears as 'K' in the source and is interpreted as 'kg' to make the assumption explicit."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Pea residue'",
+      "issue": "The quantity 0.18 kg is derived as 1.18 kg (input) minus 1 kg (functional unit). The text states a 15% waste fraction but does not explicitly give 0.18 kg; the calculation is correct but should be clearly labeled as a derived value rather than a directly reported one.",
+      "paper_locator": "Section 2.1 Goal and Scope | Paragraph describing reference flow | Snippet: 'the company receives 1.18 kg of peas from the fields, but only 1 kg of frozen peas is produced, accounting for a 15% waste fraction.'; Table 2 row 'Fresh peas (from the farm)'",
+      "suggested_fix": "Amend Quantification Evidence to state explicitly that 0.18 kg is a calculated value (1.18–1.0) based on Table 2 and the functional unit, rather than a directly tabulated quantity."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Heat'",
+      "issue": "The flow 'Heat' from the combined heat and power unit is included without any quantity or unit, and the paper does not provide a directly tabulated numeric value. As an LCI row, this is incomplete from a quantitative standpoint.",
+      "paper_locator": "Figure 1: Overview of the frozen pea production process | Caption snippet: 'Combined heat and power' with outputs 'Electricity' and 'Heat'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI table and keep it as a qualitative process description elsewhere, or (b) if a numeric estimate is derived from EASETECH modeling or supplementary data, add the approximate quantity and unit and clearly reference the modeling source or supplementary table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Biogas leakage'",
+      "issue": "The table lists 'Biogas leakage' with no quantity or unit, although the text specifies a 5% leakage fraction of biogas. Without at least a fractional quantity, the LCI row is quantitatively incomplete.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'We assumed the methane content to be 50% of the biogas produced with a gas leakage of 5%.'",
+      "suggested_fix": "Add the 5% leakage fraction explicitly (e.g., '0.05 of produced biogas') and, if possible, link it to the modeled biogas quantity from EASETECH or supplementary materials; otherwise, clarify that only a fraction is reported and no absolute quantity is available."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Beyond the System Boundary Stage | Flow Name='Substituted electricity (from Italian national grid)'",
+      "issue": "The flow is listed without any quantity or unit, while the paper only qualitatively states that electricity is credited. As an LCI row, this is quantitatively incomplete.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'We credited the system based on the equivalent substitutable electricity from the Italian national grid...'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI table and treat it as a qualitative description of system expansion, or (b) if a numeric credit is available from the EASETECH model or supplementary Excel file, add the approximate quantity and unit with a clear reference to that source."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Beyond the System Boundary Stage | Flow Name='Substituted commercial NPK fertilizer'",
+      "issue": "Same as for substituted electricity: the flow is listed without quantity or unit, while the paper only qualitatively mentions the credit.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: '...and commercial NPK fertilizer.'",
+      "suggested_fix": "Add a numeric estimate and unit if available from the modeling results or supplementary materials, with a precise reference; otherwise, move this to a qualitative description outside the quantitative LCI table."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water for dissolving/diluting agrochemicals'",
+      "issue": "The flow is included with empty quantity and unit, and the paper explicitly states that water use was calculated from labels but does not provide a numeric value in the main text or tables. As an LCI row, this is quantitatively incomplete.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 2 | Snippet: 'The water for dissolving and diluting fertilizers, herbicides, insecticides, and fungicides was calculated according to indications declared on the product labels.'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI table and document it qualitatively, or (b) if numeric values are available in the supplementary Excel file or internal calculations, add approximate quantities and units with a clear reference to that source."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Kendal Te (bio-stimulant)'",
+      "issue": "The flow is listed with no quantity or unit; the paper only mentions the product qualitatively and explicitly assumes no impacts for these bio-stimulants, so including it as a quantitative LCI row is misleading.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: 'Agrochemicals, such as bio-stimulants (Spinosad, Kendal Te, and Impulsive Premium) used predominantly for organic green pea cultivation, were assumed to have no impacts.'",
+      "suggested_fix": "Remove this row (and similar bio-stimulant rows) from the quantitative LCI table or clearly mark them as 'qualitative only, assumed zero impact; no quantity reported' to avoid implying missing numeric data."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Impulsive Premium (bio-stimulant)'",
+      "issue": "Same issue as for Kendal Te: included without quantity or unit, while the paper assumes no impacts and does not provide numeric use rates.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: 'Agrochemicals, such as bio-stimulants (Spinosad, Kendal Te, and Impulsive Premium)... were assumed to have no impacts.'",
+      "suggested_fix": "Remove this row from the quantitative LCI or explicitly annotate it as qualitative/zero-impact with no reported quantity."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Pea residues (straw and pods) returned to fields'",
+      "issue": "The flow is listed without quantity or unit; the paper only qualitatively states that residues were returned and that N emissions from their biodegradation were not considered.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: '...pea residues (straw and pods), which were returned to the fields as organic matter through plowing.'",
+      "suggested_fix": "Either remove this row from the quantitative LCI or add an explicit note that no mass flow or emissions were quantified in the study and that N emissions from this source were excluded."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Air (for pneumatic separation)'",
+      "issue": "The flow is included with no quantity or unit; Figure 3 only shows 'Air' qualitatively as an input to pneumatic separation, with no numeric data.",
+      "paper_locator": "Figure 3: The schematic process flow diagram of frozen peas production | Snippet: 'Air' input to 'Pneumatic separation'",
+      "suggested_fix": "Remove this row from the quantitative LCI or clearly mark it as a qualitative process input with no quantified flow in the paper."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of packaging materials'",
+      "issue": "The flow is included even though the paper explicitly states that information on distances for transporting packaging materials was not included; listing it as an LCI row with empty quantity and unit is misleading.",
+      "paper_locator": "Section 2.3.4 Packaging and Storage | Paragraph 1 | Snippet: 'However, information concerning the distance covered while transporting packaging materials was not included.'",
+      "suggested_fix": "Remove this row from the quantitative LCI table or explicitly annotate it as 'excluded from system boundary; no data reported' rather than leaving quantity and unit blank."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport of pea residue to biogas plant'",
+      "issue": "The flow is listed even though the paper explicitly states that residue transportation to the biogas plant was excluded; including it with no quantity or unit conflicts with the stated system boundary.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'However, we excluded residue transportation to the agricultural biogas plant.'",
+      "suggested_fix": "Remove this row from the LCI table or clearly mark it as 'excluded from the modeled system; no data reported' to align with the paper's boundary definition."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Unnamed chemical from cultivation (Conventional)'",
+      "issue": "The flow name is generic ('Unnamed chemical') and the evidence only refers to 'row below \"Copper sulfate Zinc oxide\"', which is hard to locate unambiguously without a clear parameter label.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row immediately below 'Copper sulfate Zinc oxide' | Col 'Conventional Peas' | Snippet: empty parameter cell, 'kg', '0.0033'",
+      "suggested_fix": "Improve the Quantification Evidence by explicitly describing the table structure (e.g., 'Table 1, unlabeled row directly under \"Copper sulfate Zinc oxide\", first 'kg' row, value 0.0033') and, if possible, adopt a more descriptive placeholder name such as 'Unlabeled pesticide 1' to distinguish it from other unnamed chemicals."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Unnamed pesticide/chemical (Conventional)'",
+      "issue": "Similar to the previous case, the evidence refers to 'row below \"Aclonifen\"' without a parameter label, which makes it harder to locate and verify.",
+      "paper_locator": "Table 1. Life cycle inventory for the cultivation phase... | Row immediately below 'Aclonifen' | Col 'Conventional Peas' | Snippet: empty parameter cell, 'kg', '0.14'",
+      "suggested_fix": "Clarify the Quantification Evidence by specifying that this is the unlabeled row directly under 'Aclonifen' in Table 1, and consider renaming to 'Unlabeled pesticide 2' to distinguish it from other unnamed chemicals."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Water for dissolving/diluting agrochemicals'",
+      "issue": "The evidence cites only a general sentence about how water use was calculated from product labels, without any numeric data or reference to supplementary materials; this makes it impossible to verify or reconstruct a quantity.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 2 | Snippet: 'The water for dissolving and diluting fertilizers, herbicides, insecticides, and fungicides was calculated according to indications declared on the product labels.'",
+      "suggested_fix": "Either (a) add a reference to the supplementary Excel file or model output where the calculated water quantities are listed, or (b) explicitly state in the evidence that no numeric values are reported in the paper and that the flow is qualitative only."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Kendal Te (bio-stimulant)'",
+      "issue": "The evidence only notes that Kendal Te is listed as a bio-stimulant; there is no pointer to any table or figure with quantities, and the text also states that such bio-stimulants were assumed to have no impacts, which weakens the rationale for including it as an LCI flow.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: 'Agrochemicals, such as bio-stimulants (Spinosad, Kendal Te, and Impulsive Premium)... were assumed to have no impacts.'",
+      "suggested_fix": "Clarify in the evidence that no quantitative use rate is reported and that the product is assumed to have no impact; alternatively, remove it from the quantitative LCI and document it only in a qualitative process description."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Impulsive Premium (bio-stimulant)'",
+      "issue": "Same as for Kendal Te: only qualitatively mentioned, no numeric data or table reference, and assumed to have no impacts.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: '...bio-stimulants (Spinosad, Kendal Te, and Impulsive Premium) used predominantly for organic green pea cultivation, were assumed to have no impacts.'",
+      "suggested_fix": "Either remove this from the quantitative LCI or explicitly annotate in the evidence that no quantity is reported and the product is assumed to have zero impact in the study."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Pea residues (straw and pods) returned to fields'",
+      "issue": "The evidence cites a qualitative statement about residues being returned to the field and explicitly notes that N emissions from their biodegradation were not considered; there is no quantitative inventory, so the LCI row cannot be verified numerically.",
+      "paper_locator": "Section 2.3.1 Cultivation | Paragraph 4 | Snippet: '...pea residues (straw and pods), which were returned to the fields as organic matter through plowing.' and 'we did not consider the N emissions from the biodegradation of pea residues...'",
+      "suggested_fix": "Clarify in the evidence that this is a qualitative process description with no quantified mass or emissions in the study, or remove it from the quantitative LCI table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Air (for pneumatic separation)'",
+      "issue": "The evidence only points to Figure 3, which is a schematic without numeric values; there is no way to verify or reconstruct a quantity for this flow.",
+      "paper_locator": "Figure 3: The schematic process flow diagram of frozen peas production | Snippet: 'Air' input to 'Pneumatic separation'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI, or (b) if air consumption is quantified in the EASETECH model or supplementary materials, add a reference to that source and provide an approximate quantity and unit."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of packaging materials'",
+      "issue": "The evidence cites a sentence that explicitly says this transport was not included; there is no data source to support a quantitative flow, so the row is not verifiable.",
+      "paper_locator": "Section 2.3.4 Packaging and Storage | Paragraph 1 | Snippet: 'However, information concerning the distance covered while transporting packaging materials was not included.'",
+      "suggested_fix": "Remove this row from the LCI or clearly mark it as 'excluded; no data reported' rather than presenting it as a normal flow with missing numbers."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport of pea residue to biogas plant'",
+      "issue": "The evidence again cites a sentence that explicitly states this transport was excluded; there is no quantitative basis for the flow.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'However, we excluded residue transportation to the agricultural biogas plant.'",
+      "suggested_fix": "Remove this row from the LCI or annotate it as 'excluded from system boundary; no data reported' to avoid implying that data exist but are missing."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Heat'",
+      "issue": "The evidence relies solely on Figure 1, which is a conceptual system diagram without numeric values; no table or text provides a quantity for heat output, so the flow cannot be quantitatively verified.",
+      "paper_locator": "Figure 1: Overview of the frozen pea production process | Snippet: 'Combined heat and power' with outputs 'Electricity' and 'Heat'",
+      "suggested_fix": "Either (a) remove this row from the quantitative LCI, or (b) if heat output is quantified in the EASETECH model or supplementary Excel file, add that reference and provide an approximate quantity and unit."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Biogas leakage'",
+      "issue": "The evidence cites only the 5% leakage fraction from the text; there is no reference to the absolute biogas production used in the model, so the implied quantity of leaked biogas cannot be checked.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'We assumed the methane content to be 50% of the biogas produced with a gas leakage of 5%.'",
+      "suggested_fix": "Add a reference to the modeled biogas production (e.g., supplementary Excel file or EASETECH process description) and, if possible, provide the resulting leaked biogas quantity and unit, or explicitly state that only a fraction is known and no absolute quantity is reported."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Flow Name='Substituted electricity (from Italian national grid)'",
+      "issue": "The evidence only cites a qualitative statement about crediting substituted electricity; there is no link to a numeric value or modeling output, so the magnitude of the credit cannot be verified.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: 'We credited the system based on the equivalent substitutable electricity from the Italian national grid...'",
+      "suggested_fix": "Reference the specific model output or supplementary table where the substituted electricity quantity is reported, and include that quantity and unit in the LCI row; if such data are not available, treat this as a qualitative description rather than a quantitative flow."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Flow Name='Substituted commercial NPK fertilizer'",
+      "issue": "Same as for substituted electricity: only a qualitative mention of the credit, with no numeric data or modeling reference.",
+      "paper_locator": "Section 2.3.5 Management of Residues | Paragraph 1 | Snippet: '...and commercial NPK fertilizer.'",
+      "suggested_fix": "Add a reference to the model output or supplementary data where the substituted fertilizer quantity is given and include that quantity and unit; otherwise, remove it from the quantitative LCI and document it qualitatively."
+    }
+  ],
+  "notes": "Coverage is complete for all 43 flows in the frozen paper-reported list: every listed flow (e.g., Land surface, all fertilizers and pesticides, emissions, fresh peas, transport, energy, water, refrigerant, packaging items, and refrigerant emission) appears in the extracted tables, sometimes with scenario splits (conventional/organic) but always present at least once. Module assignments are consistent with the Universal LCA Taxonomy and the paper’s cradle-to-factory-gate boundary: cultivation and its emissions are mapped to A1, farm-to-factory transport to A2, processing and packaging inputs and emissions to A3, residue transport (if it were included) to C2, anaerobic digestion and energy recovery to C3, and substitution credits to Module D. No hallucinated flows were identified: even generic or unnamed pesticides and qualitative items (e.g., bio-stimulants, residue management credits) are grounded in the text or tables. The main weaknesses are (1) several rows with no quantities/units where the paper also lacks numeric data or explicitly excludes the flow, and (2) some evidence fields that rely on vague positional descriptions (e.g., 'row below Aclonifen') or on conceptual figures without numeric values. Addressing these would raise Accuracy and Traceability scores further.",
+  "metadata": {
+    "paper_name": "paper82",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper82/refined_tables.md",
+    "paper_md_path": "outputs/paper82/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 177079,
+    "response_length": 23845,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper82/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 43
+  }
+}

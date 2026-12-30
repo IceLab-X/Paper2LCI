@@ -1,0 +1,15 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| K-Fertilizer | Figure 1: PASTA LIFE CYCLE MODEL..., diagram element "Seeds, K-P-N, Fertilizers, Pesticides" shows "K-P-N Fertilizers" as an input to Wheat Cultivation, but K is not in the Preliminary Tables. | A1 | | | not reported |
+| manure | Section 3, paragraph "Wheat Cultivation": "Tractors equipped with 80- to 135-kW diesel engines are used to plough and to scatter manure and fertilizers on the fields." | A1 | | | not reported |
+| Durum wheat | Table 2, row "Durum wheat (production of 7.4 tons of wheat)", column "Unit process", cell text: "Durum wheat (production of 7.4 tons of wheat)". This is the main product output of the cultivation process. | A1 | 7.4 | tons | Table 2, row "Durum wheat (production of 7.4 tons of wheat)", column "Unit process", cell text: "production of 7.4 tons of wheat". |
+| ammonic nitrate | Table 2, row "The average yield of an intensive field is equal to 7.4 tons/ha", column "Inputs", cell text: "Fertilizer(N) 500 kg=ammonic nitrate 34.3% (NH4NO3)+urea 45% CO(NH2)2" | A1 | | | not reported |
+| urea | Table 2, row "The average yield of an intensive field is equal to 7.4 tons/ha", column "Inputs", cell text: "Fertilizer(N) 500 kg=ammonic nitrate 34.3% (NH4NO3)+urea 45% CO(NH2)2" | A1 | | | not reported |
+| biammonic phosphate | Table 2, row "The average yield of an intensive field is equal to 7.4 tons/ha", column "Inputs", cell text: "Fertilizer(P) l50 kg=biammonic phosphate 18-46([NH4]2HPO4)" | A1 | 150 | kg | Table 2, row "The average yield of an intensive field is equal to 7.4 tons/ha", column "Inputs", cell text: "Fertilizer(P) l50 kg=biammonic phosphate 18-46([NH4]2HPO4)" |
+| Water | Figure 1: PASTA LIFE CYCLE MODEL..., diagram element shows "Water" as an input to "Semolina Mill". Confirmed in Section 3, paragraph "Durum Wheat Semolina Mill": "water is added in order to increase its humidity content (i.e., conditioning phase)." | A3 | | | not reported |
+| extraneous materials | Section 3, paragraph "Durum Wheat Semolina Mill": "At the mill, wheat is separated from extraneous materials (i.e., cleaning phase)..." | A3 | | | not reported |
+| Semolina | Table 2, row "6.8 tons of semolina and 2.1 tons of subproducts)", column "Unit process", cell text: "6.8 tons of semolina and 2.1 tons of subproducts)". This is the main product output of the semolina mill. | A3 | 6.8 | tons | Table 2, row "6.8 tons of semolina and 2.1 tons of subproducts)", column "Unit process", cell text: "6.8 tons of semolina". |
+| Compostable Fraction | Figure 1: PASTA LIFE CYCLE MODEL..., diagram shows an arrow labeled "Compostable Fraction" as an output from "Pasta Production". | A3 | | | not reported |
+| Water | Figure 1: PASTA LIFE CYCLE MODEL..., diagram shows "Water" as an input to "Packages Production". | A3 | | | not reported |

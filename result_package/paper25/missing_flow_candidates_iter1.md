@@ -1,0 +1,24 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --- | --- | --- | --- | --- | --- |
+| Cobalt | Figure 4: <caption>, bar chart "ADP", segment label: "Cobalt" | A1 | | | not reported |
+| Lithium | Figure 4: <caption>, bar chart "ADP", segment label: "Li" | A1 | | | not reported |
+| Transport for raw material acquisition | Section IV.B.1, paragraph 1: "Transportations related to the raw material acquisition stage were included in these data to an unknown extend and it was not possible to extract transportation details from the available data set." | A2 | | | not reported |
+| Emissions to soil from parts production | Section IV.C.1, paragraph 1: "Production process data are based on primary data collected from Sony's suppliers through a questionnaire where input was provided as annual figures for 2O14 representing... emissions to soil, air and water..." | A3 | | | not reported |
+| Emissions to air from parts production | Section IV.C.1, paragraph 1: "Production process data are based on primary data collected from Sony's suppliers through a questionnaire where input was provided as annual figures for 2O14 representing... emissions to soil, air and water..." | A3 | | | not reported |
+| Emissions to water from parts production | Section IV.C.1, paragraph 1: "Production process data are based on primary data collected from Sony's suppliers through a questionnaire where input was provided as annual figures for 2O14 representing... emissions to soil, air and water..." | A3 | | | not reported |
+| Special gases for IC production | Section IV.C.2, paragraph 1: "Also of main importance and included for the wafer fab, and to some extent also for other processes, are production of all special gases, chemicals and materials..." | A3 | | | not reported |
+| Chemicals for IC production | Section IV.C.2, paragraph 1: "Also of main importance and included for the wafer fab, and to some extent also for other processes, are production of all special gases, chemicals and materials..." | A3 | | | not reported |
+| Gases with high GWP from IC production | Section IV.C.2, paragraph 1: "Also of main importance and included for the wafer fab... are... emissions of gases with high GWP..." | A3 | | | not reported |
+| Supporting activities for IC production | Section IV.C.2, paragraph 1: "Also of main importance and included for the wafer fab... are... supporting activities..." | A3 | | | not reported |
+| IC factory building | Section IV.C.2, paragraph 1: "...the building of the factory itself and the production of process equipment." | A3 | | | not reported |
+| IC production process equipment | Section IV.C.2, paragraph 1: "...the building of the factory itself and the production of process equipment." | A3 | | | not reported |
+| Support activities for display production | Section IV.C.3, paragraph 3: "However the LCA data was used to modify the factory energy data for GWP to include support activities." | A3 | | | not reported |
+| Emissions to soil from assembly | Section IV.C.5, paragraph 1: "Data for the assembly processes are primary data collected from a Sony assembly site and cover energy consumption, generated waste, ancillary products, emissions to soil, air and water and production related transportations." | A3 | | | not reported |
+| Emissions to air from assembly | Section IV.C.5, paragraph 1: "Data for the assembly processes are primary data collected from a Sony assembly site and cover energy consumption, generated waste, ancillary products, emissions to soil, air and water and production related transportations." | A3 | | | not reported |
+| Emissions to water from assembly | Section IV.C.5, paragraph 1: "Data for the assembly processes are primary data collected from a Sony assembly site and cover energy consumption, generated waste, ancillary products, emissions to soil, air and water and production related transportations." | A3 | | | not reported |
+| RBS Embodied | Table IV, row "RBSEmbodied(kg COe/subyear)", column "Heavy User", value "3.5" | B6 | 3.5 | kg COe/subyear | Table IV, row "RBSEmbodied(kg COe/subyear)", column "Heavy User", value "3.5" |
+| Operation services (travel) | Table IV, row "Operation services(travel)(kg COe/subyear)", column "Heavy User", value "2.6" | B6 | 2.6 | kg COe/subyear | Table IV, row "Operation services(travel)(kg COe/subyear)", column "Heavy User", value "2.6" |
+| Other embodied | Table IV, row "Other embodied(kg COe/subyear)", column "Heavy User", value "0.7" | B6 | 0.7 | kg COe/subyear | Table IV, row "Other embodied(kg COe/subyear)", column "Heavy User", value "0.7" |
+| Wi-fi embodied | Table IV, row "Wi-fi embodied(kg COe/subyear)", column "Heavy User", value "0.9" | B6 | 0.9 | kg COe/subyear | Table IV, row "Wi-fi embodied(kg COe/subyear)", column "Heavy User", value "0.9" |

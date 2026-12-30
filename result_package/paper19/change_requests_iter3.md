@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Reprocessed electrolyte | | DEST=Beyond the System Boundary Stage / D ; MODULE=D ; FLOW NAME=Reprocessed electrolyte ; MODULE ASSIGNMENT RATIONALE=Section 2.5, paragraph 4 states "The electrolyte does not degrade significantly and can be reused for battery applications but probably requires some reprocessing and purification." This reprocessed electrolyte is a secondary material output, with benefits accounted for beyond the system boundary (Module D). ; QUANTITY= ; UNIT= ; QUANTIFICATION EVIDENCE=not reported | Section 2.5, paragraph 4: "The electrolyte does not degrade significantly and can be reused for battery applications but probably requires some reprocessing and purification." |
+| CR-002 | DELETE | Final residue to disposal | End-of-Life Stage ; Flow Name=Final residue to disposal ; Module=C4 ; snippet=recycling efficiency of 95% for dismantled metal parts | | The destination of the 5% recycling loss for VRFB metal parts is not specified in the paper. Section 2.5, paragraph 4 only states "a higher recycling efficiency of 95% is assumed." for these parts. Attributing the 5% loss to a C4 disposal process is an assumption not supported by direct evidence from the source. |

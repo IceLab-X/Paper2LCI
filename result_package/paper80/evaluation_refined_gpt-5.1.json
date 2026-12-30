@@ -1,0 +1,104 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Building (storage building, construction)'",
+      "issue": "Wholesaler storage building construction and occupation are assigned to aggregated A1-A3 (product stage), but wholesaler is a separate distribution/storage stage between farm and processor. Per taxonomy, these infrastructure flows should be in A4–A5 (distribution & setup), not in the product stage.",
+      "paper_locator": "Section 2.2, paragraph 1–2, snippet: 'we divided the entire French fry life cycle into five modules (agricultural production, wholesaler, processing industry, retailer and private household)' + Table A2 'Inventory data for storage of 1 kg potatoes at wholesalers' rows 'Building (storage building)' and 'Demand for land'",
+      "suggested_fix": "Reassign all wholesaler-related infrastructure and storage flows (building construction/occupation, demand for land, land transformation, electricity for storage, germicides, forklift loading, potato boxes, CIPC emissions) from module A1-A3 to module A4–A5 to reflect that wholesaler is a distribution/storage stage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A2' | Flow Name='Transportation from farm to wholesaler'",
+      "issue": "Transport from farm to wholesaler is classified as A2 (transport to manufacturer), but in the study’s system definition, wholesaler is a separate module between agricultural production and processing industry. This transport is part of the wholesaler/distribution stage, not inbound transport to the manufacturer.",
+      "paper_locator": "Section 2.2, paragraph 2: 'we divided the entire French fry life cycle into five modules (agricultural production, wholesaler, processing industry, retailer and private household)' + Table A2, row 'Transportation from farm', unit 'km m²'",
+      "suggested_fix": "Reassign 'Transportation from farm' from module A2 to module A4 (distribution & transport) or aggregated A4–A5, consistent with the wholesaler being a distribution/storage stage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Diesel (wholesaler)'",
+      "issue": "Diesel at wholesaler is mapped to A1-A3 (product stage), but wholesaler is a distribution/storage stage. Per taxonomy, wholesaler energy and transport should be in A4–A5.",
+      "paper_locator": "Figure 3: 'Wholesaler' panel, legend includes 'Diesel' as a contributor; Section 2.2 defines wholesaler as a separate module between agricultural production and processing industry.",
+      "suggested_fix": "Reassign 'Diesel (wholesaler)' from A1-A3 to A4–A5 to align with wholesaler as part of the distribution & setup stage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Building (storage building, occupation)'",
+      "issue": "Occupation of wholesaler storage building is assigned to A1-A3, but wholesaler is not part of the product (A1–A3) stage; it is a downstream distribution/storage stage.",
+      "paper_locator": "Table A2 'Inventory data for storage of 1 kg potatoes at wholesalers', row under 'Building (storage building)' with amount 0.0015 m²/year; Section 2.2 describing wholesaler as its own module.",
+      "suggested_fix": "Change module from A1-A3 to A4–A5 for 'Building (storage building, occupation)' to reflect distribution/storage classification."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Electricity for storage'",
+      "issue": "Electricity for storage at wholesaler is assigned to A1-A3, but wholesaler is a distribution/storage stage; per taxonomy, storage during distribution belongs to A4–A5.",
+      "paper_locator": "Table A2, row 'Electricity for storage', amount 0.032 kWh; Section 2.3.3 'Wholesaler Input Data' describing storage facilities and cooling units at wholesaler.",
+      "suggested_fix": "Reassign 'Electricity for storage' from A1-A3 to A4–A5 (distribution & setup stage)."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Germicides'",
+      "issue": "Germicides used during wholesaler storage are mapped to A1-A3, but wholesaler is a distribution/storage stage; these inputs should be in A4–A5.",
+      "paper_locator": "Table A2, row 'Germicides', amount 0.018 g; Section 2.3.3: 'germicides are applied during the storage phase (0.018 g/kg)' at wholesaler.",
+      "suggested_fix": "Reassign 'Germicides' from A1-A3 to A4–A5 to align with wholesaler as distribution/storage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Loading of boxes with a forklift (wholesaler)'",
+      "issue": "'Loading of boxes with a forklift' at wholesaler is assigned to A1-A3, but wholesaler is a distribution/storage stage; handling energy should be in A4–A5.",
+      "paper_locator": "Table A2, row 'Loading of boxes with a forklift', amount 1.00×10-3 MJ; Section 2.3.3 describing wholesaler storage and handling.",
+      "suggested_fix": "Reassign this flow from A1-A3 to A4–A5 (distribution & setup)."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Potato boxes'",
+      "issue": "Potato boxes used at wholesaler are mapped to A1-A3, but wholesaler is a distribution/storage stage; these packaging/handling items belong to A4–A5.",
+      "paper_locator": "Table A2, row 'Potato boxes', amount 0.00025 P; Appendix B: 'Storage occurs in wooden boxes; filling weight: 1 ton; useful life: 10 years' for wholesaler storage.",
+      "suggested_fix": "Reassign 'Potato boxes' from A1-A3 to A4–A5 to reflect their role in wholesaler storage."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='CIPC - Emissions to water'",
+      "issue": "CIPC emissions to water during wholesaler storage are assigned to A1-A3, but wholesaler is a distribution/storage stage; emissions from storage should be in A4–A5.",
+      "paper_locator": "Table A2, row 'CIPC- -Emissions to water', amount 1.80×10-2 g; Section 2.3.3 and Appendix B describing germicide use in wholesaler storage.",
+      "suggested_fix": "Reassign 'CIPC - Emissions to water' from A1-A3 to A4–A5."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='CIPC - to air'",
+      "issue": "CIPC emissions to air during wholesaler storage are mapped to A1-A3, but wholesaler is a distribution/storage stage; these emissions should be in A4–A5.",
+      "paper_locator": "Table A2, row 'CIPC-to air', amount 2.00×10-3 g; Appendix B: 'Used germicide: Gro-Stop HN ... Emissions to air: 11% of the CIPC' for storage.",
+      "suggested_fix": "Reassign 'CIPC - to air' from A1-A3 to A4–A5."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Distribution & Setup Stage | Module='A4' | Flow Name='Transportation from processing industry to retailer'",
+      "issue": "The row assumes that Table A4 'Transportation from wholesaler' is a typo and reinterprets it as transport from processing industry to retailer. The paper and Table A4 explicitly state 'Transportation from wholesaler', so changing the origin is not supported by evidence and conflicts with the defined modules.",
+      "paper_locator": "Table A4, header 'Inventory data for 1 kg processed potatoes at retailers', row 'Transportation from wholesaler', amount 50 km; Section 2.2: modules listed as wholesaler → processing industry → retailer, with transport to a specific actor considered part of that stage.",
+      "suggested_fix": "Keep the flow name consistent with the source as 'Transportation from wholesaler to retailer' and clarify in the rationale that this is outbound transport from wholesaler (distribution), assigning it to A4 without altering the origin-destination described in the paper."
+    }
+  ],
+  "notes": "Paper_flow_list is null, so Coverage is evaluated as trivially complete. No hallucinated flows were found: every flow concept (including machinery, buildings, direct emissions, diesel, etc.) is mentioned either in Appendix tables, Figure 1, Figure 3, or the methods text. Quantities and units in numeric rows match the Appendix tables closely; the only notable systematic issue is stage misclassification for wholesaler-related flows, which affects Consistency but not Accuracy.",
+  "metadata": {
+    "paper_name": "paper80",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper80/refined_tables.md",
+    "paper_md_path": "outputs/paper80/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 138938,
+    "response_length": 8241,
+    "images_count": 7,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": null,
+    "paper_flow_list_model": null,
+    "paper_flow_list_count": 0
+  }
+}

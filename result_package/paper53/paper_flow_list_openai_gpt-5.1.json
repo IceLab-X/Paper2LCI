@@ -1,0 +1,211 @@
+{
+  "total_flows": 24,
+  "flows": [
+    {
+      "flow_name": "Biomass feedstock",
+      "aliases": [
+        "Biomass feedstock"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Biomass feedstock\" | Col: \"Value\" | Snippet: \"2.97×101\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat carrier (alumina)",
+      "aliases": [
+        "HC"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"HC\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Water\" | Col: \"Unit\" | Snippet: \"g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Rows: \"Electricity\" under SS1, SS3, SS4 | Col: \"Unit\" | Snippet: \"kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc oxide adsorbent",
+      "aliases": [
+        "ZnO (Conventional)",
+        "ZnO"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"ZnO (Conventional)\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granulated neutralized sediment",
+      "aliases": [
+        "Granulated neutralized sediment (proposal)",
+        "Granulated Neutralized sediment"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Granulated neutralized sediment (proposal)\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "HAS-Clay adsorbent",
+      "aliases": [
+        "HAS-Clay"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"HAS-Clay\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zeolite 5A adsorbent",
+      "aliases": [
+        "Zeolite 5A",
+        "Zeolite"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Zeolite 5A\" | Col: \"Unit\" | Snippet: \"g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [
+        "Air"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Air\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Wastewater\" | Col: \"Value\" | Snippet: \"3.10×101\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen product",
+      "aliases": [
+        "Hydrogen"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Hydrogen\" | Col: \"Unit\" | Snippet: \"k\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide",
+        "CO2 emissions from the exhaust gas"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Carbon dioxide\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Oxygen"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Oxygen\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 4. Inventory data of hydrogen, 1 kg production | Row: \"Nitrogen\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Powdered neutralized sediment",
+      "aliases": [
+        "Powdered neutralized sediment"
+      ],
+      "locator": "Table 5. Inventory data of granulated neutralized sediment, 1 kg | Row: \"Powdered\" / \"neutralized sediment\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light fuel oil",
+      "aliases": [
+        "Light fuel oil"
+      ],
+      "locator": "Table 5. Inventory data of granulated neutralized sediment, 1 kg | Row: \"Light fuel oil\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granulated neutralized sediment product",
+      "aliases": [
+        "Granulated neutralized sediment"
+      ],
+      "locator": "Table 5. Inventory data of granulated neutralized sediment, 1 kg | Row: \"Granulated neutralized sediment\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sewage sludge biomass",
+      "aliases": [
+        "sewage sludge",
+        "sewage sludge biomass"
+      ],
+      "locator": "Table 2. Chemical properties of sewage sludge | Row: \"Ash [wt.%]\" etc. | Snippet: \"Chemical properties of sewage sludge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas hydrogen",
+      "aliases": [
+        "H2"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Row: \"H2\" | Col: \"mol%\" | Snippet: \"9.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas carbon monoxide",
+      "aliases": [
+        "CO"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Row: \"CO\" | Col: \"mol%\" | Snippet: \"8.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Row: \"CH4\" | Col: \"mol%\" | Snippet: \"12.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas nitrogen",
+      "aliases": [
+        "N2"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Row: \"N2\" | Col: \"mol%\" | Snippet: \"35.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas hydrogen sulfide",
+      "aliases": [
+        "HS",
+        "H2S"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Row: \"HS\" | Col: \"mol%\" | Snippet: \"0.020\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pyrolyzed gas light hydrocarbons",
+      "aliases": [
+        "C2H4",
+        "C2H6"
+      ],
+      "locator": "Table 3. Molar fraction of pyrolyzed gas | Rows: \"C2H4\", \"C2H6\" | Col: \"mol%\" | Snippet: \"0.5\", \"8.5\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper53/paper.md",
+    "generated_at": "2026-03-07T00:44:28.496562",
+    "cache_path": "outputs/paper53/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

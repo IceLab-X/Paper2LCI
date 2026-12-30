@@ -1,0 +1,11 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Lithium-metal foil | Table 1, row "Anode", column "Materials", cell text: "Lithium-metal foil" | A1-A3 | 6.35E-02 | g | Table 1, row "Anode", column "Quantity (g)", cell text: "6.35E-02" |
+| LATP | Table 1, row "LATP ISE", sub-row "LATP", column "Materials", cell text: "LATP". This is the material for the "LATP ISE" component. | A1-A3 | 7.43E-01 | g | Table 1, row "LATP ISE", sub-row "LATP", column "Quantity (g)", cell text: "7.43E-01" |
+| H2[TiO(C2O4)2] | Section 2.3.2, paragraph 1: "LATP ISE was prepared by mixing H2[TiO(C2O4)2] , Al(NO3)3.9H2O ,and (NH4)2HPO4 solutions in a stoichiometric ratio." | A1 | | | not reported |
+| Electricity (LATP ISE fabrication) | Section 2.4, paragraph 2: "Specifically, to fabricate 1 kg of LATP ISE, it consumes 217.6 MJ of electricity." This is an alternative aggregated value to the one derived from Table 1. | A3 | 0.162 | MJ | Section 2.4, paragraph 2: "to fabricate 1 kg of LATP ISE, it consumes 217.6 MJ of electricity." Calculation for FU: (217.6 MJ/kg) * (0.743 g / 1000 g/kg) = 0.162 MJ. LATP mass from Table 1, row "LATP ISE", sub-row "LATP", column "Quantity (g)". |
+| Electricity (total for LATP ISE manufacturing) | Section 3.1, paragraph 5: "On the contrary, the manufacturing of LATP ISE is quite energy intensive, which consumes 311.5 Wh of electricity..." | A3 | 311.5 | Wh | Section 3.1, paragraph 5: "consumes 311.5 Wh of electricity". This value is the sum of LATP-related energy inputs in Table 1. |
+| Electricity (tape casting scenario) | Section 3.2, paragraph 3: "To prepare 1 kg of LATP thin-film electrolyte by tape casting method, additional 352 MJ of electricity is required for ball milling and sintering..." | A3 | | | Section 3.2, paragraph 3: "additional 352 MJ of electricity is required". This is reported as 352 MJ per kg of LATP. Total quantity for FU not specified. |
+| organic materials (tape casting scenario) | Section 3.2, paragraph 3: "...and extra organic materials are needed to obtain LATP thin-film from LATP powder." | A1 | | | not reported |

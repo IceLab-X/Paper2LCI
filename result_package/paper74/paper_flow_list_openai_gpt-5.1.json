@@ -1,0 +1,126 @@
+{
+  "total_flows": 11,
+  "flows": [
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Inputs Diesel",
+        "Diesel 0.0899 kg",
+        "Diesel 0.011 kg"
+      ],
+      "locator": "Figure 1: System boundaries for production of sugarcane bagasse based biocomposites | Anchor: text near 'Sugarcane Crop' and 'Sugarcane Bagasse' boxes | Snippet: 'Diesel 0.0899 kg' and 'Diesel – 0.011 kg'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "Pesticides 0.01039 kg",
+        "Pesticides"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Pesticides' (between diesel and fertilizers) | Snippet: '0.01039 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fertilizers",
+      "aliases": [
+        "Fertilizers",
+        "Fertilizers 4.8 kg/ton"
+      ],
+      "locator": "Figure 1: System boundaries for production of sugarcane bagasse based biocomposites | Anchor: red bracket under 'Sugarcane Crop' | Snippet: 'Fertilizers 4.8 kg / ton'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity – 1.289 MJ",
+        "Electricity – 17.39 MJ",
+        "Electricity – 4.27 MJ",
+        "Electricity – 48.2 MJ",
+        "Electricity – 22.2 MJ",
+        "Electricity – 49.1 MJ",
+        "Electricity – 24.5 MJ",
+        "Electricity – 0.18 MJ",
+        "Electricity – 6.86 MJ",
+        "Electricity – 25.2 MJ",
+        "Electricity 98.2MJ",
+        "Electricity 80.64 MJ",
+        "Electricity 25.9 MJ"
+      ],
+      "locator": "Figure 1: System boundaries for production of sugarcane bagasse based biocomposites | Anchor: multiple arrows between process boxes | Snippet: 'Electricity – 1.289 MJ', 'Electricity – 48.2 MJ', 'Electricity – 49.1 MJ', 'Electricity – 25.2 MJ'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sugarcane",
+      "aliases": [
+        "Sugarcane",
+        "Sugarcane Crop"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Sugarcane' | Snippet: 'Sugarcane 1.5 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sugarcane bagasse fibers",
+      "aliases": [
+        "Bagasse fibers",
+        "Sugarcane bagasse fibers",
+        "Yarn/Fiber"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Outputs Bagasse fibers' | Snippet: 'Bagasse fibers 1.22 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bagasse",
+      "aliases": [
+        "Bagasse",
+        "Sugarcane Bagasse"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Bagasse' under 'Composite preparation Inputs' | Snippet: 'Bagasse 500g'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bio-epoxy",
+      "aliases": [
+        "Bio-epoxy",
+        "Bio-epoxy resin",
+        "Bio-epoxy 500g"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Bio-epoxy' | Snippet: 'Bio-epoxy 500g'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Composite",
+      "aliases": [
+        "Composites",
+        "Sugarcane bagasse composite",
+        "Sugarcane bagasse based biocomposites"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Outputs Composites' | Snippet: 'Composites 1.05 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastage",
+      "aliases": [
+        "Wastage",
+        "Waste",
+        "Waste to recovery"
+      ],
+      "locator": "Table 1 List of main life cycle inventory (LCI) items based on FU for 1 kg sugarcane bagasse composite production | Row: 'Wastage' under 'Waste to recovery Outputs' | Snippet: 'Wastage 0.72 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "Ethanol production through sugarcane bagasse"
+      ],
+      "locator": "Table 3 Sensitivity analysis of sugarcane bagasse-based ethanol production expansion in India on Global Warming Potential (GWP) | Row: 'Baseline' and 'Target (scenario 1)' | Snippet: 'Ethanol production through sugarcane bagasse (crore liters)'",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper74/paper.md",
+    "generated_at": "2026-03-07T01:05:53.373925",
+    "cache_path": "outputs/paper74/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

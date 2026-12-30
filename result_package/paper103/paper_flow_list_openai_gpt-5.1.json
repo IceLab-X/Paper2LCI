@@ -1,0 +1,483 @@
+{
+  "total_flows": 55,
+  "flows": [
+    {
+      "flow_name": "Compressed air",
+      "aliases": [
+        "Compressed air (m3)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Compressed air (m3)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Steel (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [
+        "Steam (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Steam (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water (kg)",
+        "Water"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Water (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh)",
+        "Electricity"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Electricity (kWh)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy resin",
+      "aliases": [
+        "Epoxy resin (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Epoxy resin (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphating agent",
+      "aliases": [
+        "Phosphating agent (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Phosphating agent (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Degreaser",
+      "aliases": [
+        "Degreaser (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Degreaser (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Surface conditioning agent",
+      "aliases": [
+        "Surface conditioning agent (g)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Surface conditioning agent (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane hydrocarbon",
+      "aliases": [
+        "Non-methane hydrocarbon (g)",
+        "non-methane hydrocarbon compounds (NMHC)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"Non-methane hydrocarbon (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "waste water (kg)",
+        "wastewater"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"waste water (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids",
+      "aliases": [
+        "SS (kg)",
+        "SS"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"SS (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD (kg)",
+        "COD"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"COD (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate sludge",
+      "aliases": [
+        "Phosphate sludge (g)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"Phosphate sludge (g)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scrap steel",
+      "aliases": [
+        "Scrap steel (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cabinet\" | Col: \"Category\" under Emissions | Snippet: \"Scrap steel (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile-butadiene-styrene",
+      "aliases": [
+        "ABS (kg)",
+        "ABS"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Material/energy consumption | Snippet: \"ABS (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "PP (kg)",
+        "PP"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Material/energy consumption | Snippet: \"PP (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylchloride",
+      "aliases": [
+        "PVC (kg)",
+        "PVC",
+        "polyvinylchloride"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Material/energy consumption | Snippet: \"PVC (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scrap ABS",
+      "aliases": [
+        "Scrap ABS (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Emissions | Snippet: \"Scrap ABS (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scrap PP",
+      "aliases": [
+        "Scrap PP (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Emissions | Snippet: \"Scrap PP (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Scrap PVC",
+      "aliases": [
+        "Scrap PVC (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Plastic parts\" | Col: \"Category\" under Emissions | Snippet: \"Scrap PVC (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium (kg)",
+        "Aluminum"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Electronic components\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Aluminium (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Electronic components\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Iron (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Electronic components\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Copper (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Synthetic rubber",
+      "aliases": [
+        "Synthetic rubber (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Electronic components\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Synthetic rubber (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural rubber",
+      "aliases": [
+        "Natural rubber (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Glass door\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Natural rubber (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass",
+      "aliases": [
+        "Glass (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Glass door\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Glass (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cable",
+      "aliases": [
+        "Cable (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Cable\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Cable (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete block",
+      "aliases": [
+        "Concrete block (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Counterweight\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Concrete block (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy fuel oil",
+      "aliases": [
+        "Heavy fuel oil (kg)",
+        "Heavy fuel oil"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Assembly\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Heavy fuel oil (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Kraft liner",
+      "aliases": [
+        "Kraft liner (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Packaging materials\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Kraft liner (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon",
+      "aliases": [
+        "Nylon (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Packaging materials\" | Col: \"Category\" under Material/energy consumption | Snippet: \"Nylon (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper",
+      "aliases": [
+        "paper (kg)"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Packaging materials\" | Col: \"Category\" under Material/energy consumption | Snippet: \"paper (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "PE (kg)",
+        "PE"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Packaging materials\" | Col: \"Category\" under Material/energy consumption | Snippet: \"PE (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polystyrene",
+      "aliases": [
+        "PS (kg)",
+        "PS"
+      ],
+      "locator": "Table 2 LCI of production phase per horizontal-axis washing machine | Row: \"Packaging materials\" | Col: \"Category\" under Material/energy consumption | Snippet: \"PS (kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Water",
+        "tap water"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Water\" under Life cycle phase: use | Col: \"Resource/energy consumption\" | Snippet: \"Water 88,320 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Detergents",
+      "aliases": [
+        "Detergents",
+        "detergent use",
+        "soap"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Detergents\" | Col: \"Resource/energy consumption\" | Snippet: \"Detergents 20.16 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand",
+      "aliases": [
+        "BOD5",
+        "BOD5 12.2 kg",
+        "BOD"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"BOD5\" | Col: \"Emission to water\" | Snippet: \"BOD5 12.2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia nitrogen",
+      "aliases": [
+        "NH3-N",
+        "NH3-N 0.5kg"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"NH3-N\" | Col: \"Emission to water\" | Snippet: \"NH3-N 0.5kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total nitrogen",
+      "aliases": [
+        "Total nitrogen (TN)",
+        "TN"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Total nitrogen (TN)\" | Col: \"Emission to water\" | Snippet: \"Total nitrogen (TN) 2.3kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total phosphorus",
+      "aliases": [
+        "Total phosphorus (TP)",
+        "TP"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Total phosphorus (TP)\" | Col: \"Emission to water\" | Snippet: \"Total phosphorus (TP) 0.4 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic",
+      "aliases": [
+        "Plastic -27.42 kg",
+        "plastics"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Plastic\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Plastic -27.42 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Landfill",
+      "aliases": [
+        "Landfill 6.9 kg",
+        "landfill disposal"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Landfill\" | Col: \"Resource/energy consumption\" | Snippet: \"Landfill 6.9 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Washing machine",
+      "aliases": [
+        "Horizontal-axis washing machine",
+        "washing machine"
+      ],
+      "locator": "Table 1 Key parameters of the studied horizontal-axis washing machine | Row: \"Product\" | Col: \"Horizontal-axis washing machine\" | Snippet: \"Horizontal-axis washing machine\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel recycling",
+      "aliases": [
+        "Steel -30.17 kg",
+        "recycling of steel"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Steel\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Steel -30.17 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper recycling",
+      "aliases": [
+        "Copper -1.5 kg",
+        "recycling of copper"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Copper\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Copper -1.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron recycling",
+      "aliases": [
+        "Iron -0.91 kg",
+        "recycling of iron"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Iron\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Iron -0.91 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum recycling",
+      "aliases": [
+        "Aluminum -4.76 kg",
+        "recycling of aluminum"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Aluminum\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Aluminum -4.76 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for recycling",
+      "aliases": [
+        "Electricity 7.23 kwh"
+      ],
+      "locator": "Table 3 LCI of use and disposal phase per horizontal-axis washing machine | Row: \"Electricity\" under Life cycle phase: end-of-life | Col: \"Resource consumption\" | Snippet: \"Electricity 7.23 kwh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bonderite",
+      "aliases": [
+        "bonderite"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"surface treatment chemicals such as bonderite\" | Extra anchor: \"degreasing and phosphating processes use large amounts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Surface treatment chemicals",
+      "aliases": [
+        "surface treatment chemicals"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"use large amounts of surface treatment chemicals such as bonderite\" | Extra anchor: \"degreasing and phosphating processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Chlorinated agents",
+      "aliases": [
+        "Chlorinated agents"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"Chlorinated agents, widely used solvents for metal degreasing\" | Extra anchor: \"sources of both greenhouse gases and volatile organic compounds\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Detergent",
+      "aliases": [
+        "detergents",
+        "detergent use"
+      ],
+      "locator": "Section 1 Introduction | Snippet: \"washing machine operation consumes water, electricity, and detergents\" | Extra anchor: \"Pakula and Stamminger 2010\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater discharge",
+        "washing wastewater"
+      ],
+      "locator": "Section 3.2 Use | Snippet: \"soap use and wastewater discharge dominate the environmental impacts\" | Extra anchor: \"EP and TETP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Municipal wastewater treatment",
+      "aliases": [
+        "municipal wastewater treatment plants"
+      ],
+      "locator": "Section 4.2 Improvement opportunities | Snippet: \"more municipal wastewater treatment plants should be built\" | Extra anchor: \"reducing the emissions of COD, nitrogen, and phosphorus\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper103/paper.md",
+    "generated_at": "2026-03-07T01:40:04.173016",
+    "cache_path": "outputs/paper103/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

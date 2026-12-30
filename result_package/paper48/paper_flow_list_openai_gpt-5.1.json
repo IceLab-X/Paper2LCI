@@ -1,0 +1,267 @@
+{
+  "total_flows": 31,
+  "flows": [
+    {
+      "flow_name": "Steel sheet",
+      "aliases": [
+        "Steel sheet"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Steel sheet\" | Col: \"Resources\" | Snippet: \"Steel sheet\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Welding wire",
+      "aliases": [
+        "Welding wire"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Welding wire\" | Col: \"Resources\" | Snippet: \"Welding wire\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Welding gas",
+      "aliases": [
+        "Welding gas total",
+        "Welding gas"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Welding gas total\" | Col: \"Resources\" | Snippet: \"Welding gas total\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Nitrogen\" | Col: \"Resources\" | Snippet: \"Nitrogen\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Oxygen"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Oxygen\" | Col: \"Resources\" | Snippet: \"Oxygen\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Argon",
+      "aliases": [
+        "Argon"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Argon\" | Col: \"Resources\" | Snippet: \"Argon\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Carbon dioxide\" | Col: \"Resources\" | Snippet: \"Carbon dioxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thinner",
+      "aliases": [
+        "Thinner"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Thinner\" | Col: \"Resources\" | Snippet: \"Thinner\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy primer hardener",
+      "aliases": [
+        "Epoxy primer hardener"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Epoxy primer hardener\" | Col: \"Resources\" | Snippet: \"Epoxy primer hardener\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylic paint",
+      "aliases": [
+        "Acrylic paint"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Acrylic paint\" | Col: \"Resources\" | Snippet: \"Acrylic paint\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fasteners",
+      "aliases": [
+        "Fasteners (bolt,washer,nut M16,clamp)"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Fasteners (bolt,washer,nut M16,clamp)\" | Col: \"Resources\" | Snippet: \"Fasteners (bolt,washer,nut M16,clamp)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Buckle",
+      "aliases": [
+        "Buckle (32-34 MM)"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Buckle (32-34 MM)\" | Col: \"Resources\" | Snippet: \"Buckle (32-34 MM)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Shipping strap",
+      "aliases": [
+        "Shipping strap (34MM)",
+        "Shipping strap"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Shipping strap (34MM)\" | Col: \"Resources\" | Snippet: \"Shipping strap (34MM)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (cutting,painting,assembling and packaging)",
+        "Electricity consumption"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Electricity (cutting,painting,assembling and packaging)\" | Col: \"Resources\" | Snippet: \"Electricity (cutting,painting,assembling and packaging)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Natural gas\" | Col: \"Resources\" | Snippet: \"Natural gas\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (transportation)",
+        "Diesel"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Diesel (transportation)\" | Col: \"Resources\" | Snippet: \"Diesel (transportation)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gasoline",
+      "aliases": [
+        "Gasoline (transportation)",
+        "Gasoline"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Gasoline (transportation)\" | Col: \"Resources\" | Snippet: \"Gasoline (transportation)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricant oil",
+      "aliases": [
+        "Lubricant oil"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Lubricant oil\" | Col: \"Resources\" | Snippet: \"Lubricant oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Water\" | Col: \"Resources\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Engine",
+      "aliases": [
+        "Engine"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Engine\" | Col: \"Resources\" | Snippet: \"Engine\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cabin mat",
+      "aliases": [
+        "Cabin mat"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Cabin mat\" | Col: \"Resources\" | Snippet: \"Cabin mat\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steering wheel",
+      "aliases": [
+        "Steering wheel"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Steering wheel\" | Col: \"Resources\" | Snippet: \"Steering wheel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Armchair",
+      "aliases": [
+        "Armchair"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Armchair\" | Col: \"Resources\" | Snippet: \"Armchair\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wheel",
+      "aliases": [
+        "Wheel"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Wheel\" | Col: \"Resources\" | Snippet: \"Wheel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Axel",
+      "aliases": [
+        "Axel"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Axel\" | Col: \"Resources\" | Snippet: \"Axel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydraulic arm",
+      "aliases": [
+        "Hydraulic arm"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Hydraulic arm\" | Col: \"Resources\" | Snippet: \"Hydraulic arm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Piston",
+      "aliases": [
+        "Piston"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Piston\" | Col: \"Resources\" | Snippet: \"Piston\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fork",
+      "aliases": [
+        "Fork"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Fork\" | Col: \"Resources\" | Snippet: \"Fork\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mast",
+      "aliases": [
+        "Mast"
+      ],
+      "locator": "Table 2 The inventory of forklift and semi-trailer manufacturing | Row: \"Mast\" | Col: \"Resources\" | Snippet: \"Mast\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Forklift",
+      "aliases": [
+        "Forklift",
+        "FU_Forklift"
+      ],
+      "locator": "Figure 2: The system boundary of forklift and semi-trailer production | Anchor: output box label on bottom \"Forklift\" | Snippet: \"Forklift\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Semi-trailer",
+      "aliases": [
+        "Semi-trailer",
+        "FU_Trailer"
+      ],
+      "locator": "Figure 2: The system boundary of forklift and semi-trailer production | Anchor: output box label on bottom \"Semi-trailer\" | Snippet: \"Semi-trailer\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper48/paper.md",
+    "generated_at": "2026-03-04T20:22:13.888353",
+    "cache_path": "outputs/paper48/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Steel (Anchors) | Section 3.2.1, paragraph 2: "Here, the floating wind turbine platform is made of concrete and steel and the mooring system is composed of steel, cast iron, polyurethane foam, and nylon fibres." | A1-A3 | | | not reported |
+| Cast Iron (Anchors) | Section 3.2.1, paragraph 2: "Here, the floating wind turbine platform is made of concrete and steel and the mooring system is composed of steel, cast iron, polyurethane foam, and nylon fibres." | A1-A3 | | | not reported |
+| Landfill (Nylon fibre) | Section 3.2.5, paragraph 1: "Concrete, glass fibre and nylon fibre materials are landfilled 20 km away from the coast." | C4 | | | not reported (The text states this material is landfilled but provides no percentage, and is contradicted by bullet point 3 in the same section which states "Nylon fibre: recycling 100%"). |
+| Steel Grille | Figure 3: Top (a) and side (b) view of the barge-type platform., element: label pointing to the grid structure in the platform, text: "Steel Grille". This component is not explicitly listed in the Preliminary Tables, though its mass is likely included in the 'Steel (Platform)' flow. | A1-A3 | | | not reported |
+| Train transport | Section 5.2, paragraph 2: "In the truck, train, and vessel scenarios, all components of the barge-type floating wind turbine were transported by road, railway, and seaway, respectively." | A4 | 13047960 | tkm | Derived from total component mass from Table 3 and transport distance from Table 6: (28.5 + 64 + 183 + 5472.5) t * 2270 km. Evidence for mass: Table 3, rows "Rotor", "Nacelle", "Tower", "Platform", column "Value". Evidence for distance: Table 6, row "Train", column "Railway Distance (km)", cell text: "2270". |

@@ -1,0 +1,400 @@
+{
+  "total_flows": 53,
+  "flows": [
+    {
+      "flow_name": "Electric power",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Electric power\" | Col: \"Mining Input\" / unit column | Snippet: \"Electric power MJ 5.59E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel consumption",
+        "Diesel"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Diesel consumption\" and row: \"Diesel\" | Cols: mining input kg 1.23E-02 and MSP input kg 3.67E-04 | Snippet: \"Diesel consumption kg 1.23E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ore mined",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Ore mined\" | Col: mining input kg | Snippet: \"Ore mined kg 3.74E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ground water",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Ground water\" under Mining Input and MSP Input | Snippet: \"Ground water kg 6.11E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lake water",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Lake water\" under Mining Input and MSP Input | Snippet: \"Lake water kg 1.48E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rain water",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Rain water\" | Col: mining input kg | Snippet: \"Rain water kg 1.71E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sea water",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Sea water\" | Col: mining input kg | Snippet: \"Sea water kg 3.31E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste water (input to mining)",
+      "aliases": [
+        "Waste water"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Waste water\" under Mining Input | Snippet: \"Waste water kg 1.83E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium sulphate",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Aluminium sulphate\" | Col: mining input kg | Snippet: \"Aluminium sulphate kg 1.58E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide (10o%; caustic soda)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Sodium hydroxide (10o%; caustic soda)\" | Col: mining input kg | Snippet: \"8.43E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricating oil",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Lubricating oil\" under Mining Input and MSP Input | Snippet: \"Lubricating oil kg 2.98E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy mineral concentrate",
+      "aliases": [
+        "HMC (heavy mineral concentrate)",
+        "HMC concentrate"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"HMC (heavy mineral concentrate)\" under Mining Output and \"HMC concentrate\" under MSP Input | Snippet: \"HMC (heavy mineral concentrate) kg 1.29E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tailings (deposited)",
+      "aliases": [
+        "Tailings (deposited)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Tailings (deposited)\" under Mining Output and MSP Output | Snippet: \"Tailings (deposited) kg 3.22E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water loss",
+      "aliases": [
+        "Water loss (e.g. evaporation and seepage)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Water loss (e.g. evaporation and seepage)\" under Mining Output and MSP Output | Snippet: \"Water loss (e.g. evaporation and seepage) kg 2.68E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water released to environment",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Water released to environment\" | Col: mining output kg | Snippet: \"Water released to environment kg 6.55E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste for recovery",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Waste for recovery\" | Col: mining output kg | Snippet: \"Waste for recovery kg 4.52E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-hazardous waste for landfilling",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Non-hazardous waste for landfilling\" under Mining Output and MSP Output | Snippet: \"Non-hazardous waste for landfilling kg 5.46E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Used oil",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Rows: \"Used oil\" under Mining Output and MSP Output | Snippet: \"Used oil kg 1.96E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Electricity\" under MSP Input | Snippet: \"Electricity MJ 1.95E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Natural gas\" under MSP Input | Snippet: \"Natural gas MJ 3.22E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphuric acid",
+      "aliases": [
+        "Sulphuric acid (96%)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Sulphuric acid (96%)\" | Col: MSP input kg | Snippet: \"2.50E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste water (input to MSP)",
+      "aliases": [
+        "Waste water (in)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Waste water (in)\" under MSP Input | Snippet: \"Waste water (in) kg 5.98E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap water"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Tap water\" under MSP Input | Snippet: \"Tap water kg 4.40E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ilmenite",
+      "aliases": [
+        "llmenite"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"llmenite\" under MSP Output | Snippet: \"llmenite kg 4.59E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rutile",
+      "aliases": [],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Rutile\" under MSP Output | Snippet: \"Rutile kg 1.46E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zirconium product",
+      "aliases": [
+        "Zirconium"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Zirconium\" under MSP Output | Snippet: \"Zirconium kg 3.57E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste water (output from MSP)",
+      "aliases": [
+        "Waste water"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row: \"Waste water\" under MSP Output | Snippet: \"Waste water kg 3.24E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium (emission to air)",
+      "aliases": [
+        "Titanium"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row group: \"Emission to air\" row \"Titanium\" | Snippet: \"Titanium kg 1.91E-06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zircon (emission to air)",
+      "aliases": [
+        "Zircon"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row group: \"Emission to air\" row \"Zircon\" | Snippet: \"Zircon kg 3.87E-06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dust (PM2.5-PM10)",
+      "aliases": [
+        "Dust (PM2.5-PM10)"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row group: \"Emission to air\" row \"Dust (PM2.5-PM10)\" | Snippet: \"9.51E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Titanium (emission to water)",
+      "aliases": [
+        "Titanium"
+      ],
+      "locator": "Table 2 Average unit process of heavy mineral sand mining and MSP | Row group: \"Emission to water\" row \"Titanium\" | Snippet: \"Titanium kg 5.91E-08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ore mined (cradle-to-gate)",
+      "aliases": [
+        "Ore mined"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Ore mined\" | Snippet: \"Ore mined 3.7E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water (resource)",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Water\" | Snippet: \"Water 6.6E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Crude oil\" | Snippet: \"Crude oil 2.5E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hard coal",
+      "aliases": [],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Hard coal\" | Snippet: \"Hard coal 6.9E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas (resource)",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Natural gas\" | Snippet: \"Natural gas 1.6E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Uranium",
+      "aliases": [],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Uranium\" | Snippet: \"Uranium 1.8E-07\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignite",
+      "aliases": [],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Resources | Row: \"Lignite\" | Snippet: \"Lignite 1.5E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"CO2\" | Snippet: \"CO2 2.9E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"CH4\" | Snippet: \"CH4 7.2E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "N20"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"N20\" | Snippet: \"N20 4.0E-06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"NOx\" | Snippet: \"NOx 1.7E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"SO2\" | Snippet: \"SO2 1.3E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane volatile organic compounds",
+      "aliases": [
+        "NMVOC"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"NMVOC\" | Snippet: \"NMVOC 1.1E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "CO"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"CO\" | Snippet: \"CO 3.9E-04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter PM10",
+      "aliases": [
+        "PM10"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"PM10\" | Snippet: \"PM10 3.7E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter PM2.5-PM10",
+      "aliases": [
+        "PM2.5-PM10"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"PM2.5-PM10\" | Snippet: \"PM2.5-PM10 7.9E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter PM2.5",
+      "aliases": [
+        "PM2.5"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"PM2.5\" | Snippet: \"PM2.5 8.1E-05\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy metals to air",
+      "aliases": [
+        "Heavy metals"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to air | Row: \"Heavy metals\" | Snippet: \"Heavy metals 9.0E-06\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chloride to water",
+      "aliases": [
+        "CI"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row: \"CI\" | Snippet: \"CI 2.1E-03\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia to water",
+      "aliases": [
+        "NH3"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row: \"NH3\" | Snippet: \"NH3 6.85E-08\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate to water",
+      "aliases": [
+        "PO43-"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row: \"PO43-\" | Snippet: \"PO43- 7.83E-07\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heavy metals to water",
+      "aliases": [
+        "Heavy metals"
+      ],
+      "locator": "Table 3 Cradle-to-gate LCI results per kg zircon sand | Type: Emissions to water | Row: \"Heavy metals\" | Snippet: \"Heavy metals 3.40E-05\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper49/paper.md",
+    "generated_at": "2026-03-01T13:31:07.111941",
+    "cache_path": "outputs/paper49/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "total_flows": 26,
+  "flows": [
+    {
+      "flow_name": "Seeds",
+      "aliases": [
+        "Seeds"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Seeds\" | Col: \"Inputs\" and \"Quantity\" | Snippet: \"Seeds 1.55×10-2 kg/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urea",
+      "aliases": [
+        "Urea"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Urea\" | Col: \"Inputs\" and \"Quantity\" | Snippet: \"Urea 1.03 ×10-1 kg/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium sulphate",
+      "aliases": [
+        "Potassium sulphate"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Potassium sulphate\" | Col: \"Inputs\" and \"Quantity\" | Snippet: \"Potassium sulphate 6.18×10-2 kg/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Monoammonium phosphate",
+      "aliases": [
+        "Monoammonium phosphate (MAP)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Monoammonium phosphate (MAP)\" | Col: \"Inputs\" | Snippet: \"Monoammonium phosphate (MAP)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glyphosate",
+      "aliases": [
+        "Glyphosate"
+      ],
+      "locator": "Figure 1: System boundary for conducting the life cycle assessment of 1 m² of hemp-based board | Anchor: Pre-farm box list | Snippet: \"Glyphosate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Small truck transport",
+      "aliases": [
+        "Small truck",
+        "3.5- to 16-tonne truck"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Transport from manufacturer to paddock Small truck\" | Col: \"Quantity\" and \"Unit\" | Snippet: \"1.10 ×10-2 Tkm*/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight ship transport",
+      "aliases": [
+        "Freight ship"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Freight ship\" | Col: \"Unit\" | Snippet: \"tkm/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Articulated truck transport",
+      "aliases": [
+        "Articulated truck"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row group: \"Articulated truck\" under transport and \"Transport from paddock to board manufacturer Articulated truck\" | Col: \"Unit\" | Snippet: \"tkm/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ripper use",
+      "aliases": [
+        "Ripper"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Ripper\" | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seeder use",
+      "aliases": [
+        "Seeder"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Seeder\" | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sprayer use for weed control",
+      "aliases": [
+        "Sprayer (weed control)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Sprayer (weed control)\" | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sprayer use for fertilisation",
+      "aliases": [
+        "Sprayer (fertilisation)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Sprayer (fertilisation)\" | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Harvester use",
+      "aliases": [
+        "Harvester"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Harvester Harrowing\" | Col: \"Inputs\" | Snippet: \"Harvester\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Harrowing use",
+      "aliases": [
+        "Harrowing"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Harvester Harrowing\" and following quantity row | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Baler use",
+      "aliases": [
+        "Baler"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Baler\" | Col: \"Unit\" | Snippet: \"ha/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Irrigation water use",
+      "aliases": [
+        "Irrigation",
+        "Water pumping & irrigation"
+      ],
+      "locator": "Figure 1: System boundary for conducting the life cycle assessment of 1 m² of hemp-based board | Anchor: On-farm box list | Snippet: \"Water pumping & irrigation\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Indoor transportation diesel use",
+      "aliases": [
+        "Indoor transportation (diesel use)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row group: \"Indoor transportation (diesel use)\" and \"Forklift\" | Col: \"Unit\" | Snippet: \"L/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Forklift diesel",
+      "aliases": [
+        "Forklift"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Forklift\" | Col: \"Quantity\" and \"Unit\" | Snippet: \"1.04 × 10-3 L/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for decorticator",
+      "aliases": [
+        "Decorticator"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Decorticator\" under \"Electricity use\" | Col: \"Unit\" | Snippet: \"kw/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for mixer",
+      "aliases": [
+        "Mixer"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Mixer\" under \"Electricity use\" | Col: \"Unit\" | Snippet: \"kw/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for bio-based binder production",
+      "aliases": [
+        "Bio-based binder"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Bio-based binder\" under \"Electricity use\" | Col: \"Quantity\" and \"Unit\" | Snippet: \"3.30 kw/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for presser boiler",
+      "aliases": [
+        "Presser (boiler)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Presser (boiler)\" | Col: \"Unit\" | Snippet: \"kw/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for presser hydraulic pump",
+      "aliases": [
+        "Presser (hydraulic pump)"
+      ],
+      "locator": "Table 3. Inventory inputs to produce 1 m² of hemp-based board (FU) | Row: \"Presser (hydraulic pump)\" | Col: \"Unit\" | Snippet: \"kw/FU\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hemp hurds in board",
+      "aliases": [
+        "hurds",
+        "5.154 kg of hurds"
+      ],
+      "locator": "Section 2.2.3 Post-Farm Stage | Snippet: \"A 1 m² hemp-based board consists of 5.154 kg of hurds and 2.577 kg of binder.\" | Extra anchor: \"hurds and bio-based binder are mixed in a 2:1 ratio\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Bio-based binder in board",
+      "aliases": [
+        "binder",
+        "2.577 kg of binder",
+        "bio-based binder"
+      ],
+      "locator": "Section 2.2.3 Post-Farm Stage | Snippet: \"1 m² hemp-based board consists of 5.154 kg of hurds and 2.577 kg of binder.\" | Extra anchor: \"hurds and bio-based binder are mixed in a 2:1 ratio\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hemp-based board product",
+      "aliases": [
+        "1 m² hemp-based board",
+        "Hemp board"
+      ],
+      "locator": "Figure 1: System boundary for conducting the life cycle assessment of 1 m² of hemp-based board | Anchor: product image label | Snippet: \"1m² Hemp-based board\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper63/paper.md",
+    "generated_at": "2026-03-07T00:52:54.080195",
+    "cache_path": "outputs/paper63/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

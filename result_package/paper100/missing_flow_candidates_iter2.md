@@ -1,0 +1,25 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Flux Paste | Figure 1: Overview of the technical system boundaries..., process flow diagram, input arrow labeled "Flux Paste" pointing to "PCB assembly" | A3 | | | not reported |
+| Ceramic substrate | Figure 1: Overview of the technical system boundaries..., process flow diagram, intermediate flow labeled "Ceramic substrate" from "Ceramic substrate factory" to "DCB plant" | A3 | | | not reported |
+| ICs (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| transistors (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| diodes (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| resistors (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| capacitors (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| inductors (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| transformers (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| connectors (SMD) | Section 3.1, paragraph 2: "The surface mount devices (SMDs) on the PCBs are of two types: active (ICs, transistors,and diodes) and passive (resistors,capacitors,inductors,transformers,and connectors)." | A1 | | | not reported |
+| tin-copper mixture | Section 3.2, paragraph 1: "The capacitor end faces are sprayed with a metal, for example,a tin-copper mixture,to connect the electrode layers on each side and further to the terminals" | A1 | | | not reported |
+| polyurethane potting resin | Section 3.2, paragraph 1: "The elements are dried to avoid oxidation before they are packaged in the plastic frame and sealed with a polyurethane potting resin (Epcos 2013)." | A1 | | | not reported |
+| polyphenylene sulfide (PPS) powder | Section 4.2, paragraph 1: "For the frame and lid molding, polyphenylene sulfide (PPS) powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide." | A1 | | | not reported |
+| glass fiber | Section 4.2, paragraph 1: "For the frame and lid molding, polyphenylene sulfide (PPS) powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide." | A1 | | | not reported |
+| diantimony trioxide | Section 4.2, paragraph 1: "For the frame and lid molding, polyphenylene sulfide (PPS) powder is mixed with glass fiber and a small amount of flame retardant diantimony trioxide." | A1 | | | not reported |
+| Emissions to air (from drying and sintering) | Figure 3: Overview of the DCB manufacturing steps, process flow diagram, output arrow labeled "Emissions to air" from "Drying and sintering" | A3 | | | not reported |
+| Organic resist | Figure 3: Overview of the DCB manufacturing steps, process flow diagram, input arrow labeled "Organic resist" to "Resist coating and drying" | A3 | | | not reported |
+| Liquid waste (from UV light exposure and developing) | Figure 3: Overview of the DCB manufacturing steps, process flow diagram, output arrow labeled "Liquid waste" from "UV light exposure and developing" | A3 | | | not reported |
+| Liquid waste (from continuous etching and etchant regeneration) | Figure 3: Overview of the DCB manufacturing steps, process flow diagram, output arrow labeled "Liquid waste" from "Continuous etching and etchant regeneration" | A3 | | | not reported |
+| Liquid waste (from stripping) | Figure 3: Overview of the DCB manufacturing steps, process flow diagram, output arrow labeled "Liquid waste" from "Stripping" | A3 | | | not reported |
+| screws (for plastic frame attachment) | Figure 4: The power module assembly, process flow diagram, input arrow labeled "Plastic frame with anchored contacts and terminals, screws" to "Attachment of plastic frame" | A1 | | | not reported |

@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Water | | DEST=Product Stage / A3 ; MODULE=A3 ; FLOW NAME=Water ; MODULE ASSIGNMENT RATIONALE=Figure 1, diagram element "Inputs: Fuel, Electricity, Water, Resin, etc." shows water as an input to the "CLT Production" process, which corresponds to module A3. ; QUANTITY= ; UNIT= ; QUANTIFICATION EVIDENCE=not reported | Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA., diagram element: "Inputs: Fuel, Electricity, Water, Resin, etc." |
+| CR-002 | MODIFY | Lumber | Product Stage ; Flow Name=Lumber ; Module=A1-A3 ; snippet=Based on the TEA data, the amount of lumber needed to produce 1 m³ of CLT | SET=MODULE=A3 ; MODULE ASSIGNMENT RATIONALE=Section 2.2, paragraph 3: "the amount of lumber needed to produce 1 m³ of CLT was assumed to be approximately 1.21 m³." Lumber is the primary raw material input to the CLT manufacturing process (A3). | Section 2.2, paragraph 3: "the amount of lumber needed to produce 1 m³ of CLT was assumed to be approximately 1.21 m³."; LCA Taxonomy, Module A3 Scope of Inclusions: "Manufacturing of Products & Co-products." |

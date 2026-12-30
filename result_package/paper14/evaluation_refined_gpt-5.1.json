@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 20 frozen-list flows are present in the extracted tables, either directly (Table 1 and Table 2 items) or via clearly grounded text evidence (hydrogen produced by electrolysis). Quantities and units match the paper tables exactly where reported; derived or qualitative flows are correctly left unquantified or explicitly derived with transparent calculations. Module assignments follow the Universal LCA Taxonomy and the paper’s cradle‑to‑gate boundary logic (A1 vs A3 vs A1–A3; B6 for operational mass/energy balances; B4 for whole‑stack replacements). Evidence fields consistently point to specific tables, rows, columns, or text sections, making verification straightforward. No flows appear that are not attested in the paper, so no groundedness issues were found, and no per‑row critique items were necessary under any dimension.",
+  "metadata": {
+    "paper_name": "paper14",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper14/refined_tables.md",
+    "paper_md_path": "outputs/paper14/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 145741,
+    "response_length": 969,
+    "images_count": 12,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper14/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 20
+  }
+}

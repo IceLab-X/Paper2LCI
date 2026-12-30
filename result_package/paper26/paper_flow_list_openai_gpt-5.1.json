@@ -1,0 +1,248 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Concrete",
+      "aliases": [
+        "Concrete*",
+        "Concrete not reinforced ETH U"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Concrete*\" under \"Exterior Walls\" (also appears under Interior Partitions, Roofing and Waterproofing, Structure, Excavation and Foundations) | Col: \"Building Material\" | Snippet: \"Concrete*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rebar",
+      "aliases": [
+        "Rebar/Steel/Mesh"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Rebar\" under \"Exterior Walls\" (also under Roofing and Waterproofing, Excavation and Foundations) and row \"Rebar/Steel/Mesh\" under \"Structure\" | Col: \"Building Material\" | Snippet: \"Rebar/Steel/Mesh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [
+        "Steel",
+        "Steel cold rolled, EAF FAL/Franklin USA 98"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Steel\" under \"Interior Partitions\" | Col: \"Building Material\" | Snippet: \"Steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lumber",
+      "aliases": [
+        "Reclaimed lumber"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Lumber\" under \"Exterior Walls\" and \"Roofing and Waterproofing\" | Col: \"Building Material\" | Snippet: \"Lumber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glazing",
+      "aliases": [],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Glazing\" under \"Exterior Walls\" | Col: \"Building Material\" | Snippet: \"Glazing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Doors",
+      "aliases": [
+        "Door",
+        "Doors",
+        "Door, outer, wood-aluminum, at plant/RER U",
+        "Door, inner, wood, at plant/RER U"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Rows: \"Door\" under \"Exterior Walls\" and \"Doors\" under \"Interior Partitions\" | Col: \"Building Material\" | Snippet: \"Door, outer, wood-aluminum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Windows",
+      "aliases": [
+        "Window frame, aluminum"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Windows\" under \"Exterior Walls\" | Col: \"Building Material\" | Snippet: \"Windows\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum plasterboard",
+      "aliases": [
+        "Gypsum",
+        "Gypsum plaster board"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Gypsum\" under \"Interior Partitions\" | Col: \"Building Material\" | Snippet: \"Gypsum plaster board\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rock wool insulation",
+      "aliases": [
+        "Insulation",
+        "Rock wool, at plant/CH U"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Insulation\" under \"Interior Partitions\" and \"Structure\" | Col: \"Building Material\" | Snippet: \"Rock wool, at plant/CH U\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Extruded polystyrene insulation",
+      "aliases": [
+        "Polystyrene, extruded (XPS)",
+        "Insulation"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Insulation\" under \"Roofing and Water-proofing\" and \"Excavation and Foundations\" | Col: \"Building Material\" | Snippet: \"Polystyrene, extruded (XPS), at plant/RER U\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete block",
+      "aliases": [
+        "Concrete Block*"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Concrete Block*\" under \"Roofing and Water-proofing\" | Col: \"Building Material\" | Snippet: \"Concrete Block*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plywood",
+      "aliases": [
+        "Plywood, outdoor use"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Plywood\" under \"Roofing and Water-proofing\" | Col: \"Building Material\" | Snippet: \"Plywood, outdoor use, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "High density polyethylene",
+      "aliases": [
+        "HDPE",
+        "HDPE bottles"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"HDPE\" under \"Roofing and Water-proofing\" | Col: \"Building Material\" | Snippet: \"HDPE bottles FAL\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Low density polyethylene",
+      "aliases": [
+        "LDPE",
+        "LDPE film"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"LDPE\" under \"Roofing and Water-proofing\" and \"Recycled LDPE\" under \"Structure\" | Col: \"Building Material\" | Snippet: \"LDPE film FAL\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled mixed polymer",
+      "aliases": [
+        "Recycled Polymer",
+        "Recycling mixed polymer"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Recycled Polymer\" under \"Roofing and Water-proofing\" | Col: \"Building Material\" | Snippet: \"Recycling mixed polymer\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum cladding poles",
+      "aliases": [
+        "Poles",
+        "Cladding, crossbar-pole, aluminum"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Poles\" under \"Structure\" | Col: \"Building Material\" | Snippet: \"Cladding, crossbar-pole, aluminum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel",
+      "aliases": [
+        "Gravel, crushed, at mine/CH U"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Rows: \"Gravel\" under \"Excavation and Foundations\" and \"Plumbing\" | Col: \"Building Material\" | Snippet: \"Gravel, crushed, at mine/CH U\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bitumen waterproofing",
+      "aliases": [
+        "Waterproofing",
+        "Bitumen sealing Alu80"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Waterproofing\" under \"Excavation and Foundations\" | Col: \"Building Material\" | Snippet: \"Bitumen sealing Alu80, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Photovoltaic panels",
+      "aliases": [
+        "PV Panels",
+        "Photovoltaic panel, single-Si"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"PV Panels\" | Col: \"Building Material\" | Snippet: \"Photovoltaic panel, single-Si, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inverters",
+      "aliases": [
+        "Inverter",
+        "Inverter, 2500 W"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Inverter\" under \"Electrical\" | Col: \"Building Material\" | Snippet: \"Inverter, 2500 W, at plant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel ducts",
+      "aliases": [
+        "Steel Ducts",
+        "Ventilation duct, steel, 100 × 50 mm"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Steel Ducts\" under \"Electrical\" | Col: \"Building Material\" | Snippet: \"Ventilation duct, steel, 100 × 50 mm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum ducts",
+      "aliases": [
+        "Aluminum Ducts",
+        "Flexible duct, aluminum/PET"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Aluminum Ducts\" under \"Electrical\" | Col: \"Building Material\" | Snippet: \"Flexible duct, aluminum/PET, DN of 125\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic ducts",
+      "aliases": [
+        "Plastic Ducts",
+        "Ventilation duct, PE corrugated tube, DN 75"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Plastic Ducts\" under \"Electrical\" | Col: \"Building Material\" | Snippet: \"Ventilation duct, PE corrugated tube, DN 75\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Geothermal wells",
+      "aliases": [
+        "Geothermal Wells",
+        "Heat geothermal probe 10 kW"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Geothermal Wells\" under \"Electrical\" | Col: \"Building Material\" | Snippet: \"Heat geothermal probe 10 kW U—edited\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic piping",
+      "aliases": [
+        "Plastic Piping",
+        "HDPE pipes"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Plastic Piping\" under \"Plumbing\" | Col: \"Building Material\" | Snippet: \"HDPE pipes E/industry data 2.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper piping",
+      "aliases": [
+        "Copper Piping",
+        "Copper, primary, at refinery"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Copper Piping\" under \"Plumbing\" | Col: \"Building Material\" | Snippet: \"Copper, primary, at refinery/RER U\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron piping",
+      "aliases": [
+        "Cast Iron Piping",
+        "Cast iron, at plant"
+      ],
+      "locator": "Table 1: LCI Databases for Building Materials | Row: \"Cast Iron Piping\" under \"Plumbing\" | Col: \"Building Material\" | Snippet: \"Cast iron, at plant/RER U\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper26/paper.md",
+    "generated_at": "2026-03-01T00:40:48.295469",
+    "cache_path": "outputs/paper26/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

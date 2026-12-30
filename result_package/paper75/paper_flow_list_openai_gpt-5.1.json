@@ -1,0 +1,402 @@
+{
+  "total_flows": 58,
+  "flows": [
+    {
+      "flow_name": "Wool rags",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Wool rags\" | Col: \"Material/Process\" and \"Value\" | Snippet: \"Wool rags ... 1068.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, high voltage",
+      "aliases": [
+        "Electricity,high voltage"
+      ],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Electricity,high voltage\" | Col: \"Unit\" | Snippet: \"kWh 1372.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Water\" | Col: \"Unit\" | Snippet: \"Water ... L 44.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "HDPE, laminated",
+      "aliases": [
+        "HDPE,laminated"
+      ],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"HDPE,laminated\" | Col: \"Unit\" | Snippet: \"kg 2.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel wire",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Steel wire\" | Col: \"Unit\" | Snippet: \"kg 0.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PET strap",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"PET strap\" | Col: \"Unit\" | Snippet: \"kg 0.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alkyl benzoate",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Alkyl benzoate\" | Col: \"Unit\" | Snippet: \"kg 0.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight transport, lorry",
+      "aliases": [
+        "Freight transport,lorry"
+      ],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Freight transport,lorry\" | Col: \"Unit\" | Snippet: \"tkm 987\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freight transport, ship",
+      "aliases": [
+        "Freight transport, ship"
+      ],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Freight transport, ship\" | Col: \"Unit\" | Snippet: \"tkm 6310\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool fibre",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Wool fibre\" | Col: \"Category\" and \"Value\" | Snippet: \"Output ... Wool fibre ... 1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, to wastewater treatment",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Water, to wastewater treatment\" | Col: \"Unit\" | Snippet: \"L 44.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Short wool fibres, to municipal waste",
+      "aliases": [],
+      "locator": "Table 1 Pre-treatment process inventory (including shredding and frying) per tonne of pre-treated fibre from recycled wool | Row: \"Short wool fibres, to municipal waste\" | Col: \"Unit\" | Snippet: \"kg 68.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Coal\" | Col: \"Unit\" | Snippet: \"kg 252.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, steam",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Water, steam\" | Col: \"Unit\" | Snippet: \"L 141.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dyes",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Dyes\" | Col: \"Unit\" | Snippet: \"kg 13.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Acetic acid\" | Col: \"Unit\" | Snippet: \"kg 8.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Sodium chloride\" | Col: \"Unit\" | Snippet: \"kg 3.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulphate",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Sodium sulphate\" | Col: \"Unit\" | Snippet: \"kg 7.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Formic acid (75%)",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Formic acid (75%)\" | Col: \"Unit\" | Snippet: \"kg 3.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethoxylate amine",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Ethoxylate amine\" | Col: \"Unit\" | Snippet: \"kg 3.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Packaging, undefined",
+      "aliases": [
+        "Packaging,undefined"
+      ],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Packaging,undefined\" | Col: \"Unit\" | Snippet: \"kg 0.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Over-dyed wool fibre",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Over-dyed wool fibre\" | Col: \"Value\" | Snippet: \"1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, emissions to air",
+      "aliases": [],
+      "locator": "Table 2 Over-dyeing inventory process per tonne of over-dyed wool fibre from recycled wool | Row: \"Water, emissions to air Short wool fibres, to municipal waste\" | Col: \"Material/Process\" | Snippet: \"Water, emissions to air\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Over-dyed wool fibre input",
+      "aliases": [
+        "Over-dyed wool fibre"
+      ],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Over-dyed wool fibre Pre-dyed wool fibre\" | Col: \"Material/Process\" | Snippet: \"Over-dyed wool fibre\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pre-dyed wool fibre",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: second line under \"Over-dyed wool fibre Pre-dyed wool fibre\" | Col: \"Material/Process\" | Snippet: \"Pre-dyed wool fibre\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Over-dyed polyester",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Over-dyed polyester\" | Col: \"Unit\" | Snippet: \"kg 124.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, self-generated solar",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Electricity, self-generated solar\" | Col: \"Unit\" | Snippet: \"kWh 6.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricating/antistatic oil",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Lubricating/antistatic oil\" | Col: \"Unit\" | Snippet: \"kg 166.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, steam (spinning)",
+      "aliases": [
+        "Water, steam"
+      ],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Water, steam\" | Col: \"Unit\" | Snippet: \"kg 430.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard cone",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Cardboard cone\" | Col: \"Unit\" | Snippet: \"kg 40.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "HDPE, film",
+      "aliases": [
+        "HDPE,film"
+      ],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"HDPE,film\" | Col: \"Unit\" | Snippet: \"kg 10.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Spun yarn",
+      "aliases": [],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Spun yarn\" | Col: \"Value\" | Snippet: \"kg 1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool fibre, to recovery",
+      "aliases": [
+        "Wool fibre,to recovery"
+      ],
+      "locator": "Table 3 Yarn spinning process inventory (including carding, blending, spinning and spooling) per tonne of spun yarn from a recycled wool blend | Row: \"Wool fibre,to recovery\" | Col: \"Unit\" | Snippet: \"kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Spun yarn input to knitting",
+      "aliases": [
+        "Spun yarn"
+      ],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Spun yarn\" | Col: \"Value\" | Snippet: \"kg 1011.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Diesel\" | Col: \"Unit\" | Snippet: \"kg 6.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petrol, unleaded",
+      "aliases": [],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Petrol, unleaded\" | Col: \"Unit\" | Snippet: \"kg 6.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Woven fabric",
+      "aliases": [],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Woven fabric\" | Col: \"Value\" | Snippet: \"kg 1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool fibre, to recovery from knitting",
+      "aliases": [
+        "Wool fibre,to recovery"
+      ],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Wool fibre,to recovery\" | Col: \"Value\" | Snippet: \"kg 6.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Short wool fibres, to municipal waste from knitting",
+      "aliases": [
+        "Short wool fibres,to municipal waste"
+      ],
+      "locator": "Table 4 Knitting process inventory per tonne of spun yarn from a recycled wool blend | Row: \"Short wool fibres,to municipal waste\" | Col: \"Value\" | Snippet: \"kg 5.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Woven fabric input to finishing",
+      "aliases": [
+        "Woven fabric"
+      ],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Woven fabric\" | Col: \"Value\" | Snippet: \"kg 1035.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water (finishing)",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Water\" | Col: \"Unit\" | Snippet: \"kg 171.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Washing detergent",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Washing detergent\" | Col: \"Unit\" | Snippet: \"kg 10.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Milling agent",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Milling agent\" | Col: \"Unit\" | Snippet: \"kg 8.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Softener",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Softener\" | Col: \"Unit\" | Snippet: \"kg 5.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethoxylated alcohol",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Ethoxylated alcohol\" | Col: \"Unit\" | Snippet: \"kg 1.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silicone",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Silicone\" | Col: \"Value\" | Snippet: \"kg 11.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wool fabric",
+      "aliases": [],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Wool fabric\" | Col: \"Value\" | Snippet: \"kg 1000.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, to wastewater treatment plant",
+      "aliases": [
+        "Water,to wastewater treatment plant"
+      ],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Water,to wastewater treatment plant\" | Col: \"Unit\" | Snippet: \"L 3036.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Short wool fibres, to municipal waste from finishing",
+      "aliases": [
+        "Short wool fibres,to municipal waste"
+      ],
+      "locator": "Table 5 Finishing process inventory (mechanical and chemical) per tonne of finished wool blend fabric | Row: \"Water, emissions to air Short wool fibres,to municipal waste\" | Col: \"Material/Process\" | Snippet: \"Short wool fibres,to municipal waste\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Virgin polyester production",
+      "aliases": [],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: right-hand system, box label | Snippet: \"Virgin polyester production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Virgin wool production",
+      "aliases": [],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: left-hand system, box label | Snippet: \"Virgin wool production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Virgin pure wool garment manufacture",
+      "aliases": [],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: left-hand system, box label | Snippet: \"Virgin pure wool garment manufacture\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled wool blend garment manufacture",
+      "aliases": [],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: right-hand system, box label | Snippet: \"Recycled wool blend garment manufacture\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Collection and sorting of garments",
+      "aliases": [
+        "Collection and sorting"
+      ],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: central lower boxes | Snippet: \"Collection and sorting\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Landfill of garments",
+      "aliases": [
+        "Landfill"
+      ],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: boxes labelled \"Landfill\" | Snippet: \"Landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Incineration of garments",
+      "aliases": [
+        "Incineration (avoids energy production)"
+      ],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: boxes labelled \"Incineration (avoids energy production)\" | Snippet: \"Incineration (avoids energy production)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled wool pre-treatment",
+      "aliases": [
+        "Recycled wool pre-treatment (avoids virgin wool)"
+      ],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: right-hand system, lower box | Snippet: \"Recycled wool pre-treatment (avoids virgin wool)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Open loop recycling to insulation",
+      "aliases": [
+        "Open loop recycling (avoids insulation)"
+      ],
+      "locator": "Figure 1: Processes within the system boundary of the life cycle of virgin pure wool and recycled wool blend garments | Anchor: bottom central box | Snippet: \"Open loop recycling (avoids insulation)\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper75/paper.md",
+    "generated_at": "2026-03-07T01:08:08.863870",
+    "cache_path": "outputs/paper75/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

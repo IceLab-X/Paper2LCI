@@ -1,0 +1,286 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Conventional hardboard'",
+      "issue": "The conventional hardboard product system mentioned in the paper is not represented in any extracted table row, so the inventory lacks this referenced flow.",
+      "paper_locator": "Section 2.3 Description of the system under study | snippet: 'Conventional hardboards (HB) are composite panel products' | extra anchor: 'small dose of phenolic binder'",
+      "suggested_fix": "Add a flow row for 'Conventional hardboard' (e.g. as a comparative product or reference system) or explicitly note that its inventory is outside the extracted table scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood chips'",
+      "issue": "The generic flow 'Wood chips' (or wood chips production) from the fibers preparation and background system is not explicitly listed; only 'Green wood chips' appears indirectly via other descriptions.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: 'Clean chips and additional raw material from the plant (sanding dust, sawdust, trimmings, rejected hardboard etc.) are pre-heated' | extra anchor: 'A fraction of the wood material is burnt in biomass boilers'",
+      "suggested_fix": "Add a row for 'Wood chips' (or clearly labeled equivalent) representing the main chip input/production, with appropriate module and evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Norway spruce wood'",
+      "issue": "The specific species input 'Norway spruce (Picea abies)' used for green wood chips is not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Section 2.3.2 Subsystem of board forming | snippet: 'green wood chips obtained from Norway spruce (Picea abies)' | extra anchor: 'and European beech (Fagus sylvatica)'",
+      "suggested_fix": "Add flows for species-specific wood inputs, e.g. 'Norway spruce wood', with module A1–A3 and evidence from Section 2.3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='European beech wood'",
+      "issue": "The species 'European beech (Fagus sylvatica)' used in green wood chips is not separately represented in the extracted inventory.",
+      "paper_locator": "Section 2.3.2 Subsystem of board forming | snippet: 'and European beech (Fagus sylvatica)' | extra anchor: 'The main raw materials are green wood chips obtained from Norway spruce'",
+      "suggested_fix": "Include a row for 'European beech wood' as a raw material input (A1–A3) with citation to Section 2.3.2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sanding dust'",
+      "issue": "Although sanding dust is mentioned as an internal recycled fuel and additional raw material, only 'Sanding dust (for fuel)' is present; the more general material flow from finishing is not clearly represented as such.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: 'sanding dust, sawdust, trimmings, rejected hardboard etc.' | extra anchor: 'additional raw material from the plant'",
+      "suggested_fix": "Clarify whether the existing 'Sanding dust (for fuel)' row covers the material stream; if not, add a separate 'Sanding dust' material flow with appropriate rationale."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sawdust'",
+      "issue": "Sawdust is described as an internal residue used in the system, but only a fuel-specific row is present; the general residue stream is not clearly captured.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: 'sanding dust, sawdust, trimmings, rejected hardboard etc.' | extra anchor: 'additional raw material from the plant'",
+      "suggested_fix": "Either state that 'Sawdust (for fuel)' fully represents the sawdust stream, or add a generic 'Sawdust' flow with evidence from Section 2.3.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Trimmings'",
+      "issue": "Trimmings are mentioned both as recycled material and as fuel, but only 'Trimmings (for fuel)' is present; the recycling back to board production is not represented as a separate flow.",
+      "paper_locator": "Section 2.3.3 Subsystem of board finishing | snippet: 'Trimming residues are recycled back to board production or used for on-site energy production.'",
+      "suggested_fix": "Add a 'Trimmings' material flow (recycled to production) distinct from the fuel use, or clarify that the existing fuel row also covers the recycling stream."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Rejected hardboard'",
+      "issue": "Rejected hardboard is mentioned as additional raw material and internal fuel; only 'Rejected HBs (for fuel)' is present, not the more general rejected board stream.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: 'trimmings, rejected hardboard etc.' | extra anchor: 'additional raw material from the plant'",
+      "suggested_fix": "Add a generic 'Rejected hardboard' flow (material loop) or clarify that the fuel row fully represents this stream."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignin based phenolic material'",
+      "issue": "The lignin-based phenolic material is present as 'Lignin based phenolic material' (input) but the frozen list also refers to its production as a separate process; upstream production inventory is only partially represented via Table 2-derived flows and not clearly linked as a single process flow.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: '40 kg of lignin based phenolic material are used in the green HB production process' | extra anchor: 'lignin based phenolic material production' in Table 2 caption context",
+      "suggested_fix": "Ensure that the existing 'Lignin based phenolic material' row is explicitly linked to the upstream production inventory (Table 2) or add a dedicated process-level flow referencing Table 2 as its inventory."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Phenol-formaldehyde resin'",
+      "issue": "The conventional PF resin used in the reference process is not represented in the extracted tables, though it is central to the comparison.",
+      "paper_locator": "Section 2.3.1 Subsystem of fibers preparation | snippet: 'instead of 34 kg of PF used in the conventional process' | extra anchor: 'phenol-formaldehyde (PF) resin'",
+      "suggested_fix": "Add a flow for 'Phenol-formaldehyde resin' (PF) with its dose and role in the conventional hardboard system, or state that the conventional system inventory is outside the current table scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Other chemicals'",
+      "issue": "The paper groups 'other chemicals' with paraffin emulsion in ancillary activities, but the extracted tables do not include a corresponding aggregated flow.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'Laccase, paraffin emulsion and other chemicals were part of the Fibers Preparation subsystem.'",
+      "suggested_fix": "Add an aggregated 'Other chemicals' flow with module A1–A3 and evidence from Section 2.3.4, or clarify which specific chemical rows are intended to cover this group."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity'",
+      "issue": "Generic electricity supply (Austrian grid mix) is discussed as a key contributor, but only 'Electricity from grid' for lignin material production and 'Electricity (for HB manufacturing)' without quantity are present; the broader electricity supply flow from the grid is not clearly represented as a distinct background input.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'Austrian electricity generation was taken into account with the following profile' | extra anchor: '79.7% from hydroelectric plants'",
+      "suggested_fix": "Add a background electricity supply flow (e.g. 'Electricity from grid (Austrian mix)') with module A1–A3 and link to Section 2.3.4 and Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Thermal energy'",
+      "issue": "Thermal energy requirements (steam, hot oil, hot gas) are discussed as a combined demand, but only carrier-specific flows are listed; the aggregated 'Thermal energy' requirement is not represented as such.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass'",
+      "suggested_fix": "Add an aggregated 'Thermal energy' flow (e.g. MJ) or clearly state that the three carrier flows together represent the total thermal energy requirement."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Forest waste'",
+      "issue": "Forest waste used to complete the biomass plant energy balance is mentioned, but no corresponding flow appears in the extracted tables.",
+      "paper_locator": "Section 2.5 Allocation procedure | snippet: 'Forest waste was taken into account to complete the energy balance of the biomass plant.' | extra anchor: 'only their transport and later processing were computed'",
+      "suggested_fix": "Add a 'Forest waste' flow (material input to biomass plant) with module A1–A3 and evidence from Section 2.5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Roundwood'",
+      "issue": "Roundwood production and its transport are described as part of softwood chips production, but only transport flows are captured; the roundwood material flow itself is missing.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'from softwood plantation to roundwood chipping and delivery to fiberboard plant' | extra anchor: 'transport of roundwood to sawmill (100 km by truck)'",
+      "suggested_fix": "Add a 'Roundwood' material flow (A1–A3) representing the harvested logs feeding the chipping stage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Seedlings'",
+      "issue": "Seedling production is explicitly mentioned as excluded from the study, but it still appears in the frozen list; there is no corresponding flow in the extracted tables.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'Seedling production was excluded due to lack of data.'",
+      "suggested_fix": "Optionally add a zero-quantity or excluded-note row for 'Seedlings' to document that this flow is outside the inventory, matching the paper statement."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuels for forest operations'",
+      "issue": "Fuels (e.g., diesel) used in forest operations are mentioned, but only 'Diesel (for wood chipping stage)' is present; fuels for silviculture/logging are not explicitly represented.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'materials (fertilizers, pesticides and fuels) to and from forest plantations were also included.'",
+      "suggested_fix": "Add a 'Fuels for forest operations' flow (e.g., diesel) with module A1–A3 and evidence from Section 2.3.4 and Figure 3 (wood chips contribution)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydroelectricity'",
+      "issue": "Hydroelectricity is part of the Austrian electricity mix, but there is no separate flow representing this component in the extracted tables.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: '79.7% from hydroelectric plants' | extra anchor: 'Austrian electricity generation was taken into account'",
+      "suggested_fix": "Either add a 'Hydroelectricity' flow (as part of electricity mix modeling) or clarify that it is implicitly included in the generic electricity dataset and does not appear as a separate LCI line."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hard coal'",
+      "issue": "Hard coal is mentioned as a main fossil fuel in the electricity mix, but no explicit flow for hard coal appears in the extracted tables.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: '20.2% from fossil fuels, mainly hard coal and lignite'",
+      "suggested_fix": "Add a 'Hard coal' flow (fuel input to electricity generation) or clarify that it is embedded in the background electricity dataset and not listed separately."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignite'",
+      "issue": "Lignite is also part of the fossil fuel mix for electricity, but is not represented as a separate flow.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'mainly hard coal and lignite' | extra anchor: '20.2% from fossil fuels'",
+      "suggested_fix": "Add a 'Lignite' flow associated with electricity production or document that it is included implicitly in the electricity dataset."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport by truck'",
+      "issue": "Generic 'transport by truck from wholesaler to plant gate' is described for chemicals, but only more specific truck flows (e.g., 16 t, 20–28 t) for lignin material are present; the general chemical transport is not explicitly captured.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'their transport by truck from wholesaler to plant gate (roughly 300 km) was included' | extra anchor: 'Laccase, paraffin emulsion and other chemicals'",
+      "suggested_fix": "Add a 'Transport by truck (chemicals to plant)' flow with module A2 and evidence from Section 2.3.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass green logs'",
+      "issue": "Biomass green logs (50% moisture) are represented in the extracted tables, but the frozen list treats them as a distinct flow; coverage is adequate but the unit in the paper is m² per kg lignin material, which is correctly used. No issue here—this entry is just to confirm coverage is present.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'Biomass Green logs (50% moisture)' | snippet: '0.26 m²'",
+      "suggested_fix": "No change needed; ensure the existing 'Biomass Green logs (50% moisture)' row remains linked to Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lignosulfonate'",
+      "issue": "Lignosulfonate is listed as an output in Table 2, but there is no corresponding flow in the extracted tables, even though it is central to the lignin-based phenolic material system.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'Lignosulfonate' | snippet: 'Lignosulfonate 1kg'",
+      "suggested_fix": "Add a 'Lignosulfonate' output flow (to technosphere) with module A1–A3 and evidence from Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biogenic carbon dioxide'",
+      "issue": "Biogenic CO2 from lignin material production is represented as 'CO2 biogenic' in the extracted tables, which matches the frozen list; no coverage issue—this entry is to acknowledge mapping is correct.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'CO2 biogenic' | snippet: '0.11kg'",
+      "suggested_fix": "No fix required; keep the existing 'CO2 biogenic' row as is."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fossil carbon dioxide'",
+      "issue": "Fossil CO2 from lignin material production is represented as 'CO2 fossil' in the extracted tables; coverage is adequate.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'CO2 fossil' | snippet: '4.2 kg'",
+      "suggested_fix": "No fix required; ensure the 'CO2 fossil' row remains linked to Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chemical oxygen demand'",
+      "issue": "COD from lignin material production is represented as 'COD' in the extracted tables; coverage is adequate.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'COD' | snippet: '1.8 kg'",
+      "suggested_fix": "No fix required; keep the 'COD' row with its current evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biochemical oxygen demand, 5 days'",
+      "issue": "BOD5 from lignin material production is represented as 'BOD5' in the extracted tables; coverage is adequate.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'BOD5' | snippet: '0.40kg'",
+      "suggested_fix": "No fix required; keep the 'BOD5' row with its current evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen oxides'",
+      "issue": "NOx emissions are represented as 'NOx (from biomass boilers)' in the extracted tables, but the frozen list also refers to NOx more generally (e.g., from electricity production); only the biomass boiler source is captured.",
+      "paper_locator": "Section 3.4 Eutrophication potential | snippet: 'Airborne NOx emissions showed the greatest contribution to EP (~95%)' | extra anchor: 'from the biomass energy converters and electricity production'",
+      "suggested_fix": "Clarify in the existing NOx row that it covers all NOx emissions (biomass boilers and electricity) or add a separate 'NOx (from electricity production)' flow if the paper distinguishes them."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfur dioxide'",
+      "issue": "SO2 emissions are represented as 'SO2 (from biomass boilers)' in the extracted tables, but the frozen list refers to SO2 more generally; only biomass boiler emissions are captured.",
+      "paper_locator": "Section 3.2 Photochemical oxidants formation potential | snippet: 'The PO of the system studied was mainly caused by SO2 and CO emissions' | extra anchor: 'due to the emissions of NOx and SO2 from the biomass boilers'",
+      "suggested_fix": "Clarify whether the existing SO2 row includes all SO2 sources; if not, add additional SO2 flows for other processes (e.g., electricity production) as needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ammonium'",
+      "issue": "NH4+ emissions are represented as 'NH4+' in the extracted tables; coverage is adequate.",
+      "paper_locator": "Section 3.4 Eutrophication potential | snippet: 'followed by those of NH4+ and COD (~3%)'",
+      "suggested_fix": "No fix required; ensure the 'NH4+' row remains linked to Section 3.4."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Hydrogen Peroxide'",
+      "issue": "The row correctly cites Table 2 but leaves quantity and unit blank with 'not reported', even though Table 2 lists hydrogen peroxide qualitatively. This makes it unclear whether the omission is due to unreadable data or a modeling choice.",
+      "paper_locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | row 'Chemicals Hydrogen Peroxide' | snippet: quantity cell empty",
+      "suggested_fix": "Explicitly state in the evidence that Table 2 does not provide a numeric value for hydrogen peroxide (empty cell), and, if possible, add a qualitative note (e.g., 'present, quantity not reported') to improve transparency."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Aluminium sulphate'",
+      "issue": "The row references 'Table 3, row \"aluminium sulphate\"', but Table 3 in the paper is a summary of data sources, not an inventory table with quantities. This makes it difficult to verify the existence and role of aluminium sulphate in the LCI.",
+      "paper_locator": "Table 3 Summary of data sources | row 'Chemicals aluminium sulphate' | snippet: 'Ecoinvent database (Althaus et al., 2007)'",
+      "suggested_fix": "Clarify in the evidence that aluminium sulphate inventory data come from the Ecoinvent database as cited in Table 3, and, if available, add a reference to the specific Ecoinvent process or to any quantitative data in the main text or supplementary material."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity (for HB manufacturing)'",
+      "issue": "The row has no quantity and cites only general statements (Section 3.1 and Figure 3) about electricity contributions, without a precise locator for the underlying inventory data (e.g., kWh per m³).",
+      "paper_locator": "Section 3.1 Global warming potential | snippet: 'Electricity and laccase production were responsible for 39% and 31% of total CO2 equivalent emissions' | Figure 3: bar segment 'Electricity'",
+      "suggested_fix": "Augment the evidence with a pointer to the foreground inventory source (e.g., on-site measurements described in Section 2.4 or an unpublished plant dataset) and, if possible, provide or estimate the kWh per functional unit, clearly labeled as such."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Steam (for HB manufacturing)'",
+      "issue": "Steam, hot oil, and hot gas flows are listed without quantities and rely only on a qualitative description in Section 2.3.4; there is no direct link to numeric inventory data or impact contributions.",
+      "paper_locator": "Section 2.3.4 Ancillary activities | snippet: 'all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass and is produced at the plant'",
+      "suggested_fix": "Indicate whether quantitative data for these carriers exist in the underlying LCI (e.g., MJ or kg steam per m³ HB). If not available, explicitly state 'quantity not reported in paper; modeled in background LCI only' to clarify the limitation."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='N2O'",
+      "issue": "The N2O row cites only a high-level statement about its contribution to GW, without any indication of how the emission quantity was obtained or from which processes.",
+      "paper_locator": "Section 3.1 Global warming potential | snippet: 'Fossil CO2 emissions gave the greatest contribution (~97%) to this impact category, followed by N2O and CH4'",
+      "suggested_fix": "Add information on the data source for N2O emissions (e.g., Ecoinvent electricity datasets, biomass boiler emission factors) and, if possible, provide a numeric emission per functional unit or note that it is only implicitly included in background datasets."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='CH4'",
+      "issue": "Similar to N2O, CH4 is referenced only via its qualitative contribution to GW, with no clear link to quantitative inventory data or specific processes.",
+      "paper_locator": "Section 3.1 Global warming potential | snippet: 'followed by N2O and CH4'",
+      "suggested_fix": "Document the origin of CH4 emissions (e.g., fossil fuel combustion, biomass burning) and reference the relevant datasets or factors used, or explicitly state that CH4 is only captured within background datasets without separate reporting."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='CO'",
+      "issue": "The CO row is supported only by a qualitative statement about its role in PO; there is no quantitative evidence or dataset reference for the emission amount.",
+      "paper_locator": "Section 3.2 Photochemical oxidants formation potential | snippet: 'The PO of the system studied was mainly caused by SO2 and CO emissions'",
+      "suggested_fix": "Add a reference to the emission factors or datasets used for CO (e.g., biomass boiler or electricity datasets) and, if possible, provide an estimated emission per functional unit or note that it is embedded in background data."
+    }
+  ],
+  "notes": "Groundedness score is 5 because every flow concept in the extracted tables can be located in the paper text, tables, or figures (e.g., laccase, lignin-based phenolic material, internal residues, emissions). Coverage is moderate (score 3) because many flows from the frozen list—especially species-specific wood inputs, forest waste, roundwood, PF resin, and some energy/fuel components—are missing or only partially represented. Module assignments are reasonable (score 5). Quantitative entries derived from Table 2 and the 40 kg lignin dose are accurate and well-documented, so Accuracy is high (5). Traceability is mostly good (4) but weakened by several qualitative-only flows lacking clear quantitative evidence or precise dataset references.",
+  "metadata": {
+    "paper_name": "paper52",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper52/refined_tables.md",
+    "paper_md_path": "outputs/paper52/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 131397,
+    "response_length": 27421,
+    "images_count": 7,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper52/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 46
+  }
+}

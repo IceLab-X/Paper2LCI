@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Raw material supply'",
+      "issue": "The flow 'Raw material supply' (A1 - Raw material supply) shown in Figure 1 is not represented in any extracted table, even as a generic stage-level flow.",
+      "paper_locator": "Figure 1: Life cycle stages within our study boundary | Product stage A1–3 column | Label snippet: 'A1 - Raw material supply'",
+      "suggested_fix": "Add a generic stage-level flow row for 'Raw material supply' (A1) in an appropriate stage table (e.g., Product Stage) with module A1 and evidence referencing Figure 1, or document explicitly that only material items are extracted and stage-level flows are omitted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transport'",
+      "issue": "The generic flow 'Transport' (aliases 'A2 - Transport', 'C2 - Transport') from Figure 1 is not explicitly covered. The only related extracted row is 'Transport for end-of-life treatment', which does not clearly map to the generic A2/C2 transport flow listed in the frozen flow list.",
+      "paper_locator": "Figure 1: Life cycle stages within our study boundary | Product stage and End of life stage columns | Labels: 'A2 - Transport', 'C2 - Transport'",
+      "suggested_fix": "Either (a) add two separate rows 'Transport (A2 - Transport)' and 'Transport (C2 - Transport)' with appropriate modules A2 and C2 and evidence pointing to Figure 1 and Section 3, or (b) clearly rename the existing C2 row to 'Transport (C2 - Transport)' so it directly matches the frozen-list flow and add a separate A2 transport row if A2 is within the modelled boundary."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Manufacture'",
+      "issue": "The stage-level flow 'Manufacture' (A3 - Manufacture) from Figure 1 is not represented in the extracted tables, which only list material and component items under aggregated module A1-A3.",
+      "paper_locator": "Figure 1: Life cycle stages within our study boundary | Product stage A1–3 column | Label snippet: 'A3 - Manufacture'",
+      "suggested_fix": "Add a generic stage-level flow row 'Manufacture' with module A3 in the Product Stage table, citing Figure 1 as evidence, or explicitly state in the extraction protocol that stage-level conceptual flows like 'Manufacture' are intentionally not instantiated as separate LCI rows."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows (materials, components, and the C2 transport item) are directly supported by Table 2, Figure 1, or the Method section, so no hallucinated flows were found.\n\nCoverage: 24 of 27 frozen-list flows are clearly covered. All material items from Table 2 are present with matching names and units. The three missing flows are the stage-level items 'Raw material supply', 'Transport' (as a generic A2/C2 flow), and 'Manufacture' from Figure 1. The existing 'Transport for end-of-life treatment' row is close to 'C2 - Transport' but does not explicitly match the frozen-list name, so it was not counted as covered.\n\nConsistency: Module assignments are appropriate. Material and component items are grouped under A1–A3, which aligns with the paper’s cradle-to-gate product-stage treatment and the Universal LCA Taxonomy rule to use aggregated A1–A3 when the paper does not split A1, A2, and A3. The end-of-life transport row is correctly assigned to C2 based on the Method section and Figure 1. No misclassifications across stages were observed.\n\nAccuracy: Units for all Table 2-derived items match the paper (kg, m2, m3). Quantities are intentionally left blank where the paper does not provide absolute quantities, which avoids introducing incorrect numeric values. The C2 transport row also correctly leaves quantity and unit unspecified. No discrepancies between reported units and the source table were found.\n\nTraceability: Most rows provide precise locators (Table 2 row/column or specific Method section paragraph) and explain the module assignment logic. A minor weakness is that the C2 transport row cites only a general Method paragraph without more granular anchors (e.g., no page/figure reference), and several component-level items (e.g., 'Structural frame', 'Facade') rely on subsystem column descriptions without quoting exact table snippets. Overall, evidence is still reasonably reproducible, but could be made more precise by consistently including table row labels and clearer text anchors.",
+  "metadata": {
+    "paper_name": "paper21",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper21/refined_tables.md",
+    "paper_md_path": "outputs/paper21/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 93671,
+    "response_length": 4497,
+    "images_count": 2,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper21/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 27
+  }
+}

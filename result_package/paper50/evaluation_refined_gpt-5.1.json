@@ -1,0 +1,272 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper in ore'",
+      "issue": "Elemental copper content in ore (8.83 kg) reported in Table 2 is not represented in any extracted flow (no ore composition flows).",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Element in ore' | Row 'Copper' | Amount 8.83 kg",
+      "suggested_fix": "Add a Product Stage row for 'Copper in ore' (or equivalent) with 8.83 kg, unit kg, and evidence pointing to Table 2 'Element in ore' row 'Copper'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfur in ore'",
+      "issue": "Elemental sulfur content in ore (84.47 kg) from Table 2 is not included in the extracted inventory.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Element in ore' | Row 'Sulfur' | Amount 84.47 kg",
+      "suggested_fix": "Add a row 'Sulfur in ore' with 84.47 kg, citing Table 2 'Element in ore' row 'Sulfur' as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gold in ore'",
+      "issue": "Trace gold content in ore (0.14 g) is reported in Table 2 but absent from the extracted tables.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Element in ore' | Row 'Gold' | Amount 0.14 g",
+      "suggested_fix": "Include a flow 'Gold in ore' with 0.14 g and evidence from Table 2 'Element in ore' row 'Gold'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Silver in ore'",
+      "issue": "Trace silver content in ore (10.66 g) is reported in Table 2 but not represented in the extracted LCI.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Element in ore' | Row 'Silver' | Amount 10.66 g",
+      "suggested_fix": "Add a flow 'Silver in ore' with 10.66 g, referencing Table 2 'Element in ore' row 'Silver'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Land occupation'",
+      "issue": "Land occupation is listed in Table 2 but not included as a flow in the extracted tables (despite being in the frozen list).",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Raw material and energy consumption' | Row 'Land occupation' | Amount '13.00×10^4' m²",
+      "suggested_fix": "Add a Product Stage row 'Land occupation' with 13.00×10^4 m² and evidence from Table 2 row 'Land occupation'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tailings to soil'",
+      "issue": "Total tailings emission to soil (845 kg) is reported in Table 2 but only partitioned tailings flows are present; the original aggregate flow from the frozen list is missing.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Emission to soil' | Row 'Tailings' | Amount 845 kg",
+      "suggested_fix": "Add a flow 'Tailings to soil' (or 'Tailings') with 845 kg, citing Table 2 'Emission to soil' row 'Tailings', and if desired keep the partitioned sub-flows as additional rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hazardous waste to soil'",
+      "issue": "Hazardous waste emission to soil (0.13 kg) appears in Table 2 but is not represented in the extracted inventory (no hazardous waste flow).",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Emission to soil' | Row 'Hazardous waste' | Amount 0.13 kg",
+      "suggested_fix": "Add a Product Stage row 'Hazardous waste to soil' (or 'Hazardous waste') with 0.13 kg, referencing Table 2 'Emission to soil' row 'Hazardous waste'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Freight transport by lorry 16-32 metric ton'",
+      "issue": "Transportation by lorry (12.50 tkm) is listed in Table 2 but not present as a flow in the extracted tables.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Transportation' | Row 'Lorry (freight,16-32metric ton)' | Amount 12.50 tkm",
+      "suggested_fix": "Add a Product Stage row such as 'Freight transport by lorry 16–32 metric ton' with 12.50 tkm, citing Table 2 'Transportation' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper concentrate'",
+      "issue": "Copper concentrate product output (0.03 t) from Table 2 is not represented in the extracted LCI table set.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Products' | Row 'Copper concentrates' | Amount 0.03 t",
+      "suggested_fix": "Add a Product Stage output flow 'Copper concentrate' with 0.03 t, referencing Table 2 'Products' row 'Copper concentrates'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='High-sulfur concentrate'",
+      "issue": "High-sulfur concentrate product (0.14 t) is reported in Table 2 but missing from the extracted tables.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Products' | Row 'High-sulfur concentrate' | Amount 0.14 t",
+      "suggested_fix": "Include a Product Stage output flow 'High-sulfur concentrate' with 0.14 t, citing Table 2 'Products' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Low-sulfur concentrate'",
+      "issue": "Low-sulfur concentrate product (0.02 t) appears in Table 2 but is absent from the extracted inventory.",
+      "paper_locator": "Table 2 Life cycle inventory of mining and beneficiation of one tonne copper sulfide ore | Inventory='Products' | Row 'Low-sulfur concentrate' | Amount 0.02 t",
+      "suggested_fix": "Add a Product Stage output flow 'Low-sulfur concentrate' with 0.02 t, referencing Table 2 'Products' row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper concentrate product'",
+      "issue": "Economic allocation table (Table 1) reports total yield of copper concentrate (8.87E4 t) but no corresponding flow is present in the extracted tables.",
+      "paper_locator": "Table 1 Economic allocation of concentrates | Row 'Copper concentrate' | Column 'Yield (t)' | Value 8.87E4",
+      "suggested_fix": "Add a flow 'Copper concentrate product' (or similar) with 8.87E4 t as a separate inventory item linked to economic allocation, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='High sulfur concentrate product'",
+      "issue": "High sulfur concentrate yield (3.82E5 t) from Table 1 is not represented in the extracted LCI.",
+      "paper_locator": "Table 1 Economic allocation of concentrates | Row 'High sulfur concentrate' | Column 'Yield (t)' | Value 3.82E5",
+      "suggested_fix": "Include a flow 'High sulfur concentrate product' with 3.82E5 t, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Low sulfur concentrate product'",
+      "issue": "Low sulfur concentrate yield (6.01E4 t) in Table 1 is missing from the extracted tables.",
+      "paper_locator": "Table 1 Economic allocation of concentrates | Row 'Low sulfur concentrate' | Column 'Yield (t)' | Value 6.01E4",
+      "suggested_fix": "Add a flow 'Low sulfur concentrate product' with 6.01E4 t, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycled water'",
+      "issue": "Recycled water loop (72.6%) is shown in Figure 1 but only living-consumption water is partially represented; the specific recycled water flow from the frozen list is missing.",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Arrow label 'Recycled water 72.6%' between tailings system and process",
+      "suggested_fix": "Add a Product Stage flow 'Recycled water' (quantity may be left blank or estimated) with evidence from Figure 1 arrow 'Recycled water 72.6%'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste rock dump'",
+      "issue": "Waste rock dump (24%) is indicated in Figure 1 but not present as a distinct flow in the extracted tables (only tailings partitions are used).",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Box label 'Waste rock dump 24%' on right side",
+      "suggested_fix": "Add a flow 'Waste rock dump' representing the fraction of tailings directed there (linked to 24%), citing Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tailings dam'",
+      "issue": "Tailings dam (20%) destination is shown in Figure 1 but not explicitly represented as a flow in the extracted inventory (only 'tailings to tailings pond' is used, which may not clearly map to the frozen-list 'Tailings dam').",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Box label 'Tailings dam 20%'",
+      "suggested_fix": "Add a flow named consistently with the frozen list, e.g. 'Tailings dam', and link it to the 20% of tailings, citing Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Living consumption water'",
+      "issue": "Living consumptions in site (domestic water use) is shown in Figure 1 and discussed in text, but the frozen-list flow 'Living consumption water' is not explicitly present (only an estimated share of total water is given without that name).",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Box 'Living consumptions in site' with arrows to emissions; Section 'Contributions of subprocesses to midpoint categories', paragraph on water use in living areas",
+      "suggested_fix": "Add a flow 'Living consumption water' (or 'Water use in living areas') with the estimated quantity and evidence from Figure 1 and the paragraph stating 'water use in living areas was the most dominant contributor to water consumption'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air'",
+      "issue": "Aggregate flow 'Emissions to air' from the system boundary diagram is not represented as such; only individual substances are listed.",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Right-hand arrow label 'Emissions to air'",
+      "suggested_fix": "Add an aggregate informational flow 'Emissions to air' (quantity may be blank) referencing Figure 1, or clearly document that it is decomposed into the listed air pollutants."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to water'",
+      "issue": "Aggregate 'Emissions to water' arrow in Figure 1 is not represented as a flow in the extracted tables.",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Middle right arrow label 'Emissions to water'",
+      "suggested_fix": "Include an aggregate flow 'Emissions to water' (possibly without quantity) with evidence from Figure 1, or explicitly state that it is decomposed into the listed water pollutants."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to soil'",
+      "issue": "Aggregate 'Emissions to soil' from Figure 1 is not present as a flow; only tailings and hazardous waste are listed separately.",
+      "paper_locator": "Figure 1: System boundary for LCA analysis | Lower right arrow label 'Emissions to soil'",
+      "suggested_fix": "Add an informational flow 'Emissions to soil' referencing Figure 1, or clarify decomposition into tailings and hazardous waste while still mapping to the frozen-list item."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper to air'",
+      "issue": "Specific substance contribution 'Copper (ETA)' to air is highlighted in Figure 7 and text, but the extracted tables only have a generic 'Copper (emission to air)' row without linking to the Figure 7 evidence or the ETA notation from the frozen list.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart segment 'Copper (ETA) 68.60%'; Conclusions section: 'For on-site emissions, copper to air is the main substance affecting terrestrial ecotoxicity'",
+      "suggested_fix": "Ensure a distinct flow 'Copper to air' (or 'Copper (ETA)') is present and explicitly linked to Figure 7 as evidence, matching the frozen-list alias."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc to air'",
+      "issue": "Zinc emission to air (Zinc (ETA)) is shown in Figure 7 but there is no corresponding air zinc flow in the extracted tables.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart segment 'Zinc (ETA) 9.92%'",
+      "suggested_fix": "Add a flow 'Zinc to air' (or 'Zinc (ETA)') with evidence from Figure 7."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nickel to air'",
+      "issue": "Nickel (ETA) contribution to terrestrial ecotoxicity is reported in Figure 7 but not represented as a flow.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart legend 'Nickel (ETA) 5.87%'",
+      "suggested_fix": "Include a flow 'Nickel to air' with evidence from Figure 7 legend."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vanadium to air'",
+      "issue": "Vanadium (ETA) emission to air is listed in Figure 7 but missing from the extracted inventory.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart legend 'Vanadium (ETA) 5.68%'",
+      "suggested_fix": "Add a flow 'Vanadium to air' with evidence from Figure 7."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mercury to air'",
+      "issue": "Mercury (ETA) emission to air appears in Figure 7 but is not present as a flow in the extracted tables.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart legend 'Mercury (ETA) 5.14%'",
+      "suggested_fix": "Add a flow 'Mercury to air' with Figure 7 as quantification evidence (percentage only if absolute quantity is unavailable)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lead to air'",
+      "issue": "Lead (ETA) emission to air is shown in Figure 7 but not represented in the extracted LCI.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Terrestrial ecotoxicity pie chart legend 'Lead (ETA) 2.13%'",
+      "suggested_fix": "Include a flow 'Lead to air' with evidence from Figure 7."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methane to air'",
+      "issue": "Methane (ETA) contribution to global warming is reported in Figure 7, but the extracted tables only have a generic 'Methane (emission to air)' row without explicit linkage to the frozen-list alias.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Global warming pie chart segment 'Methane (ETA) 8.94%'",
+      "suggested_fix": "Ensure a flow 'Methane to air' (or 'Methane (ETA)') is present and clearly tied to Figure 7 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chromium to air'",
+      "issue": "Chromium (ETA) emission to air is indicated in Figure 7 but not present as a separate air emission flow in the extracted tables.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Human carcinogenic toxicity pie chart legend 'Chromium (ETA) 3.78%'",
+      "suggested_fix": "Add a flow 'Chromium to air' with evidence from Figure 7 legend."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chromium to water' (ETW)",
+      "issue": "Chromium (ETW) emission to water dominates human carcinogenic toxicity in Figure 7, but the extracted tables only include a generic 'Chromium (emission to water)' from Table 2 without linking to ETW; the frozen-list flow specifically refers to the ETW contribution.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Human carcinogenic toxicity pie chart main segment 'Chromium (ETW) 93%'",
+      "suggested_fix": "Add or annotate a 'Chromium to water (ETW)' flow that explicitly references Figure 7 and distinguishes it from other chromium water emissions if needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc to water' (ETW)",
+      "issue": "Zinc (ETW) emission to water is the main contributor to human non-carcinogenic toxicity in Figure 7, but the extracted tables only have a generic zinc-to-water flow from Table 2 without explicit ETW linkage.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Human non-carcinogenic toxicity pie chart 'Zinc (ETW) 87.70%'",
+      "suggested_fix": "Ensure a 'Zinc to water (ETW)' flow is present and tied to Figure 7 evidence, even if quantity is not reported."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lead to water' (ETW)",
+      "issue": "Lead (ETW) emission to water is listed in Figure 7 but not separately represented in the extracted tables (only generic lead-to-water from Table 2).",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Human non-carcinogenic toxicity pie chart legend 'Lead (ETW) 0.81%'",
+      "suggested_fix": "Add a 'Lead to water (ETW)' flow or annotate the existing lead-to-water flow to reference Figure 7 ETW contribution."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vanadium to water' (ETW)",
+      "issue": "Vanadium (ETW) emission to water is shown in Figure 7 freshwater ecotoxicity chart but not present as a flow in the extracted tables.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Freshwater ecotoxicity pie chart legend 'Vanadium (ETW) 8.87%'",
+      "suggested_fix": "Include a 'Vanadium to water (ETW)' flow with evidence from Figure 7."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nickel to water' (ETW)",
+      "issue": "Nickel (ETW) emission to water appears in Figure 7 but is not represented in the extracted inventory.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Freshwater ecotoxicity pie chart legend 'Nickel (ETW) 6.34%'",
+      "suggested_fix": "Add a 'Nickel to water (ETW)' flow with Figure 7 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper to water' (ETW)",
+      "issue": "Copper (ETW) emission to water is a major contributor to freshwater ecotoxicity in Figure 7, but the extracted tables only have a generic copper-to-water flow from Table 2 without explicit ETW linkage.",
+      "paper_locator": "Figure 7: Substance contributors to key categories | Freshwater ecotoxicity pie chart 'Copper (ETW) 21.20%'",
+      "suggested_fix": "Ensure a 'Copper to water (ETW)' flow is present and explicitly linked to Figure 7, even if the quantity is not specified."
+    }
+  ],
+  "notes": "Scoring rationale: \n- Groundedness=5: all extracted flows are clearly grounded in Table 2, Figure 1, Figure 5, Figure 7, or text; no fabricated concepts.\n- Coverage=3: roughly half of the 64 frozen-list flows are missing or only partially mapped (notably ore composition, products, several system-boundary and ET(A/W) substances), giving noticeable but not extreme gaps.\n- Consistency=5: all flows are correctly assigned to aggregated Product Stage A1–A3, matching the cradle-to-gate mining+beneficiation boundary; no cross-stage misclassification.\n- Accuracy=5: where quantities are provided, they match Table 2 exactly or are transparently calculated (tailings splits, ore loss, internal transport, living water share). Figure-based estimates are clearly labeled and consistent with the figures.\n- Traceability=5: each row includes precise table/figure references, row labels, and calculation descriptions, making verification straightforward.",
+  "metadata": {
+    "paper_name": "paper50",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper50/refined_tables.md",
+    "paper_md_path": "outputs/paper50/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 134629,
+    "response_length": 19514,
+    "images_count": 8,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper50/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 64
+  }
+}

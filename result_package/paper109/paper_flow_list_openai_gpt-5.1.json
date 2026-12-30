@@ -1,0 +1,448 @@
+{
+  "total_flows": 65,
+  "flows": [
+    {
+      "flow_name": "Land occupation",
+      "aliases": [
+        "Occupation"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Occupation\" under \"Resources and materials\" | Col: \"Unit\" and \"Amount\" | Snippet: \"Occupation 22.23 m²a\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Cobalt\" under \"Resources and materials\" | Col: \"Amount\" | Snippet: \"Cobalt 0.21 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Transport\" under \"Resources and materials\" | Col: \"Amount\" | Snippet: \"Transport 1530.66 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sulfuric acid\" under \"Resources and materials\" | Col: \"Amount\" | Snippet: \"Sulfuric acid 0.38 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium carbonate",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sodium carbonate\" | Col: \"Amount\" | Snippet: \"Sodium carbonate 0.86 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Limestone\" | Col: \"Amount\" | Snippet: \"Limestone 0.05 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Hydrochloric acid\" | Col: \"Amount\" | Snippet: \"Hydrochloric acid 1.19 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sodium hydroxide\" | Col: \"Amount\" | Snippet: \"Sodium hydroxide 0.40 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Ammonia\" | Col: \"Amount\" | Snippet: \"Ammonia 7.60 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium bicarbonate",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Ammonium bicarbonate\" | Col: \"Amount\" | Snippet: \"Ammonium bicarbonate 0.24 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Kerosene",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Kerosene\" | Col: \"Amount\" | Snippet: \"Kerosene 5.13 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Electricity\" | Col: \"Amount\" | Snippet: \"Electricity 11,524.50 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        " Natural gas"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \" Natural gas\" | Col: \"Amount\" | Snippet: \" Natural gas 71.11 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium oxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Calcium oxide\" | Col: \"Amount\" | Snippet: \"Calcium oxide 0.51 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Water\" under \"Resources and materials\" | Col: \"Amount\" | Snippet: \"Water 104.14 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Z-200",
+      "aliases": [
+        "Z-200 [(CH3)2CHOCSNHC2H5]"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Z-200 [(CH3)2CHOCSNHC2H5]\" | Col: \"Amount\" | Snippet: \"Z-200 [(CH3)2CHOCSNHC2H5] 2.57 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "O-ethyl potassium carbonodithioate",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"O-ethyl potassium carbonodithioate\" | Col: \"Amount\" | Snippet: \"O-ethyl potassium carbonodithioate 2.57 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carboxymethyl cellulose",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Carboxymethyl cellulose\" | Col: \"Amount\" | Snippet: \"Carboxymethyl cellulose 10.30 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydrosulfide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sodium hydrosulfide\" | Col: \"Amount\" | Snippet: \"Sodium hydrosulfide 7.35 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Oil\" | Col: \"Amount\" | Snippet: \"Oil 41.73 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Steel\" | Col: \"Amount\" | Snippet: \"Steel 0.84 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coal",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Coal\" | Col: \"Amount\" | Snippet: \"Coal 2.65 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Building",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Building\" | Col: \"Amount\" | Snippet: \"Building 1.32 m3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Butyl xanthate",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Butyl xanthate\" | Col: \"Amount\" | Snippet: \"Butyl xanthate 0.15 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Butylamine aerofloat",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Butylamine aerofloat\" | Col: \"Amount\" | Snippet: \"Butylamine aerofloat 8.75 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfite",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sodium sulfite\" | Col: \"Amount\" | Snippet: \"Sodium sulfite 110.91 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Sodium sulfide\" | Col: \"Amount\" | Snippet: \"Sodium sulfide 12.45 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxalic acid",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Oxalic acid\" | Col: \"Amount\" | Snippet: \"Oxalic acid 18.98 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper extractant N-902",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Copper extractant N-902\" | Col: \"Amount\" | Snippet: \"Copper extractant N-902 1.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "P204",
+      "aliases": [
+        "P204 (C16H3504P)"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"P204 (C16H3504P)\" | Col: \"Amount\" | Snippet: \"P204 (C16H3504P) 0.60 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "P507",
+      "aliases": [
+        "P507 (C16H3503P)"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"P507 (C16H3503P)\" | Col: \"Amount\" | Snippet: \"P507 (C16H3503P) 1.20 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater to treatment",
+      "aliases": [
+        "Wastewater treatment"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row group: \"Waste to treatment\" / \"Wastewater treatment\" | Col: \"Amount\" | Snippet: \"Wastewater treatment 14.94 ton\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste to sanitary landfill",
+      "aliases": [
+        "Solid waste sanitary landfill"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Row: \"Solid waste sanitary landfill\" | Col: \"Amount\" | Snippet: \"Solid waste sanitary landfill 4.39 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Industrial hazardous waste to incineration",
+      "aliases": [
+        "Industrial hazardous waste incineration"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Industrial hazardous waste incineration\" | Snippet: \"Industrial hazardous waste incineration 1.06 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Suspended solids",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Suspended solids\" | Snippet: \"Suspended solids 42.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Chemical oxygen demand\" | Snippet: \"Chemical oxygen demand 73.30 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Petroleum oil",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Petroleum oil\" | Snippet: \"Petroleum oil 4.13 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel (emission to water)",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Nickel\" | Snippet: \"Nickel 1.33 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic (emission to water)",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Arsenic\" | Snippet: \"Arsenic 9.58 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury (emission to water)",
+      "aliases": [
+        "Mercury"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Mercury\" | Snippet: \"Mercury 0.29 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt (emission to water)",
+      "aliases": [
+        "Cobalt"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Cobalt\" | Snippet: \"Cobalt 0.38 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper (emission to water)",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Copper\" | Snippet: \"Copper 0.07 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese (emission to water)",
+      "aliases": [
+        "Manganese"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Manganese\" | Snippet: \"Manganese 4.52 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc (emission to water)",
+      "aliases": [
+        "Zinc"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Zinc\" | Snippet: \"Zinc 0.06 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfide (emission to water)",
+      "aliases": [
+        "Sulfide"
+      ],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to water\" | Row: \"Sulfide\" | Snippet: \"Sulfide 0.01 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Carbon dioxide\" | Snippet: \"Carbon dioxide 71.66 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulates",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Particulates\" | Snippet: \"Particulates 0.66 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Sulfur dioxide\" | Snippet: \"Sulfur dioxide 0.49 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Nitrogen oxides\" | Snippet: \"Nitrogen oxides 39.39 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen chloride",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Hydrogen chloride\" | Snippet: \"Hydrogen chloride 1.67 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen sulfide",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of cobalt sulfate production in China. Values are presented per functional unit | Section: \"Emissions to air\" | Row: \"Hydrogen sulfide\" | Snippet: \"Hydrogen sulfide 5.42 mg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid (emission to air)",
+      "aliases": [
+        "Sulfuric acid"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to air\" | Row: \"Sulfuric acid\" | Snippet: \"Sulfuric acid 2.72 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper (emission to soil)",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to soil\" | Row: \"Copper\" | Snippet: \"Copper 108.84 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc (emission to soil)",
+      "aliases": [
+        "Zinc"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to soil\" | Row: \"Zinc\" | Snippet: \"Zinc 416.71 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium (emission to soil)",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to soil\" | Row: \"Cadmium\" | Snippet: \"Cadmium 27.99 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium (emission to soil)",
+      "aliases": [
+        "Chromium"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to soil\" | Row: \"Chromium\" | Snippet: \"Chromium 46.65 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel (emission to soil)",
+      "aliases": [
+        "Nickel"
+      ],
+      "locator": "Table 1 (continued) | Section: \"Emissions to soil\" | Row: \"Nickel\" | Snippet: \"Nickel 108.84 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt sulfate",
+      "aliases": [],
+      "locator": "Section 2.1 Functional unit | Snippet: \"the functional unit of this study is one ton of cobalt sulfate\" | Extra anchor: \"Values are presented per functional unit\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cobalt concentrate",
+      "aliases": [],
+      "locator": "Section 2.2 System boundary | Snippet: \"After cobalt ore was concentrated through the beneficiation process, the concentrate can reach a cobalt content level\" | Extra anchor: \"cobalt concentrate\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cobalt chloride",
+      "aliases": [],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: product box at bottom right of \"Evaporative crystallization\" | Snippet: \"Cobalt chloride\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt oxalate",
+      "aliases": [],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: product box connected to \"Precipitation\" | Snippet: \"Cobalt oxalate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt carbonate",
+      "aliases": [],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: central product box under \"Precipitation\" | Snippet: \"Cobalt carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt oxide",
+      "aliases": [
+        "Cobaltosic oxide"
+      ],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: product box to right of \"Precipitation\" | Snippet: \"Cobaltosic oxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Zinc sulfide",
+      "aliases": [],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: product box from \"Back-extraction & Precipitation\" | Snippet: \"Zinc sulfide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Manganous carbonate",
+      "aliases": [],
+      "locator": "Figure 4: Water and mass balance analysis | Anchor: product box from \"Back-extraction & Precipitation\" | Snippet: \"Manganous carbonate\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper109/paper.md",
+    "generated_at": "2026-03-07T01:46:38.739058",
+    "cache_path": "outputs/paper109/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

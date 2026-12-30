@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "Paper_flow_list is null, so Coverage is evaluated as fully satisfied by definition. All extracted flows are directly supported by Tables 1–4 or Section 3.1/3.2 text or Figure 1; names and quantities match exactly, units are correct, and stage assignments follow the stated cradle-to-gate scope and the Universal LCA Taxonomy. Evidence fields consistently give precise table/row/column references or clear text/figure locators, so no specific issues were found to document in the critique list.",
+  "metadata": {
+    "paper_name": "paper79",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper79/refined_tables.md",
+    "paper_md_path": "outputs/paper79/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 166699,
+    "response_length": 624,
+    "images_count": 9,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": null,
+    "paper_flow_list_model": null,
+    "paper_flow_list_count": 0
+  }
+}

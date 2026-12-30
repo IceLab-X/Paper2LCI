@@ -1,0 +1,585 @@
+{
+  "total_flows": 68,
+  "flows": [
+    {
+      "flow_name": "LiFePO4",
+      "aliases": [
+        "LiFePO4"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'LiFePO4' | Snippet: 'LiFePO4 ... Mass% 35'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Graphite",
+      "aliases": [
+        "Graphite"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'Graphite' | Snippet: 'Graphite ... Mass% 17'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper foil",
+      "aliases": [
+        "Copper foil"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'Copper foil' | Snippet: 'Copper foil ... Mass% 10.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum foil",
+      "aliases": [
+        "Aluminum foil"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'Aluminum foil' | Snippet: 'Aluminum foil ... Mass% 5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum film",
+      "aliases": [
+        "Aluminum film"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'Aluminum film' | Snippet: 'Aluminum film ... Mass% 3.5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Separator",
+      "aliases": [
+        "Separator"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (first occurrence) | Col: 'Separator' | Snippet: 'Separator ... Mass% 5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dimethyl carbonate",
+      "aliases": [
+        "DMC (dimethyl carbonate)",
+        "DMC"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'DMC (dimethyl carbonate)' | Snippet: 'DMC (dimethyl carbonate) ... Mass% 6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethyl methyl carbonate",
+      "aliases": [
+        "EMC (ethyl methyl carbonate)",
+        "EMC"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'EMC (ethyl methyl carbonate)' | Snippet: 'EMC (ethyl methyl carbonate) ... Mass% 5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene carbonate",
+      "aliases": [
+        "EC (ethylene carbonate)",
+        "EC"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'EC (ethylene carbonate)' | Snippet: 'EC (ethylene carbonate) ... Mass% 6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium hexafluorophosphate",
+      "aliases": [
+        "LiPF6"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'LiPF6' | Snippet: 'LiPF6 ... Mass% 4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [
+        "carbon black"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'carbon black' | Snippet: 'carbon black ... Mass% 2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylidene difluoride",
+      "aliases": [
+        "PVDF"
+      ],
+      "locator": "Table 2. The bill of materials of a LiFePO4 cell | Row: 'Materials' (second occurrence) | Col: 'PVDF' | Snippet: 'PVDF ... Mass% 1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh)",
+        "electricity power",
+        "electricity consumption"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Electricity (kWh)' | Col: 'Electricity (kWh)' | Snippet: 'Electricity (kWh) ... 230'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium oxide",
+      "aliases": [
+        "CaO",
+        "Calcium oxide"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'CaO (kg)' | Col: 'CaO (kg)' | Snippet: 'CaO (kg) ... 6.22'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen gas",
+      "aliases": [
+        "Nitrogen Gas (L)",
+        "nitrogen gas",
+        "Nitrogen"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Nitrogen Gas (L)' | Col: 'Nitrogen Gas (L)' | Snippet: 'Nitrogen Gas (L) ... 180.55'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron",
+        "Fe",
+        "steel/iron"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Iron' | Col: 'Iron' | Snippet: 'Iron ... 26.4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "Aluminum",
+        "Aluminium"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Aluminum' | Col: 'Aluminum' | Snippet: 'Aluminum ... 12.53'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper",
+        "Cu"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Copper' | Col: 'Copper' | Snippet: 'Copper ... 10.59'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed wiring board",
+      "aliases": [
+        "PWB",
+        "printed wire board"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'PWB' | Col: 'PWB' | Snippet: 'PWB ... 0.71'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastics",
+      "aliases": [
+        "Plastics",
+        "plastics"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Plastics' | Col: 'Plastics' | Snippet: 'Plastics ... 26.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dimethyl carbonate emissions to air",
+      "aliases": [
+        "DMC",
+        "DMC emissions to air"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'DMC' | Col: 'DMC' | Snippet: 'DMC ... 5.52'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethyl methyl carbonate emissions to air",
+      "aliases": [
+        "EMC",
+        "EMC emissions to air"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'EMC' | Col: 'EMC' | Snippet: 'EMC ... 4.6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene carbonate emissions to air",
+      "aliases": [
+        "EC",
+        "EC emissions to air"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'EC' | Col: 'EC' | Snippet: 'EC ... 5.52'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium phosphate",
+      "aliases": [
+        "Ca3(PO4)2",
+        "Calcium phosphate"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Ca3(PO4)2' | Col: 'Ca3(PO4)2' | Snippet: 'Ca3(PO4)2 ... 3.78'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium fluoride",
+      "aliases": [
+        "CaF2",
+        "Calcium fluoride"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'CaF2' | Col: 'CaF2' | Snippet: 'CaF2 ... 5.81'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid waste from pyrolysis",
+      "aliases": [
+        "Solid Waste",
+        "pyrolysis solid residue"
+      ],
+      "locator": "Table 3. The foreground data during the LiFePO4 (LFP) battery disposal | Row: 'Solid Waste' | Col: 'Solid Waste' | Snippet: 'Solid Waste ... 51.3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermal power electricity",
+      "aliases": [
+        "Thermal power",
+        "Electricity by coal"
+      ],
+      "locator": "Table 4. The electricity mix in China 2017 | Row: 'Thermal power' | Col: 'Quantity (Twh)' | Snippet: 'Thermal power ... 45,558'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydropower electricity",
+      "aliases": [
+        "Hydropower"
+      ],
+      "locator": "Table 4. The electricity mix in China 2017 | Row: 'Hydropower' | Col: 'Quantity (Twh)' | Snippet: 'Hydropower ... 11,931'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wind power electricity",
+      "aliases": [
+        "Wind power"
+      ],
+      "locator": "Table 4. The electricity mix in China 2017 | Row: 'Wind power' | Col: 'Quantity (Twh)' | Snippet: 'Wind power ... 3034'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nuclear power electricity",
+      "aliases": [
+        "Nuclear power"
+      ],
+      "locator": "Table 4. The electricity mix in China 2017 | Row: 'Nuclear power' | Col: 'Quantity (Twh)' | Snippet: 'Nuclear power ... 2481'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solar power electricity",
+      "aliases": [
+        "Solar Power"
+      ],
+      "locator": "Table 4. The electricity mix in China 2017 | Row: 'Solar Power' | Col: 'Quantity (Twh)' | Snippet: 'Solar Power ... 1166'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Brown coal",
+      "aliases": [
+        "Coal, brown"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Coal, brown' | Col: 'Total' | Snippet: 'Coal, brown ... Total 9.60 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hard coal",
+      "aliases": [
+        "Coal, hard",
+        "hard coal"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Coal, hard' | Col: 'Total' | Snippet: 'Coal, hard ... Total 184.54 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [
+        "Oil, crude"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Oil, crude' | Col: 'Total' | Snippet: 'Oil, crude ... Total 11.24 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Natural gas' | Col: 'Total' | Snippet: 'Natural gas ... Total 12.87 m3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Oxygen"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Oxygen' | Col: 'Total' | Snippet: 'Oxygen ... Total 75.48 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen",
+      "aliases": [
+        "Nitrogen"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Nitrogen' | Col: 'Total' | Snippet: 'Nitrogen ... Total 0.49 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel",
+      "aliases": [
+        "Gravel"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Gravel' | Col: 'Total' | Snippet: 'Gravel ... Total 38.70 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcite",
+      "aliases": [
+        "Calcite"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Calcite' | Col: 'Total' | Snippet: 'Calcite ... Total 8.38 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Clay",
+      "aliases": [
+        "Clay"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Clay' | Col: 'Total' | Snippet: 'Clay ... Total 1.25 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy from others",
+      "aliases": [
+        "Energy from others1"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Energy from others1' | Col: 'Total' | Snippet: 'Energy from others1 ... Total 227.07 MJ'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Carbon dioxide' | Col: 'Total' | Snippet: 'Carbon dioxide ... Total 534.57 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Carbon monoxide"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Carbon monoxide' | Col: 'Total' | Snippet: 'Carbon monoxide ... Total 2.32 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste heat to air",
+      "aliases": [
+        "Heat, waste"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Heat, waste' (under 'Emissions to air') | Col: 'Total' | Snippet: 'Heat, waste ... Total 711.66 MJ'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "Methane"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Methane' | Col: 'Total' | Snippet: 'Methane ... Total 1.69 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen oxides"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Nitrogen oxides' | Col: 'Total' | Snippet: 'Nitrogen oxides ... Total 2.44 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Noble gas, radioactive",
+      "aliases": [
+        "Noble gas, radioactive"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Noble gas, radioactive' | Col: 'Total' | Snippet: 'Noble gas, radioactive ... Total 843.72 kBq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PM2.5",
+      "aliases": [
+        "PM2.5"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'PM2.5' | Col: 'Total' | Snippet: 'PM2.5 ... Total 0.23 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PM10",
+      "aliases": [
+        "PM10"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'PM10' | Col: 'Total' | Snippet: 'PM10 ... Total 0.15 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "Sulfur dioxide"
+      ],
+      "locator": "Table 5. The total life cycle inventory (LCI) during the disposal of a spent LiFePO4 vehicle battery | Row: 'Sulfur dioxide' | Col: 'Total' | Snippet: 'Sulfur dioxide ... Total 2.46 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dimethyl carbonate emissions",
+      "aliases": [
+        "DMC"
+      ],
+      "locator": "Table 5. Cont. | Row: 'DMC' | Col: 'Total' | Snippet: 'DMC ... Total 5.52 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethyl methyl carbonate emissions",
+      "aliases": [
+        "EMC"
+      ],
+      "locator": "Table 5. Cont. | Row: 'EMC' | Col: 'Total' | Snippet: 'EMC ... Total 4.60 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethylene carbonate emissions",
+      "aliases": [
+        "EC"
+      ],
+      "locator": "Table 5. Cont. | Row: 'EC' | Col: 'Total' | Snippet: 'EC ... Total 5.52 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biological oxygen demand",
+      "aliases": [
+        "BOD5, Biological Oxygen Demand",
+        "BOD5"
+      ],
+      "locator": "Table 5. Cont. | Row: 'BOD5, Biological Oxygen Demand' | Col: 'Total' | Snippet: 'BOD5, Biological Oxygen Demand ... Total 1.37 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD, Chemical Oxygen Demand",
+        "COD"
+      ],
+      "locator": "Table 5. Cont. | Row: 'COD, Chemical Oxygen Demand' | Col: 'Total' | Snippet: 'COD, Chemical Oxygen Demand ... Total 5.74 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dissolved organic carbon",
+      "aliases": [
+        "DOC, Dissolved Organic Carbon",
+        "DOC"
+      ],
+      "locator": "Table 5. Cont. | Row: 'DOC, Dissolved Organic Carbon' | Col: 'Total' | Snippet: 'DOC, Dissolved Organic Carbon ... Total 4.11 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total organic carbon",
+      "aliases": [
+        "TOC, Total Organic Carbon",
+        "TOC"
+      ],
+      "locator": "Table 5. Cont. | Row: 'TOC, Total Organic Carbon' | Col: 'Total' | Snippet: 'TOC, Total Organic Carbon ... Total 4.11 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chloride",
+      "aliases": [
+        "Chloride"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Chloride' | Col: 'Total' | Snippet: 'Chloride ... Total 3.59 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste heat to water",
+      "aliases": [
+        "Heat, waste"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Heat, waste' (under 'Emissions to water') | Col: 'Total' | Snippet: 'Heat, waste ... Total 163.64 MJ'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen-3",
+      "aliases": [
+        "Hydrogen-3"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Hydrogen-3' | Col: 'Total' | Snippet: 'Hydrogen-3 ... Total 104.30 kBq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium",
+      "aliases": [
+        "Magnesium"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Magnesium' | Col: 'Total' | Snippet: 'Magnesium ... Total 1.56 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfate",
+      "aliases": [
+        "Sulfate"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Sulfate' | Col: 'Total' | Snippet: 'Sulfate ... Total 11.37 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Cadmium' | Col: 'Total' | Snippet: 'Cadmium ... Total 3.49 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium",
+      "aliases": [
+        "Sodium"
+      ],
+      "locator": "Table 5. Cont. | Row: 'Sodium' | Col: 'Total' | Snippet: 'Sodium ... Total 3.82 kg'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [
+        "HF gas",
+        "HF"
+      ],
+      "locator": "Section 2.3.1 The Pyrolysis of Cell Scraps | Snippet: 'decomposition of the blender polyvinylidene difluoride (PVDF) can release HF gas' | Extra anchor: 'releases 0.543 kg HF gas for one battery pack'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phosphorus oxyfluoride",
+      "aliases": [
+        "POF3",
+        "POF_3"
+      ],
+      "locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'emission gases (HF,POF3, and PF5) were neutralized by limewater' | Extra anchor: 'Equations (1)-(5)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phosphorus pentafluoride",
+      "aliases": [
+        "PF5",
+        "PF_5"
+      ],
+      "locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'emission gases (HF,POF3, and PF5) were neutralized by limewater' | Extra anchor: 'LiPF6 → LiF + PF5'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lithium fluoride",
+      "aliases": [
+        "LiF"
+      ],
+      "locator": "Section 2.1 Materials, the Total Disposal, and Inventory Program | Snippet: 'LiPF6 → LiF + PF5' | Extra anchor: 'LiF will be included in the solid residue'",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper20/paper.md",
+    "generated_at": "2026-02-07T22:09:58.127151",
+    "cache_path": "outputs/paper20/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

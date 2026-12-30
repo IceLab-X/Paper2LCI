@@ -1,0 +1,8 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | MODIFY | Sulfur oxides (SOx) (from containerboard production) | Product Stage ; Flow Name=Sulfur oxides (SOx) (from containerboard production) ; Module=A3 ; snippet=1.15E-3 | SET=FLOW NAME=Sulfur oxides (Sox) (from containerboard production) | Table 1, row "Sulfur oxides (Sox)", column "Quantity", value "1.15 × 10-3". The source table uses "(Sox)". |
+| CR-002 | MODIFY | Total reduced sulfur (TRS), as H2S | Product Stage ; Flow Name=Total reduced sulfur (TRS), as H2S ; Module=A3 ; snippet=7.71E-5 | SET=FLOW NAME=Total reduced sulfur (TRS), as HS | Table 1, row "Total reduced sulfur (TRS),as HS", column "Quantity", value "7.71 × 10-5". The source table uses "as HS". |
+| CR-003 | MODIFY | Pulp to paper mill | Product Stage ; Flow Name=Pulp to paper mill ; Module=A1 ; snippet=0.005 | SET=FLOW NAME=Pulp | Table 10, row "Pulp to paper mill (0.005 kg)" identifies a material being transported. The name "Pulp to paper mill" describes the transport leg, not the material itself. The material is "Pulp". The associated transport services are listed as separate flows. |
+| CR-004 | MODIFY | Sulfur oxides (SOx) (from corrugated box production) | Product Stage ; Flow Name=Sulfur oxides (SOx) (from corrugated box production) ; Module=A3 ; snippet=1.03E-6 | SET=FLOW NAME=Sulfur oxides (Sox) (from corrugated box production) | Table 2 Cont., row "Sulfur oxides (Sox)", column "Quantity", value "1.03 × 10-6". The source table uses "(Sox)". |

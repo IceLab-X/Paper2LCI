@@ -1,0 +1,14 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Separator | Figure 3: Primary energy consumption of (a) a CR2032 ASSLIB with LATP ISE and (b)a CR2032 LIB with $\mathrm { L i P F } _ { 6 }$ EC/DMC-based liquid electrolyte, legend item: "Separator" | A1-A3 | 4.00E-03 | g | Table 1, rows under "Separator", column "Quantity (g)". Sum of values: 2.67E-03 g (PP) + 1.33E-03 g (PE) = 4.00E-03 g. |
+| PP | Table 1, row "Separator", column "Materials", cell text: "PP" | A1-A3 | 2.67E-03 | g | Table 1, row "Separator", column "Quantity (g)", cell text: "2.67E-03" |
+| PE | Table 1, row 9 (under "Separator"), column "Materials", cell text: "PE" | A1-A3 | 1.33E-03 | g | Table 1, row 9 (under "Separator"), column "Quantity (g)", cell text: "1.33E-03" |
+| LiPF6 EC/DMC-based liquid electrolyte | Table 1, row "LiPF6 EC/DMC-based liquid electrolyte" | A1-A3 | 0.1347 | g | Table 1, rows under "LiPF6 EC/DMC-based liquid electrolyte", column "Quantity (g)". Sum of values: 1.52E-02 g (LiPF6) + 6.60E-02 g (EC) + 5.35E-02 g (DMC) = 0.1347 g. |
+| LiPF6 | Table 1, row "LiPF6 EC/DMC-based liquid electrolyte", column "Materials", cell text: "LiPF6" | A1-A3 | 1.52E-02 | g | Table 1, row "LiPF6 EC/DMC-based liquid electrolyte", column "Quantity (g)", cell text: "1.52E-02" |
+| Ethylene carbonate (EC) | Table 1, row 18 (under "LiPF6 EC/DMC-based liquid electrolyte"), column "Materials", cell text: "Ethylene carbonate (EC)" | A1-A3 | 6.60E-02 | g | Table 1, row 18 (under "LiPF6 EC/DMC-based liquid electrolyte"), column "Quantity (g)", cell text: "6.60E-02" |
+| Dimethyl carbonate (DMC) | Table 1, row 19 (under "LiPF6 EC/DMC-based liquid electrolyte"), column "Materials", cell text: "Dimethyl carbonate (DMC)" | A1-A3 | 5.35E-02 | g | Table 1, row 19 (under "LiPF6 EC/DMC-based liquid electrolyte"), column "Quantity (g)", cell text: "5.35E-02" |
+| Ar | Section 2.3.1, paragraph 1: "coin cells were assembled under Ar-filled glove box." | A3 | | | not reported |
+| Electricity (ball milling and sintering for tape casting) | Section 3.2, paragraph 3: "To prepare 1 kg of LATP thin-film electrolyte by tape casting method, additional 352 MJ of electricity is required for ball milling and sintering..." | A3 | 352 | MJ/kg LATP | Section 3.2, paragraph 3: "additional 352 MJ of electricity is required for ball milling and sintering" per "1 kg of LATP thin-film electrolyte". |
+| Organic materials (for tape casting) | Section 3.2, paragraph 3: "...and extra organic materials are needed to obtain LATP thin-film from LATP powder." | A3 | | | not reported |

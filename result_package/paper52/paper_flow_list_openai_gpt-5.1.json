@@ -1,0 +1,406 @@
+{
+  "total_flows": 46,
+  "flows": [
+    {
+      "flow_name": "Green hardboard",
+      "aliases": [
+        "green HB",
+        "finished green hardboard",
+        "green hardboards"
+      ],
+      "locator": "Heading: \"2.2. Functional unit\" | Snippet: \"1 m^3 of finished green hardboard\" | Extra anchor: \"board density is approximately 900 kg m^-3\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Conventional hardboard",
+      "aliases": [
+        "conventional HB",
+        "conventional hardboard"
+      ],
+      "locator": "Heading: \"2.3. Description of the system under study\" | Snippet: \"Conventional hardboards (HB) are composite panel products\" | Extra anchor: \"small dose of phenolic binder\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood chips",
+      "aliases": [
+        "green wood chips",
+        "softwood chips",
+        "wood chips production"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"Clean chips and additional raw material from the plant\" | Extra anchor: \"A fraction of the wood material is burnt in biomass boilers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Norway spruce wood",
+      "aliases": [
+        "Norway spruce (Picea abies)"
+      ],
+      "locator": "Heading: \"2.3.2. Subsystem of board forming\" | Snippet: \"green wood chips obtained from Norway spruce (Picea abies)\" | Extra anchor: \"European beech (Fagus sylvatica)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "European beech wood",
+      "aliases": [
+        "European beech (Fagus sylvatica)"
+      ],
+      "locator": "Heading: \"2.3.2. Subsystem of board forming\" | Snippet: \"and European beech (Fagus sylvatica)\" | Extra anchor: \"green wood chips obtained from Norway spruce\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sanding dust",
+      "aliases": [
+        "sanding dust, sawdust or trimmings"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"sanding dust, sawdust, trimmings, rejected hardboard etc.\" | Extra anchor: \"additional raw material from the plant\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sawdust",
+      "aliases": [
+        "sawdust"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"sanding dust, sawdust, trimmings, rejected hardboard etc.\" | Extra anchor: \"additional raw material from the plant\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Trimmings",
+      "aliases": [
+        "trimmings",
+        "trimming residues"
+      ],
+      "locator": "Heading: \"2.3.3. Subsystem of board finishing\" | Snippet: \"Trimming residues are recycled back to board production\" | Extra anchor: \"or used for on-site energy production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Rejected hardboard",
+      "aliases": [
+        "rejected hardboard",
+        "rejected HBs"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"trimmings, rejected hardboard etc.\" | Extra anchor: \"additional raw material from the plant\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Laccase",
+      "aliases": [
+        "laccase containing solution",
+        "enzyme",
+        "phenol-oxidizing enzyme"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"immersing the fibers in the aqueous laccase containing solution\" | Extra anchor: \"10.5 kg of laccase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lignin based phenolic material",
+      "aliases": [
+        "lignin based phenolic component",
+        "lignin based phenolic material production",
+        "lignin based material"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"40 kg of lignin based phenolic material are used in the green HB production process\" | Extra anchor: \"instead of 34 kg of PF\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phenol-formaldehyde resin",
+      "aliases": [
+        "PF resin",
+        "phenol-formaldehyde (PF) resin",
+        "PF"
+      ],
+      "locator": "Heading: \"2.3.1. Subsystem of fibers preparation\" | Snippet: \"instead of 34 kg of PF used in the conventional process\" | Extra anchor: \"dose of the green bonding agent\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Paraffin emulsion",
+      "aliases": [
+        "paraffin emulsion",
+        "paraffin"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"Laccase, paraffin emulsion and other chemicals were part of the Fibers Preparation subsystem\" | Extra anchor: \"their transport by truck from wholesaler\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Other chemicals",
+      "aliases": [
+        "other chemicals",
+        "remaining chemicals"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"paraffin emulsion and other chemicals were part of the Fibers Preparation subsystem\" | Extra anchor: \"their transport by truck\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity from grid",
+        "electricity production",
+        "Austrian electricity generation"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"Austrian electricity generation was taken into account with the following profile\" | Extra anchor: \"79.7% from hydroelectric plants\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Thermal energy",
+      "aliases": [
+        "thermal energy requirements",
+        "on-site thermal energy production",
+        "steam, hot oil and hot gas"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass\" | Extra anchor: \"Wood waste from wood-based mills is used as fuel\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood waste",
+      "aliases": [
+        "wood waste from wood-based mills",
+        "external biomass"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"Wood waste from wood-based mills is used as fuel\" | Extra anchor: \"its transport to plant gate (100 km) was included\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Forest waste",
+      "aliases": [
+        "forest waste"
+      ],
+      "locator": "Heading: \"2.5. Allocation procedure\" | Snippet: \"Forest waste was taken into account to complete the energy balance of the biomass plant\" | Extra anchor: \"only their transport and later processing were computed\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Roundwood",
+      "aliases": [
+        "roundwood",
+        "roundwood production"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"from softwood plantation to roundwood chipping and delivery to fiberboard plant\" | Extra anchor: \"transport of roundwood to sawmill (100 km by truck)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Seedlings",
+      "aliases": [
+        "Seedling production"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"Seedling production was excluded due to lack of data\" | Extra anchor: \"transport of workers, machinery and materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fertilizers",
+      "aliases": [
+        "fertilizers"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"materials (fertilizers, pesticides and fuels) to and from forest plantations were also included\" | Extra anchor: \"transport of workers, machinery and materials\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "pesticides"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"materials (fertilizers, pesticides and fuels) to and from forest plantations were also included\" | Extra anchor: \"Softwood chips production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fuels for forest operations",
+      "aliases": [
+        "fuels",
+        "diesel requirement in wood chipping stage"
+      ],
+      "locator": "Heading: \"3.1. Global warming potential\" | Snippet: \"followed by the diesel requirement in wood chipping stage (17%)\" | Extra anchor: \"Fossil fuel consumption (mainly natural gas and hard coal)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydroelectricity",
+      "aliases": [
+        "hydroelectric plants"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"79.7% from hydroelectric plants\" | Extra anchor: \"Austrian electricity generation was taken into account\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hard coal",
+      "aliases": [
+        "hard coal"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"20.2% from fossil fuels, mainly hard coal and lignite\" | Extra anchor: \"Austrian electricity generation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lignite",
+      "aliases": [
+        "lignite"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"mainly hard coal and lignite\" | Extra anchor: \"20.2% from fossil fuels\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport by 20-28 t truck",
+      "aliases": [
+        "Transport 20-28 t truck"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Transport 20-28 t truck\" | Col: \"0.77 t km\" | Snippet: \"Transport 20-28 t truck 0.77 t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport by 16 t truck",
+      "aliases": [
+        "16 t truck"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"16 t truck\" | Col: \"0.07 t km\" | Snippet: \"16 t truck 0.07 t km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport by truck",
+      "aliases": [
+        "transport by truck from wholesaler to plant gate",
+        "delivery by truck"
+      ],
+      "locator": "Heading: \"2.3.4.Ancillary activities\" | Snippet: \"their transport by truck from wholesaler to plant gate (roughly 300 km) was included\" | Extra anchor: \"Laccase, paraffin emulsion and other chemicals\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biomass green logs",
+      "aliases": [
+        "Biomass Green logs (50% moisture)"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Biomass Green logs (50% moisture)\" | Col: \"0.26 m^2\" | Snippet: \"Biomass Green logs (50% moisture) 0.26\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity from grid",
+      "aliases": [
+        "Electricity from grid Steam from biomass"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Electricity from grid\" | Col: \"40.2 kWh\" | Snippet: \"Electricity from grid 40.2 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam from biomass",
+      "aliases": [
+        "Steam from biomassa"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Steam from biomassa\" | Col: \"208.4 kWh\" | Snippet: \"Steam from biomassa 208.4 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [
+        "Hydrogen Peroxide"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Hydrogen Peroxide\" | Col: \"\" | Snippet: \"Chemicals Hydrogen Peroxide\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "Sodium hydroxide"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Sodium hydroxide\" | Col: \"2.7 kg\" | Snippet: \"Sodium hydroxide 2.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfurous acid",
+      "aliases": [
+        "Sulfurous acid"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Sulfurous acid\" | Col: \"4.5 kg\" | Snippet: \"Sulfurous acid 4.5kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chelant",
+      "aliases": [
+        "Chelant"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Chelant\" | Col: \"0.14 kg\" | Snippet: \"Chelant 0.14 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignosulfonate",
+      "aliases": [
+        "Lignosulfonate"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Lignosulfonate\" | Col: \"1 kg\" | Snippet: \"Lignosulfonate 1kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "Ethanol"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Ethanol\" | Col: \"2.5 kg\" | Snippet: \"Ethanol 2.5kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dissolving pulp",
+      "aliases": [
+        "Dissolving pulp"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"Dissolving pulp\" | Col: \"42.0 kg\" | Snippet: \"Dissolving pulp 42.0kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogenic carbon dioxide",
+      "aliases": [
+        "CO2 biogenic"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"CO2 biogenic\" | Col: \"0.11 kg\" | Snippet: \"CO2 biogenic 0.11kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fossil carbon dioxide",
+      "aliases": [
+        "CO2 fossil"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"CO2 fossil\" | Col: \"4.2 kg\" | Snippet: \"CO2 fossil 4.2 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chemical oxygen demand",
+      "aliases": [
+        "COD"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"COD\" | Col: \"1.8 kg\" | Snippet: \"COD 1.8 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biochemical oxygen demand, 5 days",
+      "aliases": [
+        "BOD5"
+      ],
+      "locator": "Table 2 Global inventory data per 1 kg of lignin based phenolic material | Row: \"BOD5\" | Col: \"0.40 kg\" | Snippet: \"BOD5 0.40kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx emissions",
+        "NOx"
+      ],
+      "locator": "Heading: \"3.3.Acidification potential\" | Snippet: \"due to the emissions of NOx and SO2 from the biomass boilers\" | Extra anchor: \"Airborne NOx emissions showed the greatest contribution to EP\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2 emissions",
+        "SO2"
+      ],
+      "locator": "Heading: \"3.2.Photochemical oxidants formation potential\" | Snippet: \"The PO of the system studied was mainly caused by SO2 and CO emissions\" | Extra anchor: \"due to the emissions of NOx and SO2 from the biomass boilers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium",
+      "aliases": [
+        "NH4+ emissions",
+        "NH4+"
+      ],
+      "locator": "Heading: \"3.4. Eutrophication potential\" | Snippet: \"followed by those of NH4+ and COD (~3%)\" | Extra anchor: \"Airborne NOx emissions showed the greatest contribution to EP\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper52/paper.md",
+    "generated_at": "2026-03-07T00:43:25.658343",
+    "cache_path": "outputs/paper52/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

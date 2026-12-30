@@ -1,0 +1,139 @@
+{
+  "total_flows": 19,
+  "flows": [
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Energy Electricity",
+        "Electricity grid mix"
+      ],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Energy Electricity\" | Col: \"Unit\" / \"Ferronickel 1 kg FeNi\" | Snippet: \"Energy Electricity\" with unit \"kWh/kg\" and value \"11.53\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Energy resources",
+      "aliases": [
+        "Energy resources (includes diesel, gasoline,heavy fuel oil,light fuel oil and kerosene products)"
+      ],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Energy resources (includes diesel, gasoline,heavy fuel oil,light fuel oil and kerosene products)\" | Cols: numeric entries 5.25 and 39.74 | Snippet: \"includes diesel, gasoline,heavy fuel oil,light fuel oil and kerosene products\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude oil",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Crude oil\" | Col: \"Unit\" = \"kg/kg\" | Snippet: values \"0.87\", \"1.50\", \"5.18\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hard coal",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Hard coal\" | Col: \"Unit\" = \"kg/kg\" | Snippet: values \"0.43\", \"0.52\", \"1.79\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Natural gas\" | Col: \"Unit\" = \"kg/kg\" | Snippet: values \"1.29\", \"0.51\", \"1.77\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Class 1 nickel",
+      "aliases": [
+        "Class 1 nickel metal",
+        "Class 1 nickel metal, containing 59 % nickel"
+      ],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row group: \"Products Class 1 nickel\" and row where values \"1.00 0.00\" appear | Snippet: \"Products Class 1 nickel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ferronickel",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Ferronickel\" | Col: value string \"1.00 0.00\" / \"0.00 1.00\" | Snippet: \"Ferronickel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Inorganic emissions to air\" | Row: \"Carbon dioxide\" | Snippet: unit \"kg/kg\" and values \"7.19\", \"8.63\", \"29.75\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Inorganic emissions to air\" | Row: \"Carbon monoxide\" | Snippet: values \"0.0086\", \"0.0079\", \"0.027\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Inorganic emissions to air\" | Row: \"Nitrogen oxides\" | Snippet: values \"0.019\", \"0.021\", \"0.072\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphur dioxide",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Inorganic emissions to air\" | Row: \"Sulphur dioxide\" | Snippet: values \"1.20\", \"0.027\", \"0.094\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Volatile organic compounds",
+      "aliases": [
+        "VOC",
+        "Volatile organic compounds (VOC)"
+      ],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Organic emissions to air\" | Row: \"Volatile organic compounds\" | Snippet: values \"0.0025\", \"0.0025\", \"0.0088\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Section: \"Organic emissions to air\" | Row: \"Methane\" | Snippet: values \"0.013\", \"0.010\", \"0.033\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particles to air",
+      "aliases": [
+        "Particles"
+      ],
+      "locator": "Table 2 Cradle-to-gate LCI results for 1 kg nickel in class 1 nickel and 1 kg nickel in ferronickel | Row: \"Particles to air\" | Snippet: unit \"kg/kg\" and values \"0.015\", \"0.0046\", \"0.016\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphuric acid",
+      "aliases": [],
+      "locator": "Heading: \"2.4 Treatment of by-products\" and \"3.2.1 PED for the production of class 1 nickel\" | Snippet: \"The pyro-sulphidic route produces sulphuric acid as a by-product\" and \"Sulphuric acid, sodium hydroxide and ammonia use make up the bulk of these energy resources\" | Extra anchor: mention of \"credit obtained for the production of sulphuric acid\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [],
+      "locator": "Heading: \"3.2.1 PED for the production of class 1 nickel\" | Snippet: \"Sulphuric acid, sodium hydroxide and ammonia use make up the bulk of these energy resources\" | Extra anchor: discussion of \"consumption sources\" in Fig.3",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [],
+      "locator": "Heading: \"2.5.4 Background system\" | Snippet: \"Examples of these process materials include limestone,hydrochloric acid,ammonia and sodium hydroxide\" | Extra anchor: phrase \"Raw and process materials-upstream data\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [],
+      "locator": "Heading: \"2.5.4 Background system\" | Snippet: \"Examples of these process materials include limestone,hydrochloric acid,ammonia and sodium hydroxide\" | Extra anchor: same sentence listing process materials",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Limestone",
+      "aliases": [],
+      "locator": "Heading: \"2.5.4 Background system\" | Snippet: \"Examples of these process materials include limestone,hydrochloric acid,ammonia and sodium hydroxide\" | Extra anchor: phrase \"Raw and process materials-upstream data\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper7/paper.md",
+    "generated_at": "2026-02-07T21:16:09.403254",
+    "cache_path": "outputs/paper7/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

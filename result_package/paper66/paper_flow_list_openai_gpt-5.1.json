@@ -1,0 +1,451 @@
+{
+  "total_flows": 52,
+  "flows": [
+    {
+      "flow_name": "Bleached kraft pulp",
+      "aliases": [
+        "Bleached kraft pulp"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Bleached kraft pulp\" | Col: \"Input material/energy\" | Snippet: \"CNF production ... Bleached kraft pulp 1.06 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, valley beater",
+      "aliases": [
+        "Electricity, Valley Beater"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Electricity, Valley Beater\" | Col: \"Input material/energy\" | Snippet: \"Electricity, Valley Beater 0.39 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, refiner",
+      "aliases": [
+        "Electricity,refiner"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Electricity,refiner\" | Col: \"Input material/energy\" | Snippet: \"Electricity,refiner 1.45 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Water\" under \"Chitin production (demineralization and deproteination)\" | Col: \"Input material/energy\" | Snippet: \"Water 198.00 l\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Shrimp shell waste",
+      "aliases": [
+        "Shrimp shell waste"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Shrimp shell waste\" | Col: \"Input material/energy\" | Snippet: \"Shrimp shell waste 33.00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [
+        "HCI",
+        "Hydrochloric acid solution (HCl)"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"HCI\" | Col: \"Input material/energy\" | Snippet: \"HCI 4.70 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "NaOH",
+        "Sodium hydroxide solution"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"NaOH\" under \"Chitin production (demineralization and deproteination)\" | Col: \"Input material/energy\" | Snippet: \"NaOH 6.27 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Electricity\" under \"Chitin production (demineralization and deproteination)\" | Col: \"Input material/energy\" | Snippet: \"Electricity 1.30 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chitin",
+      "aliases": [
+        "Demineralized and deproteinized shrimp shell waste (chitin)",
+        "Chitin from the shrimp shells"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Demineralized and deproteinized shrimp shell waste (chitin)\" | Col: \"Input material/energy\" | Snippet: \"1.41 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat from biomass",
+      "aliases": [
+        "Heat from biomass"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Heat from biomass\" | Col: \"Input material/energy\" | Snippet: \"Heat from biomass 31.3 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chitosan",
+      "aliases": [
+        "Chitosan"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Chitosan\" under \"Film-casting\" | Col: \"Input material/energy\" | Snippet: \"Chitosan 0.47 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose nanofibrils",
+      "aliases": [
+        "CNF",
+        "CNF hydrogel",
+        "Cellulose nanofibrils (CNF)"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"CNF\" under \"Film-casting\" | Col: \"Input material/energy\" | Snippet: \"CNF 0.15 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerol",
+      "aliases": [
+        "Glycerol (plasticizer)"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Glycerol\" | Col: \"Input material/energy\" | Snippet: \"Glycerol 0.18 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid",
+      "aliases": [
+        "Citric acid (cross-linking agent)"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Citric acid\" | Col: \"Input material/energy\" | Snippet: \"Citric acid 0.20 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [
+        "Acetic acid"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Acetic acid\" | Col: \"Input material/energy\" | Snippet: \"Acetic acid 0.21 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, mixing",
+      "aliases": [
+        "Electricity, mixing"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Electricity, mixing\" | Col: \"Input material/energy\" | Snippet: \"Electricity, mixing 0.004 kW\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat energy, drying",
+      "aliases": [
+        "Heat energy, drying",
+        "Heat (Drying)",
+        "Drying heat"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Heat energy, drying\" | Col: \"Input material/energy\" | Snippet: \"Heat energy, drying 51.00 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, film winding",
+      "aliases": [
+        "Electricity,film winding",
+        "Electricity (Winding)"
+      ],
+      "locator": "Table 1 Summary of LCI input data used for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Electricity,film winding\" | Col: \"Input material/energy\" | Snippet: \"Electricity,film winding 0.00021 kW\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide",
+        "CO2 fossil",
+        "CO2 biogenic"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Rows: \"Carbon dioxide\", \"CO2 fossil\", \"CO2 biogenic\" | Col: \"Output material/energy\" | Snippet: \"Carbon dioxide 0.42 kg\" and \"CO2 fossil 0.7 kg\" and \"CO2 biogenic 6.88 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Protein sludge",
+      "aliases": [
+        "Protein sludge (substitute for nitrogen fertilizer)",
+        "Protein sludge co-product"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Protein sludge (substitute for nitrogen fertilizer)\" | Col: \"Output material/energy\" | Snippet: \"0.24 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia",
+        "NH3"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Ammonia\" | Col: \"Output material/energy\" | Snippet: \"Ammonia 0.12 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dinitrogen monoxide",
+      "aliases": [
+        "Dinitrogen monoxide",
+        "N2O"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Dinitrogen monoxide\" | Col: \"Output material/energy\" | Snippet: \"Dinitrogen monoxide 0.006 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "Nitrogen oxides",
+        "NOx"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Nitrogen oxides\" | Col: \"Output material/energy\" | Snippet: \"Nitrogen oxides 0.06 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium waste",
+      "aliases": [
+        "Calcium waste",
+        "Calcium salts",
+        "CaCO3 to landfill",
+        "Limestone residue"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Row: \"Calcium waste\" | Col: \"Output material/energy\" | Snippet: \"Calcium waste 1.50 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater",
+        "Wastewater for treatment"
+      ],
+      "locator": "Table 2 Summary of LCI output data for manufacturing 1 kg of chitosan-CNF composite films | Rows: \"Wastewater\" under chitin and chitosan production | Col: \"Output material/energy\" | Snippet: \"Wastewater 198.00 l\" and \"Wastewater 70.42 l\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Softwood chips",
+      "aliases": [
+        "Softwood chips"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: left side of CNF production chain | Snippet: \"Softwood chips\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium sulfide",
+      "aliases": [
+        "Sodium sulfide"
+      ],
+      "locator": "Heading: \"The LCI data for sulfate wood pulp used in CNF production\" | Snippet: \"softwood chips are digested in sodium sulfide and sodium hydroxide aqueous solution\" | Extra anchor: \"to produce kraft pulp\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hydrogen peroxide",
+      "aliases": [
+        "Hydrogen peroxide"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Bleaching\" box | Snippet: \"Hydrogen peroxide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Oxygen"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Bleaching\" box | Snippet: \"oxygen\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium chlorate",
+      "aliases": [
+        "Sodium chlorate"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Bleaching\" box | Snippet: \"sodium chlorate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium hydroxide, pulp production",
+      "aliases": [
+        "Sodium hydroxide\" in digester",
+        "Sodium hydroxide, sodium sulfite, lime and calcium carbonate"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Digester\" box | Snippet: \"Sodium hydroxide, sodium sulfite, lime and calcium carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sodium sulfite",
+      "aliases": [
+        "Sodium sulfite"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Digester\" box | Snippet: \"sodium sulfite\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Digester\" box | Snippet: \"lime\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calcium carbonate",
+      "aliases": [
+        "Calcium carbonate"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Digester\" box | Snippet: \"calcium carbonate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Green liquor",
+      "aliases": [
+        "Green liquor"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Digester\" box | Snippet: \"green liquor\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Digester sludge",
+      "aliases": [
+        "Digester sludge"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Digester\" box | Snippet: \"digester sludge\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Air emissions from digester",
+      "aliases": [
+        "air emissions, etc."
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Digester\" box | Snippet: \"air emissions, etc.\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, mechanical grinding (valley beater)",
+      "aliases": [
+        "Electricity and Water\" to Mechanical grinding (valley beater)"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Mechanical grinding (valley beater)\" | Snippet: \"Electricity and Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, fibrilization (disc refiner)",
+      "aliases": [
+        "Electricity\" to Fibrilization (disc refiner)"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Fibrilization (disc refiner)\" | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water for washing shrimp shells",
+      "aliases": [
+        "Water\" to Washing"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Washing\" from left | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater from washing shrimp shells",
+      "aliases": [
+        "Wastewater to treatment"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Washing\" | Snippet: \"Wastewater to treatment\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Calcium carbonate to landfill",
+      "aliases": [
+        "CaCO3 to landfill"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Demineralization\" | Snippet: \"CaCO3 to landfill\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Protein sludge substitute for nitrogen fertilizer",
+      "aliases": [
+        "Protein sludge-substitute for N-Fertilizer"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Deproteination\" | Snippet: \"Protein sludge-substitute for N-Fertilizer\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater from washing, pressing and drying chitin",
+      "aliases": [
+        "Wastewater for treatment\" from Washing, pressing and drying"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow out of \"Washing, pressing and drying\" | Snippet: \"Wastewater for treatment\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity for pressing and drying chitosan",
+      "aliases": [
+        "Electricity\" to Pressing and drying"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: arrow into \"Pressing and drying\" | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Citric acid crosslinked chitosan-CNF composite film",
+      "aliases": [
+        "Citric acid crosslinked chitosan-CNF composite",
+        "Chitosan-CNF composite films"
+      ],
+      "locator": "Figure 1: The system boundary of CNF-reinforced chitosan composite film manufacturing process for environmental impact assessment | Anchor: final product circle at bottom | Snippet: \"Citric acid crosslinked chitosan-CNF composite\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Municipal solid waste, shrimp shell fraction",
+      "aliases": [
+        "Municipal solid waste (MSW)",
+        "shrimp shell waste disposal as food waste in MSW"
+      ],
+      "locator": "Heading: \"2.1 Goal, scope,and functional unit\" | Snippet: \"shrimp shell wastes ... are often disposed of as municipal solid wastes (MsW)\" | Extra anchor: \"disposal of MSW are composted, combusted,and landfilled\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer",
+      "aliases": [
+        "mineral fertilizer",
+        "nitrogen fertilizer production"
+      ],
+      "locator": "Heading: \"2 LCA methodology\" | Snippet: \"1 kg of protein sludge was substituted to replace 0.4 kg of nitrogen in mineral fertilizer\" | Extra anchor: \"protein sludge co-product replaced the nitrogen fertilizer\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Food waste",
+      "aliases": [
+        "food waste in MSW"
+      ],
+      "locator": "Heading: \"2.1 Goal, scope,and functional unit\" | Snippet: \"food waste in the USA, the CO2 emission from shrimp shell waste disposal was estimated using EPA emission factors corresponding to landfill, combustion, and composting of food waste\" | Extra anchor: \"food waste emission factors\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat from natural gas",
+      "aliases": [
+        "heat source ... natural gas sources"
+      ],
+      "locator": "Heading: \"2.3 Life cycle inventory (LCl) data sources and analysis\" | Snippet: \"The heat source was either produced from biomass or natural gas sources at various stages of composite film production\" | Extra anchor: \"heat source was either produced from biomass or natural gas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat from biomass, film casting",
+      "aliases": [
+        "biomass heating source",
+        "biomass energy powered dryer"
+      ],
+      "locator": "Heading: \"3.1 Contribution analysis\" | Snippet: \"biopolymer dryer with a biomass heating source would be a potential emission reduction strategy for the film casting process\" | Extra anchor: \"biomass heating source\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, US low voltage mix",
+      "aliases": [
+        "US low voltage electricity mix at the grid"
+      ],
+      "locator": "Heading: \"2.3 Life cycle inventory (LCl) data sources and analysis\" | Snippet: \"The US low voltage electricity mix at the grid was used to represent the electricity consumption in all stages of LCA\" | Extra anchor: \"electricity consumption in all stages\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper66/paper.md",
+    "generated_at": "2026-03-07T00:56:02.526399",
+    "cache_path": "outputs/paper66/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

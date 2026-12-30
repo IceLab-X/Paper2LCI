@@ -1,0 +1,203 @@
+{
+  "total_flows": 24,
+  "flows": [
+    {
+      "flow_name": "Crude palm oil",
+      "aliases": [
+        "CPO",
+        "Annual crude palm oil production",
+        "Annual crude palm oil per hectare"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Reception\" | Col: \"Output\" | Snippet: \"CPO 1000\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fresh fruit bunches",
+      "aliases": [
+        "FFB",
+        "Annual fresh fruit bunches per hectare"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"Nursery\" | Col: \"Output\" | Snippet: \"FFB 5000 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude palm kernel oil",
+      "aliases": [
+        "CPKO"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Sterilization\" | Col: \"Output\" | Snippet: \"CPKO 75\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Seeds",
+      "aliases": [],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"Nursery\" | Col: \"Input\" | Snippet: \"Seeds 40 units\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fertilizers",
+      "aliases": [
+        "Fertilizer",
+        "Fertilizer production"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"Land preparation Planting\" | Col: \"Input\" | Snippet: \"Fertilizers 82.15 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "Pesticide production"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"Land preparation Planting\" | Col: \"Input\" | Snippet: \"Pesticides\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel production"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Sterilization\" | Col: \"Input\" | Snippet: \"Diesel 2.96\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "Polyethylene for the seedling bags",
+        "low-density polyethylene"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"\" (after Harvesting) | Col: \"Input\" | Snippet: \"Polyethylene 0.37\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Power generation",
+        "Electricity from the grid"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Threshing\" | Col: \"Input\" | Snippet: \"Electricity 7.5 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Processing water"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"\" (last row) | Col: \"Input\" | Snippet: \"Water 2.23 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, inorganic",
+      "aliases": [
+        "CO2 (inorganic)",
+        "inorganic CO2"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Threshing\" | Col: \"Output\" | Snippet: \"CO2 (inorganic) 24.72\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, biotic",
+      "aliases": [
+        "CO2 (biotic)",
+        "biotic CO2"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Digestion\" | Col: \"Output\" | Snippet: \"CO2 (biotic) 801.37\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Pressing\" | Col: \"Output\" | Snippet: \"CH4 0.04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "N2O",
+        "N20"
+      ],
+      "locator": "Table 4 Life-cycle inventory (LCI) of 1000 kg of CPO during the oil extraction stage | Row: \"Kernel Oil\" | Col: \"Output\" | Snippet: \"N20 1.36\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide, unspecified",
+      "aliases": [
+        "CO2",
+        "C02"
+      ],
+      "locator": "Table 3 Life-cycle inventory (LCI) of 1000 kg of CPO during the cultivation stage | Row: \"Land preparation Planting\" | Col: \"Output\" | Snippet: \"C02 9.01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Empty fruit bunches",
+      "aliases": [
+        "EFB",
+        "empty fruit bunches"
+      ],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"empty fruit bunches (EFB), fibers, shells and palm oil mill effluent (POME)\" | Extra anchor: \"EFB have approximately 22% of the mass of FFB\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fibers",
+      "aliases": [
+        "pressed fibers"
+      ],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"fibers, shells and palm oil mill effluent (POME), which are considered co-products\" | Extra anchor: \"burning fibers and shells\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Shells",
+      "aliases": [],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"fibers, shells and palm oil mill effluent (POME), which are considered co-products\" | Extra anchor: \"mixture of shell and fiber\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Palm oil mill effluent",
+      "aliases": [
+        "POME"
+      ],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"palm oil mill effluent (POME), which are considered co-products\" | Extra anchor: \"POME generates approximately 14 Nm3 of biogas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"POME generates approximately 14 Nm3 of biogas (60% methane) per ton of FFB\" | Extra anchor: \"14 Nm3 of biogas\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"and sludge, which is used as an organic fertilizer\" | Extra anchor: \"Another important output from this phase is POME\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Palm fruits",
+      "aliases": [],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"The main outputs of this phase are palm fruits and empty fruit bunches\" | Extra anchor: \"threshed or stripped in a rotary thresher\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Text section 2.1.1.2 Oil extraction | Snippet: \"The FFB are sterilized with steam in vertical reactors\" | Extra anchor: \"Steam is produced in boilers by burning fibers and shells\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Green manure biomass",
+      "aliases": [
+        "nitrogen-fixing species such as Pueraria phaseoloides"
+      ],
+      "locator": "Text section 2.1.1.1 Palm cultivation | Snippet: \"green manure is created by planting (1–3 kg/ha) nitrogen-fixing species such as Pueraria phaseoloides\" | Extra anchor: \"1–3 kg/ha\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper86/paper.md",
+    "generated_at": "2026-03-07T01:24:19.033827",
+    "cache_path": "outputs/paper86/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

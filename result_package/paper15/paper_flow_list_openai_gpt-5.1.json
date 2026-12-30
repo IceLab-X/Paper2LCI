@@ -1,0 +1,207 @@
+{
+  "total_flows": 24,
+  "flows": [
+    {
+      "flow_name": "Aluminum",
+      "aliases": [
+        "Aluminum"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"Aluminum\" | Col: \"Amounts\" | Snippet: \"0.995 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "PET",
+        "Plastic film, pet, at plant"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"PET\" (Substrate, 74.0 g; Lamination, 133 g) | Snippet: \"PET\"; plus Table 4 Inventory for an average 10 Wh of an OPV portable solar charger (S2) | Row: \"Plastic film, pet, at plant\" | Snippet: \"273.7 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fluorine doped tin oxide",
+      "aliases": [
+        "FTO"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"FTO\" | Col: \"Amounts\" | Snippet: \"1.80 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium fluoride",
+      "aliases": [
+        "Lithium Fluoride"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"Lithium Fluoride\" | Col: \"Amounts\" | Snippet: \"6.00E-5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Molybdenum oxide",
+      "aliases": [
+        "Molybdenum oxide"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"Molybdenum oxide\" | Col: \"Amounts\" | Snippet: \"0.240 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chlorobenzene",
+      "aliases": [
+        "Chlorobenzene"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"Chlorobenzene\" | Col: \"Amounts\" | Snippet: \"7.66 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Poly(3-hexylthiophene)",
+      "aliases": [
+        "P3HT"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"P3HT\" | Col: \"Amounts\" | Snippet: \"0.235 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phenyl-C61-butyric acid methyl ester",
+      "aliases": [
+        "PCBM"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"PCBM\" | Col: \"Amounts\" | Snippet: \"0.205 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silver",
+      "aliases": [
+        "Silver"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Row: \"Silver\" | Col: \"Amounts\" | Snippet: \"0.630 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (annealing)",
+        "Electricity (printing of panel components)",
+        "Electricity (lamination of the panel)"
+      ],
+      "locator": "Table 2 Generalized account of direct material components and energy requirements for producing 1 m2 of PCBM:P3HT based polymer OPV-D solar panel | Rows: \"Electricity\" (Annealing 5.13 MJ; For printing of panel components 2.56 MJ; For lamination of the panel 0.0850 MJ) | Snippet: \"Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "OPV panel",
+      "aliases": [
+        "OPV panel, at plant"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"OPV panel, at plant\" | Col: \"Amount\" | Snippet: \"20.0 m2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cabling for rooftop solar installation",
+      "aliases": [
+        "Cabling, rooftop, solar installation"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Cabling, rooftop, solar installation\" | Col: \"Amount\" | Snippet: \"20.0 m2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Slanted-roof construction for OPV solar mounting",
+      "aliases": [
+        "Slanted-roof construction, OPV solar, mounted, on roof"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Slanted-roof construction, OPV solar, mounted, on roof\" | Col: \"Amount\" | Snippet: \"20.0 m2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inverter, 2500 W",
+      "aliases": [
+        "Inverter, 2500 W, at plant (with disposal)"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Inverter, 2500 W, at plant (with disposal)\" | Col: \"Amount\" | Snippet: \"# Items 1.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, lorry 16-32t, Euro3",
+      "aliases": [
+        "Transport, lorry 16-32t, Euro3 - RER"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Transport, lorry 16-32t, Euro3 - RER\" | Col: \"Amount\" | Snippet: \"0.74 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, freight, rail",
+      "aliases": [
+        "Transport, freight, rail - RER"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Transport, freight, rail - RER\" | Col: \"Amount\" | Snippet: \"4.44 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal of OPV solar cell by incineration",
+      "aliases": [
+        "Disposal, OPV solar cell, incineration"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row group: \"Inventory for the disposal of cabling per m2 of PV capacity\" | Row: \"Disposal, OPV solar cell, incineration OR\" | Col: \"Amount\" | Snippet: \"22.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal of OPV solar cell to landfill",
+      "aliases": [
+        "Disposal, OPV solar cell, landfill"
+      ],
+      "locator": "Table 3 Inventory for an average kWh of installed OPV solar roofing array, mounted with support (S1) | Row: \"Disposal, OPV solar cell, landfill\" | Col: \"Amount\" | Snippet: \"22.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "OPV panel for portable charger",
+      "aliases": [
+        "OPV panel, at plant"
+      ],
+      "locator": "Table 4 Inventory for an average 10 Wh of an OPV portable solar charger (S2) | Row: \"OPV panel, at plant\" | Col: \"Amount\" | Snippet: \"2000.0 cm2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyester resin, unsaturated",
+      "aliases": [
+        "Polyester resin, unsaturated, at plant"
+      ],
+      "locator": "Table 4 Inventory for an average 10 Wh of an OPV portable solar charger (S2) | Row: \"Polyester resin, unsaturated, at plant\" | Col: \"Amount\" | Snippet: \"273.7 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal of OPV solar cell with casing by incineration",
+      "aliases": [
+        "Disposal, OPV solar cell with casing, incineration"
+      ],
+      "locator": "Table 4 Inventory for an average 10 Wh of an OPV portable solar charger (S2) | Row: \"Disposal, OPV solar cell with casing, incineration\" | Col: \"Amount\" | Snippet: \"0.59 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal of OPV solar cell with casing to landfill",
+      "aliases": [
+        "Disposal, OPV solar cell with casing, landfill"
+      ],
+      "locator": "Table 4 Inventory for an average 10 Wh of an OPV portable solar charger (S2) | Row: \"Disposal, OPV solar cell with casing, landfill\" | Col: \"Amount\" | Snippet: \"0.59 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity from incineration of OPV panels",
+      "aliases": [
+        "4.95 MJ of electricity generated per kg of OPV panel incinerated"
+      ],
+      "locator": "Section 2.2.4 EOL considerations | Snippet: \"resulting in 4.95 MJ of electricity generated per kg of OPV panel incinerated\" | Extra anchor: \"OPV panels weigh 0.22 kg per m2\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity from incineration of plastic casing",
+      "aliases": [
+        "6.99 MJ of electricity production per kg of plastic-casing incineration"
+      ],
+      "locator": "Section 2.3.3. EOL considerations | Snippet: \"6.99 MJ of electricity production was estimated per kg of ... plastic-casing incineration\" | Extra anchor: \"0.27 kg of PET and polyester in the casing\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper15/paper.md",
+    "generated_at": "2026-02-07T21:33:47.262874",
+    "cache_path": "outputs/paper15/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

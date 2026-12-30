@@ -1,0 +1,15 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Vaccines & Antibiotics | Figure 1: System boundaries of the pig production system assessed, box "VACCINES & ANTIBIOTICS" with an arrow pointing to the foreground system. | A1-A3 | | | not reported |
+| Seeds | Figure 1: System boundaries of the pig production system assessed, box "Seeds" with an arrow pointing to the background crop production. | A1 | | | not reported |
+| Agrochemicals | Figure 1: System boundaries of the pig production system assessed, box "Agrochemicals" with an arrow pointing to the background crop production. | A1 | | | not reported |
+| Fossil Fuels (for crop cultivation) | Figure 1: System boundaries of the pig production system assessed, box "Fossil Fuels" with an arrow pointing to the background crop production. | A1 | | | not reported |
+| Wastewater | Section 2.3.2.3, paragraph 1: "Wastewater from both troughs and cleaning activities is sent to tanks where it is mixed with manure." | A1-A3 | | | not reported |
+| Agricultural soil for manure application (weaning farm) | Section 2.3.2.3, paragraph 2: "The extensions of agricultural soil used for the manure application from the weaning and fattening farms are 90 ha and 82.5 ha, respectively." | A1-A3 | 90 | ha | Section 2.3.2.3, paragraph 2: "The extensions of agricultural soil used for the manure application from the weaning... farms are 90 ha..." |
+| Agricultural soil for manure application (fattening farm) | Section 2.3.2.3, paragraph 2: "The extensions of agricultural soil used for the manure application from the weaning and fattening farms are 90 ha and 82.5 ha, respectively." | A1-A3 | 82.5 | ha | Section 2.3.2.3, paragraph 2: "The extensions of agricultural soil used for the... fattening farms are... 82.5 ha." |
+| Transport, lorry, European ingredients to feed company | Section 2.5.1, paragraph 2: "most ingredients (wheat, barley and other minor components) were produced in Europe, mainly England, France and Spain, so average distances of 1200 km, 1500 km and 650 km between the feed company and the croplands, respectively, were assumed." | A1 | | | not reported |
+| Transport, sea, Maize to feed company | Section 2.5.1, paragraph 2: "Maize was transported from Argentina, USA and Ukraine... bulk carriers were used for sea transport." | A1 | | | not reported |
+| Transport, sea, Soymeal to feed company | Section 2.5.1, paragraph 2: "soymeal was shipped from Argentina, USA and Brazil. In this case, the distances between ports were calculated with a web distance calculator. ... bulk carriers were used for sea transport." | A1 | | | not reported |
+| NOx (from manure management) | Section 2.5.2.1, paragraph 2: "Similarly, IPPC information (IPCC, 2Oo6) was also considered to estimate the direct (N2O) and indirect (NOx, NH3, NO3-) nitrogen emissions derived from pig manure management." | A1-A3 | | | not reported |

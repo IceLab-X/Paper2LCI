@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 4,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PBAT after loss'",
+      "issue": "Flow 'PBAT After Loss (kg)' from Table 1 is not explicitly listed in the extracted tables under that name; only an intermediate 'PBAT After Loss' is present but not clearly linked to the frozen-list flow entry.",
+      "paper_locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row 'PBAT After Loss (kg)' | Col 'PerFU'",
+      "suggested_fix": "Add a dedicated row for 'PBAT After Loss (kg)' (or clearly alias the existing intermediate row to this flow) with quantity 0.852 kg and Table 1 as quantification evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Talc powder after loss'",
+      "issue": "Flow 'Talc (Powder) After Loss (kg)' from Table 1 is not clearly represented as a separate covered flow in the extracted tables; the intermediate row exists but is not explicitly tied to the frozen-list flow.",
+      "paper_locator": "Table 1 Life cycle inventory for PBAT-talc film per 1 kg of film from cradle to grave | Row 'Talc (Powder) After Loss (kg)' | Col 'PerFU'",
+      "suggested_fix": "Ensure the existing 'Talc (Powder) After Loss' row is explicitly mapped to the frozen-list flow, with quantity 0.148 kg and Table 1 as evidence, or add a new row with that name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PBAT-talc film'",
+      "issue": "The product flow 'PBAT-Talc film' (1 kg blown film output) is not explicitly listed in the extracted tables; only intermediate PBAT-Talc pellets and material input to blown film are present.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'PBAT-Talc' under 'Blown Film Material' and Figure 1 right side '1kg PBAT/Talc Film'",
+      "suggested_fix": "Add a row for the final product 'PBAT-Talc film' (1 kg) in the Product Stage (A3) or as a separate product output, with evidence from Table 1 and Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Truck transport, end-of-life'",
+      "issue": "'Truck' transport for end-of-life (0.0054 tkm) from Table 1 is not explicitly represented in the extracted tables; only derived transport calculations are used.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'Truck' under 'End of Life' | Col 'PerFU' value '0.0054'",
+      "suggested_fix": "Add a row for 'Truck transport, end-of-life' with quantity 0.0054 tkm and Table 1 as evidence, or clearly alias an existing C2 transport row to this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Landfilling, end-of-life'",
+      "issue": "The flow 'Landfilling 200 km' from Table 1 is only partially represented via a derived 0.2 tkm transport row; the disposal operation itself is not explicitly captured as a separate C4 flow.",
+      "paper_locator": "Table 1 Life cycle inventory | Row 'Landfilling' under 'End of Life' | Col 'PerFU' value '200 km'",
+      "suggested_fix": "Add a distinct C4 row for 'Landfilling, end-of-life' representing the disposal process (1 kg film to landfill) and keep the 200 km as transport evidence in a C2 row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Composting and incineration transport'",
+      "issue": "The combined 'Composting and incineration 5.4 km' transport flow from Table 1 is not explicitly represented; only separate derived transport rows are present.",
+      "paper_locator": "Table 1 Life cycle inventory | Last row 'Composting and incineration' | Col 'PerFU' value '5.4 km'",
+      "suggested_fix": "Add a C2 row for 'Composting and incineration transport' with distance 5.4 km (or equivalent tkm) and Table 1 as evidence, or clearly document how this row is decomposed into other transport flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emission to air from bio-material loss'",
+      "issue": "The figure-indicated flow 'Bio-Material Loss' / 'Emission to Air' (~0.120 kg) from blown film to end-of-life is not included in the extracted tables.",
+      "paper_locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Dashed arrow 'Bio-Material Loss -0.120 kg' to End-of-Life and upward arrow 'Emission to Air'",
+      "suggested_fix": "Add a C1–C4 (or C3/C4) emission flow for 'Emission to air from bio-material loss' with quantity ~0.120 kg, clearly marked as estimated from Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, extrusion line'",
+      "issue": "The specific flow 'Extrusion Line 2.84 kWh' from Figure 1 is only indirectly represented via 'Extrusion-Palletization (kWh)' and not explicitly linked to the figure-based flow name.",
+      "paper_locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Right side arrow 'Extrusion Line 2.84 kWh' into Extrusion/Pelletization",
+      "suggested_fix": "Clarify that the 'Electricity, for extrusion-palletization' row corresponds to 'Extrusion Line 2.84 kWh' from Figure 1, or add an alias in the flow name/evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, oven'",
+      "issue": "The oven electricity flow (0.230 kWh) from Figure 1 and Section 2.2 is not separately listed; only a corrected drying electricity value is provided.",
+      "paper_locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Left arrow 'Oven 0.230 kWh' into Drying; Section 2.2 Life cycle inventory, drying paragraph 'consuming 450 W of power for a total of 0.23 kWh'",
+      "suggested_fix": "Add a distinct A3 row 'Electricity, oven' with 0.23 kWh and evidence from Figure 1 and Section 2.2, or clearly state that the drying electricity row aggregates oven use."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water for drying'",
+      "issue": "The water input to drying (0.156 kg / ~0.009 kg) from Figure 1 is not explicitly represented as a separate flow; only 'Cold Water (L)' in extrusion is listed.",
+      "paper_locator": "Figure 1: System boundary of PBAT-Talc biofilm from cradle-to-grave FU^-1 | Left arrow into Drying labeled 'Water 0.156 kg' and text near Drying '~0.009 kg'",
+      "suggested_fix": "Add an A3 row 'Water for drying' with quantity clearly marked (e.g., 0.156 kg, estimated from Figure 1) and note that it is distinct from extrusion cold water."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ontario grid electricity'",
+      "issue": "The background electricity mix 'Ontario Grid' used for all unit processes is not represented as a separate flow in the extracted tables.",
+      "paper_locator": "Section 2.2 Life cycle inventory | Paragraph 'The electricity in unit processes is from the Ontario Grid, which has a specific energy mix of 59% nuclear, 24% hydro, 8% wind/turbine, 1% photovoltaic (solar), and 8% natural gas'",
+      "suggested_fix": "Add a background flow 'Ontario grid electricity' (qualitative or per kWh basis) with Section 2.2 as evidence, or document in notes that all electricity flows implicitly use this mix."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sustainable energy mix electricity'",
+      "issue": "The alternative 'sustainable energy mix' used in sensitivity analysis for blown film is not represented in the extracted tables.",
+      "paper_locator": "Section 3.3 Sensitivity analysis | Sentence 'A sustainable energy mix, comprising 1% photovoltaic, 95% hydro, and 4% natural gas, was considered... evaluated in the blown film process'",
+      "suggested_fix": "Add a sensitivity-case flow 'Sustainable energy mix electricity' for blown film, with qualitative or per-kWh quantity and Section 3.3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Rapeseed oil'",
+      "issue": "The proxy material 'rapeseed oil' for AA in sensitivity analysis is not included in the extracted tables.",
+      "paper_locator": "Section 3.3 Sensitivity analysis | Snippet 'replacement of AA, BDO, and TPA with proxy materials such as rapeseed oil, ethanol from fermented sugar cane, and sugar cane bagasse, respectively'",
+      "suggested_fix": "Add sensitivity-stage flows for 'Rapeseed oil', 'Ethanol from fermented sugar cane', and 'Sugar cane bagasse' with qualitative quantities or per-FU assumptions, clearly marked as sensitivity inputs."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ethanol from fermented sugar cane'",
+      "issue": "The proxy material 'ethanol from fermented sugar cane' for BDO in sensitivity analysis is not represented in the extracted tables.",
+      "paper_locator": "Section 3.3 Sensitivity analysis | Same sentence listing proxy materials",
+      "suggested_fix": "Add a sensitivity-case flow 'Ethanol from fermented sugar cane' with appropriate qualitative quantity and Section 3.3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sugar cane bagasse'",
+      "issue": "The proxy material 'sugar cane bagasse' for TPA in sensitivity analysis is not represented in the extracted tables.",
+      "paper_locator": "Section 3.3 Sensitivity analysis | Same sentence listing proxy materials",
+      "suggested_fix": "Add a sensitivity-case flow 'Sugar cane bagasse' with qualitative quantity and Section 3.3 as evidence."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Transport of Ziplock bag to factory'",
+      "issue": "Inbound transport of the Ziplock bag is assigned to A2, but the bag is an ancillary packaging used during extrusion/drying; the paper does not distinguish its transport as a separate inbound logistics stage, and Figure 1 shows 'Bag' entering Extrusion/Pelletization without a separate transport arrow.",
+      "paper_locator": "Figure 1: System boundary of PBAT-Talc biofilm | Left side 'Bag 10 g, 0.011 tkm' arrow into Extrusion/Pelletization; Section 2.2 paragraph on bag source and distance.",
+      "suggested_fix": "Either classify this transport as part of A1–A3 (embedded in manufacturing logistics) or clearly justify why it is treated as a distinct A2 inbound transport, aligning with the taxonomy's A2 definition."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='PBAT-Talc waste (purging loss)'",
+      "issue": "Purging losses during extrusion/pelletization are assigned to A3, but Section 2.2 states that these wastes are sent to an external composting facility 5.4 km away, which is an end-of-life treatment; the waste generation belongs to A3, but its off-site treatment should be in C2/C3.",
+      "paper_locator": "Section 2.2 Life cycle inventory | Sentence 'During the extrusion process, the wastes are sent to the composting facility... which is 5.4 km from the University of Guelph.'",
+      "suggested_fix": "Split this flow: keep the generation of 0.12 kg waste in A3, but create separate C2/C3 rows for its transport and composting, consistent with the taxonomy."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Composting of manufacturing waste'",
+      "issue": "Composting of manufacturing waste is assigned entirely to C3, but the associated transport (5.4 km) is modeled in a separate C2 row with a recalculated tkm; Table 1 already aggregates this as 'Lorry (PBAT Talc Wastes) (tkm)' under Extrusion, which is effectively an end-of-life transport. The split between A-stage and C-stage is inconsistent with the paper's aggregated reporting.",
+      "paper_locator": "Table 1 Life cycle inventory | Rows 'Lorry (PBAT Talc Wastes) (tkm)' and 'Composting and incineration 5.4 km'; Section 2.2 paragraph on waste transport to Aim Environmental Group.",
+      "suggested_fix": "Either keep the waste transport as a C2 flow using the 0.616 tkm value, or clearly document that the original table aggregated it under extrusion but is being reclassified to C2 per the taxonomy, ensuring consistent treatment across related rows."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='PBAT-Talc waste (purging loss)'",
+      "issue": "The evidence cites only Section 2.2 text and a manual calculation (0.1 + 0.02 = 0.12 kg); there is no direct Table 1 row for 'PBAT-Talc waste', making it harder to verify as an LCI flow.",
+      "paper_locator": "Section 2.2 Life cycle inventory | Sentence 'There are 12% purging losses for both Talc and PBAT, amounting to 0.1 kg and 0.02 kg, respectively, during the extrusion/palletization process.'",
+      "suggested_fix": "Augment the evidence by referencing the related Table 1 extrusion rows and explicitly state that this flow is a sum of the two purging loss values described in the text."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Composting of PBAT-Talc film'",
+      "issue": "The evidence for the 1 kg composting flow relies on the functional unit definition and a general statement that biomaterials are sent for composting; there is no specific table row or figure segment that shows '1 kg film to compost' as an LCI flow.",
+      "paper_locator": "Section 2.1.1 Functional unit; Section 2.2 sentence 'biomaterials in this study are sent for composting at Aim Environmental Group'; Figure 4 comparing composting scenario.",
+      "suggested_fix": "Reference Figure 4 explicitly as the basis for the composting scenario and clarify that the 1 kg mass is assumed equal to the FU for scenario modeling, not directly listed in Table 1."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Landfilling of PBAT-Talc film'",
+      "issue": "Similarly, the 1 kg landfill flow is inferred from the FU and scenario analysis; there is no dedicated LCI row in Table 1, which may confuse auditors.",
+      "paper_locator": "Figure 4: Normalized impacts of end-of-life options for PBAT-Talc per FU; Section 3.3 Sensitivity analysis discussion of landfill vs composting vs incineration.",
+      "suggested_fix": "Explicitly tie this flow to the landfill scenario in Figure 4 and note that it is a scenario mass equal to the FU, not a separate Table 1 entry."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Incineration of PBAT-Talc film'",
+      "issue": "The 1 kg incineration flow is only supported by LCIA scenario figures and sensitivity tables; there is no LCI table row, making the evidence less direct.",
+      "paper_locator": "Figure 4: Normalized impacts of end-of-life options for PBAT-Talc per FU; Table 4 'Incineration (per 1.2 kg)' row in sensitivity analysis.",
+      "suggested_fix": "Cite Table 4 explicitly and clarify that the incineration mass is taken from the scenario definition (per 1.2 kg or per FU) rather than from Table 1, and adjust the quantity if necessary to match the scenario definition."
+    }
+  ],
+  "notes": "Overall, the extracted tables capture most core material, energy, and transport flows from Table 1 and Figure 1, but they frequently override or reinterpret reported quantities (especially for drying electricity and waste transports) and introduce scenario-specific or calculated flows as if they were directly reported LCI rows. For higher reliability, the extraction should prioritize Table 1 values, clearly label any derived calculations, and distinguish base-case LCI from sensitivity/scenario flows.",
+  "metadata": {
+    "paper_name": "paper40",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper40/refined_tables.md",
+    "paper_md_path": "outputs/paper40/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 127475,
+    "response_length": 24007,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper40/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 34
+  }
+}

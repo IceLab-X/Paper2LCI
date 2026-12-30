@@ -1,0 +1,782 @@
+{
+  "total_flows": 94,
+  "flows": [
+    {
+      "flow_name": "Wheat",
+      "aliases": [
+        "Wheat (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Wheat (%)\" | Col: multiple concentrate types | Snippet: \"Wheat (%) 14.5 18.0 15.5 9.3 30.0 35.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Maize",
+      "aliases": [
+        "Maize (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Maize (%)\" | Col: multiple concentrate types | Snippet: \"Maize (%) 22.0 37.0 ... 27.7 23.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Barley",
+      "aliases": [
+        "Barley (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Barley (%)\" | Snippet: \"Barley (%) — 6.0 57.2 53.7 18.0 15.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soybeans",
+      "aliases": [
+        "Soybeans (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Soybeans (%)\" | Snippet: \"Soybeans (%) 14.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soy meal",
+      "aliases": [
+        "Soy meal (%)",
+        "soymeal"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Soy meal (%)\" | Snippet: \"Soy meal (%) 10.0 28.0 2.6 21.3 17.1 11.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soybean oil",
+      "aliases": [
+        "Soybean oil (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Soybean oil (%)\" | Snippet: \"Soybean oil (%) 3.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Milk powder",
+      "aliases": [
+        "Milk powder (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Milk powder (%)\" | Snippet: \"Milk powder (%) 12.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rice",
+      "aliases": [
+        "Rice (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Rice (%)\" | Snippet: \"Rice (%) 5.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Animal fats",
+      "aliases": [
+        "Animal fats (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Animal fats (%)\" | Snippet: \"Animal fats (%) 2.5 5.5 2.6 1.7 2.1 2.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sunflower",
+      "aliases": [
+        "Sunflower (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Sunflower (%)\" | Snippet: \"Sunflower (%) ... 16.1 3.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Peas",
+      "aliases": [
+        "Peas (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Peas (%)\" | Snippet: \"Peas (%) — ... 4.1 4.9 — —\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Beet molasses",
+      "aliases": [
+        "Beet molasses (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Beet molasses (%)\" | Snippet: \"Beet molasses (%) 3.0 1.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fava beans",
+      "aliases": [
+        "Fava beans (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Fava beans (%)\" | Snippet: \"Fava beans (%) 2.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fish meal",
+      "aliases": [
+        "Fish meal (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Fish meal (%)\" | Snippet: \"Fish meal (%) 2.0 ... 0.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rapeseed",
+      "aliases": [
+        "Rapeseed (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Rapeseed (%)\" | Snippet: \"Rapeseed (%) ... 2.0 7.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Distiller's dried grains with solubles",
+      "aliases": [
+        "DDGS (%)",
+        "DDGSa(%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"DDGSa(%)\" | Snippet: \"DDGSa(%) ... 3.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic compounds in feed",
+      "aliases": [
+        "Organic compounds (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Organic compounds (%)\" | Snippet: \"Organic compounds (%) 7.8 2.3 0.04 2.3 1.8 1.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inorganic compounds in feed",
+      "aliases": [
+        "Inorganic compounds (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Inorganic compounds (%)\" | Snippet: \"Inorganic compounds (%) 1.4 1.6 1.9 3.0 1.3 0.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude protein in feed",
+      "aliases": [
+        "Crude protein (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Crude protein (%)\" | Snippet: \"Crude protein (%) 20.7 17.7 14.2 17.2 16.0 15.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude cellulose in feed",
+      "aliases": [
+        "Crude cellulose (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Crude cellulose (%)\" | Snippet: \"Crude cellulose (%) 2.1 4.5 9.4 6.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude fibre in feed",
+      "aliases": [
+        "Crude fibre (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Crude fibre (%)\" | Snippet: \"Crude fibre (%) ... 3.6 3.7\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude fat in feed",
+      "aliases": [
+        "Crude fat (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Crude fat (%)\" | Snippet: \"Crude fat (%) 8.8 7.1 4.0 7.2 4.5 4.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crude ash in feed",
+      "aliases": [
+        "Crude ash (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Crude ash (%)\" | Snippet: \"Crude ash (%) 6.0 6.0 5.6 6.5 4.2 4.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lysine in feed",
+      "aliases": [
+        "Lysine (%)"
+      ],
+      "locator": "Table 1 Main ingredients and compositions of the concentrates used in both farms (S2.1 and S2.2) for animal feed | Row: \"Lysine (%)\" | Snippet: \"Lysine (%) 1.5 1.2 0.6 0.8 1.1 1.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "First starter concentrate",
+      "aliases": [
+        "First starter concentrate (kg)",
+        "First starter concentrate"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"First starter concentrate\" | Col: \"Amount\" | Snippet: \"First starter concentrate 3.74 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Second starter concentrate",
+      "aliases": [
+        "Second starter concentrate (kg)",
+        "Second starter concentrate"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Second starter concentrate\" | Snippet: \"Second starter concentrate 14.6 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gestating concentrate",
+      "aliases": [
+        "Gestating concentrate (kg)",
+        "gestating concentrate"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Gestating concentrate\" | Snippet: \"Gestating concentrate 2.11 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lactating concentrate",
+      "aliases": [
+        "Lactating concentrate (kg)",
+        "lactating concentrate"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Lactating concentrate\" | Snippet: \"Lactating concentrate 1.25 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "First finisher concentrate",
+      "aliases": [
+        "First finisher concentrate (kg)",
+        "first finisher concentrate"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"First finisher concentrate\" | Snippet: \"First finisher concentrate 25.5 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Second finisher concentrate",
+      "aliases": [
+        "Second finisher concentrate (kg)",
+        "second finisher concentrate"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Second finisher concentrate\" | Snippet: \"Second finisher concentrate 199 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water (L)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Water\" | Snippet: \"Water 123 L\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "Heat (kWh)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Heat\" | Snippet: \"Heat 13.0 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for illumination",
+      "aliases": [
+        "Electricity - Illumination",
+        "Illumination (kWh)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Illumination\" | Snippet: \"Illumination 1.16 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for ventilation",
+      "aliases": [
+        "Electricity - Ventilation",
+        "Ventilation (kWh)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Ventilation\" | Snippet: \"Ventilation 0.09 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh)"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Electricity\" | Snippet: \"Electricity 2.45 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fuel oil",
+      "aliases": [
+        "Fuel oil (kg)"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Fuel oil\" | Snippet: \"Fuel oil 0.32 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quicklime",
+      "aliases": [
+        "Quicklime (g)"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Quicklime\" | Snippet: \"Quicklime 38.3 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Occupation land",
+      "aliases": [
+        "Occupation land (ha)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Occupation land\" | Snippet: \"Occupation land 0.41 ha\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Weaned piglets",
+      "aliases": [
+        "Weaned piglets to priming farm"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Weaned piglets to priming farm\" | Snippet: \"Weaned piglets to priming farm 20.0 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Slaughter pigs",
+      "aliases": [
+        "Slaughter pigs (kg)"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Slaughter pigs\" | Snippet: \"Slaughter pigs 100 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manure",
+      "aliases": [
+        "Manure mass",
+        "Manure (kg)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Mass\" under \"Manure\" | Snippet: \"Manure Mass 370 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen in manure",
+      "aliases": [
+        "Nitrogen (kg) in manure"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Nitrogen\" under \"Manure\" | Snippet: \"Nitrogen 1.86 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorous in manure",
+      "aliases": [
+        "Phosphorous (kg) in manure"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Phosphorous\" under \"Manure\" | Snippet: \"Phosphorous 0.31 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen from manure used as fertiliser",
+      "aliases": [
+        "N from manure (kg)",
+        "N from manure"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"N from manure\" | Snippet: \"N from manure 4.33 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorous from manure used as fertiliser",
+      "aliases": [
+        "P from manure (kg)",
+        "P from manure"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"P from manure\" | Snippet: \"P from manure 0.73 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen from manure substituting mineral fertiliser",
+      "aliases": [
+        "N from manure (avoided fertiliser production)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"N from manure\" under \"Avoided fertiliser production\" | Snippet: \"N from manure 1.77 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorous from manure substituting mineral fertiliser",
+      "aliases": [
+        "P from manure (avoided fertiliser production)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"P from manure\" under \"Avoided fertiliser production\" | Snippet: \"P from manure 0.30 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane from enteric fermentation",
+      "aliases": [
+        "CH4 Enteric fermentation"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Enteric fermentation\" under \"CH4\" | Snippet: \"Enteric fermentation 150 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane from manure management",
+      "aliases": [
+        "CH4 Manure management"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Manure management\" under \"CH4\" | Snippet: \"Manure management 3.70 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide emissions",
+      "aliases": [
+        "N2O (g)",
+        "N20"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"N20\" under \"Air emissions\" | Snippet: \"N20 250 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia emissions",
+      "aliases": [
+        "NH3 (kg)",
+        "NH3"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"NH3\" under \"Air emissions\" | Snippet: \"NH3 2.23 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate emissions to water",
+      "aliases": [
+        "NO3 (kg)",
+        "NO3"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"NO3\" under \"Water emissions\" | Snippet: \"NO3 4.80 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate emissions to water",
+      "aliases": [
+        "PO4 (g)",
+        "PO4"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"PO4\" under \"Water emissions\" | Snippet: \"PO4 9.40 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide emissions avoided from fertiliser application",
+      "aliases": [
+        "N20 (avoided fertiliser application)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"N20\" under \"Avoided fertiliser application\" | Snippet: \"N20 28.0 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia emissions avoided from fertiliser application",
+      "aliases": [
+        "NH3 (avoided fertiliser application)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"NH3\" under \"Avoided fertiliser application\" | Snippet: \"NH3 250 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate emissions avoided from fertiliser application",
+      "aliases": [
+        "NO3 (avoided fertiliser application)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"NO3\" under \"Avoided fertiliser application\" | Snippet: \"NO3 2.35 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate emissions avoided from fertiliser application",
+      "aliases": [
+        "PO4 (avoided fertiliser application)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"PO4\" under \"Avoided fertiliser application\" | Snippet: \"PO4 9.10 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide emissions avoided from fertiliser application, fattening farm",
+      "aliases": [
+        "N20 (g) avoided fertiliser application"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"N20\" under \"Avoided fertiliser application\" | Snippet: \"N20 68.0 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia emissions avoided from fertiliser application, fattening farm",
+      "aliases": [
+        "NH3 (g) avoided fertiliser application"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"NH3\" under \"Avoided fertiliser application\" | Snippet: \"NH3 530 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate emissions avoided from fertiliser application, fattening farm",
+      "aliases": [
+        "NO3 (kg) avoided fertiliser application"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"NO3\" under \"Avoided fertiliser application\" | Snippet: \"NO3 5.75 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate emissions avoided from fertiliser application, fattening farm",
+      "aliases": [
+        "PO4 (g) avoided fertiliser application"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"PO4\" under \"Avoided fertiliser application\" | Snippet: \"PO4 22.0 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane emissions from enteric fermentation, fattening farm",
+      "aliases": [
+        "CH4 Enteric fermentation (fattening farm)"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Enteric fermentation\" under \"CH4\" | Snippet: \"Enteric fermentation 555 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane emissions from manure management, weaning farm",
+      "aliases": [
+        "CH4 Manure management (weaning farm)"
+      ],
+      "locator": "Table 2 Inventory data per functional unit corresponding to the weaning farm (S2.1) | Row: \"Manure management\" under \"CH4\" | Snippet: \"Manure management 1.01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate emissions to water, fattening farm",
+      "aliases": [
+        "NO3 (kg) water emissions fattening farm"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"NO3\" under \"Water emissions\" | Snippet: \"NO3 11.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate emissions to water, fattening farm",
+      "aliases": [
+        "PO4 (g) water emissions fattening farm"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"PO4\" under \"Water emissions\" | Snippet: \"PO4 23.0 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Occupation land, fattening farm",
+      "aliases": [
+        "Occupation land (ha) fattening farm"
+      ],
+      "locator": "Table 3 Inventory data per functional unit corresponding to the fattening farm (S2.2) | Row: \"Occupation land\" | Snippet: \"Occupation land 0.04 ha\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Italian maize",
+      "aliases": [
+        "Italian maize as concentrate feed ingredient"
+      ],
+      "locator": "Heading: \"3.4.1. Environmental burdens of concentrate feed mixtures taking into account Italian maize and wheat as concentrate feed ingredients\" | Snippet: \"Italian maize and wheat as ingredients in concentrate feed formulations\" | Extra anchor: \"maize is imported from Ukraine, USA and Argentina\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Italian wheat",
+      "aliases": [
+        "Italian wheat as concentrate feed ingredient"
+      ],
+      "locator": "Heading: \"3.4.1. Environmental burdens of concentrate feed mixtures taking into account Italian maize and wheat as concentrate feed ingredients\" | Snippet: \"Italian maize and wheat as ingredients in concentrate feed formulations\" | Extra anchor: \"wheat is transported from United Kingdom, France and Spain\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Urea fertiliser",
+      "aliases": [
+        "urea"
+      ],
+      "locator": "Heading: \"2.5.2.1. Emissions calculation\" | Snippet: \"avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)\" | Extra anchor: \"production and use of avoided mineral fertilisers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Triple superphosphate fertiliser",
+      "aliases": [
+        "triple superphosphate"
+      ],
+      "locator": "Heading: \"2.5.2.1. Emissions calculation\" | Snippet: \"avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)\" | Extra anchor: \"due to the fertilising capacity of manure\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Potassium sulphate fertiliser",
+      "aliases": [
+        "potassium sulphate"
+      ],
+      "locator": "Heading: \"2.5.2.1. Emissions calculation\" | Snippet: \"avoided mineral fertilisers (urea, triple superphosphate and potassium sulphate)\" | Extra anchor: \"inventory data derived from the production and use of avoided mineral fertilisers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Vaccines",
+      "aliases": [
+        "VACCINES"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-right input box | Snippet: \"VACCINES & ANTIBIOTICS\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Antibiotics",
+      "aliases": [
+        "ANTIBIOTICS"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-right input box | Snippet: \"VACCINES & ANTIBIOTICS\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fossil fuels",
+      "aliases": [
+        "Fossil Fuels"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-left input box | Snippet: \"Fossil Fuels\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Agrochemicals",
+      "aliases": [
+        "Agrochemicals"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-left input box | Snippet: \"Agrochemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Seeds",
+      "aliases": [
+        "Seeds"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-left input box | Snippet: \"Seeds\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity from grid",
+      "aliases": [
+        "Electricity (from grid)"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-center input box | Snippet: \"ELECTRICITY (FROM GRID)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Heat production energy",
+      "aliases": [
+        "HEAT PRODUCTION"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-center input box | Snippet: \"HEAT PRODUCTION\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Fossil fuels production energy",
+      "aliases": [
+        "FOSSIL FUELS PRODUCTION"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: top-center input box | Snippet: \"FOSSIL FUELS PRODUCTION\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Other feed ingredients",
+      "aliases": [
+        "OTHER INGREDIENTS"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: background feed inputs | Snippet: \"OTHER INGREDIENTS\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Manure applied as organic fertiliser",
+      "aliases": [
+        "Manure Storage & Application",
+        "manure application as organic fertiliser"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: right side boxes | Snippet: \"MANURE Storage & Application\" and \"AVOIDED MINERAL FERTILISATION\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "EMISSIONS & DISCHARGES (Air, Water, Soil) - air"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: bottom-right arrows | Snippet: \"EMISSIONS & DISCHARGES (Air, Water, Soil)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water",
+      "aliases": [
+        "EMISSIONS & DISCHARGES (Air, Water, Soil) - water"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: bottom-right arrows | Snippet: \"EMISSIONS & DISCHARGES (Air, Water, Soil)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to soil",
+      "aliases": [
+        "EMISSIONS & DISCHARGES (Air, Water, Soil) - soil"
+      ],
+      "locator": "Figure 1: system diagram | Anchor: bottom-right arrows | Snippet: \"EMISSIONS & DISCHARGES (Air, Water, Soil)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate",
+      "aliases": [
+        "Alternative second finisher concentrate formulation"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row header: \"Alternative second finisher concentrate\" | Snippet: table title",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate wheat",
+      "aliases": [
+        "Wheat (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Wheat (%)\" | Snippet: \"Wheat (%) 30.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate maize",
+      "aliases": [
+        "Maize (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Maize (%)\" | Snippet: \"Maize (%) 20.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate barley",
+      "aliases": [
+        "Barley (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Barley (%)\" | Snippet: \"Barley (%) 13.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate peas",
+      "aliases": [
+        "Peas (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Peas (%)\" | Snippet: \"Peas (%) 22.0\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate animal fats",
+      "aliases": [
+        "Animal fats (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Animal fats (%)\" | Snippet: \"Animal fats (%) 2.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate rapeseed",
+      "aliases": [
+        "Rapeseed (%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Rapeseed (%)\" | Snippet: \"Rapeseed (%) 6.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate DDGS",
+      "aliases": [
+        "DDGSa(%) alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"DDGSa(%)\" | Snippet: \"DDGSa(%) 2.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate organic compounds",
+      "aliases": [
+        "Organic compounds alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Organic compounds\" | Snippet: \"Organic compounds 1.3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alternative second finisher concentrate inorganic compounds",
+      "aliases": [
+        "Inorganic compounds alternative second finisher concentrate"
+      ],
+      "locator": "Table 10 Main ingredients and composition of the alternative second finisher concentrate formulation (Scenario B) | Row: \"Inorganic compounds\" | Snippet: \"Inorganic compounds 0.8\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper31/paper.md",
+    "generated_at": "2026-03-01T13:15:15.870578",
+    "cache_path": "outputs/paper31/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

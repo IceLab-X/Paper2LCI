@@ -1,0 +1,132 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 5
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water, municipal'",
+      "issue": "The frozen-list flow 'Water, municipal' is reported for cotton, yarn, fabric, and shirt production in Table 2, but the extracted tables only include the cotton, yarn, and shirt entries; the fabric column entry (a dash indicating zero/NA) is not represented as a separate row.",
+      "paper_locator": "Table 2 Material flow list of base plan (Scenario 1) normalized to the functional unit | Row 'Water (municipal)a' | Column 'Fabric production' | Snippet: 'Water (municipal)a ... m3 ... 1036 ... 0.18 ... - ... 1.12a'",
+      "suggested_fix": "Add a Product Stage row for 'Water (municipal)' for fabric production with quantity 0 or explicitly marked as '-' and reference Table 2, fabric column, to fully mirror the paper’s flow list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water, groundwater'",
+      "issue": "The frozen-list flow 'Water, groundwater' appears in Table 2 as an input to fabric production, but there is no corresponding row in the extracted tables.",
+      "paper_locator": "Table 2 Material flow list of base plan (Scenario 1) normalized to the functional unit | Row 'Water (groundwater)' | Column 'Fabric production' | Snippet: 'Water (groundwater) ... m3 ... 51.74'",
+      "suggested_fix": "Add a Product Stage row (A3) for 'Water (groundwater)' with quantity 51.74 m3, citing Table 2 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water, surface water'",
+      "issue": "The frozen-list flow 'Water, surface water' is reported in Table 2 as an input to yarn production, but the extracted tables do not include this flow.",
+      "paper_locator": "Table 2 Material flow list of base plan (Scenario 1) normalized to the functional unit | Row 'Water (surface water)' | Column 'Yarn production' | Snippet: 'Water (surface water) ... m3 ... 2.09'",
+      "suggested_fix": "Add a Product Stage row (A3) for 'Water (surface water)' with quantity 2.09 m3, referencing Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon dioxide, fossil'",
+      "issue": "The frozen-list flow 'Carbon dioxide, fossil' (CO2) is reported in Table 2 as an output from cotton and yarn production, but no CO2 emission rows are present in the extracted tables.",
+      "paper_locator": "Table 2 Material flow list of base plan (Scenario 1) normalized to the functional unit | Outputs section | Row 'CO2' | Columns 'Cotton production' / 'Yarn production' | Snippet: 'CO2 ... kg CO2 eq. ... 602 ... 421'",
+      "suggested_fix": "Add Product Stage rows for 'CO2' emissions from cotton and yarn production with quantities 602 and 421 kg CO2 eq., respectively, citing Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel oil'",
+      "issue": "The frozen-list flow 'Fuel oil' is shown as a transportation input in Figure 1, but there is no corresponding fuel oil flow in the extracted tables (only generic transport tkm).",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Transportation input boxes | Snippet: 'Fuel Oil'",
+      "suggested_fix": "Either add a Product/Distribution Stage flow for 'Fuel oil' with appropriate quantity if reported elsewhere, or explicitly note that fuel oil is modeled only implicitly via the transport process and not as a separate LCI flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Chemicals'",
+      "issue": "The frozen-list flow 'Chemicals' appears as a generic input in Figure 1 for fabric and shirt production, but the extracted tables only list specific chemicals from Table 2 and do not include a generic 'Chemicals' flow linked to Figure 1.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Fabric and shirt production phase inputs | Snippet: 'Chemicals'",
+      "suggested_fix": "Clarify whether the generic 'Chemicals' box in Figure 1 is fully represented by the detailed chemical inputs from Table 2; if so, document this mapping in notes, or else add a separate 'Chemicals' flow with evidence and quantity if available."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Emissions to air and water'",
+      "issue": "The frozen-list flow 'Emissions to air and water' (Emissions) is shown as a generic output in Figure 1 for each phase, but the extracted tables only include specific emissions (e.g., CO, NOx, VOC) and do not represent the generic emissions box.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Output boxes for each phase | Snippet: 'Emissions'",
+      "suggested_fix": "Document in the extraction notes that the generic 'Emissions' box is decomposed into specific emission flows (CO, SO2, NO, NO2, Dust, VOC, CO2, etc.), and ensure that all such specific flows from Table 2 are included; otherwise add a generic 'Emissions' flow referencing Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastes'",
+      "issue": "The frozen-list flow 'Wastes' appears as a generic output in Figure 1 for yarn, fabric, and shirt phases, but the extracted tables only include specific waste categories from Table 2 and do not explicitly map to the generic 'Wastes' box.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Output boxes for yarn, fabric, shirt phases | Snippet: 'Wastes'",
+      "suggested_fix": "Clarify that the generic 'Wastes' box is represented by the specific waste flows (hazardous/non-hazardous, recycling/landfill) from Table 2, and ensure all such flows are present; if not, add a generic 'Wastes' flow with appropriate evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste water'",
+      "issue": "The frozen-list flow 'Waste water' from Figure 1 is conceptually aligned with 'Wastewater' in Table 2; however, the extracted tables only include yarn, fabric, and shirt wastewater and omit any cotton-stage wastewater (even if zero/NA).",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Output boxes | Snippet: 'Waste Water'; Table 2 (continued) | Row 'Wastewater' | Snippet: 'Wastewater ... m3 ... - ... 2.28 ... 51.74 ... 1.08'",
+      "suggested_fix": "Confirm that 'Waste water' in Figure 1 is fully represented by the 'Wastewater' rows from Table 2; if so, note this mapping and consider adding an explicit cotton-stage wastewater row with quantity '-' or 0 to mirror the table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lint cotton, product output'",
+      "issue": "The frozen-list flow 'Lint cotton, product output' is shown as an output from the agricultural phase in Figure 1, but the extracted tables only include 'Lint Cotton' as an A1 flow without explicitly labeling it as a product output.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Agricultural phase outputs | Snippet: 'Lint Cotton'",
+      "suggested_fix": "Ensure that the existing 'Lint Cotton' row is clearly marked as a product output (e.g., by aligning its name with 'Lint cotton, product output' from the frozen list) so that the flow is unambiguously covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Yarn, product output'",
+      "issue": "The frozen-list flow 'Yarn, product output' is shown as an output from the yarn production phase in Figure 1; the extracted tables include a 'Yarn' row but do not explicitly distinguish it as a product output.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Yarn production phase outputs | Snippet: 'Yarn'",
+      "suggested_fix": "Clarify in the 'Yarn' row that it represents the product output from yarn production, aligning with the frozen-list label 'Yarn, product output'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fabric, product output'",
+      "issue": "The frozen-list flow 'Fabric, product output' is shown as an output from the fabric production phase in Figure 1; the extracted tables include a 'Fabric' row but do not explicitly mark it as a product output.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Fabric production phase outputs | Snippet: 'Fabric'",
+      "suggested_fix": "Update the 'Fabric' row description or name to indicate that it is the product output from fabric production, matching the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Shirt, product output'",
+      "issue": "The frozen-list flow 'Shirt, product output' is shown as an output from the shirt production phase in Figure 1; the extracted tables include a 'Shirt' row but do not explicitly label it as a product output.",
+      "paper_locator": "Figure 1: Cotton shirt—life cycle system boundaries for Scenario 1 and Scenario 2 | Shirt production phase outputs | Snippet: 'Shirt'",
+      "suggested_fix": "Clarify in the 'Shirt' row that it is the final product output, aligning with the frozen-list label 'Shirt, product output'."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='CO' (fabric production emission)",
+      "issue": "For CO, SO2, NO, NO2, Dust, and VOC from fabric production, the extracted quantities (e.g., CO = 55.15 kg) are derived by scaling the annual totals in Table 2 using the functional-unit factor 250/175,513. However, Table 2 already reports values normalized to the functional unit, so applying this additional scaling likely double-normalizes and underestimates the emissions relative to the paper.",
+      "paper_locator": "Table 2 (continued) Material flow list of base plan (Scenario 1) normalized to the functional unit | Rows 'CO', 'SO2', 'NO', 'NO2', 'Dust', 'VOC' | Column 'Fabric production' | Snippet: 'CO ... kg ... 38,719'; plus text in 'Inventory analysis': 'The values in the inventory list were normalized and reported for the production of the functional unit.'",
+      "suggested_fix": "Use the values in Table 2 directly as already normalized to the functional unit (e.g., CO = 38,719 kg) and remove the additional scaling step based on 250/175,513, or clearly justify with a citation if the table values are indeed annual totals rather than normalized values."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water (municipal)' (shirt production)",
+      "issue": "The extracted row for 'Water (municipal)' in shirt production correctly reports 1.12 m3 but attributes the calculation to a footnote; this is consistent with the paper, but the unit in the functional-unit explanation is 250 kg shirt, not 1000 shirts, which could cause confusion if not clearly tied to the functional unit definition.",
+      "paper_locator": "Table 2 Material flow list of base plan (Scenario 1) normalized to the functional unit | Row 'Water (municipal)a' | Column 'Shirt production' | Snippet: '1.12a'; Footnote a: 'Annual water consumption in shirt production: 783 m3 Annual shirt production: 175,513 kg Water consumption/functional unit: 250 kg × 783 m3/175,513 kg = 1.12 m3'",
+      "suggested_fix": "Clarify in the Quantification Evidence that the 1.12 m3 value is already normalized to the functional unit of 250 kg shirts (1000 pcs) as defined in the paper, and avoid implying any further rescaling."
+    }
+  ],
+  "notes": "Groundedness: All extracted flows are grounded in either Table 1, Table 2, the main text, or Figures 1–3, so no hallucinated flows were identified.\n\nCoverage: Of the 74 frozen-list flows, most are represented directly or via clear aliases (e.g., 'Anti-foaming' vs 'Anti-foaming agent', 'Wastewater' vs 'Waste water'). Missing coverage mainly concerns generic boxes from Figure 1 (Fuel oil, Chemicals, Emissions, Wastes) and CO2 plus a few water flows. This leads to a Coverage score of 4 rather than 5.\n\nConsistency: Stage/module assignments follow the Universal LCA Taxonomy well: agricultural inputs and emissions are A1, manufacturing inputs/outputs are A3, inter-facility transport is A2, and excluded items are still mapped to plausible modules. No systematic misclassification across A1–A3 or A4 was found, so Consistency is scored 5.\n\nTraceability: Evidence fields consistently cite specific tables, rows, columns, figures, and text snippets, making verification straightforward. Even derived quantities (e.g., water in shirt production, transport tkm) provide explicit calculations and locators, justifying a Traceability score of 5.",
+  "metadata": {
+    "paper_name": "paper2",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper2/refined_tables.md",
+    "paper_md_path": "outputs/paper2/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 160695,
+    "response_length": 12557,
+    "images_count": 11,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper2/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 74
+  }
+}

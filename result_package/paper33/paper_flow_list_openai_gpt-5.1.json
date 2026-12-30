@@ -1,0 +1,287 @@
+{
+  "total_flows": 34,
+  "flows": [
+    {
+      "flow_name": "Electronic elements of motherboard",
+      "aliases": [
+        "Electronic elements of motherboard"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"Electronic elements of motherboard\" | Col: \"Component\" | Snippet: \"Electronic elements of motherboard\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hard disc",
+      "aliases": [
+        "Hard disc"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"Hard disc\" | Col: \"Component\" | Snippet: \"Hard disc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Optical drive DVD-ROM",
+      "aliases": [
+        "Optical drive DVD-ROM"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"Optical drive DVD-ROM\" | Col: \"Component\" | Snippet: \"Optical drive DVD-ROM\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium-ion battery",
+      "aliases": [
+        "Lithium-ion battery"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"Lithium-ion battery\" | Col: \"Component\" | Snippet: \"Lithium-ion battery\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic housing with keyboard",
+      "aliases": [
+        "plastic housing with keyboard"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"plastic housing with keyboard\" under \"Housing\" | Col: \"Component\" | Snippet: \"plastic housing with keyboard\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium elements",
+      "aliases": [
+        "aluminium elements"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"aluminium elements\" under \"Housing\" | Col: \"Component\" | Snippet: \"aluminium elements\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper radiator",
+      "aliases": [
+        "copper radiator"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"copper radiator\" under \"Housing\" | Col: \"Component\" | Snippet: \"copper radiator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel elements and screws",
+      "aliases": [
+        "steel elements and screws"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"steel elements and screws\" | Col: \"Component\" | Snippet: \"steel elements and screws\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Internal cables SCSI cable",
+      "aliases": [
+        "internal cables SCSIcable"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"internal cables SCSIcable\" | Col: \"Component\" | Snippet: \"internal cables SCSIcable\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium structure",
+      "aliases": [
+        "aluminium structure"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"aluminium structure\" under \"Cooling system\" | Col: \"Component\" | Snippet: \"aluminium structure\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic fan",
+      "aliases": [
+        "plastic fan"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"plastic fan\" under \"Cooling system\" | Col: \"Component\" | Snippet: \"plastic fan\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper structure",
+      "aliases": [
+        "copper structure"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"copper structure\" under \"A/C power adapter\" | Col: \"Component\" | Snippet: \"copper structure\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic housing",
+      "aliases": [
+        "plastic housing"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"plastic housing\" under \"A/C power adapter\" | Col: \"Component\" | Snippet: \"plastic housing\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium radiator",
+      "aliases": [
+        "aluminium radiator"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"aluminium radiator\" under \"A/C power adapter\" | Col: \"Component\" | Snippet: \"aluminium radiator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electronic circuit",
+      "aliases": [
+        "electronic circuit"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"electronic circuit\" under \"A/C power adapter\" | Col: \"Component\" | Snippet: \"electronic circuit\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cables and SCSI cables",
+      "aliases": [
+        "cables and SCSIcables"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"cables and SCSIcables\" under \"Matrix display\" | Col: \"Component\" | Snippet: \"cables and SCSIcables\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Screws",
+      "aliases": [
+        "screws"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"screws\" under \"Matrix display\" | Col: \"Component\" | Snippet: \"screws\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Display parts",
+      "aliases": [
+        "display parts"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"display parts\" under \"Matrix display\" | Col: \"Component\" | Snippet: \"display parts\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass panel",
+      "aliases": [
+        "glass panel"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"glass panel\" under \"Matrix display\" | Col: \"Component\" | Snippet: \"glass panel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper wiring",
+      "aliases": [
+        "copper wiring"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"copper wiring\" under \"Main cable with plug\" | Col: \"Component\" | Snippet: \"copper wiring\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Insulation",
+      "aliases": [
+        "insulation"
+      ],
+      "locator": "Table 2 Materials and weight of the Actina laptop components | Row: \"insulation\" under \"Main cable with plug\" | Col: \"Component\" | Snippet: \"insulation\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for assembly",
+      "aliases": [
+        "El ectricity for assembly"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: left-hand input box | Snippet: \"El ectricity for assembly\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Packaging",
+      "aliases": [
+        "Packaging"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: left-hand input box below electricity | Snippet: \"Packaging\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sea transport of components from Taiwan to Poland",
+      "aliases": [
+        "Sea transport of components from Taiwan to Poland"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: right-hand box | Snippet: \"Sea transport of components from Taiwan to Poland\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Road transport from port to the assembly plant",
+      "aliases": [
+        "Road transport from port to the assembly plant"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: right-hand box | Snippet: \"Road transport from port to the assembly plant\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Distribution and transport",
+      "aliases": [
+        "Distribution and transport"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: central process box | Snippet: \"Distribution and transport\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Use of a laptop",
+      "aliases": [
+        "Use of a laptop"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: central process box | Snippet: \"Use of a laptop\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste disposal",
+      "aliases": [
+        "Waste disposal"
+      ],
+      "locator": "Figure 1: The boundaries of the system of the Actina laptop assembled, used and disposed in Poland | Anchor: bottom process box | Snippet: \"Waste disposal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity consumption",
+      "aliases": [
+        "electricity consumption",
+        "Electricityconsumption"
+      ],
+      "locator": "Table 4 LCA results with the application of the Eco-indicator 99 method at the step of characterization | Row header: \"Carcinogens\" etc. | Column header: \"Electricityconsumption\" | Snippet: \"Electricityconsumption\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sea transport by container ship",
+      "aliases": [
+        "sea transport by container ship",
+        "Sea transport"
+      ],
+      "locator": "Heading: \"3.RESULTS AND DISCUSSION\" | Snippet: \"transport (sea transport by container ship and road transport by truck)\" | Extra anchor: \"Table 4\" nearby",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Road transport by truck",
+      "aliases": [
+        "road transport by truck",
+        "Road transport"
+      ],
+      "locator": "Heading: \"3.RESULTS AND DISCUSSION\" | Snippet: \"sea transport by container ship and road transport by truck\" | Extra anchor: \"Table 4\" nearby",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Figure 5: LCA results with the application of the Eco-indicator 99 method, at the step of characterization | Anchor: legend entry | Snippet: \"Electricity\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste scenario",
+      "aliases": [
+        "waste scenario"
+      ],
+      "locator": "Figure 5: LCA results with the application of the Eco-indicator 99 method, at the step of characterization | Anchor: legend entry | Snippet: \"waste scenario\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity consumption during use stage",
+      "aliases": [
+        "the electricity consumption during the use stage of the laptop was 379.5 kWh"
+      ],
+      "locator": "Heading: \"2.2.INVENTORY ANALYSIS\" | Snippet: \"the electricity consumption during the use stage of the laptop was 379.5 kWh\" | Extra anchor: \"379.5 kWh\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper33/paper.md",
+    "generated_at": "2026-03-01T13:17:04.319442",
+    "cache_path": "outputs/paper33/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

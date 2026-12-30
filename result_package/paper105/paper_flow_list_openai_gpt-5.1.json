@@ -1,0 +1,166 @@
+{
+  "total_flows": 22,
+  "flows": [
+    {
+      "flow_name": "Graphite",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Anode dry and wet mixing\" (first material row) | Col: \"Material\" | Snippet: \"Graphite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinylidene fluoride",
+      "aliases": [
+        "PVDF"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Anode dry and wet mixing\" (second material row) | Col: \"Material\" | Snippet: \"PVDF\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon black",
+      "aliases": [
+        "Carbon Black"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Anode dry and wet mixing\" (third material row) | Col: \"Material\" | Snippet: \"Carbon Black\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Anode dry and wet mixing\" (fourth material row) | Col: \"Material\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper foil",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Anode coating and drying\" | Col: \"Material\" | Snippet: \"Copper foil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity [Wh]"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Header row | Col: \"Electricity [Wh]\" | Snippet: \"Energy consumption per cell\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Gas",
+        "Natural gas mix"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Header row | Col: \"Gas [Wh]\" | Snippet: \"Energy consumption per cell\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NMC622 cathode active material",
+      "aliases": [
+        "NMC622",
+        "CAM"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Cathode dry and wet mixing\" (first material row) | Col: \"Material\" | Snippet: \"NMC622\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "C65 conductive additive",
+      "aliases": [
+        "C65"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Cathode dry and wet mixing\" (third material row) | Col: \"Material\" | Snippet: \"C65\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "N-methyl-2-pyrrolidone",
+      "aliases": [
+        "NMP"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Cathode dry and wet mixing\" (fourth material row) | Col: \"Material\" | Snippet: \"NMP\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum foil",
+      "aliases": [
+        "Aluminum foil"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Cathode coating and drying\" | Col: \"Material\" | Snippet: \"Aluminum foil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Separator",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Stacking\" | Col: \"Material\" | Snippet: \"Separator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tabs",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Contacting\" | Col: \"Material\" | Snippet: \"Tabs\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pouch foil",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Housing\" | Col: \"Material\" | Snippet: \"Pouch foil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electrolyte",
+      "aliases": [],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Electrolyte flling\" | Col: \"Material\" | Snippet: \"Electrolyte\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Battery cell",
+      "aliases": [
+        "Cell"
+      ],
+      "locator": "Table 1. Process inputs and energy consumption for the baseline | Row: \"Sum\" | Col: \"Material\" | Snippet: \"Cell\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Active materials",
+      "aliases": [],
+      "locator": "Figure 3: Flowchart of a generic gate-to-gate battery cell production process | Left-hand column under \"Electrode materials\" | Anchor: blue box label | Snippet: \"Active materials\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solvents",
+      "aliases": [],
+      "locator": "Figure 3: Flowchart of a generic gate-to-gate battery cell production process | Left-hand column under \"Electrode materials\" | Anchor: blue box label | Snippet: \"Solvents\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Binders",
+      "aliases": [],
+      "locator": "Figure 3: Flowchart of a generic gate-to-gate battery cell production process | Left-hand column under \"Electrode materials\" | Anchor: blue box label | Snippet: \"Binders\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Conductive additives",
+      "aliases": [],
+      "locator": "Figure 3: Flowchart of a generic gate-to-gate battery cell production process | Left-hand column under \"Electrode materials\" | Anchor: blue box label | Snippet: \"Conductive additives\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Current collectors",
+      "aliases": [],
+      "locator": "Figure 3: Flowchart of a generic gate-to-gate battery cell production process | Left-hand column under \"Electrode materials\" | Anchor: blue box label | Snippet: \"Current collectors\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Housing and tabs",
+      "aliases": [
+        "Housing & tabs"
+      ],
+      "locator": "Figure 7: Weight distribution of the baseline battery cell | Legend entry | Anchor: legend item | Snippet: \"Housing & tabs\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper105/paper.md",
+    "generated_at": "2026-03-07T01:42:09.896501",
+    "cache_path": "outputs/paper105/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

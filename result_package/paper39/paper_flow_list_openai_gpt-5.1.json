@@ -1,0 +1,429 @@
+{
+  "total_flows": 59,
+  "flows": [
+    {
+      "flow_name": "Steel, low alloyed",
+      "aliases": [
+        "Steel, lowalloed"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Steel, lowalloed\" | Col: \"Material\" | Snippet: \"Steel, lowalloed\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel, high alloyed",
+      "aliases": [
+        "Steel, high alloyed"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Steel, high alloyedb\" | Col: \"Material\" | Snippet: \"Steel, high alloyedb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Gravel\" | Col: \"Material\" | Snippet: \"Gravel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Copper\" | Col: \"Material\" | Snippet: \"Copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lubricating oil",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Lubricating oil\" | Col: \"Material\" | Snippet: \"Lubricating oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminum",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Aluminum\" | Col: \"Material\" | Snippet: \"Aluminum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium steel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Chromium steel\" | Col: \"Material\" | Snippet: \"Chromium steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass fiber",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Glass fiber\" | Col: \"Material\" | Snippet: \"Glass fiber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Lead\" | Col: \"Material\" | Snippet: \"Lead\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Polyethylene\" | Col: \"Material\" | Snippet: \"Polyethylene\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Cast iron\" | Col: \"Material\" | Snippet: \"Cast iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinyl chloride",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Polyvinyl chloride\" | Col: \"Material\" | Snippet: \"Polyvinyl chloride\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electro steel",
+      "aliases": [
+        "Electro steelb"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Electro steelb\" | Col: \"Material\" | Snippet: \"Electro steelb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Epoxy resin",
+      "aliases": [
+        "Epoxy resinb"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Epoxy resinb\" | Col: \"Material\" | Snippet: \"Epoxy resinb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Logs (wood)",
+      "aliases": [
+        "Logsb (wood)"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Logsb (wood)\" | Col: \"Material\" | Snippet: \"Logsb (wood)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Synthetic rubber",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Synthetic rubber\" | Col: \"Material\" | Snippet: \"Synthetic rubber\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ceramics",
+      "aliases": [
+        "Ceramicsb"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Ceramicsb\" | Col: \"Material\" | Snippet: \"Ceramicsb\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tin",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Tin\" | Col: \"Material\" | Snippet: \"Tin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Truck transport, lorry 40 tons",
+      "aliases": [
+        "Truck transport (lorry 40 tons)"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Truck transport (lorry 40 tons)\" | Col: \"Material\" | Snippet: \"Truck transport (lorry 40 tons)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport barge",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Transport barge\" | Col: \"Material\" | Snippet: \"Transport barge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Train transport",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Train transport\" | Col: \"Material\" | Snippet: \"Train transport\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport helicopter, time",
+      "aliases": [
+        "Transport helicopter (time)"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Transport helicopter (time)\" | Col: \"Material\" | Snippet: \"Transport helicopter (time)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport helicopter, take off and land",
+      "aliases": [
+        "Transport helicopter (take off and land)"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Transport helicopter (take off and land)\" | Col: \"Material\" | Snippet: \"Transport helicopter (take off and land)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity from oil",
+        "Energy Electricity"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Energy Electricity\" | Col: \"Material\" | Snippet: \"Energy Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Oil\" | Col: \"Material\" | Snippet: \"Oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Diesel\" | Col: \"Material\" | Snippet: \"Diesel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sheet rolling steel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Sheet rolling steel\" | Col: \"Material\" | Snippet: \"Sheet rolling steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sheet rolling aluminum",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Sheet rolling aluminum\" | Col: \"Material\" | Snippet: \"Sheet rolling aluminum\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sheet rolling chromium steel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Sheet rolling chromium steel\" | Col: \"Material\" | Snippet: \"Sheet rolling chromium steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Welding arc steel",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Welding arc steel\" | Col: \"Material\" | Snippet: \"Welding arc steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wire drawing copper",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Wire drawing copper\" | Col: \"Material\" | Snippet: \"Wire drawing copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Section bar rolling",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Row: \"Section bar rolling\" | Col: \"Material\" | Snippet: \"Section bar rolling\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pig iron, avoided",
+      "aliases": [
+        "Pig iron"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Section: \"Avoided products\" | Row: \"Pig iron\" | Snippet: \"Pig iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper, avoided",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Section: \"Avoided products\" | Row: \"Copper\" | Snippet: \"Avoided products\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel, avoided",
+      "aliases": [
+        "Gravel"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” | Section: \"Avoided products\" | Row: \"Gravel\" | Snippet: \"Avoided products\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, polyvinyl chloride, municipal incineration",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Row: \"Disposal, polyvinyl chloride, municipal incineration\" | Col: \"Material\" | Snippet: \"Disposal, polyvinyl chloride, municipal incineration\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, used mineral oil, to hazardous waste incineration",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Row: \"Disposal, used mineral oil, to hazardous waste incineration\" | Col: \"Material\" | Snippet: \"used mineral oil\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, glass, to inert material landfill",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Row: \"Disposal, glass, to inert material landfill\" | Col: \"Material\" | Snippet: \"inert material landfill\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, plastics, to municipal incineration",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Row: \"Disposal, plastics, to municipal incineration\" | Col: \"Material\" | Snippet: \"plastics, to municipal incineration\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disposal, polyethylene, municipal incineration",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Row: \"Disposal, polyethylene, municipal incineration\" | Col: \"Material\" | Snippet: \"Disposal, polyethylene, municipal incineration\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"CO2\" | Snippet: \"CO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "CH4"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"CH4\" | Snippet: \"CH4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrous oxide",
+      "aliases": [
+        "N20"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"N20\" | Snippet: \"N20\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"SO2\" | Snippet: \"SO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen oxides",
+      "aliases": [
+        "NOx"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"NOx\" | Snippet: \"NOx\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Non-methane volatile organic compounds",
+      "aliases": [
+        "NMVOC"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"NMVOC\" | Snippet: \"NMVOC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon monoxide",
+      "aliases": [
+        "Co"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Co\" | Snippet: \"Co\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "NH3"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"NH3\" | Snippet: \"NH3\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter, PM10",
+      "aliases": [
+        "PM10"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"PM10\" | Snippet: \"PM10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter, PM2.5",
+      "aliases": [
+        "PM2,5"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"PM2,5\" | Snippet: \"PM2,5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead, emission",
+      "aliases": [
+        "Lead"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Lead\" | Snippet: \"Lead\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cadmium, emission",
+      "aliases": [
+        "Cadmium"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Cadmium\" | Snippet: \"Cadmium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mercury, emission",
+      "aliases": [
+        "Mercury"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Mercury\" | Snippet: \"Mercury\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic, emission",
+      "aliases": [
+        "Arsenic"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Arsenic\" | Snippet: \"Arsenic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium, emission",
+      "aliases": [
+        "Chromium"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Chromium\" | Snippet: \"Chromium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper, emission",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Copper\" | Snippet: \"Copper PAH, polycyclic aromatic\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PAH, polycyclic aromatic hydrocarbons",
+      "aliases": [
+        "PAH, polycyclic aromatic hydrocarbons"
+      ],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"PAH, polycyclic aromatic hydrocarbons\" | Snippet: \"polycyclic aromatic hydrocarbons\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dioxin, 1,2,3,7,8,9-hexachlorodibenzo-",
+      "aliases": [],
+      "locator": "Table 3 Aggregated inventory data for the process “Sway floating wind power plant 5 Mw” (continued) | Section: \"Emissions\" | Row: \"Dioxin, 1,2,3,7,8,9-hexachlorodibenzo-\" | Snippet: \"Dioxin, 1,2,3,7,8,9-hexachlorodibenzo-\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, delivered to onshore area",
+      "aliases": [
+        "1 MJ Delivered to onshore area"
+      ],
+      "locator": "Table 1 General data about the wind farm | Row: \"Functional unit\" | Col: second/third columns | Snippet: \"1 MJ\" and \"Delivered to onshore area\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper39/paper.md",
+    "generated_at": "2026-03-01T13:21:56.704069",
+    "cache_path": "outputs/paper39/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

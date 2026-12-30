@@ -1,0 +1,608 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 84.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyvinyl chloride'",
+      "issue": "The frozen-list flow 'Polyvinyl chloride' (PVC jacket of L1 cable) is not explicitly represented under its full material name; only the abbreviation 'PVC' appears as a flow name.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Cable (3.2 m) – Jacket' | Col: 'Material' | Snippet: 'PVC'",
+      "suggested_fix": "Add an alias or separate row mapping the flow name 'Polyvinyl chloride' to the existing 'PVC' entries, or rename the relevant A1 rows to 'Polyvinyl chloride (PVC)' to make the correspondence explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Acrylonitrile butadiene styrene copolymer'",
+      "issue": "The material ABS is used extensively, but the frozen-list flow is defined under its full name 'Acrylonitrile butadiene styrene copolymer'; the extracted table only uses the abbreviation 'ABS' without linking to the full name.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Plug – Housing' | Col: 'Material' | Snippet: 'ABS'",
+      "suggested_fix": "Clarify coverage by adding an alias mapping 'Acrylonitrile butadiene styrene copolymer' to the existing 'ABS' rows, or by renaming those rows to include the full material name in parentheses."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Cast iron'",
+      "issue": "The frozen-list flow 'Cast iron' (used in L1 lamp frame and metal thread) is not present as a distinct flow name; related rows are labeled generically as 'Iron'.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Lamp frame – Iron' | Col: 'Material' | Snippet: 'Cast iron'",
+      "suggested_fix": "Add specific A1 rows for 'Cast iron' using the BOM evidence, or relabel the relevant 'Iron' rows as 'Cast iron' where the BOM specifies this material."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pig iron'",
+      "issue": "The base of L1 is explicitly modeled as 'Pig iron' in the BOM and frozen list, but the extracted table only has a generic 'Iron' flow for the base, so the specific 'Pig iron' flow is not covered.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Base' | Col: 'Material' | Snippet: 'Pig iron'",
+      "suggested_fix": "Split or relabel the 'Iron' flow for the base as 'Pig iron' to match the BOM and frozen-list flow name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Copper concentrate'",
+      "issue": "The frozen list includes 'Copper concentrate' for the switch metal components, but the extracted table only has a generic 'Copper' flow for that component.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Switch – Metal components' | Col: 'Material' | Snippet: 'Copper concentrate'",
+      "suggested_fix": "Add a distinct A1 flow named 'Copper concentrate' for the switch metal components, using the BOM weight and ecoinvent mapping as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium alloy AlMg3'",
+      "issue": "Multiple components in both luminaires use 'Aluminum alloy, AlMg3', but the extracted table uses the generic flow name 'Aluminum' without the alloy designation, so the specific frozen-list flow is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Aluminum external case' | Col: 'Ecoinvent material' | Snippet: 'Aluminum alloy, AlMg3'",
+      "suggested_fix": "Rename the relevant 'Aluminum' flows to 'Aluminum alloy AlMg3' or add an alias so that the alloy-specific frozen-list flow is explicitly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene terephthalate'",
+      "issue": "The frozen list distinguishes generic PET materials, but the extracted table only uses the abbreviation 'PET' without linking to the full material name.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Light diffuser' | Col: 'Material' | Snippet: 'PET'",
+      "suggested_fix": "Add an alias mapping 'Polyethylene terephthalate' to the existing 'PET' rows or rename them to 'Polyethylene terephthalate (PET)' to ensure explicit coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Printed wiring board, surface mounted, Pb free'",
+      "issue": "The L1 PCB is modeled in the BOM as 'Printed wiring board, surface mounted, unspecified, Pb free', but the extracted table uses the generic flow name 'Printed Circuit Board (PCB)' without the ecoinvent descriptor, so the specific frozen-list flow is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Printed Circuit Board (PCB)' | Col: 'Ecoinvent material' | Snippet: 'Printed wiring board, surface mounted, unspecified, Pb free'",
+      "suggested_fix": "Rename the corresponding PCB flow to 'Printed wiring board, surface mounted, Pb free' or add a separate row with that name referencing the same quantity and evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transformer, low voltage use'",
+      "issue": "Both luminaires use 'Transformer, low voltage use' for LED power supplies, but the extracted table only lists 'LED power supply' and 'Transformer 1/2' as flow names, so the specific ecoinvent-based flow is not explicitly covered.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – LED power supply' | Col: 'Ecoinvent material' | Snippet: 'Transformer, low voltage use'",
+      "suggested_fix": "Add alias mapping from 'LED power supply' and 'Transformer 1/2' to 'Transformer, low voltage use', or rename those flows accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Capacitor, electrolyte type'",
+      "issue": "Electrolytic capacitors are present in both BOMs, but the extracted table uses generic 'Capacitor' flow names without distinguishing the electrolyte type required by the frozen list.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' | Col: 'Ecoinvent material' | Snippet: 'Capacitor, electrolyte type, <2 cm height'",
+      "suggested_fix": "Introduce specific flows named 'Capacitor, electrolyte type' (or the full ecoinvent name) for the relevant capacitor rows, or at least annotate the generic 'Capacitor' flows with this type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Capacitor, film type'",
+      "issue": "Film capacitors in L1 and L2 are modeled in the BOM, but the extracted table does not include a distinct 'Capacitor, film type' flow; they are merged into generic 'Capacitor' entries.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' (film type) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, film type, for through-hole mounting'",
+      "suggested_fix": "Add separate flows for 'Capacitor, film type' with the appropriate quantities from the BOM, or clearly tag which generic capacitor rows correspond to film capacitors."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Capacitor, tantalum type'",
+      "issue": "The tantalum capacitor in L1 is present in the BOM but not distinguished in the extracted table, which only lists generic 'Capacitor' flows.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' (tantalum) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, tantalum-, for through-hole mounting'",
+      "suggested_fix": "Add a specific flow 'Capacitor, tantalum type' with the 1 g quantity from the BOM, or annotate the relevant generic capacitor row with this type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Inductor, ring core choke type' (L1)",
+      "issue": "The L1 BOM includes 'Inductor, ring core choke type', but the extracted table only has a generic 'Inductors' flow for L1 without specifying the ring core choke type required by the frozen list.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Inductors' | Col: 'Ecoinvent material' | Snippet: 'Inductor, ring core choke type'",
+      "suggested_fix": "Rename the L1 'Inductors' flow to 'Inductor, ring core choke type' or add a separate row with that name and the 1 g quantity."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Resistor, metal film type, through-hole mounting'",
+      "issue": "The BOM lists several 'Resistor, metal film type, through-hole mounting' components, but the extracted table uses generic 'Resistor' flow names without specifying the metal-film through-hole type.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Resistor' | Col: 'Ecoinvent material' | Snippet: 'Resistor, metal film type, through-hole mounting'",
+      "suggested_fix": "Add explicit flows named 'Resistor, metal film type, through-hole mounting' for the relevant resistor quantities, or annotate the generic 'Resistor' rows with this type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Light emitting diode'",
+      "issue": "The frozen list includes 'Light emitting diode' as a material flow, but the extracted table only uses the abbreviation 'LED' as a flow name without linking to the full descriptor.",
+      "paper_locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – LED' | Col: 'Ecoinvent material' | Snippet: 'Light emitting diode'",
+      "suggested_fix": "Rename the 'LED' flows to 'Light emitting diode (LED)' or add an alias so that the frozen-list flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycled polyethylene terephthalate'",
+      "issue": "L2 uses 100% recycled PET for several parts, but the extracted table labels these flows only as 'PET' without indicating that they are recycled, so the specific 'Recycled polyethylene terephthalate' flow is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Housing – LED module' | Col: 'Ecoinvent material' | Snippet: '... 100% Recycled'",
+      "suggested_fix": "Add separate flows named 'Recycled polyethylene terephthalate' (or 'PET - 100% Recycled') for the relevant L2 parts, or annotate the existing PET rows to indicate recycled content."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polymethyl methacrylate'",
+      "issue": "The L2 reflector is made of PMMA, but the extracted table only uses the abbreviation 'PMMA' as the flow name, not the full 'Polymethyl methacrylate' required by the frozen list.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Reflector' | Col: 'Material' | Snippet: 'PMMA'",
+      "suggested_fix": "Rename the 'PMMA' flow to 'Polymethyl methacrylate (PMMA)' or add an alias mapping to the full name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polycarbonate'",
+      "issue": "The L2 driver housing uses PC, but the extracted table only lists 'PC' as the flow name, not the full 'Polycarbonate' from the frozen list.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Housing' | Col: 'Material' | Snippet: 'PC'",
+      "suggested_fix": "Rename the 'PC' flow to 'Polycarbonate (PC)' or add an alias to ensure explicit coverage."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Printed wiring board, through-hole mounted, Pb free'",
+      "issue": "The L2 driver and circuit PCBs are modeled as 'Printed wiring board, through-hole mounted, unspecified, Pb free', but the extracted table uses generic 'Printed Circuit Board (PCB)' flow names, so the specific frozen-list flow is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Printed Circuit Board (PCB)' | Col: 'Ecoinvent material' | Snippet: 'Printed wiring board, through-hole mounted, unspecified, Pb free'",
+      "suggested_fix": "Rename the relevant PCB flows to 'Printed wiring board, through-hole mounted, Pb free' or add separate rows with that name and the same quantities."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Capacitor, auxiliaries and energy use'",
+      "issue": "Several L2 capacitors are modeled with the ecoinvent process 'Capacitor, auxiliaries and energy use', but the extracted table only lists generic 'Capacitor' flows and does not distinguish this type.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Capacitor' (auxiliaries) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, auxiliaries and energy use'",
+      "suggested_fix": "Add explicit flows named 'Capacitor, auxiliaries and energy use' for the relevant rows, or annotate which generic capacitor entries correspond to this process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Resistor, surface-mounted'",
+      "issue": "The L2 circuit includes 'Resistor, surface-mounted', but the extracted table only has generic 'Resistor' flows and does not distinguish the surface-mounted type.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Resistor' | Col: 'Ecoinvent material' | Snippet: 'Resistor, surface-mounted'",
+      "suggested_fix": "Add a specific flow 'Resistor, surface-mounted' with the 0.4 g quantity from the BOM, or annotate the relevant resistor row accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Inductor, auxiliaries and energy use'",
+      "issue": "The L2 driver includes an 'Inductor, auxiliaries and energy use' in the BOM, but the extracted table only lists generic 'Inductor' flows and does not distinguish this type.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Inductor' | Col: 'Ecoinvent material' | Snippet: 'Inductor, auxiliaries and energy use'",
+      "suggested_fix": "Add a distinct flow named 'Inductor, auxiliaries and energy use' for the 6 g driver inductor, or annotate the generic inductor row with this type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Diode, glass, through-hole mounting'",
+      "issue": "The L2 circuit includes a 'Diode, glass, for through-hole mounting', but the extracted table only uses the generic flow name 'Diode' without specifying the glass through-hole type.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Diode' | Col: 'Ecoinvent material' | Snippet: 'Diode, glass, for through-hole mounting'",
+      "suggested_fix": "Rename the 'Diode' flow to 'Diode, glass, through-hole mounting' or add an alias to match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Integrated circuit, logic type'",
+      "issue": "The L2 circuit includes an 'Integrated circuit, logic type', but the extracted table only lists 'Integrated circuit' as the flow name, so the specific logic-type flow is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Integrated circuit' | Col: 'Ecoinvent material' | Snippet: 'Integrated circuit, logic type'",
+      "suggested_fix": "Rename the 'Integrated circuit' flow to 'Integrated circuit, logic type' or add an alias mapping to the full descriptor."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, use of luminaires'",
+      "issue": "Operational electricity use is represented as 'Electricity consumption' in the extracted table, but the frozen list defines the flow as 'Electricity, use of luminaires'; the naming link is not explicit.",
+      "paper_locator": "Section 3.1 Base case | Snippet: 'electricity consumed by the luminaire during the use stage' and Table 1 row 'Power consumption of luminaire (W)'",
+      "suggested_fix": "Rename the B6 flows to 'Electricity, use of luminaires' or add an alias so that the frozen-list flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Truck transport, >32 metric tons'",
+      "issue": "The extracted A4 flows are named generically 'Truck transport', but the frozen list specifies the ecoinvent process 'Transport, freight, lorry >32 metric tons, EURO5'; the specific flow name is not used.",
+      "paper_locator": "Appendix | Table 'Transport and end of life processes for luminaires L1 and L2' | Row: 'Truck – transport' | Col: 'Ecoinvent process' | Snippet: 'Transport, freight, lorry >32 metric tons, EURO5'",
+      "suggested_fix": "Rename the A4 truck flows to 'Truck transport, >32 metric tons' or include the ecoinvent descriptor in the flow name to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lorry transport, 3.5–7.5 metric tons'",
+      "issue": "The extracted A4 flows are named 'Lorry transport', but the frozen list defines 'Lorry transport, 3.5–7.5 metric tons' based on the ecoinvent process; the specific size class is not reflected in the flow name.",
+      "paper_locator": "Appendix | Table 'Transport and end of life processes for luminaires L1 and L2' | Row: 'Lorry – transport' | Col: 'Ecoinvent process' | Snippet: 'Transport, freight, lorry 3.5–7.5 metric ton, EURO5'",
+      "suggested_fix": "Rename the lorry flows to 'Lorry transport, 3.5–7.5 metric tons' or add an alias to match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Household municipal solid waste'",
+      "issue": "End-of-life disposal is represented as 'Luminaire L1/L2, waste treatment' and 'Landfill' flows, but the frozen list includes a specific 'household municipal waste process' flow that is not explicitly named in the extracted table.",
+      "paper_locator": "Section 2.4.4 End of life | Snippet: 'household municipal waste process is followed' and Appendix table 'Transport and end of life processes' row 'Waste disposal scenario – Netherlands'",
+      "suggested_fix": "Add a C1–C4 flow explicitly named 'Household municipal solid waste' referencing the 'Waste (Waste scenario) {NL}| treatment of waste' process, or rename the existing aggregated EoL flows accordingly."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycling of luminaire materials'",
+      "issue": "The extracted table includes C3 'Recycling process' flows, but the frozen list has a conceptual flow 'Recycling of luminaire materials' tied to the recycling scenario text; this label is not used as a flow name.",
+      "paper_locator": "Section 2.4.4 End of life | Snippet: 'luminaire is taken to a recycling centre where it is recycled. It is assumed that 80% of the luminaire is recycled'",
+      "suggested_fix": "Rename the C3 flows to 'Recycling of luminaire materials' or add an alias so that the conceptual recycling scenario flow is clearly covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Laser machining, metal'",
+      "issue": "The manufacturing process 'Laser machining, metal, with CO2-laser, 2000W power' appears in the BOM and frozen list, but the extracted table uses the generic flow name 'Laser machining' without the metal qualifier.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Main-frame – Laser machining' | Col: 'Ecoinvent process' | Snippet: 'Laser machining, metal, with CO2-laser, 2000W power'",
+      "suggested_fix": "Rename the A3 'Laser machining' flow to 'Laser machining, metal' or include the full ecoinvent process name to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel drilling, conventional'",
+      "issue": "The extracted table has a flow 'Steel removed by drilling', but the frozen list defines 'Steel drilling, conventional'; the naming link is not explicit.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Main-frame – Drilling' | Col: 'Ecoinvent process' | Snippet: 'steel drilling, conventional'",
+      "suggested_fix": "Rename the A3 flow to 'Steel drilling, conventional' or add an alias mapping to the frozen-list flow name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Arc welding, steel'",
+      "issue": "The extracted table includes 'Welding' flows, but the frozen list specifies 'Welding, arc, steel'; the specific process type is not reflected in the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Shade-frame – Welding' | Col: 'Ecoinvent process' | Snippet: 'Welding, arc, steel'",
+      "suggested_fix": "Rename the relevant A3 'Welding' flows to 'Arc welding, steel' or add aliases to match the frozen-list process name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Powder coating, steel'",
+      "issue": "The extracted table has generic 'Coating' flows, but the frozen list defines 'Powder coating, steel'; the specific coating type is not captured in the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Shade-frame – Coating' | Col: 'Ecoinvent process' | Snippet: 'powder coating, steel'",
+      "suggested_fix": "Rename the relevant 'Coating' flows to 'Powder coating, steel' or add aliases referencing the ecoinvent process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Extrusion, plastic pipes'",
+      "issue": "The extracted table uses the generic flow name 'Extrusion' for cable jackets, but the frozen list specifies 'Extrusion, plastic pipes'; the specific process is not reflected in the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Cable – Jacket – Extrusion' | Col: 'Ecoinvent process' | Snippet: 'Extrusion, plastic pipes'",
+      "suggested_fix": "Rename the relevant 'Extrusion' flows to 'Extrusion, plastic pipes' or add aliases to match the frozen-list process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Zinc coating, pieces'",
+      "issue": "The extracted table has 'Zinc plating' and 'Zinc coating' flows, but the frozen list defines 'Zinc coat, pieces'; the naming is not aligned.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Cable – Wire – Zinc plating' | Col: 'Ecoinvent process' | Snippet: 'Zinc coat, pieces'",
+      "suggested_fix": "Standardize the flow name to 'Zinc coating, pieces' (or 'Zinc coat, pieces') for all relevant A3 rows to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Injection moulding of plastics'",
+      "issue": "Multiple A3 flows are named 'Injection moulding', but the frozen list defines 'Injection moulding of plastics'; the specific process name is not used.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Plug – Housing – Injection moulding' | Col: 'Ecoinvent process' | Snippet: 'Injection moulding'",
+      "suggested_fix": "Rename the injection moulding flows to 'Injection moulding of plastics' or add aliases to align with the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Impact extrusion of steel, hot'",
+      "issue": "The extracted table has generic 'Impact extrusion' flows for steel parts, but the frozen list distinguishes 'Impact extrusion of steel, hot'; this specific process is not clearly represented.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Plug – Metal component – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of steel, hot, 1 strokes'",
+      "suggested_fix": "Rename the relevant steel impact-extrusion flows to 'Impact extrusion of steel, hot' (or include the full ecoinvent name) to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Impact extrusion of steel, cold'",
+      "issue": "Several L1 steel components use 'Impact extrusion of steel, cold' in the BOM, but the extracted table only uses generic 'Impact extrusion' flow names.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Lamp frame – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of steel, cold, 2 strokes'",
+      "suggested_fix": "Rename the relevant flows to 'Impact extrusion of steel, cold' or add aliases referencing the ecoinvent process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Impact extrusion of aluminium'",
+      "issue": "Aluminium impact extrusion processes for L1 and L2 are present in the BOM, but the extracted table uses generic 'Impact extrusion' or 'Extrusion' names without the aluminium qualifier required by the frozen list.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Aluminum external case – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of aluminum, deformation stroke'",
+      "suggested_fix": "Rename the relevant flows to 'Impact extrusion of aluminium' (or the full ecoinvent names) to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Blow moulding of plastics'",
+      "issue": "The L1 light diffuser uses 'Blow moulding' in the BOM, but the frozen list defines 'Blow moulding of plastics'; the extracted table uses only 'Blow moulding' as the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Light diffuser – Blow moulding' | Col: 'Ecoinvent process' | Snippet: 'Blow moulding'",
+      "suggested_fix": "Rename the flow to 'Blow moulding of plastics' or add an alias to align with the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wire drawing, steel'",
+      "issue": "The extracted table has 'Wire drawing' flows, but the frozen list specifies 'Wire drawing, steel'; the material-specific process is not reflected in the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Screws – Wire drawing' | Col: 'Ecoinvent process' | Snippet: 'Wire drawing, steel'",
+      "suggested_fix": "Rename the relevant flows to 'Wire drawing, steel' or add aliases referencing the ecoinvent process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium milling, small parts'",
+      "issue": "The L2 heat sink and reflector ring use 'Aluminum removed by milling, small parts', but the extracted table names these flows 'Aluminum removed by milling' or 'Milling' without the 'small parts' qualifier from the frozen list.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Heat sink – Milling' | Col: 'Ecoinvent process' | Snippet: 'Aluminum removed by milling, small parts'",
+      "suggested_fix": "Rename the relevant flows to 'Aluminium milling, small parts' or include the full ecoinvent descriptor to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sheet rolling, aluminium'",
+      "issue": "The extracted table has 'Sheet rolling' flows, but the frozen list defines 'Sheet rolling, aluminium'; the material-specific process is not captured in the flow name.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Base – Sheet rolling' | Col: 'Ecoinvent process' | Snippet: 'Sheet rolling, aluminum'",
+      "suggested_fix": "Rename the relevant flows to 'Sheet rolling, aluminium' or add aliases referencing the ecoinvent process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Impact extrusion of aluminium, deformation stroke'",
+      "issue": "The L2 pole uses 'Impact extrusion of aluminum, deformation stroke', but the extracted table only lists 'Extrusion' as the flow name for this part.",
+      "paper_locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Pole – Extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of aluminum, deformation stroke'",
+      "suggested_fix": "Rename the pole's A3 flow to 'Impact extrusion of aluminium, deformation stroke' or add an alias to match the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Agricultural land occupation'",
+      "issue": "The frozen list includes LCIA indicator flows such as 'Agricultural land occupation', but the extracted LCI tables do not include any LCIA result flows; they only list inventory flows.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Agricultural land occupation' | Col: 'Unit' | Snippet: 'm2a'",
+      "suggested_fix": "If the extraction scope includes LCIA indicators, add a separate results table capturing the Table 3 midpoint indicators by stage; otherwise, document explicitly that LCIA flows are out of scope for the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Urban land occupation'",
+      "issue": "The LCIA indicator 'Urban land occupation' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Urban land occupation' | Col: 'Unit' | Snippet: 'm2a'",
+      "suggested_fix": "Include a results table row for 'Urban land occupation' with the total and stage-wise values from Table 3, or clarify that LCIA indicators are excluded from the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Natural land transformation'",
+      "issue": "The LCIA indicator 'Natural land transformation' is present in Table 3 but absent from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Natural land transformation' | Col: 'Unit' | Snippet: 'm2'",
+      "suggested_fix": "Add a row for 'Natural land transformation' in a separate LCIA results table, or state that such indicators are not part of the extracted LCI."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water depletion'",
+      "issue": "The LCIA indicator 'Water depletion' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Water depletion' | Col: 'Unit' | Snippet: 'm3'",
+      "suggested_fix": "Include 'Water depletion' as a result flow with the values from Table 3 if LCIA indicators are within scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Metal depletion'",
+      "issue": "'Metal depletion' is a key LCIA indicator in Table 3 but is not present in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Metal depletion' | Col: 'Unit' | Snippet: 'kg Fe eq'",
+      "suggested_fix": "Add 'Metal depletion' to a dedicated LCIA results table, or clarify that only inventory flows are extracted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fossil depletion'",
+      "issue": "The LCIA indicator 'Fossil depletion' is listed in Table 3 but not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Fossil depletion' | Col: 'Unit' | Snippet: 'kg oil eq'",
+      "suggested_fix": "Include 'Fossil depletion' as a result flow with total and stage-wise values if LCIA indicators are to be covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Climate change emissions'",
+      "issue": "The LCIA indicator 'Climate change (kg CO2 eq)' is present in Table 3 but absent from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Climate change' | Col: 'Unit' | Snippet: 'kg CO2 eq'",
+      "suggested_fix": "Add 'Climate change emissions' as a result flow in a separate LCIA table, or document that LCIA indicators are excluded from the LCI extraction."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ozone depletion substances'",
+      "issue": "The LCIA indicator 'Ozone depletion (kg CFC-11 eq)' is not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Ozone depletion' | Col: 'Unit' | Snippet: 'kg CFC-11 eq'",
+      "suggested_fix": "Include 'Ozone depletion substances' as a result flow if LCIA indicators are within the extraction scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Terrestrial acidifying emissions'",
+      "issue": "The LCIA indicator 'Terrestrial acidification (kg SO2 eq)' is missing from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Terrestrial acidification' | Col: 'Unit' | Snippet: 'kg SO2 eq'",
+      "suggested_fix": "Add a row for 'Terrestrial acidifying emissions' in a LCIA results table using Table 3 values."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Freshwater eutrophying emissions'",
+      "issue": "'Freshwater eutrophication (kg P eq)' is present in Table 3 but not in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Freshwater eutrophication' | Col: 'Unit' | Snippet: 'kg P eq'",
+      "suggested_fix": "Include 'Freshwater eutrophying emissions' as a result flow if LCIA indicators are to be captured."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Marine eutrophying emissions'",
+      "issue": "'Marine eutrophication (kg N eq)' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Marine eutrophication' | Col: 'Unit' | Snippet: 'kg N eq'",
+      "suggested_fix": "Add 'Marine eutrophying emissions' as a result flow in a LCIA table if such indicators are within scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Human toxic substances'",
+      "issue": "'Human toxicity (kg 1,4-DB eq)' is a Table 3 indicator but is absent from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Human toxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "suggested_fix": "Include 'Human toxic substances' as a result flow if LCIA indicators are to be represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Photochemical oxidant precursors'",
+      "issue": "'Photochemical oxidant formation (kg NMVOC)' is listed in Table 3 but not in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Photochemical oxidant formation' | Col: 'Unit' | Snippet: 'kg NMVOC'",
+      "suggested_fix": "Add 'Photochemical oxidant precursors' as a result flow in a LCIA results table if within scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Particulate matter precursors'",
+      "issue": "'Particulate matter formation (kg PM10 eq)' from Table 3 is not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Particulate matter formation' | Col: 'Unit' | Snippet: 'kg PM10 eq'",
+      "suggested_fix": "Include 'Particulate matter precursors' as a result flow if LCIA indicators are to be captured."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ionising radiation'",
+      "issue": "The LCIA indicator 'Ionising radiation (kBq U235 eq)' is present in Table 3 but absent from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Ionising radiation' | Col: 'Unit' | Snippet: 'kBq U235 eq'",
+      "suggested_fix": "Add 'Ionising radiation' as a result flow in a LCIA table if such indicators are within scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Terrestrial ecotoxic substances'",
+      "issue": "'Terrestrial ecotoxicity (kg 1,4-DB eq)' is listed in Table 3 but not represented in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Terrestrial ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "suggested_fix": "Include 'Terrestrial ecotoxic substances' as a result flow if LCIA indicators are to be extracted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Freshwater ecotoxic substances'",
+      "issue": "'Freshwater ecotoxicity (kg 1,4-DB eq)' appears in Table 3 but is absent from the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Freshwater ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "suggested_fix": "Add 'Freshwater ecotoxic substances' as a result flow in a LCIA table if within scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Marine ecotoxic substances'",
+      "issue": "'Marine ecotoxicity (kg 1,4-DB eq)' is present in Table 3 but not in the extracted tables.",
+      "paper_locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Marine ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "suggested_fix": "Include 'Marine ecotoxic substances' as a result flow if LCIA indicators are to be represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Raw materials extraction and processing'",
+      "issue": "The system-boundary box 'Raw materials extraction and processing' in Figure 2 is listed as a frozen-list flow but is not represented as a conceptual flow or stage label in the extracted tables.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: top box 'Raw materials extraction and processing' | Snippet: 'Raw materials extraction and processing'",
+      "suggested_fix": "Add a high-level conceptual flow or stage label 'Raw materials extraction and processing' in the Product Stage table, or document that such conceptual boundary labels are not treated as flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycled materials sourcing'",
+      "issue": "The conceptual box 'Recycled materials sourcing' from Figure 2 is not represented in the extracted tables.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: top box 'Recycled materials sourcing' | Snippet: 'Recycled materials sourcing'",
+      "suggested_fix": "Include a conceptual flow or note for 'Recycled materials sourcing' in the Product Stage, or clarify that such boundary labels are excluded from the LCI flow list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Materials shaping'",
+      "issue": "'Materials shaping' appears as a system-boundary box in Figure 2 but is not represented as a flow or stage label in the extracted tables.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: box 'Materials shaping' | Snippet: 'Materials shaping'",
+      "suggested_fix": "Add a conceptual flow or grouping row 'Materials shaping' in the A3 table, or state that such conceptual process groups are not extracted as flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Materials coating'",
+      "issue": "'Materials coating' from Figure 2 is not explicitly represented as a conceptual flow in the extracted tables, although individual coating processes exist.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: box 'Materials coating' | Snippet: 'Materials coating'",
+      "suggested_fix": "Add a conceptual grouping row 'Materials coating' in the A3 table or clarify that only specific unit processes (e.g., powder coating) are extracted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Assembly components'",
+      "issue": "The conceptual box 'Assembly components' in Figure 2 is not represented in the extracted tables.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: box 'Assembly components' | Snippet: 'Assembly components'",
+      "suggested_fix": "Include a conceptual flow 'Assembly components' in the Product Stage table or document that such high-level boundary labels are not treated as flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste scenario'",
+      "issue": "The end-of-life box 'Waste scenario' in Figure 2 is not explicitly represented as a flow name; instead, generic 'Luminaire waste treatment' and 'Landfill' flows are used.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: end-of-life box 'Waste scenario' | Snippet: 'Waste scenario'",
+      "suggested_fix": "Add a conceptual C1–C4 flow named 'Waste scenario' linked to the 'Waste disposal scenario – Netherlands' process, or clarify that the existing aggregated EoL flows correspond to this scenario."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Recycling scenario'",
+      "issue": "The conceptual 'Recycling scenario' box in Figure 2 is not explicitly represented as a flow name; only 'Recycling process' flows are present.",
+      "paper_locator": "Figure 2: System boundaries | Anchor: end-of-life box 'Recycling scenario' | Snippet: 'Recycling scenario'",
+      "suggested_fix": "Rename the C3 flows to 'Recycling scenario' or add a conceptual flow with that name referencing the 80% recycling assumption."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Luminous flux of luminaire'",
+      "issue": "The technical parameter 'Luminous flux of luminaire (lm)' from Table 1 is not represented as a flow in the extracted tables, although it is part of the frozen list.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Luminous flux of luminaire (lm)' | Snippet: 'Luminous flux of luminaire (lm)'",
+      "suggested_fix": "Add a separate parameter table capturing functional-unit-defining flows such as 'Luminous flux of luminaire' for L1 and L2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Illuminance on luminaire base'",
+      "issue": "'Illuminance (lx) on luminaire's base' from Table 1 is not represented in the extracted tables.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Illuminance (lx) on luminaire's base' | Snippet: 'Illuminance (lx) on luminaire's base'",
+      "suggested_fix": "Include 'Illuminance on luminaire base' as a parameter flow in a separate technical-specifications table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Luminous flux of light source'",
+      "issue": "'Luminous flux of light source (lm)' is present in Table 1 but not in the extracted tables.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Luminous flux of light source (lm)' | Snippet: 'Luminous flux of light source (lm)'",
+      "suggested_fix": "Add 'Luminous flux of light source' as a parameter flow for L1 and L2 in a dedicated table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Light source useful life'",
+      "issue": "'Light source useful life (h)' is a key parameter in Table 1 but is not represented in the extracted tables.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source useful life (h)' | Snippet: 'Light source useful life (h)'",
+      "suggested_fix": "Include 'Light source useful life' as a parameter flow for each luminaire in a technical-specifications table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='LED bulb'",
+      "issue": "The L1 light source 'LED bulb: E-Core GLS 6W (neutral white)' is not represented as a distinct flow in the extracted tables.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source' | Col: 'L1' | Snippet: 'LED bulb: E-Core GLS 6W (neutral white)'",
+      "suggested_fix": "Add a product-stage flow 'LED bulb: E-Core GLS 6W' with its mass and associated BOM/ecoinvent data, or at least include it as a parameter flow linked to the functional unit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='LED module'",
+      "issue": "The L2 light source 'LED: CitiLED – CLL010-0305A1-50KL1A1' is not represented as a distinct flow in the extracted tables beyond the generic 'LED' material row.",
+      "paper_locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source' | Col: 'L2' | Snippet: 'LED: CitiLED – CLL010-0305A1-50KL1A1'",
+      "suggested_fix": "Add a flow 'LED module (CitiLED – CLL010-0305A1-50KL1A1)' with its mass and BOM mapping, or document it as a parameter flow associated with the functional unit."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Truck transport' (L1 and L2)",
+      "issue": "The module rationale text states a distance of 1874 km, but the quantification evidence cites 1000 km from Section 2.4.3; this inconsistency makes it unclear which distance is actually used.",
+      "paper_locator": "Section 2.4.3 Transport | Snippet: 'total transport distance assumed is 2063 km... 1874 km using 40 ton lorries, and ... 189 km using 3.5–7.5 ton lorries' and Appendix table 'Transport and end of life processes' row 'Truck – transport'",
+      "suggested_fix": "Correct the module rationale to state 1874 km (matching Section 2.4.3) and, if distance is not directly encoded in the quantity column, remove or clarify any reference to 1000 km in the evidence field."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Distribution & Setup Stage | Flow Name='Lorry transport' (L1 and L2)",
+      "issue": "The rationale text mentions 189 km, but the quantification evidence refers to 50 km; this contradicts Section 2.4.3, which specifies 189 km for the 3.5–7.5 ton lorry leg.",
+      "paper_locator": "Section 2.4.3 Transport | Snippet: '... 189 km, using 3.5–7.5 ton lorries' and Appendix table 'Transport and end of life processes' row 'Lorry – transport'",
+      "suggested_fix": "Align the evidence with the paper by stating 189 km in both the rationale and evidence fields, or clearly explain if a different distance (e.g., 50 km) is intentionally used for a scenario."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport to recycling (L1)'",
+      "issue": "The module rationale says 'Transport distance is not reported', but the evidence field then states 'The transport distance is 50 km as stated in Section 2.4.4'; this is internally inconsistent and Section 2.4.4 does not explicitly quantify 50 km.",
+      "paper_locator": "Section 2.4.4 End of life | Snippet: 'The \"recycling centre\" scenario assumes that the luminaire is taken to a recycling centre' (no explicit distance given)",
+      "suggested_fix": "Either remove the unsupported '50 km' distance or clearly mark it as an assumption, and correct the rationale to reflect that the distance is not specified in the paper."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Transport to recycling (L2)'",
+      "issue": "Same issue as for L1: the evidence claims a 50 km distance 'as stated in Section 2.4.4', but the section does not provide this number.",
+      "paper_locator": "Section 2.4.4 End of life | Snippet: 'The \"recycling centre\" scenario assumes that the luminaire is taken to a recycling centre'",
+      "suggested_fix": "Remove or qualify the 50 km distance as an assumption, and avoid attributing it to the paper text."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Use & Operation Stage | Flow Name='Electricity consumption' (L2)",
+      "issue": "The quantification evidence for 688 kWh cites Table 1 power and Section 2.3 functional unit hours, but does not explicitly reference the 40,000 h value for L2 (Table 1 lists 50,000 h for the light source); the calculation relies on the functional unit definition rather than the light source useful life, which may confuse reviewers.",
+      "paper_locator": "Table 1. Technical specifications | Row: 'Power consumption of luminaire (W)' and 'Light source useful life (h)'; Section 2.3 Functional unit | Snippet: '... for 40,000 hours'",
+      "suggested_fix": "Clarify in the evidence that the 40,000 h duration comes from the functional unit definition in Section 2.3, not from the 'Light source useful life' row in Table 1, and explicitly show the calculation 17.2 W × 40,000 h."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Luminaire L1' (total weight)",
+      "issue": "The evidence correctly cites Table 1 weight, but the module assignment rationale describes this as 'sum of all material inputs' without referencing the BOM; a reviewer cannot easily verify that 4390 g equals the sum of BOM entries from the provided locator alone.",
+      "paper_locator": "Table 1. Technical specifications | Row: 'Weight (g)' | Col: 'L1' | Value '4390'; Appendix | Table 'Luminaire L1 bill of materials'",
+      "suggested_fix": "Augment the rationale to state that 4390 g is taken directly from Table 1 and is consistent with the BOM totals, and optionally add a secondary locator to the BOM table."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='LED lamp' (85.6 g)",
+      "issue": "The 85.6 g quantity is derived by summing many component weights, but the evidence field only lists the components and their values in prose; there is no explicit pointer to the exact rows in the BOM continuation table, making verification time-consuming.",
+      "paper_locator": "Appendix | 'Luminaire L1 bill of materials' and '(continued)' | Rows for 'LED lamp' components: Metal thread, Plastic internal structure, Aluminum external case, Heat sink plate, Joint-ring, Light diffuser, PCB, LED power supply, Capacitors, Inductors, Resistors, LED metal support, Screws, LED",
+      "suggested_fix": "Provide a more structured evidence reference, e.g., 'Appendix, Luminaire L1 BOM (continued), rows for LED lamp components; sum of listed weights = 85.6 g', and consider including a brief tabulated breakdown or equation."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Driver' (124.8 g)",
+      "issue": "Similar to the LED lamp, the 124.8 g driver mass is a sum of many subcomponents; the evidence lists them but does not clearly reference the specific BOM rows or show the arithmetic, which reduces reproducibility.",
+      "paper_locator": "Appendix | 'Luminaire L2 bill of materials' and '(continued)' | Rows for 'Driver' components: Housing, PCB, multiple capacitors, resistor, inductors, transformers, brackets, cable connectors, screws, cables",
+      "suggested_fix": "Add a clearer locator (e.g., 'Appendix, L2 BOM (continued), rows 1–17 under Driver') and show the summation explicitly so reviewers can quickly verify the 124.8 g total."
+    }
+  ],
+  "notes": "Groundedness score is high (5) because all flow concepts used in the extracted tables are attested in the paper (BOM, manufacturing-process tables, transport/EoL tables, or text). Coverage is moderate (3) because many frozen-list flows are present only under abbreviated or slightly different names, and LCIA indicators and some conceptual/system-boundary flows are not represented at all. Stage/module assignments closely follow the paper’s cradle-to-grave boundary and the Universal LCA Taxonomy, so Consistency is strong (5). Quantities and units generally match the BOM, process tables, and functional-unit calculations, with a few inconsistencies in transport and recycling-distance descriptions, leading to an Accuracy score of 4. Traceability is mostly good (4), with precise table/row references for most entries, but some derived totals and scenario distances would benefit from clearer locators and explicit indication of assumptions.",
+  "metadata": {
+    "paper_name": "paper4",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper4/refined_tables.md",
+    "paper_md_path": "outputs/paper4/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 198318,
+    "response_length": 50654,
+    "images_count": 9,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper4/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 80
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "total_flows": 9,
+  "flows": [
+    {
+      "flow_name": "CDW aggregates",
+      "aliases": [
+        "CDW production",
+        "CDW aggregates",
+        "construction and demolition waste aggregates"
+      ],
+      "locator": "Table 1. Life cycle inventory data for 1 kg of Mix-II production | Row: \"CDW production\" | Col: \"Data Value\" | Snippet: \"CDW production ... kg ... 0.473\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyolefin-based synthetic transparent binder",
+      "aliases": [
+        "Polyolefin-based synthetic transparent binder",
+        "polyolefin-based synthetic transparent binder",
+        "Polyolefin binder"
+      ],
+      "locator": "Table 1. Life cycle inventory data for 1 kg of Mix-II production | Row: \"Polyolefin-based synthetic transparent binder\" | Col: \"Data Value\" | Snippet: \"Polyolefin-based synthetic transparent binder ... kg ... 0.054\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gravel, crushed",
+      "aliases": [
+        "Gravel, crushed (GLO) |market for l",
+        "gravel, crushed (GLO)| market for gravel, crushed",
+        "Gravel"
+      ],
+      "locator": "Table 1. Life cycle inventory data for 1 kg of Mix-II production | Row: \"Gravel, crushed (GLO) |market for l\" | Col: \"Data Value\" | Snippet: \"Gravel, crushed (GLO) |market for l ... kg ... 0.4257\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone, crushed, for mill",
+      "aliases": [
+        "Limestone, crushed, for mill(GLO) |market for l",
+        "limestone,crushed for mill(GLO) |market for limestone, crushed,for mill",
+        "Limestone"
+      ],
+      "locator": "Table 1. Life cycle inventory data for 1 kg of Mix-II production | Row: \"Limestone, crushed, for mill(GLO) |market for l\" | Col: \"Data Value\" | Snippet: \"Limestone, crushed, for mill(GLO) |market for l ... kg ... 0.0473\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose fibre",
+      "aliases": [
+        "cellulose fibre",
+        "cellulose fibre, inclusive blowing in (GLO)| market for",
+        "0.3% of cellulose fibre"
+      ],
+      "locator": "Section 2.2.2 Life Cycle Inventory | Snippet: \"cellulose fibre, inclusive blowing in (GLO)| market for\" | Extra anchor: \"0.3% of cellulose fibre was used as a stabilizing agent in the baseline_PA mixture\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polymer-modified bitumen",
+      "aliases": [
+        "polymer-modified bitumen",
+        "polymer-modified bitumen 45/80-70 with SBS",
+        "polymer-modified bitumen binder",
+        "Bitumen"
+      ],
+      "locator": "Section 2.1 Materials | Snippet: \"The bitumen used is a polymer-modified bitumen 45/80-70 with SBS, specific for the use in porous asphalt.\" | Extra anchor: \"5.4% of polymer-modified bitumen\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Primary raw materials",
+      "aliases": [
+        "Primary Raw material extraction",
+        "primary raw materials",
+        "extraction of primary raw materials"
+      ],
+      "locator": "Figure 2: LCA system boundaries of this study | Anchor: left grey box label | Snippet: \"Primary Raw material extraction (A1)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transport",
+      "aliases": [
+        "Transport (A2)",
+        "transport of primary raw materials and CDW aggregates to the asphalt plant",
+        "CDW transport (C2)",
+        "transport of the construction and demolition waste from the production site"
+      ],
+      "locator": "Figure 2: LCA system boundaries of this study | Anchor: arrows labeled \"Transport (A2)\" and box \"CDW transport (C2)\" | Snippet: \"Transport (A2)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water consumption",
+      "aliases": [
+        "Water consumption",
+        "water use",
+        "m3 of water consumed"
+      ],
+      "locator": "Table 2. LCIA results for the two porous asphalt mixtures and the baseline scenario at the midpoint level | Row: \"Water consumption\" | Col: \"Unit\" | Snippet: \"Water consumption ... m3\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper71/paper.md",
+    "generated_at": "2026-03-07T01:01:13.234154",
+    "cache_path": "outputs/paper71/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

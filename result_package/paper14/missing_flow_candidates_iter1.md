@@ -1,0 +1,12 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Housing | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "Housing". | A1-A3 | | | not reported |
+| PEM membrane (Nafion) | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "PEM membrane (Nafion)". | A1-A3 | | | not reported |
+| Gas diffusion layer (GDL) | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "Gas diffusion layer (GDL)". | A1-A3 | | | not reported |
+| Catalyst layer | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "Catalyst layer". | A1-A3 | | | not reported |
+| Bipolar plates | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "Bipolar plates". | A1-A3 | | | not reported |
+| Sealing gasket | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system, diagram element "PEMFC stack manufacturing", box "Sealing gasket". | A1-A3 | | | not reported |
+| End-of-life of replaced PEMFC stack (steady-state) | Section 2.2, paragraph 8: "With this parameter, the LCI model presented is even more accurate/complete and influences the LCA analysis in other life cycle phases, namely the environmental impacts related to the EoL...". This flow represents the disposal of the stack removed during maintenance, as defined in module B4. | B4 | 1 | unit | Section 3.2.2, paragraph 3: "In the case of steady state operation one replacement (Ns = 1) of the stack is included". |
+| End-of-life of replaced PEMFC stack (dynamic) | Section 2.2, paragraph 8: "With this parameter, the LCI model presented is even more accurate/complete and influences the LCA analysis in other life cycle phases, namely the environmental impacts related to the EoL...". This flow represents the disposal of the stacks removed during maintenance, as defined in module B4. | B4 | 5 | unit | Section 3.2.2, paragraph 3: "...and in the case of dynamic operational regime 5 replacements (Nd = 5) of the PEMFC stack are included." |

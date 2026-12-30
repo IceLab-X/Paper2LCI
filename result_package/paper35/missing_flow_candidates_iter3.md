@@ -1,0 +1,5 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Water (for fabric washing, finishing, fixing) | Table 5, row "Water", column 2, cell text: "a unit producing 20,00o lb./day of fabric consumes 3600o liters of water,bleaching 38%,and dyeing 16% [9]". This represents the remaining water use for other wet processes in the Fabric Production Phase shown in Figure 3 (Washing, Finishing, Fixing). | A3 | 16560 | liters/day | Derived from Table 5, row "Water", column 2. Calculation: 36000 * (1 - 0.38 - 0.16) = 16560. Evidence for total: "a unit producing 20,00o lb./day of fabric consumes 3600o liters of water". Evidence for percentages: "bleaching 38%,and dyeing 16%". |

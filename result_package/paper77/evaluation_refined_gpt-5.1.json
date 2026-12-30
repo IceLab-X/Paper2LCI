@@ -1,0 +1,97 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 4,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='Carbon dioxide (emission)'",
+      "issue": "CO2 is clearly stated to arise mostly from the manufacturing stage; assigning it to aggregated A1–A3 is unnecessarily broad and blurs stage responsibility.",
+      "paper_locator": "Section 4 Results, paragraph 3, snippet: 'The major output flow was the carbon dioxide emitted to air (about 52% of total emissions), mostly detected in the manufacturing stage (about 45%). The sub-process of the melting furnace was, in particular, the major source of CO2 emissions.'",
+      "suggested_fix": "Reassign this flow to module A3 (Manufacturing & Assembly), or, if you want to keep an aggregated label, document why upstream contributions justify A1–A3 despite the text emphasising manufacturing."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='nitrogen oxides (emission)'",
+      "issue": "NOx emissions are discussed as significant effects of the manufacturing stage; assigning them to aggregated A1–A3 is broader than supported by the text.",
+      "paper_locator": "Section 5.2 Interpretation, opening paragraph, snippet: 'The most significant effects in the case study were: greenhouse gas emissions, emissions of nitrogen oxides and sulphur dioxide, emissions of heavy metals and use of nonrenewable resources such as natural gas. In the manufacturing stage, the melting sub-process was found to hold more responsibility for environmental effects.'",
+      "suggested_fix": "Reassign nitrogen oxides emissions to A3 (Manufacturing) unless the paper explicitly attributes a substantial share to upstream processes; if such evidence exists, cite it in the rationale."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Module='A1-A3' | Flow Name='sulphur dioxide (emission)'",
+      "issue": "SO2 emissions are treated together with NOx and CO2 as key manufacturing-related effects; using A1–A3 overstates upstream involvement without explicit evidence.",
+      "paper_locator": "Section 5.2 Interpretation, same paragraph as above, snippet: 'The most significant effects in the case study were: greenhouse gas emissions, emissions of nitrogen oxides and sulphur dioxide, emissions of heavy metals and use of nonrenewable resources such as natural gas.'",
+      "suggested_fix": "Classify sulphur dioxide emissions under A3 (Manufacturing) and update the module assignment rationale to reference the manufacturing dominance described in Section 5.2."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Module='A3' | Flow Name='Electric power' (Crystal forming)",
+      "issue": "The unit for electric power in the crystal forming sub-process is left blank, although Table 2 omits the unit but context implies it should be MJ (consistent with other electric power entries).",
+      "paper_locator": "Table 2 Life cycle inventory table | Section 'Crystal forming' | Row 'Electric power' | Snippet: 'Electric power ... 6.72E+00 ... -b' (no unit printed, but other electric power rows use 'MJ').",
+      "suggested_fix": "Set the unit to 'MJ' and note in the evidence that this is inferred by consistency with other 'Electric power' rows in Table 2; alternatively, explicitly flag the unit as 'not reported' if you choose not to infer."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Module='A3' | Flow Name='Sulphuric acid'",
+      "issue": "The quantity 0.583 kg is a derived sum of two reported values; while the arithmetic is correct, the paper does not state that these should be aggregated into a single flow, so this may misrepresent how the inventory is structured.",
+      "paper_locator": "Table 2 Life cycle inventory table | Section 'Acid Polishing' | Row 'Sulphuric acid' | Snippet: '1.12E-01 4.71E-01 kg'.",
+      "suggested_fix": "Either (a) keep the two values as separate rows matching the table layout, or (b) retain the summed 0.583 kg but clearly label it as '0.583 kg (sum of 1.12E-01 and 4.71E-01 kg from Table 2)' in the Quantification Evidence so the aggregation is transparent."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "End-of-Life Stage | Module='C1-C4' | Flow Name='Paper and board scrap'",
+      "issue": "The quantity is changed from 3.80E+01 kg in the paper to 3.80E-01 kg by assuming a typo; this is a substantial manual correction not explicitly justified by the authors.",
+      "paper_locator": "Table 2 (continued) Life cycle inventory table | Row 'Paper and board scrap' | Col 'kg' | Snippet: 'Paper and board scrap 3.80E+01 kg'.",
+      "suggested_fix": "Report the value exactly as 3.80E+01 kg and, if you believe it is inconsistent with inputs, add a comment in the evidence noting the suspected typo; avoid silently altering the magnitude in the main Quantity field."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Module='A3' | Flow Name='Electric power' (Tempering processes)",
+      "issue": "The quantification evidence refers to 'row below Electric power' to correct a unit error, but this is hard to locate reproducibly in the printed Table 2 and mixes two separate lines (one with 1.97E-01 kg and one with 5.22E-01 MJ).",
+      "paper_locator": "Table 2 Life cycle inventory table | Section 'Tempering processes' | Rows around 'Electric power' | Snippet: 'Natural gas ...; Electric power ... 1.97E-01 kg ...; ... 5.22E-01 MJ -d'.",
+      "suggested_fix": "Clarify the evidence by specifying both lines: cite the line with '1.97E-01 kg' as the misprinted unit and the following line with '5.22E-01 MJ' as the corrected energy value; explicitly state that 5.22E-01 MJ is used as the quantity."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Module='A3' | Flow Name='Hydrogen fluoride'",
+      "issue": "The table records no quantity and cites only the reference column; there is no clear locator for any numeric value, making the absence of quantity traceable but the existence of the flow only indirectly supported.",
+      "paper_locator": "Table 2 Life cycle inventory table | Section 'Acid Polishing' | Row 'Hydrogen fluoride' | Snippet: 'Hydrogen fluoride ... (European Commission 2006a; McCulloch and Lindley 2003)'.",
+      "suggested_fix": "Explicitly state in the Quantification Evidence that Table 2 provides no numeric quantity for hydrogen fluoride (only references), and, if possible, add a text locator (e.g. Section 5.1) that discusses HF emissions to strengthen the attestation of the flow."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Module='C3' | Flow Name='Crystal scrap (for recovery as cullet)'",
+      "issue": "The 6.9 kg value is derived from a 50% split of manufacturing scrap, but the evidence field does not quote the exact sentence describing the 50% assumption, which makes verification slower.",
+      "paper_locator": "Section 3.1 Assumptions and limitations | Bullet list under 'we have estimated a very low (negligible) volume of crystal waste due to consumers’ use' | Item 1 snippet: 'a redistribution in container and domestic glass wastes where a part of the crystal scrap (we estimated a 50% of the total) may be recovered as cullet for other glass production systems.' plus Table 2 (continued) row 'Crystal scrap by manufacturing' value '1.38E+01 kg'.",
+      "suggested_fix": "Expand the Quantification Evidence to quote both the 50% statement from Section 3.1 and the 13.8 kg manufacturing scrap from Table 2 (continued), and show the calculation 13.8 * 0.5 = 6.9 explicitly."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Module='A3' | Flow Name='Heavy metal emissions'",
+      "issue": "The flow is supported only by a general statement about heavy metal emissions in the melting process; no specific table, figure, or quantified emission is cited, which weakens verifiability.",
+      "paper_locator": "Section 5.1 Impact assessment, paragraph discussing human toxicity, snippet: 'This was mainly due to emissions of hydrogen fluoride during the acid polishing process in the manufacturing phase.' and Section 5.2 Interpretation, snippet: 'The most significant effects in the case study were: ... emissions of heavy metals ...'.",
+      "suggested_fix": "Augment the evidence with a precise locator to Table 4 (e.g. HTP or TETP contributions by stage) or any other table/figure where heavy metal-related indicators are quantified, and clarify that the flow is qualitative (no quantity reported)."
+    }
+  ],
+  "notes": "Coverage: all 40 flows from the frozen paper-reported list are present in the extracted tables, either as identical names (e.g. 'Sodium carbonate', 'Crystal scrap by consumers', 'Wood (pallet)') or clear aliases ('Transport by cargo boat' vs 'By cargo boat', 'Crystal glass' vs '1 kg of Crystal glass'). No hallucinated flows were found; additional flows like 'colourants/decolourants', 'other materials', 'lead-bearing precipitate', and 'lead intake from crystalware' are all explicitly mentioned in the text. The main weaknesses are a few over-broad module assignments for generic emissions, one manual correction of a large numeric value, and some evidence fields that could be more precise about how derived quantities are calculated or where qualitative flows are discussed.",
+  "metadata": {
+    "paper_name": "paper77",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper77/refined_tables.md",
+    "paper_md_path": "outputs/paper77/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 124582,
+    "response_length": 9192,
+    "images_count": 3,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper77/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 40
+  }
+}

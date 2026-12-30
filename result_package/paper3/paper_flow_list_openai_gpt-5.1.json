@@ -1,0 +1,397 @@
+{
+  "total_flows": 46,
+  "flows": [
+    {
+      "flow_name": "Lettuce",
+      "aliases": [
+        "lettuce",
+        "lettuces"
+      ],
+      "locator": "Section 3.1.1 Goal and Scope | Snippet: \"The functional unit selected was 1 kg of lettuce produced in a human-powered hydroponic system every 40 days\" | Extra anchor: \"Throughout the lifespan ... producing 164.25 kg of lettuce\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for LED lighting",
+      "aliases": [
+        "energy demand for lighting",
+        "LED energy consumption"
+      ],
+      "locator": "Section 3.1.2 Life Cycle Inventory (LCI) | Snippet: \"The system uses 90 units of 0.05 W LED, which are turned on 20 h per day. Based on this assumption, the energy demand for lighting is 0.09 kWh/day.\" | Extra anchor: \"0.09 kWh/day\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for water pump",
+      "aliases": [
+        "energy consumption of the water pump"
+      ],
+      "locator": "Section 3.1.2 Life Cycle Inventory (LCI) | Snippet: \"The water pump uses 3 W and is operational 24 h a day, resulting in an energy consumption of 0.072 kWh/day.\" | Extra anchor: \"0.072 kWh/day\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for human-powered hydroponic system",
+      "aliases": [
+        "total energy consumption of the human-powered hydroponic system"
+      ],
+      "locator": "Section 3.1.2 Life Cycle Inventory (LCI) | Snippet: \"Consequently, the total energy consumption of the human-powered hydroponic system is 0.162 kWh/d\" | Extra anchor: \"equivalent to the energy generated from pedalling\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Human mechanical power",
+      "aliases": [
+        "energy generated from pedalling the 'generator'"
+      ],
+      "locator": "Section 3.1.2 Life Cycle Inventory (LCI) | Snippet: \"equivalent to the energy generated from pedalling the 'generator' for 1.5 h\" | Extra anchor: \"pedalling the 'generator'\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lithium-ion battery",
+      "aliases": [
+        "Battery Lithium 12 V 30 Ah",
+        "battery"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Battery Lithium 12 V 30 Ah\" | Col: \"Material\" = \"Battery materials\"; Snippet: \"Battery Lithium 12 V 30 Ah\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "water",
+        "tap water"
+      ],
+      "locator": "Section 3.2.3.2 Operating cost | Snippet: \"The initial volume of water used to fill the container was 10 l. An amount of 1.4 l every 40 days was necessary...\" | Extra anchor: \"Considering a rate of £3.08 per m³\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fertiliser, NPK",
+      "aliases": [
+        "NPK"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"NPK\" | Col: \"Amount\" = \"2.40\"; Snippet: \"NPK g/cycle 2.40\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium ammonium nitrate",
+      "aliases": [],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Calcium ammonium nitrate\" | Col: \"Amount\" = \"1.45\"; Snippet: \"Calcium ammonium nitrate g/cycle 1.45\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inorganic potassium fertiliser",
+      "aliases": [
+        "Inorganic potassium"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Inorganic potassium\" | Col: \"Amount\" = \"2.02\"; Snippet: \"Inorganic potassium g/cycle 2.02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urea fertiliser",
+      "aliases": [
+        "Urea"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Urea\" | Col: \"Amount\" = \"0.09\"; Snippet: \"Urea g/cycle 0.09\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen nutrient",
+      "aliases": [
+        "N"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Requirements nutrient\" | Col: \"N\" = \"0.79\"; Snippet: \"Requirements nutrient ... N 0.79\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus nutrient",
+      "aliases": [
+        "P"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Requirements nutrient\" | Col: \"P\" = \"0.36\"; Snippet: \"P 0.36\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium nutrient",
+      "aliases": [
+        "K"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Requirements nutrient\" | Col: \"K\" = \"2.04\"; Snippet: \"K 2.04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium nutrient",
+      "aliases": [
+        "Ca"
+      ],
+      "locator": "Table 2 Nutrient requirements and fertilisers per each cycle of the human-powered hydroponic system | Row: \"Requirements nutrient\" | Col: \"Ca\" = \"0.48\"; Snippet: \"Ca 0.48\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Small white planting pot",
+      "aliases": [
+        "planting pot",
+        "Small white planting pot"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Small white planting pot\" | Col: \"Material\" = \"PP\"; Snippet: \"Small white planting pot\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hose-pipe connector",
+      "aliases": [
+        "Hose connector"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Hose-pipe connector\" | Col: \"Material\" = \"ABS\"; Snippet: \"Hose-pipe connector\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pipe",
+      "aliases": [
+        "Pipe (60 cm)",
+        "Pipes"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Pipe (60 cm)\" | Col: \"Material\" = \"PVC\"; Snippet: \"Pipe (60 cm) PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hose",
+      "aliases": [
+        "Hose (large)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Hose (large)\" | Col: \"Material\" = \"PUR\"; Snippet: \"Hose (large) PUR\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pipe cap",
+      "aliases": [
+        "Pipe cap (black)",
+        "65 A pipe cap",
+        "40 A pipe cap"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Pipe cap (black)\" | Col: \"Material\" = \"PVC\"; Snippet: \"Pipe cap (black)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pump",
+      "aliases": [
+        "water pump",
+        "Pump"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row group: \"Pump\" | Col: \"Material\" includes \"Aluminium\", \"Cast iron\", \"Copper\", \"PVC\", \"Chromium steel\", \"Rubber\"; Snippet: \"Pump\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Generator",
+      "aliases": [
+        "pedal generator"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Section: \"Power system\" | Row group: \"Generator\"; Snippet: \"Generator\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LED strip",
+      "aliases": [
+        "LED Light",
+        "LED Strip",
+        "LED (50 cm - Type A)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"LED Light\" | Col: \"Material\" = \"LED\"; Snippet: \"LED Light\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LED cable connector",
+      "aliases": [
+        "LED Cable connector",
+        "LED cable connector (30 cm)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"LED cable connector\" | Col: \"Material\" blank; Snippet: \"LED cable connector\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LED power adaptor",
+      "aliases": [
+        "LED Power adaptor",
+        "power adaptor (i.e. driver)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"LED power adaptor\" | Col: \"Material\" blank; Snippet: \"LED power adaptor\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood plate",
+      "aliases": [
+        "Wood plate (MDF)",
+        "wood plate"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Wood plate\" | Col: \"Material\" = \"MDF\"; Snippet: \"Wood plate MDF\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sponge",
+      "aliases": [
+        "Sponge (large)",
+        "Sponges (112cell)",
+        "Mini sponges (110 cells)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Sponge (large)\" | Col: \"Material\" = \"PUR\"; Snippet: \"Sponge (large) PUR\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bucket",
+      "aliases": [
+        "Water Bucket inc. Water Pump",
+        "Bucket"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Bucket\" | Col: \"Material\" = \"PP\"; Snippet: \"Bucket PP\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Screws",
+      "aliases": [
+        "Screw (steel)",
+        "Screws",
+        "Screws (Aluminium)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows: multiple \"Screw (steel)\" and \"Screws\" | Col: \"Material\" = \"steel\", \"Aluminium\"; Snippet: \"Screw (steel)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hollow screw",
+      "aliases": [
+        "Hollow screw (ABS)",
+        "Hollow screw (brass)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows: \"Hollow screw (ABS)\", \"Hollow screw (brass)\" | Snippet: \"Hollow screw\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel bar",
+      "aliases": [
+        "Bar (steel)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows: \"Bar (steel)\" | Col: \"Material\" = \"steel\"; Snippet: \"Bar (steel)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel gears",
+      "aliases": [
+        "Gears (steel)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Gears (steel)\" | Col: \"Material\" = \"steel\"; Snippet: \"Gears (steel)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Other steel parts",
+      "aliases": [
+        "Other parts (steel)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Other parts (steel)\" | Col: \"Material\" = \"steel\"; Snippet: \"Other parts (steel)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pedal",
+      "aliases": [
+        "Pedal (ABS)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Pedal (ABS)\" | Col: \"Material\" = \"ABS\"; Snippet: \"Pedal (ABS)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Rubber parts",
+      "aliases": [
+        "Rubber parts",
+        "Rubber"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows: \"Rubber parts\" and \"Rubber\" under Pump | Snippet: \"Rubber parts\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium",
+      "aliases": [
+        "Aluminium (pump component)",
+        "Aluminium screws"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows where \"Material\" = \"Aluminium\" (Pump, Screws) | Snippet: \"Aluminium\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Cast iron\" under Pump | Col: \"Material\" = \"Cast iron\"; Snippet: \"Cast iron\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Copper\" under Pump | Col: \"Material\" = \"Copper\"; Snippet: \"Copper\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chromium steel",
+      "aliases": [],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Chromium steel\" under Pump | Col: \"Material\" = \"Chromium steel\"; Snippet: \"Chromium steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "PP",
+        "Polypropylene (PP)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows with \"Material\" = \"PP\" (Small white planting pot, Bucket) | Snippet: \"PP\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile butadiene styrene",
+      "aliases": [
+        "ABS",
+        "Acrylonitrile butadiene styrene (ABS)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows with \"Material\" = \"ABS\" (Hose-pipe connector, Pedal, Hollow screw) | Snippet: \"ABS\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinyl chloride",
+      "aliases": [
+        "PVC",
+        "Polyvinyl chloride (PVC)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows with \"Material\" = \"PVC\" (Pipe, Pipe cap, Hose connector, Pump casing) | Snippet: \"PVC\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyurethane",
+      "aliases": [
+        "PUR",
+        "Polyurethane (PUR)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Rows with \"Material\" = \"PUR\" (Hose (large), Sponge (large)) | Snippet: \"PUR\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Medium-density fibreboard",
+      "aliases": [
+        "MDF",
+        "Medium-density fibreboard (MDF)"
+      ],
+      "locator": "Table 1 Life cycle inventory of the human-powered hydroponic system | Row: \"Wood plate\" | Col: \"Material\" = \"MDF\"; Snippet: \"MDF\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Perilla seeds",
+      "aliases": [],
+      "locator": "Table 3 Human-powered hydroponic system prototype cost | Row: \"Perilla seeds\" | Col: \"Quantity\" = \"1\"; Snippet: \"Perilla seeds\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water for cleaning",
+      "aliases": [
+        "container emptied and refilled once a year for cleaning purposes"
+      ],
+      "locator": "Section 3.2.3.2 Operating cost | Snippet: \"The container was assumed to be emptied and refilled once a year for cleaning purposes.\" | Extra anchor: \"initial volume of water used to fill the container was 10 l\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper3/paper.md",
+    "generated_at": "2026-02-07T21:02:34.347408",
+    "cache_path": "outputs/paper3/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

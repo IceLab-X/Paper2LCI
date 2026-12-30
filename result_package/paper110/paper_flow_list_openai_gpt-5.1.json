@@ -1,0 +1,525 @@
+{
+  "total_flows": 60,
+  "flows": [
+    {
+      "flow_name": "Co-Au ore",
+      "aliases": [
+        "Co-Au ore"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: leftmost input arrow into Mining | Snippet: \"Co-Au ore\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Energy",
+      "aliases": [
+        "Energy"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: left side arrows into system | Snippet: \"Energy\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: left side arrows into system | Snippet: \"Water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Chemicals",
+      "aliases": [
+        "Chemicals"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: left side arrows into system | Snippet: \"Chemicals\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt sulfate",
+      "aliases": [
+        "Cobalt sulfate",
+        "cobalt sulfate heptahydrate"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: bottom output of Co refining | Snippet: \"Cobalt sulfate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper sulfide",
+      "aliases": [
+        "Copper sulfide"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: bottom output of Base metal refining | Snippet: \"Copper sulfide\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gold bars",
+      "aliases": [
+        "Gold bars"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: bottom output of Au refining | Snippet: \"Gold bars\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Solid waste",
+      "aliases": [
+        "Solid waste",
+        "Solid wastes"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: right side arrow from system | Snippet: \"Solid waste\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to air",
+      "aliases": [
+        "Emissions to air"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: right side arrow from system | Snippet: \"Emissions to air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Emissions to water",
+      "aliases": [
+        "Emissions to water"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: right side arrow from system | Snippet: \"Emissions to water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ore",
+      "aliases": [
+        "Ore (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Ore (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Ore (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (kWh/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Diesel (kWh/kg)\" | Col: \"Inputs\" | Snippet: \"Diesel (kWh/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosives",
+      "aliases": [
+        "Explosives (kg/kg)",
+        "blasting"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Explosives (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Explosives (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (kWh/kg)",
+        "Electricity consumption"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Electricity (kWh/kg)\" | Col: \"Inputs\" | Snippet: \"Electricity (kWh/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Chrome steel",
+      "aliases": [
+        "Cr steel (kg/kg)",
+        "chrome steel balls"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Cr steel (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Cr steel (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Reagents",
+      "aliases": [
+        "Reagents (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Reagents (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Reagents (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concentrate",
+      "aliases": [
+        "Concentrate (kg/kg)",
+        "cobalt-gold-rich concentrate",
+        "Gold concentrate (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Concentrate (kg/kg)\" under Mining | Col: \"Outputs\" | Snippet: \"Concentrate (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tailings",
+      "aliases": [
+        "Tailings (kg/kg)",
+        "cyanidation tailings",
+        "neutralization tailings"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Tailings (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Tailings (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, heavy oil",
+      "aliases": [
+        "Heat, heavy oil (kWh/kg)",
+        "heavy oil"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Heat, heavy oil (kWh/kg)\" | Col: \"Inputs\" | Snippet: \"Heat, heavy oil (kWh/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Process water",
+      "aliases": [
+        "Process water (kg/kg)",
+        "water use",
+        "cooling water"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Process water (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Process water (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric acid (kg/kg)",
+        "H2SO4",
+        "slurry acidity 30 g/L H2SO4"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Sulfuric acid (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Sulfuric acid (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Technical oxygen",
+      "aliases": [
+        "Technical oxygen (kg/kg)",
+        "oxygen",
+        "oxygen to air (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Technical oxygen (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Technical oxygen (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime (kg/kg)",
+        "lime milk (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Lime (kg/kg)\" under Base metal refining | Col: \"Inputs\" | Snippet: \"Lime (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfate",
+      "aliases": [
+        "Sodium sulfate (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Sodium sulfate (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Sodium sulfate (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen sulfide",
+      "aliases": [
+        "Hydrogen sulfide (kg/kg)",
+        "H2S gas"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Hydrogen sulfide (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Hydrogen sulfide (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt sulfide",
+      "aliases": [
+        "Cobalt sulfide (kg/kg)",
+        "Co sulfide"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Cobalt sulfide (kg/kg)\" under Base metal refining Outputs | Col: \"Outputs\" | Snippet: \"Cobalt sulfide (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper sulfide",
+      "aliases": [
+        "Copper sulfide (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Copper sulfide (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Copper sulfide (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid wastes",
+      "aliases": [
+        "Solid wastes (kg/kg)",
+        "Solid waste (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Solid wastes (kg/kg)\" under Base metal refining | Col: \"Outputs\" | Snippet: \"Solid wastes (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Wastewater (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Wastewater (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen to air",
+      "aliases": [
+        "Oxygen to air (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Oxygen to air (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Oxygen to air (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen to air",
+      "aliases": [
+        "Nitrogen to air (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Nitrogen to air (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Nitrogen to air (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water vapor",
+      "aliases": [
+        "Water vapor (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Water vapor (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Water vapor (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper(II) in water",
+      "aliases": [
+        "Cu(II) aq. (kg/t)*",
+        "soluble copper"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Cu(II) aq. (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Cu(II) aq. (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt(II) in water",
+      "aliases": [
+        "Co(II) aq. (kg/t)*",
+        "soluble cobalt"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Co(II) aq. (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Co(II) aq. (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arsenic(V) in water",
+      "aliases": [
+        "As(V) aq. (kg/t)*",
+        "soluble arsenic"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"As(V) aq. (kg/t)*\" | Col: \"Outputs\" | Snippet: \"As(V) aq. (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel(II) in water",
+      "aliases": [
+        "Ni(II) aq. (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Ni(II) aq. (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Ni(II) aq. (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium(III) to water",
+      "aliases": [
+        "Al(III) to water (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Al(III) to water (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Al(III) to water (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfate in water",
+      "aliases": [
+        "Sulfate aq. (kg/kg)",
+        "sulfate-contaminated wastewaters"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Sulfate aq. (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Sulfate aq. (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Caustic soda",
+      "aliases": [
+        "Caustic soda (kg/kg)",
+        "Caustic soda (kg/t)*",
+        "NaOH"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Caustic soda (kg/kg)\" under Co refining Inputs | Col: \"Inputs\" | Snippet: \"Caustic soda (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic solvent",
+      "aliases": [
+        "Organic (kg/t)",
+        "organics in solvent extraction"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Organic (kg/t)\" | Col: \"Inputs\" | Snippet: \"Organic (kg/t)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste organic",
+      "aliases": [
+        "Waste organic (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Waste organic (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Waste organic (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gold",
+      "aliases": [
+        "Gold (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Gold (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Gold (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Ammonia (kg/t)*\" | Col: \"Outputs\" | Snippet: \"Ammonia (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "Carbon dioxide (kg/kg)",
+        "CO2"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Carbon dioxide (kg/kg)\" | Col: \"Outputs\" | Snippet: \"Carbon dioxide (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium cyanide",
+      "aliases": [
+        "Sodium cyanide (kg/t)*",
+        "cyanide"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Sodium cyanide (kg/t)*\" | Col: \"Inputs\" | Snippet: \"Sodium cyanide (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Activated carbon",
+      "aliases": [
+        "Activated carbon (kg/t)*",
+        "carbon consumption in the gold CIL circuit",
+        "Spent carbon (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Activated carbon (kg/t)*\" | Col: \"Inputs\" | Snippet: \"Activated carbon (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrochloric acid",
+      "aliases": [
+        "Hydrochloric acid (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Hydrochloric acid (kg/t)*\" | Col: \"Inputs\" | Snippet: \"Hydrochloric acid (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfite",
+      "aliases": [
+        "Sodium sulfite (kg/kg)"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Sodium sulfite (kg/kg)\" | Col: \"Inputs\" | Snippet: \"Sodium sulfite (kg/kg)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper sulfate",
+      "aliases": [
+        "Copper sulfate (kg/t)*"
+      ],
+      "locator": "Table 3 Gate-to-gate LCI... | Row: \"Copper sulfate (kg/t)*\" | Col: \"Inputs\" | Snippet: \"Copper sulfate (kg/t)*\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil/diesel",
+      "aliases": [
+        "Oil/diesel",
+        "heavy fuel oil",
+        "diesel in mining"
+      ],
+      "locator": "Figure 3 Detailed contribution... | Anchor: legend at bottom | Snippet: \"Oil/diesel\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oxygen/air",
+      "aliases": [
+        "Oxygen/air"
+      ],
+      "locator": "Figure 3 Detailed contribution... | Anchor: legend at bottom | Snippet: \"Oxygen/air\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Direct emissions",
+      "aliases": [
+        "Direct"
+      ],
+      "locator": "Figure 3 Detailed contribution... | Anchor: legend at bottom | Snippet: \"Direct\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Others (minor reagents)",
+      "aliases": [
+        "Others"
+      ],
+      "locator": "Figure 3 Detailed contribution... | Anchor: legend at bottom | Snippet: \"Others\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gold cyanide leaching solution",
+      "aliases": [
+        "Gold cyanide leaching"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Au refining | Snippet: \"Gold cyanide leaching\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Carbon adsorption and elution stream",
+      "aliases": [
+        "Carbon adsorption and elution"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Au refining | Snippet: \"Carbon adsorption and elution\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gold electrowinning stream",
+      "aliases": [
+        "Gold electrowinning"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Au refining | Snippet: \"Gold electrowinning\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Gold smelting feed",
+      "aliases": [
+        "Gold smelting"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Au refining | Snippet: \"Gold smelting\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt re-leaching solution",
+      "aliases": [
+        "Cobalt re-leaching"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Co refining | Snippet: \"Cobalt re-leaching\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cobalt solvent extraction organic phase",
+      "aliases": [
+        "Cobalt solvent extraction"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Co refining | Snippet: \"Cobalt solvent extraction\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Crystallization mother liquor",
+      "aliases": [
+        "Crystallization"
+      ],
+      "locator": "Figure 1: Scheaticagafteleedproessteps... | Anchor: box in Co refining | Snippet: \"Crystallization\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper110/paper.md",
+    "generated_at": "2026-03-07T01:47:30.327789",
+    "cache_path": "outputs/paper110/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

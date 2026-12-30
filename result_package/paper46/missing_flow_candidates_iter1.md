@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| 32% NaOH | `Figure 2: Primary gallium production processes from Bayer Liquor, diagram element: "32%NaOH" input to "Precipitation, centrifugation" (UP7). This flow is represented as "NaOH" in the Preliminary Tables.` | A1-A3 | | | not reported |
+| 32% NaOH | `Section 2.2.1, paragraph 3: "...an additional 32% NaOH solution and calcium oxide (CaO)." and Figure 2: Primary gallium production processes from Bayer Liquor, diagram element: "32%NaOH" input to "Purification" (UP8). This flow is represented as "NaOH" in the Preliminary Tables.` | A1-A3 | | | not reported |
+| W6: Electrolytic effluent (15% NaOH) | `Figure 2: Primary gallium production processes from Bayer Liquor, diagram element: "W6: Electrolytic effluent (15%NaOH)" output from "Electrolysis" (UP9). This flow is represented as "W6 electrolysis waste" in the Preliminary Tables.` | A1-A3 | 263.3 | kg | `Table 1, row "W6 electrolysis waste", column "Waste", value "263.3"; column "Unit", value "kg"` |
+| 36% HCl | `Figure 2: Primary gallium production processes from Bayer Liquor, diagram element: "36%HCl" input to "Refining" (UP10). This flow is represented as "Hydrochloric acid" in the Preliminary Tables.` | A1-A3 | | | not reported |
+| W7: Refining effluent (12% HCl) | `Figure 2: Primary gallium production processes from Bayer Liquor, diagram element: "W7: Refining effluent (12%HCl)" output from "Refining" (UP10). This flow is represented as "W7 refining waste" in the Preliminary Tables.` | A1-A3 | 0.018 | kg | `Table 1, row "W7 refining waste", column "Waste", value "0.018"; column "Unit", value "kg"` |

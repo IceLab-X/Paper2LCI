@@ -1,0 +1,5 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Log at log yard (including bark) | | DEST=Product Stage / A3 ; MODULE=A3 ; FLOW NAME=Log at log yard (including bark) ; MODULE ASSIGNMENT RATIONALE=Table 5 describes the "log yard" process, which is part of the A3 manufacturing stage as shown in Figure 1. This flow is the output of that process. Evidence: Table 5, row "Output", cell text: "Log at log yard (including bark)". ; QUANTITY=2.75 ; UNIT=m3 ; QUANTIFICATION EVIDENCE=Table 5, row "Output", column "Amount", value "1"; Section 2.2.5, paragraph 2: "on average, 2.75 m³ of logs are sawn to produce 1.0 m³ of rough green lumber." Calculation: 1 * 2.75. | Table 5, row "Output", cell text: "Log at log yard (including bark)"; Section 2.2.5, paragraph 2: "on average, 2.75 m³ of logs are sawn to produce 1.0 m³ of rough green lumber." |

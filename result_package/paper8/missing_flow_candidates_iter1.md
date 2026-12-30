@@ -1,0 +1,6 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Water | Figure 1: System boundary describing the stages involved in the cradle-to-gate LCA., diagram element: "Inputs: Fuel, Electricity, Water, Resin, etc." | A1-A3 | | | not reported |
+| Hog fuel | Section 2.6, paragraph 2: "Mass allocation was applied in this study, in which approximately 17% of hog fuel was produced in total." This may be an aggregate term for the co-products already listed in the Preliminary Tables (Shavings, Finger Joint Waste, CNC Waste and End Cuts). | A3 | 95.86 | odkg | Derived from 17% of input lumber mass. Calculation: `0.17 * 1.21 * 466`. Evidence for 17%: Section 2.6, paragraph 2: "approximately 17% of hog fuel was produced in total.". Evidence for 1.21 m³: Section 2.2, paragraph 3: "the amount of lumber needed to produce 1 m³ of CLT was assumed to be approximately 1.21 m³.". Evidence for 466 kg/m³: Section 2.2, paragraph 1: "The bone-dry lumber density for the aforementioned species mix was assumed to be 466 kg / m³...". |

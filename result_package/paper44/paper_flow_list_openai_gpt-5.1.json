@@ -1,0 +1,308 @@
+{
+  "total_flows": 35,
+  "flows": [
+    {
+      "flow_name": "Brewer's spent grain",
+      "aliases": [
+        "BSG"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: pretreatment | Col: input field | Snippet: \"BSG\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Separated liquid",
+      "aliases": [
+        "separated liquid"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: pretreatment | Col: output field | Snippet: \"separated liquid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electricity",
+        "electricity b"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation (first electricity entry) | Col: input field | Snippet: \"electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "NaOH"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation | Col: input field | Snippet: \"NaOH\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation | Col: input field | Snippet: \"water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Enzyme",
+      "aliases": [
+        "enzyme"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation | Col: input field | Snippet: \"enzyme\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, BSG and chemicals",
+      "aliases": [
+        "transportationa",
+        "transportation",
+        "transportationc"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation (\"transportationa\") | Col: input field | Snippet: \"transportationa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Yeast extract",
+      "aliases": [
+        "yeast extract"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation | Col: input field | Snippet: \"yeast extract\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glucose",
+      "aliases": [
+        "glucose"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation | Col: input field | Snippet: \"glucose\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Peptone",
+      "aliases": [
+        "peptone"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: (after glucose) | Col: input field | Snippet: \"peptone\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium dihydrogen phosphate",
+      "aliases": [
+        "KH2PO4"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: KH2PO4 | Col: input field | Snippet: \"KH2PO4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium acetate",
+      "aliases": [
+        "CH3COONa",
+        "CHCOONa"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: CHCOONa | Col: input field | Snippet: \"CHCOONa\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium sulfate heptahydrate",
+      "aliases": [
+        "MgSO4·7H2O",
+        "MgSO4.7HO"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: MgSO4.7HO | Col: input field | Snippet: \"MgSO4.7HO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese sulfate monohydrate",
+      "aliases": [
+        "MnSO4·H2O"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: MnSO4·H2O | Col: input field | Snippet: \"MnSO4·H2O\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrolysate",
+      "aliases": [
+        "hydrolysate"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation (first row) | Col: output field | Snippet: \"hydrolysate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen gas",
+      "aliases": [
+        "N"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation (with yeast extract) | Col: output field | Snippet: \"N\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2",
+        "N2-CO2",
+        "CO2-N2"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: fermentation (with glucose) | Col: output field | Snippet: \"CO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fermentation broth",
+      "aliases": [
+        "fermentation broth",
+        "FBROTH"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: peptone | Col: output field | Snippet: \"fermentation broth\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid residue",
+      "aliases": [
+        "solid residue",
+        "SOLID"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: KH2PO4 | Col: output field | Snippet: \"solid residue\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen and carbon dioxide off-gas",
+      "aliases": [
+        "N2-CO2"
+      ],
+      "locator": "Figure 2. System boundary for LCA of BDO production from BSG | Anchor: orange box near fermentation | Snippet: \"N2, CO2\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "H2SO4",
+        "HSO4"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: ancillary processes (HSO4) | Col: input field | Snippet: \"HSO4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "2,3-Butanediol",
+      "aliases": [
+        "BDO",
+        "2,3-butanediol"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: ancillary processes (BDO) | Col: output field | Snippet: \"BDO\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "sludge",
+        "SLUDGE"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: ancillary processes (BDO row) | Col: output field | Snippet: \"sludge\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer as ammonia",
+      "aliases": [
+        "N-fertilizer (NH3)"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: N-fertilizer (NH3) | Col: output field | Snippet: \"N-fertilizer (NH3)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphorus fertilizer as P2O5",
+      "aliases": [
+        "P-fertilizer (P2O5)"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: P-fertilizer (P2O5) | Col: output field | Snippet: \"P-fertilizer (P2O5)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium fertilizer as K2O",
+      "aliases": [
+        "K-fertilizer (K2O)"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: K-fertilizer (K2O) | Col: output field | Snippet: \"K-fertilizer (K2O)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater",
+        "WW"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: wastewater | Col: output field | Snippet: \"wastewater\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur dioxide",
+      "aliases": [
+        "SO2"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: SO2 | Col: output field | Snippet: \"SO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen dioxide",
+      "aliases": [
+        "NO2"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: NO2 | Col: output field | Snippet: \"NO2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium sulfate",
+      "aliases": [
+        "Na2SO4"
+      ],
+      "locator": "Table 1. LCI of BDO Production from BSG | Row: Na2SO4 | Col: output field | Snippet: \"Na2SO4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogas",
+      "aliases": [
+        "biogas"
+      ],
+      "locator": "Figure 2. System boundary for LCA of BDO production from BSG | Anchor: arrow from anaerobic digestion to boiler | Snippet: \"Biogas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Flue gas",
+      "aliases": [
+        "flue gas",
+        "FLUEGAS"
+      ],
+      "locator": "Figure 2. System boundary for LCA of BDO production from BSG | Anchor: output from boiler | Snippet: \"Flue gas\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled water",
+      "aliases": [
+        "Recycled water"
+      ],
+      "locator": "Figure 2. System boundary for LCA of BDO production from BSG | Anchor: dashed arrow from enzymatic hydrolysis | Snippet: \"Recycled water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled heat",
+      "aliases": [
+        "Recycled heat"
+      ],
+      "locator": "Figure 2. System boundary for LCA of BDO production from BSG | Anchor: dashed blue arrows | Snippet: \"Recycled heat\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "High-pressure steam",
+      "aliases": [
+        "high-pressure steam",
+        "HPS",
+        "HPW"
+      ],
+      "locator": "Results and Discussion, paragraph on distillation | Snippet: \"high pressure steam utilized in the purification stage for BDO\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper44/paper.md",
+    "generated_at": "2026-03-01T13:26:26.769998",
+    "cache_path": "outputs/paper44/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

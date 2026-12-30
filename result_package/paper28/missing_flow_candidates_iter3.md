@@ -1,0 +1,10 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Energy for raw material storage (cold/frozen) | Section 3.1, paragraph 3: "raw materials... are received at the manufacturing plant and, depending on their origin, stored at room temperature, in cold stores or in freezers for a period of time (tuna 10h, rest of ingredients 72 h)." | A3 | | | not reported |
+| Energy for defrosting tuna | Section 3.1, paragraph 3: "The tuna is then defrosted and cut up into pieces..." | A3 | | | not reported |
+| Packaging for incoming ingredients (vegetables, oil, flavouring) | Figure 1: Diagram of the life cycle of the tuna with tomato cooked dish., process boxes "Washing and packaging" and "Manufacturing and packaging" for various ingredients (vegetables, oil, flavouring) point to "Reception and storage of RM", implying these ingredients arrive packaged. | A1 | | | not reported |
+| Packaging for incoming ingredients, disposal | Figure 1: Diagram of the life cycle of the tuna with tomato cooked dish., implies that packaging from incoming ingredients (vegetables, oil, flavouring) is removed at the "Reception and storage of RM" step and becomes waste within the "Product elaboration" stage. | A3 | | | not reported |
+| HDPE rectangular tray, disposal at retail | Section 3.1, paragraph 4: "In the retail store chains, the product is transferred to a ceramic container...". This implies the original 2-kg HDPE tray is emptied and becomes waste at the point of sale. | A5 | | | not reported |
+| Film cover, disposal at retail | Section 3.1, paragraph 4: "In the retail store chains, the product is transferred to a ceramic container...". This implies the film cover from the original 2-kg tray is removed and becomes waste at the point of sale. | A5 | | | not reported |

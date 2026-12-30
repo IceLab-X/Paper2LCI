@@ -1,0 +1,36 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Plastic bags | Table 1, row "Plastic bags", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polypropylene). | A1-A3 | | | not reported |
+| Fabric cloths | Table 1, row "Fabric cloths", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Woven cotton). | A1-A3 | | | not reported |
+| Bucket for cultivation | Table 1, row "Bucket for cultivationa", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polyethylene). | A1-A3 | | | not reported |
+| Seawater filters, plastic part | Table 1, row "Seawater filters, plastic parta", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polyethylene). | A1-A3 | | | not reported |
+| Seawater filters, metal part | Table 1, row "Seawater filters,metal parta", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Chromium steel). | A1-A3 | | | not reported |
+| Aquaria | Table 1, row "Aquariaa", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polymethyl methacrylate). | A1-A3 | | | not reported |
+| Collectors | Table 1, row "Collectorsa", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polyvinylchloride). | A1-A3 | | | not reported |
+| Plastic container for storage at farm prior deployment | Table 1, row "Plastic container for storage at farm prior deployment", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polyethylene). | A1-A3 | | | not reported |
+| Anchors and mooring block | Table 1, row "Anchors and mooring block", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its materials (Concrete, Steel). | A1-A3 | | | not reported |
+| Base shackles and hooks | Table 1, row "Base shackles and hooks", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Unalloyed steel). | A1-A3 | | | not reported |
+| Riser ropes and straps | Table 1, row "Riser ropes and strapsc", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Nylon). | A1-A3 | | | not reported |
+| Buoys | Table 1, row "Buoysc", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polypropylene). | A1-A3 | | | not reported |
+| Maintenance of equipment | Table 1, row "Maintenance of equipment", column "Activities and inputs" | A1-A3 | 1.5 | % of total | Table 1, row "Maintenance of equipment", column "Amount", cell text: "1.5"; column "Input type", cell text: "Permanent farm equipment' (% of total)" |
+| Big bags for harvest | Table 1, row "Big bags for harvest", column "Activities and inputs". This is a component label, while the Preliminary Tables only list its material (Polypropylene). | A1-A3 | | | not reported |
+| Liquid residue from alginate extraction | Table 2, row "Liquid residue from alginate extraction", column "Product" | C3/C4 | 352 | kg | Table 2, row "Liquid residue from alginate extraction", column "Amount", cell text: "352kg" |
+| Hydrochloric acid (HCl), concentrated (pre-treatment) | Table 3, row "Hydrochloric acid (HCl), concentrated (pre-treatment)", column "Input" | A1-A3 | 411 | kg | Table 3, row "Hydrochloric acid (HCl), concentrated (pre-treatment)", column "Amount (optimization 1)", cell text: "411 kg" |
+| Sodium bicarbonate (NaHCO3) | Table 3, row "Sodium bicarbonate (NaHCO3)", column "Input" | A1-A3 | 420 | kg | Table 3, row "Sodium bicarbonate (NaHCO3)", column "Amount (optimization 1)", cell text: "420kg" |
+| Sodium chloride (NaCl) | Table 3, row "Sodium chloride (NaCl)", column "Input" | A1-A3 | 86 | kg | Table 3, row "Sodium chloride (NaCl)", column "Amount (optimization 1)", cell text: "86kg" |
+| Ethanol | Table 3, row "Ethanol", column "Input" | A1-A3 | 1769 | kg | Table 3, row "Ethanol", column "Amount (optimization 1)", cell text: "1769 kg" |
+| Hydrochloric acid (HCl), concentrated (purification) | Table 3, row "Hydrochloric acid (HCl), concentrated (purification)", column "Input" | A1-A3 | | | not reported |
+| Calcium chloride (CaCl2) | Table 3, row "Calcium chloride (CaCl2)", column "Input" | A1-A3 | | | not reported |
+| Electricity (for alginate extraction) | Table 3, row "Electricity", column "Input", under "Alginate extraction" section | A1-A3 | 1254 | kWh | Table 3, row "Electricity", column "Amount (optimization 1)", cell text: "1254 kWh" |
+| Electricity (ultrasound treatment) | Table 3, row "Electricity (ultrasound treatment)", column "Input" | A1-A3 | 2878 | kWh | Table 3, row "Electricity (ultrasound treatment)", column "Amount (optimization 1)", cell text: "2878kWh" |
+| Heat (for alginate extraction) | Table 3, row "Heat", column "Input", under "Alginate extraction" section | A1-A3 | 30282 | MJ | Table 3, row "Heat", column "Amount (optimization 1)", cell text: "30,282 MJ" |
+| Potassium hydroxide (KOH) | Table 3, row "Potassium hydroxide (KOH)", column "Input" | A1-A3 | 78 | kg | Table 3, row "Potassium hydroxide (KOH)", column "Amount (optimization 1)", cell text: "78kg" |
+| Electricity (for film production) | Table 3, row "Electricity", column "Input", under "Film production" section | A1-A3 | 16 | kWh | Table 3, row "Electricity", column "Amount (optimization 1)", cell text: "16 kWh" |
+| Heat (for film production) | Table 3, row "Heat", column "Input", under "Film production" section | A1-A3 | 450 | MJ | Table 3, row "Heat", column "Amount (optimization 1)", cell text: "450 MJ" |
+| Electricity (for anaerobic digestion) | Table 3, row "Electricity", column "Input", under "Anaerobic digestion" section | A1-A3 | 100 | kWh | Table 3, row "Electricity", column "Amount (optimization 1)", cell text: "100kWh" |
+| Heat (for anaerobic digestion) | Table 3, row "Heat", column "Input", under "Anaerobic digestion" section | A1-A3 | 350 | MJ | Table 3, row "Heat", column "Amount (optimization 1)", cell text: "350 MJ" |
+| muslin cloth | Section 2.2.2, paragraph 3: "The mixture was then filtered by using a muslin cloth, and the residue obtained was washed several times with distilled water until the pH was neutralized." | A1-A3 | | | not reported |
+| distilled water | Section 2.2.2, paragraph 3: "The mixture was then filtered by using a muslin cloth, and the residue obtained was washed several times with distilled water until the pH was neutralized." | A1-A3 | | | not reported |
+| propan-2-ol (99%) | Section 2.2.2, paragraph 3: "An equal volume of propan-2-ol (99%) was added to the permeate extracted for the precipitation of alginate and dried in an air convection oven at 30 °C" | A1-A3 | | | not reported |

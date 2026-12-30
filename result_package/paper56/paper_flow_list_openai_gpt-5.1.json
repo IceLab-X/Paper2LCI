@@ -1,0 +1,275 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Low voltage electricity",
+      "aliases": [
+        "Low voltage electricity (kWh)",
+        "electricity"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Low voltage electricity (kWh)\" | Col: \"Total (*)\" | Snippet: \"2.83E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel (MJ)",
+        "diesel"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Diesel (MJ)\" | Col: \"Total (*)\" | Snippet: \"2.32E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Propane",
+      "aliases": [
+        "Propane (MJ)",
+        "propane"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Propane (MJ)\" | Col: \"Flaming\" | Snippet: \"1.55E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cooling water",
+      "aliases": [
+        "Cooling water (kg)",
+        "water",
+        "cooling water"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Cooling water (kg)\" | Col: \"Total (*)\" | Snippet: \"1.03E+02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosives",
+      "aliases": [
+        "Explosives (kg)",
+        "explosives"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Explosives (kg)\" | Col: \"Quarrying*\" | Snippet: \"2.36E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steels",
+      "aliases": [
+        "Steels (kg)",
+        "steel",
+        "steels"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Steels (kg)\" | Col: \"Total (*)\" | Snippet: \"4.23E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime (kg)",
+        "Lime (kg) / Silica sand (kg)",
+        "lime"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Lime (kg) / Silica sand (kg)\" | Col: \"Sawing*\" | Snippet: \"1.21E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Silica sand",
+      "aliases": [
+        "Silica sand (kg)",
+        "Lime (kg) / Silica sand (kg)",
+        "silica sand"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Lime (kg) / Silica sand (kg)\" | Col: \"Sandblasting\" | Snippet: \"1.01E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Abrasives and resins",
+      "aliases": [
+        "Abrasives and Resigns (kg)",
+        "abrasives",
+        "resins"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Abrasives and Resigns (kg)\" | Col: \"Polishing*\" | Snippet: \"9.48E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Timber",
+      "aliases": [
+        "Timber (kg)",
+        "wood",
+        "waste wood"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Timber (kg)\" | Col: \"Total (*)\" | Snippet: \"1.26E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coagulants and flocculants",
+      "aliases": [
+        "Coagulants and flocculants (kg)",
+        "coagulants",
+        "flocculants"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Coagulants and flocculants (kg)\" | Col: \"Total (*)\" | Snippet: \"2.10E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oil and grease",
+      "aliases": [
+        "Oil and grease (kg)",
+        "oil",
+        "grease"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \" Oil and grease (kg)\" | Col: \"Total (*)\" | Snippet: \"4.06E-02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2 (kg)",
+        "CO2 (kg)/O (kg)",
+        "carbon dioxide"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"CO2 (kg)/O (kg)\" | Col: \"Flaming\" | Snippet: \"1.32E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "O (kg)",
+        "CO2 (kg)/O (kg)",
+        "oxygen"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"CO2 (kg)/O (kg)\" | Col: \"Sawing*\" | Snippet: \"1.08E-01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granite, gross",
+      "aliases": [
+        "Granite (kg)—gross",
+        "granite—gross",
+        "Granite—raw material"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Granite (kg)—gross\" | Col: \"Quarrying*\" | Snippet: \"1.69E+02\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granite product, net",
+      "aliases": [
+        "Granite (kg)—net",
+        "Granite product",
+        "finished granite tiles"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Granite (kg)—net\" | Col: \"Cutting*\" | Snippet: \"5.27E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granite sawdust",
+      "aliases": [
+        "Granite sawdust (kg)",
+        "granite sawdust",
+        "Dust in air: Granite sawdust"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Granite sawdust (kg)\" | Col: \"Total (*)\" | Snippet: \"4.75E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granite scrap",
+      "aliases": [
+        "Granite scrap (kg)",
+        "granite scrap"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Granite scrap (kg)\" | Col: \"Total (*)\" | Snippet: \"8.58E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Granite sludge",
+      "aliases": [
+        "Granite sludge (kg) mix of elements",
+        "granite sludge",
+        "sludge cakes"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Granite sludge (kg) mix of elements\" | Col: \"Total (*)\" | Snippet: \"4.83E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater, evaporated",
+      "aliases": [
+        "Wastewater (kg)—evaporated",
+        "wastewater—evaporated",
+        "evaporation: wastewater"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \"Wastewater (kg)—evaporated\" | Col: \"Total (*)\" | Snippet: \"8.52E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solid wastes, mix of elements",
+      "aliases": [
+        "Wastes (kg)—mix of elements",
+        "solid wastes",
+        "waste wood",
+        "residual resins & abrasives"
+      ],
+      "locator": "Table 2 Life cycle inventory dataset per square meter of finished granite tiles | Row: \" Wastes (kg)—mix of elements\" | Col: \"Total (*)\" | Snippet: \"2.55E+00\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Groundwater",
+      "aliases": [
+        "groundwater",
+        "Groundwater, surface water, and tap water"
+      ],
+      "locator": "Heading: \"Water consumption\" | Snippet: \"Groundwater, surface water, and tap water are utilised during granite production\" | Extra anchor: \"35 % (8.3 m3)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Surface water",
+      "aliases": [
+        "surface water",
+        "Surface water is the main source of water in quarrying"
+      ],
+      "locator": "Heading: \"Water consumption\" | Snippet: \"Surface water is the main source of water in quarrying\" | Extra anchor: \"19 % (4.5 m3)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "tap water",
+        "Tap water is the primary source of water"
+      ],
+      "locator": "Heading: \"Water consumption\" | Snippet: \"Tap water is the primary source of water\" | Extra anchor: \"46 % (10.9 m3)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steel scrap",
+      "aliases": [
+        "steel scrap",
+        "Steel scrap: 10.5 kg",
+        "Steel scrap: 248 kg"
+      ],
+      "locator": "Figure 2: Water and material balances related to quarrying a granite block and processng it into finished tiles | Anchor: \"Steel scrap\" label in quarrying and sawing branches | Snippet: \"Steel scrap: 10.5 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Residual oil",
+      "aliases": [
+        "Residual oil",
+        "Residual oil: 1.8 kg",
+        "Residual oil: 0.3 kg"
+      ],
+      "locator": "Figure 2: Water and material balances related to quarrying a granite block and processng it into finished tiles | Anchor: \"Residual oil\" outputs from unit processes | Snippet: \"Residual oil: 1.8 kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Granite tiles",
+      "aliases": [
+        "finished granite tiles",
+        "Granite tiles",
+        "Finished granite products"
+      ],
+      "locator": "Figure 1: Simplified diagram of the basic stages of the production chain of granite tiles | Anchor: \"Granite tiles\" at cutting stage | Snippet: \"Granite tiles\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper56/paper.md",
+    "generated_at": "2026-03-07T00:46:28.011546",
+    "cache_path": "outputs/paper56/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

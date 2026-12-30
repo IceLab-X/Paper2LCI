@@ -1,0 +1,223 @@
+{
+  "total_flows": 26,
+  "flows": [
+    {
+      "flow_name": "Vine shoots",
+      "aliases": [
+        "Vine shoots",
+        "Vine shoot waste"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Vine shoots\" | Col: \"LCI Stage\" / \"Process\" | Snippet: \"Vine shoots\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, freight, lorry 16-32",
+      "aliases": [
+        "Transportation, freight, lorry 16-32"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Vine shoots\" | Col: \"Process\" | Snippet: \"Transportation, freight, lorry 16-32\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis\" / \"Water\" | Col: \"Process\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose",
+      "aliases": [
+        "Cellulose"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis\" / \"Cellulose\" | Col: \"Process\" | Snippet: \"Cellulose\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hemicellulose",
+      "aliases": [
+        "Hemicellulose"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis\" / \"Hemicellulose\" | Col: \"Process\" | Snippet: \"Hemicellulose\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignin",
+      "aliases": [
+        "Lignin"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis (solid phase)\" / \"Lignin\" | Col: \"Process\" | Snippet: \"Lignin\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity",
+        "Electricity [Parr reactor]"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis\" / \"Lignin Electricity [Parr reactor]\" | Col: \"Process\" | Snippet: \"Electricity [Parr reactor]\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chlorite",
+      "aliases": [
+        "Sodium chlorite"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Delignification\" / \"Sodium chlorite Water\" | Col: \"Process\" | Snippet: \"Sodium chlorite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Enzymes",
+      "aliases": [
+        "Enzymes"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Simultaneous Saccharification and Fermentation (SSF)\" / \"Enzymes\" | Col: \"Process\" | Snippet: \"Enzymes\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "By-products",
+      "aliases": [
+        "By-products"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Autohydrolysis (liquid phase)\" / \"By-products\" | Col: \"Process\" | Snippet: \"By-products\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water + by-products",
+      "aliases": [
+        "Water + by-products"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Simultaneous Saccharification and Fermentation (SSF)\" | Col: \"Process\" | Snippet: \"Water + by-products\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lignin + water",
+      "aliases": [
+        "Lignin + Water"
+      ],
+      "locator": "Table 1. Life cycle inventory for bioethanol production (1 kg) | Row: \"Delignification (liquid phase)\" | Col: \"Process\" | Snippet: \"Lignin + Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater"
+      ],
+      "locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Anchor: bottom boxes under Autohydrolysis and Enzymatic hydrolysis + fermentation | Snippet: \"wastewater\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "NaClO2",
+      "aliases": [
+        "NaClO2"
+      ],
+      "locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Anchor: input box to Delignification | Snippet: \"NaClO2+acetic acid, water, hemicellulose, cellulose, lignin\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Acetic acid",
+      "aliases": [
+        "acetic acid"
+      ],
+      "locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Anchor: input box to Delignification | Snippet: \"NaClO2+acetic acid, water, hemicellulose, cellulose, lignin\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Bioethanol",
+      "aliases": [
+        "Bioethanol"
+      ],
+      "locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Anchor: final product box | Snippet: \"Bioethanol\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Distillation mixture",
+      "aliases": [
+        "Distillation mixture"
+      ],
+      "locator": "Figure 1: System boundary for the vine shoot waste to bioethanol scenario | Anchor: box under Fractioned distillation | Snippet: \"Distillation mixture\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vine pruning",
+      "aliases": [
+        "Vine pruning"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: first box | Snippet: \"Vine pruning\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Vine shoot waste collection and transportation",
+      "aliases": [
+        "Vine shoot waste collection & transportation"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: second box | Snippet: \"Vine shoot waste collection & transportation\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Storage",
+      "aliases": [
+        "Storage"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: third box | Snippet: \"Storage\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Natural/artificial drying",
+      "aliases": [
+        "Natural/artificial drying"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: fourth box | Snippet: \"Natural/artificial drying\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Coarse chopping and fine grinding",
+      "aliases": [
+        "Coarse chopping & fine grinding"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: fifth box | Snippet: \"Coarse chopping & fine grinding\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sieving",
+      "aliases": [
+        "Sieving"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: sixth box | Snippet: \"Sieving\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pelletization",
+      "aliases": [
+        "Pelletization"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: seventh box | Snippet: \"Pelletization\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Pellets/briquettes",
+      "aliases": [
+        "Pellets/Briquettes",
+        "pellets/briquettes"
+      ],
+      "locator": "Figure 2: System boundary for the vine shoot waste to pellets/briquettes scenario | Anchor: final product box | Snippet: \"Pellets/Briquettes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Diesel",
+      "aliases": [
+        "Diesel"
+      ],
+      "locator": "Table 2. Life cycle inventory for pellets/briquetes production (1 kg) | Rows: S1–S6 | Col: \"Process\" | Snippet: \"Diesel\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper60/paper.md",
+    "generated_at": "2026-03-07T00:50:19.928249",
+    "cache_path": "outputs/paper60/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

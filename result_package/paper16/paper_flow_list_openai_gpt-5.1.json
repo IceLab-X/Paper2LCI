@@ -1,0 +1,140 @@
+{
+  "total_flows": 18,
+  "flows": [
+    {
+      "flow_name": "Diesel",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Diesel\" under \"Material resources (Input)\" | Col: \"Value\" | Snippet: \"Diesel ... 0.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Explosives",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Explosives\" under \"Material resources (Input)\" | Col: \"Value\" | Snippet: \"Explosives ... 0.52\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphuric acid, 98% concentration",
+      "aliases": [
+        "Sulphuric acid (98 % conc.)"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Sulphuric acid (98 % conc.)a\" | Col: \"Value\" | Snippet: \"Sulphuric acid (98 % conc.)a ... 3.1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Sulfur\" under \"Material resources (Input)\" | Col: \"Value\" | Snippet: \"Sulfur ... 4.26\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone, crushed",
+      "aliases": [
+        "Limestone (crushed)"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Limestone (crushed)\" | Col: \"Value\" | Snippet: \"Limestone (crushed) ... 9.8\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quicklime",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Quicklime\" | Col: \"Value\" | Snippet: \"Quicklime ... 2.31\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesia",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Magnesia\" | Col: \"Value\" | Snippet: \"Magnesia ... 0.76\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Flocculant",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Flocculant\" | Col: \"Value\" | Snippet: \"Flocculant ... 0.01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Organic agents",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Organic agents\" | Col: \"Value\" | Snippet: \"Organic agents ... 0.04\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap water Water,unspecified"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Tap water Water,unspecified\" | Col: \"Value\" | Snippet: \"Tap water Water,unspecified ... 11.2 103\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, coal-based",
+      "aliases": [
+        "Electricity (coal)"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Electricity (coal)\" under \"Energy resources (Input)\" | Col: \"Value\" | Snippet: \"Electricity (coal) ... 9.9\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, grid mix",
+      "aliases": [
+        "Electricity (grid mix)"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Electricity (grid mix)\" under \"Energy resources (Input)\" | Col: \"Value\" | Snippet: \"Electricity (grid mix) ... 1.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steam",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Steam\" under \"Waste formation\" | Col: \"Value\" | Snippet: \"Steam ... 38.92\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tailings",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Tailings\" under \"Waste formation\" | Col: \"Unit\" | Snippet: \"Tailings Wastewater ... t/t laterite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"Wastewater\" under \"Waste formation\" | Col: \"Unit\" | Snippet: \"Tailings Wastewater ... m/t laterite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mixed hydroxide precipitate",
+      "aliases": [
+        "MHP"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"MHPb\" under \"Marketable products/co-products\" | Col: \"Value\" | Snippet: \"MHPb ... 8.93\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nickel sulphate hexahydrate",
+      "aliases": [
+        "NiSO4·6H2O",
+        "nickel sulphate hexahydrate",
+        "NSH"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"NiSO4·6H2O\" under \"Marketable products/co-products\" | Col: \"Value\" | Snippet: \"NiSO4·6H2O ... 4.48\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cobalt sulphate heptahydrate",
+      "aliases": [
+        "CoSO4·7H2O",
+        "CoSO4-7H2O",
+        "cobalt sulphate heptahydrate"
+      ],
+      "locator": "Table 1 Main inventory data of the base case scenario investigated in this study. | Row: \"CoSO4-7H2O\" under \"Marketable products/co-products\" | Col: \"Value\" | Snippet: \"CoSO4-7H2O ... 0.73\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper16/paper.md",
+    "generated_at": "2026-02-17T23:18:44.491384",
+    "cache_path": "outputs/paper16/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

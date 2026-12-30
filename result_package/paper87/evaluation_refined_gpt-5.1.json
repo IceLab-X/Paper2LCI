@@ -1,0 +1,321 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 4,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, medium-voltage'",
+      "issue": "The frozen list includes 'Electricity, medium-voltage' from Figure 6’s legend, but the extracted tables only have generic 'Electricity' rows; there is no row that explicitly cites the medium-voltage label or Figure 6 as evidence.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process | Legend label 'Electricity, medium-voltage'.",
+      "suggested_fix": "Add a Product Stage row for 'Electricity, medium-voltage', with Module A1–A3, and Quantification Evidence referencing Figure 6 plus the underlying dataset description (if available), or at least mark it as 'qualitative from Figure 6, quantity not reported' so the flow is explicitly represented."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, high-voltage'",
+      "issue": "'Electricity, high-voltage' appears in Figure 6’s legend but is not represented as a distinct flow in the extracted tables; only undifferentiated 'Electricity' is present.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process | Legend label 'Electricity, high-voltage'.",
+      "suggested_fix": "Include a separate row for 'Electricity, high-voltage' in the Product Stage table, referencing Figure 6 as evidence and clarifying that the quantity is not reported (or estimated from the figure if feasible)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass'",
+      "issue": "The frozen list has a 'Biomass' stream from Figure 2, but the extracted tables only include 'Rice husk' and do not add a component-level 'Biomass' flow citing Figure 2 as evidence.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Left-hand label 'Biomass'.",
+      "suggested_fix": "Add a Product Stage row 'Biomass' as a component-level flow for the gasification plant, with Module A1–A3 and Quantification Evidence referencing Figure 2, or explicitly state that 'Biomass' is represented by the 'Rice husk' flow and cross-reference Figure 2 in that row to satisfy coverage via decomposition rule."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Producer gas'",
+      "issue": "'Producer Gas' is labeled in Figure 2 but does not appear as a flow in the extracted tables; no row cites Figure 2 as evidence for this intermediate stream.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Stream label 'Producer Gas'.",
+      "suggested_fix": "Add a Product Stage row for 'Producer gas' as an intermediate technosphere flow (A1–A3), with qualitative quantity (blank) and Quantification Evidence pointing to Figure 2, or document that it is an internal process stream not inventoried numerically."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Flue gas'",
+      "issue": "The 'Flue Gas' stream from Figure 2 is not represented in the extracted LCI tables, and no other row references it as evidence.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Stream label 'Flue Gas'.",
+      "suggested_fix": "Include a Product Stage row 'Flue gas' as an emission/output stream (A1–A3) with qualitative quantity and evidence from Figure 2, or explicitly note that it is encompassed within aggregated emission flows if that is the modeling choice."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='RME scrubber liquid'",
+      "issue": "Figure 2 shows an 'RME Scrubber' unit, and the frozen list includes 'RME scrubber liquid', but the extracted tables do not contain any flow representing this scrubber medium or citing Figure 2.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Unit label 'RME Scrubber'.",
+      "suggested_fix": "Add a Product Stage row 'RME scrubber liquid' (or similar) with Module A1–A3 and evidence from Figure 2, leaving quantity blank if not reported, to acknowledge this process input/output."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Vent gas'",
+      "issue": "'Vent Gas' is labeled in Figure 2 and listed in the frozen flow list, but no corresponding flow appears in the extracted tables.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Stream label 'Vent Gas'.",
+      "suggested_fix": "Create a Product Stage row 'Vent gas' as an emission/output stream (A1–A3) with qualitative quantity and Quantification Evidence referencing Figure 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PSA tailgas'",
+      "issue": "The PSA tailgas stream from Figure 2 is not represented in the extracted LCI tables, despite being in the frozen list.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 2: Biomass steam gasification plant design [24] | Stream label 'PSA Tailgas'.",
+      "suggested_fix": "Add a Product Stage row 'PSA tailgas' with Module A1–A3 and evidence from Figure 2, indicating that no numeric quantity is reported if that is the case."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biogas' (figure-level)",
+      "issue": "The frozen list includes a 'Biogas' stream from Figure 1; the extracted tables have 'BG (Biogas)' from Table 3 but do not explicitly link that row to Figure 1 as evidence, which weakens decomposition-based coverage for the figure-derived flow.",
+      "paper_locator": "Paper-reported Flow List locator: Figure 1: A detailed flowsheet of the H2 production process from biogas reforming [21] | Stream label 'Biogas'.",
+      "suggested_fix": "Update the existing 'BG (Biogas)' row to add Figure 1 as additional Quantification Evidence, making it clear that this row also covers the figure-level 'Biogas' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon monoxide'",
+      "issue": "CO is discussed in the WGS reaction description, but there is no explicit 'Carbon monoxide' flow in the extracted tables; only CO2 and CH4 are listed as emissions.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph describing WGS | Snippet: 'carbon monoxide (CO) combines with water (H2O)...'.",
+      "suggested_fix": "Add a Product Stage row 'Carbon monoxide' as a process intermediate/emission (A1–A3) with qualitative quantity and evidence from the WGS description, or clarify in notes that CO is treated only within reaction stoichiometry and not as a separate LCI flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water' (WGS text-level)",
+      "issue": "The frozen list includes a 'Water' flow from the WGS reaction text; while several 'Water' rows exist (Tables 3 and 4), none explicitly cite the WGS paragraph as evidence, which weakens traceable coverage for that text-derived flow.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, WGS paragraph | Snippet: 'CO combines with water (H2O)...'.",
+      "suggested_fix": "Augment one of the existing 'Water' rows (e.g., Table 3 'Water') with an additional evidence reference to the WGS paragraph to clearly link it to the text-level 'Water' flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon dioxide' (non-biogenic, WGS text)",
+      "issue": "The WGS description mentions 'carbon dioxide (CO2)' generically, but the extracted tables only include 'CO2, biogenic'; there is no generic 'Carbon dioxide' flow linked to the WGS text.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, WGS paragraph | Snippet: 'produce hydrogen (H2) and carbon dioxide (CO2)'.",
+      "suggested_fix": "Clarify whether the 'CO2, biogenic' rows are intended to cover this text-level CO2; if so, add the WGS paragraph as additional evidence; otherwise, add a separate 'Carbon dioxide' flow with qualitative quantity and text-based evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solid carbon (graphite)'",
+      "issue": "Carbon (graphite) formation reactions are described in Section 1, but the extracted tables only have a qualitative 'C (graphite)' row with no quantity; this row exists, so coverage is actually present—however, the Quantification Evidence field is 'not reported' and does not cite the equations explicitly.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, carbon formation reactions | Snippet: 'solid carbon (graphite)'; Equations (5)–(7).",
+      "suggested_fix": "Update the existing 'C (graphite)' row to explicitly reference Equations (5)–(7) as Quantification Evidence (qualitative) to strengthen traceable coverage; no new row is needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Organic waste'",
+      "issue": "The introduction describes 'organic waste' as the general feedstock for AD, but the extracted tables only list specific waste types (manure, food waste, etc.) and do not include a parent 'Organic waste' flow citing that paragraph.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph on biogas | Snippet: 'Biogas, a byproduct of the anaerobic digestion of organic waste...'.",
+      "suggested_fix": "Either (a) add a conceptual 'Organic waste' row with qualitative quantity and evidence from the introduction, or (b) explicitly note in one of the existing feedstock rows that 'Organic waste' is represented by the listed specific waste types, referencing that paragraph."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Food waste'",
+      "issue": "Food waste is mentioned as a possible AD feedstock in the introduction, but there is no 'Food waste' flow in the extracted tables; only manure, maize silage, fodder beet, and cheese whey are included.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph on biogas | Snippet: 'such as food waste, animal manure, sewage sludge, and crop residues'.",
+      "suggested_fix": "Add a Product Stage row 'Food waste' as a potential feedstock (A1–A3) with qualitative quantity and evidence from the introduction, or clarify that the specific case study modeled in Tables 2–3 does not include food waste and that the introduction is generic context."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Animal manure'",
+      "issue": "The introduction mentions 'animal manure' generically, while Table 2 uses 'Manure'; the extracted tables have 'Manure' but do not explicitly link it to the 'animal manure' text, which may cause ambiguity in coverage mapping.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph on biogas | Snippet: 'food waste, animal manure, sewage sludge'.",
+      "suggested_fix": "Clarify in the 'Manure' row that it corresponds to 'animal manure' as described in the introduction, adding that paragraph as supplementary evidence to make the alias relationship explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sewage sludge'",
+      "issue": "Sewage sludge is listed as a potential AD feedstock in the introduction, but no 'Sewage sludge' flow appears in the extracted tables.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph on biogas | Snippet: 'animal manure, sewage sludge, and crop residues'.",
+      "suggested_fix": "Add a conceptual Product Stage row 'Sewage sludge' with qualitative quantity and evidence from the introduction, or explicitly state in notes that the case study inventory (Tables 2–3) does not include sewage sludge despite its mention in the general context."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Crop residues'",
+      "issue": "'Crop residues' (agricultural residues) are mentioned as AD feedstock in the introduction, but the extracted tables only include 'Rice husk' for gasification and do not add a generic 'Crop residues' flow linked to that text.",
+      "paper_locator": "Paper-reported Flow List locator: Section 1. Introduction, paragraph on biogas | Snippet: 'sewage sludge, and crop residues'.",
+      "suggested_fix": "Either add a conceptual 'Crop residues' row with qualitative quantity and text evidence, or clarify in the 'Rice husk' row that it is one type of crop residue and reference the introduction paragraph to cover the generic term."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Digestate' (text-level)",
+      "issue": "Digestate is discussed in Section 2 as a source of CH4 and NH3 emissions; while there is a 'Digestate' technosphere output row from Table 2, that row’s evidence does not reference the text paragraph describing digestate storage and land application emissions.",
+      "paper_locator": "Paper-reported Flow List locator: Section 2. Materials and LCA Methodology, first paragraph | Snippet: 'open-air lagoon storage of digestate is a notable source of emissions...'.",
+      "suggested_fix": "Add the Section 2 digestate paragraph as additional evidence to the existing 'Digestate' row to clearly link the technosphere output to the text-level digestate discussion."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Methane (from digestate storage)'",
+      "issue": "Emissions from digestate storage and land application occur after the AD plant operation and are associated with waste management/use of digestate; assigning them to aggregated A1–A3 (product stage) may be debatable, as they could also be interpreted as part of use-phase or end-of-life of the fertilizer product depending on system boundary conventions.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: 'open-air lagoon storage of digestate is a notable source of emissions... after the digestate is applied to land...'. Figure 4a: S1 AD plant box includes 'Digestate storage and use'.",
+      "suggested_fix": "Clarify in the Module Assignment Rationale that the authors include digestate storage and land application within S1 (AD plant) inside the cradle-to-gate boundary (per Figure 4a), justifying the A1–A3 assignment; alternatively, consider using a more specific sub-module label (e.g., A1–A3 with note 'digestate management within production system')."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Spent catalysts' (Module C1–C4)",
+      "issue": "The paper states that catalysts are managed through landfilling, recycling, or incineration, but does not separate deconstruction, transport, recovery, and disposal; assigning them to aggregated C1–C4 is reasonable, but the rationale text suggests only 'end-of-life pathways' without explicit mention of deconstruction (C1) or transport (C2).",
+      "paper_locator": "Section 2. Materials and LCA Methodology, second paragraph | Snippet: 'catalysts, are managed through end-of-life pathways'. Figure 4a: S3 Construction and decommissioning box.",
+      "suggested_fix": "Clarify in the rationale that C1–C4 is used as an aggregated end-of-life module because the source does not distinguish C1–C4, explicitly citing this aggregation rule from the Universal LCA Taxonomy."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "Product Stage | Flow Name='Waste collection'",
+      "issue": "'Waste collection' in Figure 4a is a logistics activity bringing organic waste to the AD plant; assigning it to A1–A3 is acceptable as an aggregated product stage, but strictly under the taxonomy it is closer to A2 (transport to manufacturer).",
+      "paper_locator": "Figure 4a: LCA boundaries of H2 production from biogas reforming [44] | Box 'Waste collection' feeding 'AD plant'.",
+      "suggested_fix": "Refine the module to A2 (Transport to manufacturer) or annotate the A1–A3 assignment as 'aggregated A1–A3 including inbound transport (waste collection)' to align more closely with the taxonomy’s A2 definition."
+    },
+    {
+      "dimension": "consistency",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='Incineration of infrastructure' (Module C3/C4)",
+      "issue": "The text lists 'incineration' as one of several EoL pathways; classifying it as C3/C4 (recovery vs disposal not specified) is consistent with the taxonomy, but the rationale could better explain that energy recovery from incineration is treated in Module D, while the burdens remain in C3/C4.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, second paragraph | Snippet: 'landfiling, recycling, or incineration, with associated environmental impacts (e.g., landfill emissions, energy recovery from incineration)'.",
+      "suggested_fix": "Expand the Module Assignment Rationale to state explicitly that incineration burdens are in C3/C4 and any exported energy benefits are captured in Module D, matching the taxonomy’s C3/C4 vs D boundary."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity' (Table 3, biogas reforming)",
+      "issue": "The extracted quantity is 1952.8 kJ, but the paper text states 'electricity (1995.28 kJ)' in the narrative description of Table 3; the table itself shows '1952.8 kj', so there is an inconsistency between text and table, and the extraction chose the table value without noting the discrepancy.",
+      "paper_locator": "Table 3. Main inventory data on H2 production from biogas reforming [44] | Row 'Electricity', Amount '1952.8', Unit 'kj'. Section 2.2, paragraph describing Table 3 | Snippet: 'electricity (1995.28 kJ)'.",
+      "suggested_fix": "Flag this as a source inconsistency in the Quantification Evidence and either (a) keep the table value 1952.8 kJ but note that the text gives 1995.28 kJ, or (b) choose one value and justify the choice (e.g., prefer the table) rather than silently adopting one."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Rice husk'",
+      "issue": "The extracted quantity is 1.54 kg, matching Table 4, but the narrative text in Section 2.2 mistakenly states 'rice husk (15.4 kg)'; the extraction correctly follows the table but does not mention the text typo, which could confuse auditors.",
+      "paper_locator": "Table 4. Main inventory data for hydrogen production from agricultural residue gasification [45] | Row 'Rice husk', Amount '1.54', Unit 'kg'. Section 2.2, paragraph describing Table 4 | Snippet: 'rice husk (15.4 kg)'.",
+      "suggested_fix": "Explicitly note in the Quantification Evidence that 1.54 kg is taken from Table 4 and that the 15.4 kg in the text appears to be a typographical error, to document the reasoning behind the chosen value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Diesel'",
+      "issue": "The extracted quantity 2.6E-05 kg matches Table 4, but the text summary in Section 2.2 reports 'diesel (2.5 × 10−3 kg)', two orders of magnitude higher; the extraction follows the table without acknowledging this discrepancy.",
+      "paper_locator": "Table 4 | Row 'Diesel', Amount '2.6 ×10-5', Unit 'kg'. Section 2.2, paragraph describing Table 4 | Snippet: 'diesel (2.5 × 10−3 kg)'.",
+      "suggested_fix": "Keep the table value but add a note in Quantification Evidence that the text value differs (2.5×10−3 kg) and appears inconsistent, so the table is treated as authoritative."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Water' (Table 4, input)",
+      "issue": "The extracted quantity 0.254 kg matches Table 4, but the text states 'water (0.248 kg)'; again, the extraction does not document this mismatch.",
+      "paper_locator": "Table 4 | Row 'Water', Amount '0.254', Unit 'kg'. Section 2.2, paragraph describing Table 4 | Snippet: 'water (0.248 kg)'.",
+      "suggested_fix": "Clarify in the evidence that 0.254 kg is taken from Table 4 and that 0.248 kg in the text is likely a rounding or transcription error."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Zinc oxide'",
+      "issue": "The extracted quantity 1.61E-04 kg matches Table 4, but the text summary gives '1.617 × 10−3 kg', an order of magnitude higher; this discrepancy is not mentioned in the extraction.",
+      "paper_locator": "Table 4 | Row 'Zinc oxide', Amount '1.61 × 10-4', Unit 'kg'. Section 2.2, paragraph describing Table 4 | Snippet: 'zinc oxide (1.617 × 10−3 kg)'.",
+      "suggested_fix": "State explicitly that the LCI uses 1.61×10−4 kg from Table 4 and that the 1.617×10−3 kg in the text appears inconsistent, to make the choice transparent."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Electricity (avoided)'",
+      "issue": "The extracted quantity 0.26 kWh matches Table 4, but the text summary in Section 2.2 reports 'avoided electricity production of 2.6 × 10−3 kWh', which is 100× smaller; the extraction does not flag this discrepancy.",
+      "paper_locator": "Table 4 | Row 'Electricity' under 'Avoided Product', Amount '0.26', Unit 'kWh'. Section 2.2, paragraph describing Table 4 | Snippet: 'avoided electricity production of 2.6 × 10−3 kWh'.",
+      "suggested_fix": "Note in the Quantification Evidence that 0.26 kWh is taken from Table 4 and that the 2.6×10−3 kWh in the text is inconsistent, justifying the chosen value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Methane (from digestate storage)'",
+      "issue": "The quantity 0.226 kg is derived by scaling a literature factor (4.465 kg CH4 per tonne AD feedstock) by 50.6 kg feedstock; the paper does not explicitly perform this calculation or present the resulting 0.226 kg value, so the numeric result is an inferred modeling step rather than a directly reported LCI number.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: '4.465 kg of methane (CH4)... per tonne of anaerobic digestion (AD) feedstock'. Section 2.2, paragraph 1 | Snippet: 'manure (25.1 kg) waste maize silage (8.5 kg) fodder beet (8.5 kg) cheese whey (8.5 kg)'.",
+      "suggested_fix": "Keep the derived value but clearly label it as 'calculated from literature factor and feedstock mass' in the Quantification Evidence, showing the formula and acknowledging that the paper does not list 0.226 kg explicitly."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Ammonia (from digestate storage)'",
+      "issue": "Similarly, the 0.0058 kg NH3 value is calculated from 0.115 kg/tonne and 50.6 kg feedstock; this numeric result is not explicitly reported in the paper.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: '0.115 kg of ammonia (NH3) per tonne of anaerobic digestion (AD) feedstock'. Section 2.2, paragraph 1 | feedstock masses as above.",
+      "suggested_fix": "Document the calculation explicitly in the Quantification Evidence and mark the value as 'derived from literature factor and feedstock mass', not directly tabulated."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Ammonia (from land application)'",
+      "issue": "The 0.034 kg NH3 value is derived from 0.677 kg/tonne and 50.6 kg feedstock; again, this is not a directly reported LCI number in the paper.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: 'an additional 0.677 kg of ammonia per tonne of AD feedstock is emitted [36]'. Section 2.2, paragraph 1 | feedstock masses.",
+      "suggested_fix": "As above, keep the value but clearly mark it as a derived calculation and show the arithmetic in the evidence field."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Methane (leakage)'",
+      "issue": "The 0.1436 Nm3 value is computed as 2% of 7.18 Nm3 biogas; the paper only states that leakages 'can account for approximately 2% of the total biogas produced' without applying this factor to the specific case, so the numeric result is inferred.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | Snippet: 'can account for approximately 2% of the total biogas produced [11]'. Table 2 | Row 'BG (Biogas)', Amount '7.18', Unit 'Nm3'.",
+      "suggested_fix": "Explicitly present the calculation (0.02 × 7.18 Nm3) in the Quantification Evidence and label the result as an assumption-based estimate rather than a directly reported inventory value."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Cast iron' (Equipment, Table 3)",
+      "issue": "The extracted row leaves quantity and unit blank ('not reported'), which is consistent with Table 3 where the amount cell is empty; however, the Unit column in Table 3 shows 'mg' for the Equipment category, so the extraction could at least record the unit as 'mg' with missing amount, rather than leaving both blank.",
+      "paper_locator": "Table 3 | Under 'Equipment' | Row 'Cast iron', Amount cell blank, Unit column header 'mg'.",
+      "suggested_fix": "Set Unit to 'mg' and Quantity to blank or 'not reported' to more accurately reflect the partial information available in Table 3."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Unspecified material'",
+      "issue": "The flow name is inferred from a blank component cell with amount 0.95 g in Table 2; while the quantity and unit are correct, labeling it as 'Unspecified material' is an interpretive choice not used by the authors.",
+      "paper_locator": "Table 2 | Row below 'High-impact polystyrene' | Component cell blank, Amount '0.95', Unit 'g'.",
+      "suggested_fix": "Retain the quantity but clarify in the Flow Name or evidence that this is 'Unnamed construction material (0.95 g)' directly reflecting the table’s blank component cell, rather than implying a specific material category."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Manure'",
+      "issue": "The Quantification Evidence cites only Section 2.2, paragraph 1, but Table 2 also contains the manure amount; including the table reference would make verification easier and more precise.",
+      "paper_locator": "Section 2.2, paragraph 1 | Snippet: 'manure (25.1 kg)'; Table 2 | Row 'AD plant operation' / 'Manure Waste maize silage'.",
+      "suggested_fix": "Augment the evidence with 'Table 2, row \"Manure Waste maize silage\", Amount 25.1' so auditors can cross-check both text and table quickly."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Chromium steel'",
+      "issue": "The evidence states that two values (18.9 and 2.18) are aggregated, but Table 2 presents them in a single cell '18.9 2.18' with unit 'GR'; without specifying how these correspond to different components or time periods, it is hard for an auditor to reproduce the aggregation decision.",
+      "paper_locator": "Table 2 | Row 'Chromium steel', Amount cell '18.9 2.18', Unit 'GR'.",
+      "suggested_fix": "Clarify in the evidence that both numbers are in the same cell and are assumed to be additive for total chromium steel mass, and, if possible, indicate whether they correspond to different subcomponents; otherwise, note that this is an interpretive aggregation."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Alumina' (2.13 mg, WGS and Purification)",
+      "issue": "The component name for the 2.13 mg row is inferred from the preceding 'Alumina' row in Table 3; the evidence should explicitly describe this inference so that auditors can follow the mapping from the blank component cell to 'Alumina'.",
+      "paper_locator": "Table 3 | Under 'WGS and Purification' | Row with Amount '2.13', Unit 'mg', Component cell blank; previous row 'Alumina', Unit 'mg'.",
+      "suggested_fix": "In the Quantification Evidence, state that the 2.13 mg row has a blank component cell but is directly below 'Alumina', so it is interpreted as additional alumina; include this positional information for reproducibility."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Methane (from digestate storage)'",
+      "issue": "The evidence mentions the factor and feedstock mass but does not show the full calculation or specify the exact feedstock total (50.6 kg) with its source, making it harder to reproduce the 0.226 kg result.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | CH4 factor; Section 2.2, paragraph 1 | individual feedstock masses.",
+      "suggested_fix": "Include the explicit arithmetic in the evidence: '4.465 kg CH4/t × (25.1+8.5+8.5+8.5) kg / 1000 kg/t = 0.226 kg', and cite both the factor paragraph and the feedstock paragraph."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Methane (leakage)'",
+      "issue": "The evidence references only the 2% leakage statement and the biogas volume, but does not explicitly show the multiplication or note that 7.18 Nm3 comes from Table 2/3; this makes the derivation less transparent.",
+      "paper_locator": "Section 2. Materials and LCA Methodology, first paragraph | 2% leakage; Table 2 or Table 3 | BG (Biogas) 7.18 Nm3.",
+      "suggested_fix": "Update the evidence to: 'Derived as 0.02 × 7.18 Nm3 (BG from Table 2/3) = 0.1436 Nm3', citing both the leakage statement and the BG amount row."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Solid manure'",
+      "issue": "The only evidence is Figure 6’s legend; there is no table or text locator, and the figure does not provide a numeric value for 'Solid manure', so auditors cannot verify any implied quantity or even confirm whether it is an input or avoided product without consulting the original dataset [45].",
+      "paper_locator": "Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process | Legend item 'Solid manure'.",
+      "suggested_fix": "Either (a) mark the Quantity as blank and explicitly state 'qualitative contribution only, no LCI quantity reported in this paper', or (b) remove the row from the LCI extraction and treat 'Solid manure' solely as an impact-contribution label."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Beyond the System Boundary Stage | Flow Name='Heat'",
+      "issue": "The 'Heat' avoided product is inferred from Figure 4b (SS4 offgas management) but the evidence does not cite any specific figure element (e.g., 'Electricity and heat' box) or provide a way to estimate its magnitude; no table lists an avoided heat quantity.",
+      "paper_locator": "Figure 4b: LCA boundaries of H2 production from agricultural residue gasification [45] | Box 'SS4: Offgas management' with 'Electricity and heat'.",
+      "suggested_fix": "Clarify in the evidence that 'Heat' is a qualitative avoided product from SS4 with no reported quantity, and reference the exact box in Figure 4b; if the original source [45] provides a numeric value, cite that table/figure explicitly."
+    }
+  ],
+  "notes": "Overall, the extracted LCI table set closely follows Tables 2–4 and the system-boundary figures, with good coverage of most tabulated flows and reasonable module assignments. The main issues are: (1) several derived quantities from literature factors and percentages that are not explicitly labeled as such; and (2) minor but important inconsistencies between narrative text and tables (especially in Table 4) that are not documented in the extraction. Addressing these with clearer evidence references and explicit notes on assumptions would significantly improve traceability and reliability without major structural changes.",
+  "metadata": {
+    "paper_name": "paper87",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper87/refined_tables.md",
+    "paper_md_path": "outputs/paper87/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 166053,
+    "response_length": 34713,
+    "images_count": 7,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper87/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 67
+  }
+}

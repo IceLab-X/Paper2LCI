@@ -1,0 +1,232 @@
+{
+  "total_flows": 25,
+  "flows": [
+    {
+      "flow_name": "Sawdust",
+      "aliases": [
+        "wood of the European beech (Fagus sylvatica) in the form of sawdust",
+        "substrate material beech sawdust (Fagus sylvatica)",
+        "sawdust"
+      ],
+      "locator": "Section 2.2 Description of the technology | Snippet: \"wood of the European beech (Fagus sylvatica (S1)) was taken in the form of sawdust (S2)\" | Extra anchor: \"substrate material beech sawdust (Fagus sylvatica) is calculated via the C-factor\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap water"
+      ],
+      "locator": "Figure 3: Flowchart representing the main processes and inputs | Anchor: substrate preparation box | Snippet: \"Tap water\" feeding \"Soaking substrate in water (manual)\" and \"Sterilization\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Cloth bag",
+      "aliases": [
+        "cloth bag"
+      ],
+      "locator": "Section 2.2 Description of the technology | Snippet: \"placing the wet material into a cloth bag, which can be reused as many times as needed (S4)\" | Extra anchor: \"The substrate is prepared by soaking it for 24 h (S3), then manually draining\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polypropylene microfilter bag",
+      "aliases": [
+        "polypropylene microfilter bag",
+        "microfilter bag"
+      ],
+      "locator": "Section 2.2 Description of the technology | Snippet: \"The drained material is then placed into a polypropylene microfilter bag (S5), which is placed in an autoclave\" | Extra anchor: \"sterilisation process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "electricity inputs",
+        "electricity use",
+        "electricity, high voltage"
+      ],
+      "locator": "Section 2.3.1 Lab-scale production | Snippet: \"The energetical inputs in kilowatt-hour (kWh) (e.g. for sterilising, laser cutting) were calculated\" | Extra anchor: \"power requirements (in kW)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mycelium-inoculated rye grains",
+      "aliases": [
+        "mycelium-inoculated rye grain",
+        "mycelium-inoculated rye grains"
+      ],
+      "locator": "Section 2.3.1 Lab-scale production | Snippet: \"the mycelium-inoculated rye grain was directly bought from a local provider situated 70-km away\" | Extra anchor: \"transportation distances\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Rye grains",
+      "aliases": [
+        "rye grains used to grow the mycelium in the pre-culture stage"
+      ],
+      "locator": "Section 3.2 Comparison with traditional technologies | Snippet: \"rye grains used to grow the mycelium in the pre-culture stage\" | Extra anchor: \"driven by agricultural products, such as the rapeseed oil used as a coating and the rye grains\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "PVC/PE foil",
+      "aliases": [
+        "PVC/PE foil"
+      ],
+      "locator": "Section 2.2 Description of the technology | Snippet: \"The mould fabrication involves a process of laser cutting a PVC/PE foil in the dimensions of the desired object (M1)\" | Extra anchor: \"Perforating the mould surface is necessary\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glass fibre-reinforced plastic",
+      "aliases": [
+        "glass fibre-reinforced plastic moulds"
+      ],
+      "locator": "Section 2.3.2 Industrial scale-up: scenarios | Snippet: \"we assumed the use of glass fibre-reinforced plastic moulds which could be reused 100 times\" | Extra anchor: \"Instead of low-quality plastic moulds\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic moulds",
+      "aliases": [
+        "low-quality plastic moulds"
+      ],
+      "locator": "Section 2.3.2 Industrial scale-up: scenarios | Snippet: \"Instead of low-quality plastic moulds which could only be reused four times\" | Extra anchor: \"at an industrial scale, high-quality moulds\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic gloves",
+      "aliases": [
+        "plastic gloves",
+        "pair of gloves"
+      ],
+      "locator": "Figure 3: Flowchart representing the main processes and inputs | Anchor: substrate preparation and mould fabrication sections | Snippet: \"Plastic gloves\" as input to \"Draining (manual)\" and \"Cleaning (manual)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Tape",
+      "aliases": [
+        "Tape"
+      ],
+      "locator": "Figure 3: Flowchart representing the main processes and inputs | Anchor: mould fabrication section | Snippet: \"Tape\" input to \"Sealing (manual)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Distilled water",
+      "aliases": [
+        "Distilled water"
+      ],
+      "locator": "Figure 3: Flowchart representing the main processes and inputs | Anchor: mould fabrication section | Snippet: \"Distilled water\" input to \"Cleaning (manual)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ethanol",
+      "aliases": [
+        "ethanol",
+        "70% ethanol solution"
+      ],
+      "locator": "Section 2.2 Description of the technology | Snippet: \"The mould surface is then cleaned with a 70% ethanol solution\" | Extra anchor: \"Once the ethanol evaporates from the mould's surface\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Rapeseed oil",
+      "aliases": [
+        "rapeseed oil",
+        "coating from rapeseed oil"
+      ],
+      "locator": "Section 2.3.3 Further processing, transport and installation | Snippet: \"For this work, a coating from rapeseed oil was used as a proxy for linseed oil\" | Extra anchor: \"post-processing methods for MBCs\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "polyethylene",
+        "ethylene",
+        "waste polyethylene"
+      ],
+      "locator": "Section 3.1.1 Lab scale and industrial scale: cradle-to-gate | Snippet: \"The remaining emissions mostly come from the ethylene (27%) and its disposal (19%), a material which is used to make the bags used for sterilising the substrate, but also to create the moulds\" | Extra anchor: \"In the case of the industrial production... Ethylene and waste polyethylene are only responsible for 7% and 5%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic bags",
+      "aliases": [
+        "plastic bags"
+      ],
+      "locator": "Section 2.3.1 Lab-scale production | Snippet: \"laboratory material such as plastic bags and gloves were modelled\" | Extra anchor: \"based on the recommendations of Stelzer et al. (2021)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wooden pallets",
+      "aliases": [
+        "wooden pallets",
+        "pallet"
+      ],
+      "locator": "Section 2.3.3 Further processing, transport and installation | Snippet: \"Wooden pallets were assumed to be used to transport the blocks\" | Extra anchor: \"A reuse of 22 times was considered\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Plastic wrapping",
+      "aliases": [
+        "wrapped in plastic"
+      ],
+      "locator": "Section 2.3.3 Further processing, transport and installation | Snippet: \"the loaded pellets would be wrapped in plastic to prevent their possible degradation\" | Extra anchor: \"transport the blocks\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport, lorry",
+      "aliases": [
+        "transportation distances",
+        "transport to the construction site",
+        "transport distance to the processing facility"
+      ],
+      "locator": "Section 2.3.3 Further processing, transport and installation | Snippet: \"an average transport distance of 150 km was considered\" | Extra anchor: \"transport to the construction site and installation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mycelium-based composite block",
+      "aliases": [
+        "mycelium-based composite block",
+        "MBC block",
+        "mycelium-based material"
+      ],
+      "locator": "Section 2.1 Goal and scope definition | Snippet: \"one 10 × 10 × 10-cm block of insulation material... equivalent to 0.212 kg of mycelium-based material\" | Extra anchor: \"functional units (FU)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mycelium-based composite insulation, per square metre",
+      "aliases": [
+        "mass of insulation material for an area of 1 m2 which has a thermal resistance value of 1 m2K/W",
+        "11 kg of MBC material"
+      ],
+      "locator": "Section 2.1 Goal and scope definition | Snippet: \"A mass of insulation material for an area of 1 m2 which has a thermal resistance value of 1 m2 K/W... is equivalent to 11 kg of MBC material\" | Extra anchor: \"second functional unit\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mycelium respiration CO2 emissions",
+      "aliases": [
+        "metabolic biogenic CO2 emissions",
+        "CO2 emissions due to the biological respiration process of the mycelium"
+      ],
+      "locator": "Section 2.4 Biogenic carbon | Snippet: \"The CO2 emissions occurring due to the biological respiration process of the mycelium in A1-A3 are based on the study by Pavlik et al. (2020)... Those metabolic biogenic CO2 emissions are booked out of the system\" | Extra anchor: \"growth of Pleurotus ostreatus on beech sawdust\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Biogenic CO2 from incineration of mycelium-based composites",
+      "aliases": [
+        "biogenic CO2 emitted when incinerating the waste material",
+        "biogenic CO2 to the atmosphere as biogenic CO2 in C1"
+      ],
+      "locator": "Section 2.4 Biogenic carbon | Snippet: \"This installation waste is assumed to be incinerated, thus emitting biogenic CO2 to the atmosphere\" | Extra anchor: \"Module A5, material losses of 5%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Thermal energy from incineration of mycelium-based composites",
+      "aliases": [
+        "upper calorific value of 17.3 MJ/kg",
+        "thermal energy produced when incinerated the blocks"
+      ],
+      "locator": "Section 2.3.5 End of life and module D | Snippet: \"we assumed that the MBCs would have an upper calorific value of 17.3 MJ/kg... and that average emissions from district heating would be avoided through their incineration\" | Extra anchor: \"energy recovered\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper84/paper.md",
+    "generated_at": "2026-03-07T01:21:16.906348",
+    "cache_path": "outputs/paper84/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

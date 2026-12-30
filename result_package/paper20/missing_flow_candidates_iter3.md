@@ -1,0 +1,17 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| cover (from battery pack) | Section 2.2.1, paragraph 2, bullet 1: "removal of the cover" | C1 | | | not reported |
+| module plug-in | Section 2.2.1, paragraph 2, bullet 1: "disconnection of the module plug-in" | C1 | | | not reported |
+| case (from module) | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case..." | C1 | | | not reported |
+| bushings | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case, circuit board, wires, bushings, busbar, bracket, covers, heat sink, and LFP cells." | C1 | | | not reported |
+| busbar | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case, circuit board, wires, bushings, busbar, bracket, covers, heat sink, and LFP cells." | C1 | | | not reported |
+| bracket (from module) | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case, circuit board, wires, bushings, busbar, bracket, covers, heat sink, and LFP cells." | C1 | | | not reported |
+| covers (from module) | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case, circuit board, wires, bushings, busbar, bracket, covers, heat sink, and LFP cells." | C1 | | | not reported |
+| heat sink | Section 2.2.1, paragraph 2: "the module dismantling procedure includes the removal of the case, circuit board, wires, bushings, busbar, bracket, covers, heat sink, and LFP cells." | C1 | | | not reported |
+| cell shell | Section 2.2.1, paragraph 3: "the cell is crushed, and the shell and separator are removed." | C1 | 3.22 | kg | Table 1, row "The number of cells", cell text: "184"; Table 1, row "Cell", column "Weight", cell text: "500 g"; Table 2, row "Mass%", column "Aluminum film", cell text: "3.5". Calculation: 184 * 0.5 kg * 0.035 = 3.22 kg. |
+| separator (from cell crushing) | Section 2.2.1, paragraph 3: "the cell is crushed, and the shell and separator are removed." | C1 | 4.6 | kg | Table 1, row "The number of cells", cell text: "184"; Table 1, row "Cell", column "Weight", cell text: "500 g"; Table 2, row "Mass%", column "Separator", cell text: "5". Calculation: 184 * 0.5 kg * 0.05 = 4.6 kg. |
+| Metals | Figure 2: The total disposal process of LiFePO4 vehicle battery, box labeled "Metals". This is an aggregated component flow whose sub-items (Iron, Aluminum, Copper) are in the Preliminary Tables, but the component itself is not. | C1 | 49.52 | kg | Section 3.1, paragraph 1: "one battery pack yields 26.4 kg Fe, 10.59 kg Cu, 12.53 kg Al". Calculation: 26.4 + 10.59 + 12.53 = 49.52 kg. |
+| Organic solvents | Figure 2: The total disposal process of LiFePO4 vehicle battery, arrow labeled "Organic solvents". This is an aggregated emission flow whose sub-items (DMC, EMC, EC) are in the Preliminary Tables, but the component itself is not. | C3 | 15.64 | kg | Section 3.1, paragraph 2: "the authors evaluate the other emissions during the pyrolysis phase: DMC 5.52 kg, EMC 4.6 kg, EC 5.52 kg". Calculation: 5.52 + 4.6 + 5.52 = 15.64 kg. |
+| Waste gases | Figure 2: The total disposal process of LiFePO4 vehicle battery, arrow labeled "Waste gases". This is an aggregated emission flow whose sub-items (e.g., HF, PF5, POF3) are in the Preliminary Tables, but the component itself is not. | C3 | | | not reported |

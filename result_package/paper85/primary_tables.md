@@ -1,0 +1,73 @@
+#### Product Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| --- | --- | --- | --- | --- | --- |
+| A1 | electricity, medium voltage | Table 1, row "Recycling", column "Process", context: "Recycling is the processing of a secondary material, which is part of raw material supply (A1) per taxonomy. Flow name refined using Table 2, row 'electricity, medium voltage'." | 3.82E-01 | kWh | Table 1, row "Electrical Energy一 -grid", column "Quantity per T-Shirt kg", value "3.82 × 10-1" |
+| A1 | tap water | Table 1, row "Recycling", column "Process", context: "Recycling is the processing of a secondary material, which is part of raw material supply (A1) per taxonomy. Flow name refined using Table 2, row 'tap water'." | 2.50E-02 | kg | Table 1, row "Water", column "Quantity per T-Shirt kg", value "2.50 × 10-2" |
+| A1 | Textile Waste | Table 1, row "Recycling", column "Process", context: "This is the secondary material input to the recycling process, which is part of raw material supply (A1) per taxonomy." | 1.12E+00 | kg | Table 1, row "Textile Waste", column "Quantity per T-Shirt kg", value "1.12 × 100" |
+| A1 | silicone product | Table 1, row "Recycling", column "Process", context: "Ancillary chemical for recycling, which is part of raw material supply (A1) per taxonomy. Flow name refined using Table 2, row 'silicone product'." | 9.95E-04 | kg | Table 1, row "Chemical product-Softener", column "Quantity per T-Shirt kg", value "9.95 × 10-4" |
+| A1 | fiber, cotton, organic | Table 1, row "Organic Cotton at Spinning Unit", column "Process", context: "This is the primary raw material input to the manufacturing process, assigned to A1 per taxonomy. Flow name refined using Table 2, row 'fiber, cotton, organic'." | 9.50E-01 | kg | Table 1, row "Organic cotton lint", column "Quantity per T-Shirt kg", value "9.50×10-1" |
+| A1 | Textile waste | Table 1, row "Recycling", column "Process", context: "This is waste generated during the recycling process (raw material preparation), assigned to A1." | 1.70E-01 | kg | Table 1, row "Textile waste" (under OUTPUTS section), column "Quantity per T-Shirt kg", value "1.70 × 10-1" |
+| A2 | transport, freight, lorry 3.5-7.5 metric ton, EURO6 | Table 1, row "Recycling", column "Process", context: "Transport of textile waste to the recycling facility is transport to the manufacturer, assigned to A2 per taxonomy. Flow name refined using Table 2. Quantity from Table 5." | 5.60E+01 | kg.km | Table 5, row "Recycling", column "Transport Road (kg.km)", value "5.60×101" |
+| A2 | transport, freight, lorry 3.5-7.5 metric ton, EURO6 | Table 1, row "Organic Cotton at Spinning Unit", column "Process", context: "Transport of raw material to the spinning unit is transport to the manufacturer, assigned to A2 per taxonomy. Flow name refined using Table 2. Quantity from Table 5." | 2.38E+02 | kg.km | Table 5, row "Organic cotton at spinning unit", column "Transport Road (kg.km)", value "2.38 × 102" |
+| A2 | Transport Maritime | Table 1, row "Organic Cotton at Spinning Unit", column "Process", context: "Transport of raw material to the spinning unit is transport to the manufacturer, assigned to A2 per taxonomy. Flow corresponds to 'Transport container Turkey' in Table 1. Quantity from Table 5." | 4.33E+03 | kg.km | Table 5, row "Organic cotton at spinning unit", column "Transport Maritime (kg.km)", value "4.33 × 103" |
+| A3 | electricity, medium voltage | Table 1, row "Organic Cotton at Spinning Unit", column "Process", context: "Energy used at the spinning unit is part of manufacturing, assigned to A3 per taxonomy. Flow name refined using Table 2." | 2.98E+00 | kWh | Table 1, row "Electrical Energy-grid", column "Quantity per T-Shirt kg", value "2.98×100" |
+| A3 | natural gas, low pressure | Table 1, row "Spinning", column "Process", context: "Spinning is a core manufacturing step; its energy input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 7.02E-03 | Nm3 | Table 1, row "Natural Gas", column "Quantity per T-Shirt kg", value "7.02 × 10-3" |
+| A3 | Paraffin | Table 1, row "Spinning", column "Process", context: "Spinning is a core manufacturing step; its ancillary material input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 4.47E-03 | kg | Table 1, row "Chemical product-Paraffin", column "Quantity per T-Shirt kg", value "4.47 × 10-3" |
+| A3 | electricity, medium voltage | Table 1, row "Spinning", column "Process", context: "Spinning is a core manufacturing step; its energy input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 4.80E-01 | kWh | Table 1, row "Electrical Energy-grid", column "Quantity per T-Shirt kg", value "4.80×10-1" |
+| A3 | Electrical Energy—solar | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Knitting, dyeing, and finishing are core manufacturing steps; their energy inputs are assigned to A3 per taxonomy." | 2.20E-01 | kWh | Table 1, row "Electrical Energy—solar", column "Quantity per T-Shirt kg", value "2.20 × 10-1" |
+| A3 | transport, freight, lorry 3.5-7.5 metric ton, EURO6 | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Transport between manufacturing steps (knitting) is assigned to A3 per taxonomy. Flow name refined using Table 2. Quantity from Table 5." | 4.77E+01 | kg.km | Table 5, row "Knitting", column "Transport Road (kg.km)", value "4.77 × 101" |
+| A3 | electricity, medium voltage | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Knitting, dyeing, and finishing are core manufacturing steps; their energy inputs are assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.13E+00 | kWh | Table 1, row "Electrical Energy-grid", column "Quantity per T-Shirt kg", value "1.13×100" |
+| A3 | Electrical Energy—solar | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Knitting, dyeing, and finishing are core manufacturing steps; their energy inputs are assigned to A3 per taxonomy." | 4.15E-01 | kWh | Table 1, row "Electrical Energy—solar", column "Quantity per T-Shirt kg", value "4.15 × 10-1" |
+| A3 | natural gas, low pressure | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Knitting, dyeing, and finishing are core manufacturing steps; their energy inputs are assigned to A3 per taxonomy. Flow name refined using Table 2." | 2.26E-01 | Nm3 | Table 1, row "Natural Gas", column "Quantity per T-Shirt kg", value "2.26 × 10-1" |
+| A3 | tap water | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Knitting, dyeing, and finishing are core manufacturing steps; their water input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.80E+00 | kg | Table 1, row "Water", column "Quantity per T-Shirt kg", value "1.80×100" |
+| A3 | transport, freight, lorry 3.5-7.5 metric ton, EURO6 | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Transport between manufacturing steps (dyeing/finishing) is assigned to A3 per taxonomy. Flow name refined using Table 2. Quantity from Table 5." | 2.52E+01 | kg.km | Table 5, row "Dyeing and finishing", column "Transport Road (kg.km)", value "2.52 ×101" |
+| A3 | Chemical product-Organic | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy." | 3.24E-02 | kg | Table 1, row "Chemical product-Organic", column "Quantity per T-Shirt kg", value "3.24 ×10-2" |
+| A3 | Chemicals Product-Inorganic | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy." | 3.40E-03 | kg | Table 1, row "Chemicals Product-Inorganic", column "Quantity per T-Shirt kg", value "3.40×10-3" |
+| A3 | silicone product | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy. Flow name refined using Table 2." | 5.25E-02 | | Table 1, row "Chemical Product-Softener", column "Quantity per T-Shirt kg", value "5.25×10-2" |
+| A3 | hydrogen peroxide, without water, in 50% solution state | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.82E-02 | kg | Table 1, row "Chemical Product-Hydroxide Peroxide", column "Quantity per T-Shirt kg", value "1.82 × 10-2" |
+| A3 | sodium hydroxide, without water, in a 50% solution state | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy. Flow name refined using Table 2." | 4.54E-03 | kg | Table 1, row "Chemical Product-Sodium Hydroxide", column "Quantity per T-Shirt kg", value "4.54 × 10-3" |
+| A3 | Chemical Product-Acetic Acid (80%) | Table 1, row "Knitting Dyeing and Finishing", column "Process", context: "Ancillary chemical for dyeing/finishing, a manufacturing step, assigned to A3 per taxonomy." | 1.82E-03 | kg | Table 1, row "Chemical Product-Acetic Acid (80%)", column "Quantity per T-Shirt kg", value "1.82 × 10-3" |
+| A3 | electricity, medium voltage | Table 1, row "Cutting", column "Process", context: "Cutting is a core manufacturing step; its energy input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.69E-01 | kWh | Table 1, row "Electrical Energy-grid", column "Quantity per T-Shirt kg", value "1.69 ×10-1" |
+| A3 | Plastic | Table 1, row "Cutting", column "Process", context: "Ancillary material for cutting/packaging, a manufacturing step, assigned to A3 per taxonomy." | 1.35E-02 | kg | Table 1, row "Plastic", column "Quantity per T-Shirt kg", value "1.35 × 10-2" |
+| A3 | kraft paper | Table 1, row "Cutting", column "Process", context: "Ancillary material for cutting/packaging, a manufacturing step, assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.17E-02 | kg | Table 1, row "Paper", column "Quantity per T-Shirt kg", value "1.17 ×10-2" |
+| A3 | transport, freight, lorry 3.5-7.5 metric ton, EURO6 | Table 1, row "Cutting", column "Process", context: "Transport between manufacturing steps is assigned to A3 per taxonomy. Flow name refined using Table 2. Quantity from Table 5." | 7.57E+00 | kg.km | Table 5, row "finishing Cutting", column "Transport Road (kg.km)", value "7.57 × 100" |
+| A3 | electricity, medium voltage | Table 1, row "Sewing", column "Process", context: "Sewing is a core manufacturing step; its energy input is assigned to A3 per taxonomy. Flow name refined using Table 2." | 1.92E-01 | kWh | Table 1, row "Sewing", column "Quantity per T-Shirt kg", value "1.92 × 10-1" |
+| A3 | Textile waste | Table 1, row "Spinning", column "Process", context: "Waste generated during the spinning process (manufacturing), assigned to A3." | 1.90E-01 | kg | Table 1, row "Textile waste" (under OUTPUTS section), column "Quantity per T-Shirt kg", value "1.90 ×10-1" |
+| A3 | Textile waste | Table 1, row "Knitting", column "Process", context: "Waste generated during the knitting process (manufacturing), assigned to A3." | 3.00E-02 | kg | Table 1, row "Textile waste" (under OUTPUTS section), column "Quantity per T-Shirt kg", value "3.00×10-2" |
+| A3 | Waste Water | Table 1, row "Dyeing and Finishing", column "Process", context: "Waste generated during the dyeing and finishing process (manufacturing), assigned to A3." | 2.55E+00 | kg | Table 1, row "Waste Water", column "Quantity per T-Shirt kg", value "2.55×100" |
+| A3 | Textile waste | Table 1, row "Dyeing and Finishing", column "Process", context: "Waste generated during the dyeing and finishing process (manufacturing), assigned to A3." | 1.70E-01 | kg | Table 1, row "Textile waste" (under OUTPUTS section), column "Quantity per T-Shirt kg", value "1.70 × 10-1" |
+| A3 | Textile waste | Table 1, row "Cutting", column "Process", context: "Waste generated during the cutting process (manufacturing), assigned to A3." | 2.60E-01 | kg | Table 1, row 29, column "Quantity per T-Shirt kg", value "2.60×10-1" |
+| A3 | Plastic | Table 1, row "Cutting", column "Process", context: "Waste generated during the cutting process (manufacturing), assigned to A3." | 1.35E-01 | kg | Table 1, row 30, column "Quantity per T-Shirt kg", value "1.35×10-1" |
+| A3 | Paper | Table 1, row "Cutting", column "Process", context: "Waste generated during the cutting process (manufacturing), assigned to A3." | 1.17E-01 | kg | Table 1, row 30, column "Quantity per T-Shirt kg", value "1.17 × 10-1" |
+| A3 | Paper Textile waste | Table 1, row "Sewing", column "Process", context: "Waste generated during the sewing process (manufacturing), assigned to A3." | 2.50E-01 | kg | Table 1, row "Paper Textile waste", column "Quantity per T-Shirt kg", value "2.50×10-1" |
+
+#### Distribution & Setup Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+|        |           |                             |          |      |                         |
+
+#### Use & Operation Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+|        |           |                             |          |      |                         |
+
+#### End-of-Life Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+|        |           |                             |          |      |                         |
+
+#### Beyond System Boundary Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+|        |           |                             |          |      |                         |
+
+#### Unassigned Flow
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| ------ | --------- | --------------------------- | -------- | ---- | ----------------------- |
+|        |           |                             |          |      |                         |

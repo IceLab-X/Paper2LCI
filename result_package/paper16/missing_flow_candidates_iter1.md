@@ -1,0 +1,11 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Waste rock rejects | Section 3.2, paragraph 3: "This is largely due to the land disposal of tailings generated during the neutralization processes and the waste rock rejects from the crushing and grinding activities." (This is a waste stream from beneficiation, distinct from the 'Tailings' flow which is from neutralization). | A3 | | | not reported |
+| Ni/Co concentrate | Section 2.2.2, paragraph 1: "The road transport of Ni/Co concentrate from the beneficiation plant to the HPAL facility (25 km)..." (This is an intermediate product flow between the beneficiation and HPAL stages. The transport of this flow is in the Preliminary Tables, but the flow itself is not). | A3 | | | not reported |
+| Refining waste (Fe, Mg, Mn) | Section 2.1.2, paragraph 2: "Subsequent refining to NSH (in China) involves...stripping for Fe,Mg,Mn impurity removal..." (This implies a waste stream from the refining stage in China, which is distinct from the 'Tailings' generated in Indonesia). | A3 | | | not reported |
+| High-pressure steam | Section 2.2.3, paragraph 2, assumption ii: "...produce sulphuric acid, high-pressure and low-pressure steam. The high-pressure steam meets the requirements of the HPAL operation..." (The Preliminary Tables list an aggregated "Steam" flow, but the paper specifies this distinct type). | A3 | | | not reported |
+| Low-pressure steam | Section 2.2.3, paragraph 2, assumption ii: "...produce sulphuric acid, high-pressure and low-pressure steam...while the lowpressure steam is utilized for slurry preheating." (The Preliminary Tables list an aggregated "Steam" flow, but the paper specifies this distinct type). | A3 | | | not reported |
+| SO2 emissions | Section 3.2, paragraph 3: "...on-site combustion of sulfur for the production of sulphuric acid and the associated direct sO2 emissions..." | A3 | | | not reported |
+| NOx emissions | Section 3.2, paragraph 3: "...the NOx emissions released from the combustion of diesel and the use of explosives, respectively." | A1-A3 | | | not reported |

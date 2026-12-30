@@ -1,0 +1,75 @@
+#### Product Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| A1-A3 | Occupation land | Table 2, row "Occupation land", column "Inputs/Outputs", context: This is a land use input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 0.41 | ha | Table 2, row "Occupation land", column "Amount", value "0.41"; column "Unit", value "ha". |
+| A1-A3 | First starter concentrate | Table 2, row "First starter concentrate", column "Inputs/Outputs", context: This is a feed input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 3.74 | kg | Table 2, row "First starter concentrate", column "Amount", value "3.74"; column "Unit", value "kg". |
+| A1-A3 | Second starter concentrate | Table 2, row "Second starter concentrate", column "Inputs/Outputs", context: This is a feed input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 14.6 | kg | Table 2, row "Second starter concentrate", column "Amount", value "14.6"; column "Unit", value "kg". |
+| A1-A3 | Gestating concentrate | Table 2, row "Gestating concentrate", column "Inputs/Outputs", context: This is a feed input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 2.11 | kg | Table 2, row "Gestating concentrate", column "Amount", value "2.11"; column "Unit", value "kg". |
+| A1-A3 | Lactating concentrate | Table 2, row "Lactating concentrate", column "Inputs/Outputs", context: This is a feed input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 1.25 | kg | Table 2, row "Lactating concentrate", column "Amount", value "1.25"; column "Unit", value "kg". |
+| A1-A3 | Water | Table 2, row "Water", column "Inputs/Outputs", context: This is a water input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 123 | L | Table 2, row "Water", column "Amount", value "123"; column "Unit", value "L". |
+| A1-A3 | Heat | Table 2, row "Heat", column "Inputs/Outputs", context: This is an on-farm energy input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 13.0 | kWh | Table 2, row "Heat", column "Amount", value "13.0"; column "Unit", value "kWh". |
+| A1-A3 | Illumination | Table 2, row "Illumination", column "Inputs/Outputs", context: This is an on-farm electricity input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 1.16 | kWh | Table 2, row "Illumination", column "Amount", value "1.16"; column "Unit", value "kWh". |
+| A1-A3 | Ventilation | Table 2, row "Ventilation", column "Inputs/Outputs", context: This is an on-farm electricity input for the "weaning farm (S2.1)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 0.09 | kWh | Table 2, row "Ventilation", column "Amount", value "0.09"; column "Unit", value "kWh". |
+| A1-A3 | Manure, Mass | Table 2, row "Mass", column "Inputs/Outputs", context: This is a technosphere output from "Manure" on the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 370 | kg | Table 2, row "Mass", column "Amount", value "370"; column "Unit", value "kg". |
+| A1-A3 | CH4 (Enteric fermentation) | Table 2, row "Enteric fermentation", column "Inputs/Outputs", context: This is an on-farm air emission from the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 150 | g | Table 2, row "Enteric fermentation", column "Amount", value "150"; column "Unit", value "g". |
+| A1-A3 | CH4 (Manure management) | Table 2, row "Manure management", column "Inputs/Outputs", context: This is an on-farm air emission from the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 1.01 | kg | Table 2, row "Manure management", column "Amount", value "1.01"; column "Unit", value "kg". |
+| A1-A3 | N20 (Manure management) | Table 2, row "N20", column "Inputs/Outputs", context: This is an on-farm air emission from "Manure management" on the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 100 | g | Table 2, row "N20", column "Amount", value "100"; column "Unit", value "g". |
+| A1-A3 | NH3 (Manure management) | Table 2, row "NH3", column "Inputs/Outputs", context: This is an on-farm air emission from "Manure management" on the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 2.23 | kg | Table 2, row "NH3", column "Amount", value "2.23"; column "Unit", value "kg". |
+| A1-A3 | NO3 (Water emissions) | Table 2, row "NO3", column "Inputs/Outputs", context: This is an on-farm water emission from the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 4.80 | kg | Table 2, row "NO3", column "Amount", value "4.80"; column "Unit", value "kg". |
+| A1-A3 | PO4 (Water emissions) | Table 2, row "PO4", column "Inputs/Outputs", context: This is an on-farm water emission from the "weaning farm (S2.1)", part of the cradle-to-gate production stage, assigned to A1-A3. | 9.40 | g | Table 2, row "PO4", column "Amount", value "9.40"; column "Unit", value "g". |
+| A1-A3 | Occupation land | Table 3, row "Occupation land", column "Inputs/Outputs", context: This is a land use input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 0.04 | ha | Table 3, row "Occupation land", column "Amount", value "0.04"; column "Unit", value "ha". |
+| A1-A3 | First finisher concentrate | Table 3, row "First finisher concentrate", column "Inputs/Outputs", context: This is a feed input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 25.5 | kg | Table 3, row "First finisher concentrate", column "Amount", value "25.5"; column "Unit", value "kg". |
+| A1-A3 | Second finisher concentrate | Table 3, row "Second finisher concentrate", column "Inputs/Outputs", context: This is a feed input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 199 | kg | Table 3, row "Second finisher concentrate", column "Amount", value "199"; column "Unit", value "kg". |
+| A1-A3 | Water | Table 3, row "Water", column "Inputs/Outputs", context: This is a water input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 1236 | L | Table 3, row "Water", column "Amount", value "1236"; column "Unit", value "L". |
+| A1-A3 | Electricity | Table 3, row "Electricity", column "Inputs/Outputs", context: This is an on-farm energy input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 2.45 | kWh | Table 3, row "Electricity", column "Amount", value "2.45"; column "Unit", value "kWh". |
+| A1-A3 | Fuel oil | Table 3, row "Fuel oil", column "Inputs/Outputs", context: This is an on-farm energy input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 0.32 | kg | Table 3, row "Fuel oil", column "Amount", value "0.32"; column "Unit", value "kg". |
+| A1-A3 | Quicklime | Table 3, row "Quicklime", column "Inputs/Outputs", context: This is a material input for the "fatening farm (S2.2)", which is part of the cradle-to-gate production stage, assigned to A1-A3. | 38.3 | g | Table 3, row "Quicklime", column "Amount", value "38.3"; column "Unit", value "g". |
+| A1-A3 | Manure, Mass | Table 3, row "Mass", column "Inputs/Outputs", context: This is a technosphere output from "Manure" on the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 903 | kg | Table 3, row "Mass", column "Amount", value "903"; column "Unit", value "kg". |
+| A1-A3 | CH4 (Enteric fermentation) | Table 3, row "Enteric fermentation", column "Inputs/Outputs", context: This is an on-farm air emission from the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 555 | g | Table 3, row "Enteric fermentation", column "Amount", value "555"; column "Unit", value "g". |
+| A1-A3 | CH4 (Manure management) | Table 3, row "Manure management", column "Inputs/Outputs", context: This is an on-farm air emission from the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 3.70 | kg | Table 3, row "Manure management", column "Amount", value "3.70"; column "Unit", value "kg". |
+| A1-A3 | N20 (Manure management) | Table 3, row "N20", column "Inputs/Outputs", context: This is an on-farm air emission from "Manure management" on the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 250 | g | Table 3, row "N20", column "Amount", value "250"; column "Unit", value "g". |
+| A1-A3 | NH (Manure management) | Table 3, row "NH", column "Inputs/Outputs", context: This is an on-farm air emission from "Manure management" on the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 5.43 | kg | Table 3, row "NH", column "Amount", value "5.43"; column "Unit", value "kg". |
+| A1-A3 | NO3 (Water emissions) | Table 3, row "NO3", column "Inputs/Outputs", context: This is an on-farm water emission from the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 11.7 | kg | Table 3, row "NO3", column "Amount", value "11.7"; column "Unit", value "kg". |
+| A1-A3 | PO4 (Water emissions) | Table 3, row "PO4", column "Inputs/Outputs", context: This is an on-farm water emission from the "fatening farm (S2.2)", part of the cradle-to-gate production stage, assigned to A1-A3. | 23.0 | g | Table 3, row "PO4", column "Amount", value "23.0"; column "Unit", value "g". |
+
+#### Distribution & Setup Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | |
+
+#### Use & Operation Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | |
+
+#### End-of-Life Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | |
+
+#### Beyond System Boundary Stage
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| D | N from manure (Avoided fertiliser production) | Table 2, row "N from manure P from manure", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser production", indicating a credit beyond the system boundary, assigned to Module D. | 1.77 | kg | Table 2, row "N from manure P from manure", column "Amount", value "1.77"; column "Unit", value "kg". |
+| D | P from manure (Avoided fertiliser production) | Table 2, row "N from manure P from manure", column "Outputs to environment", context: Listed under the heading "Avoided fertiliser production", indicating a credit beyond the system boundary, assigned to Module D. | 0.30 | kg | Table 2, row "N from manure P from manure", column "Amount", value "0.30"; column "Unit", value "kg". |
+| D | N20 (Avoided fertiliser application) | Table 2, row "N20", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 28.0 | g | Table 2, row "N20", column "Amount", value "28.0"; column "Unit", value "g". |
+| D | NH3 (Avoided fertiliser application) | Table 2, row "NH3", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 250 | g | Table 2, row "NH3", column "Amount", value "250"; column "Unit", value "g". |
+| D | NO3 (Avoided fertiliser application) | Table 2, row "NO3", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 2.35 | kg | Table 2, row "NO3", column "Amount", value "2.35"; column "Unit", value "kg". |
+| D | PO4 (Avoided fertiliser application) | Table 2, row "PO4", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 9.10 | g | Table 2, row "PO4", column "Amount", value "9.10"; column "Unit", value "g". |
+| D | N from manure (Avoided fertiliser production) | Table 3, row "N from manure", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser production", indicating a credit beyond the system boundary, assigned to Module D. | 4.33 | kg | Table 3, row "N from manure", column "Amount", value "4.33"; column "Unit", value "kg". |
+| D | P from manure (Avoided fertiliser production) | Table 3, row "P from manure", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser production", indicating a credit beyond the system boundary, assigned to Module D. | 0.73 | kg | Table 3, row "P from manure", column "Amount", value "0.73"; column "Unit", value "kg". |
+| D | N20 (Avoided fertiliser application) | Table 3, row "N20", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 68.0 | | Table 3, row "N20", column "Amount", value "68.0"; column "Unit", value: not reported. |
+| D | NH3 (Avoided fertiliser application) | Table 3, row "NH3", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 530 | g | Table 3, row "NH3", column "Amount", value "530"; column "Unit", value "g". |
+| D | NO3 (Avoided fertiliser application) | Table 3, row "NO3 PO4", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 5.75 | kg | Table 3, row "NO3 PO4", column "Amount", value "5.75"; column "Unit", value "kg". |
+| D | PO4 (Avoided fertiliser application) | Table 3, row "NO3 PO4", column "Inputs/Outputs", context: Listed under the heading "Avoided fertiliser application", indicating a credit beyond the system boundary, assigned to Module D. | 22.0 | g | Table 3, row "NO3 PO4", column "Amount", value "22.0"; column "Unit", value "g". |
+
+#### Unassigned Flow
+
+| Module | Flow Name | Module Assignment Rationale | Quantity | Unit | Quantification Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | |

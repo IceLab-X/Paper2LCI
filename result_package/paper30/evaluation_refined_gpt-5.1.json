@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 37 frozen-list flows are present in the extracted tables, either as direct matches (e.g., 'Wood', 'Water', all chemicals and emissions from Table 1) or as clearly aliased/refined names (e.g., 'Electricity from fossil' → 'Electricity, from hard coal' grounded in Figure 6; 'Optical brightening agent' → 'Optical brightness, for paper production' grounded in Figure 6). No flows are fabricated: every extracted flow is explicitly mentioned in Table 1, the text, or Figures 4–6. Quantities and units match the paper, including the corrected water unit (m → m³) justified by the ecolabel criterion in Section 2 and the consistent 1 kg → 1 ton scaling for Figure 6 inputs. All module assignments follow the Universal LCA Taxonomy and the stated gate‑to‑gate boundary: production inputs/outputs and emissions are in A1–A3, internal transport and packaging are in A3, outbound shipping is in A4, and landfill methane is in C4. Evidence fields systematically point to precise table rows, units, and figure labels, making verification straightforward. No concrete issues were found that warrant individual critique items under the specified dimensions.",
+  "metadata": {
+    "paper_name": "paper30",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper30/refined_tables.md",
+    "paper_md_path": "outputs/paper30/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 129354,
+    "response_length": 1278,
+    "images_count": 11,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper30/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 37
+  }
+}

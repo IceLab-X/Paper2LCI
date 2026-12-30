@@ -1,0 +1,478 @@
+{
+  "total_flows": 58,
+  "flows": [
+    {
+      "flow_name": "Cotton seeds",
+      "aliases": [
+        "cotton seeds"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"The inputs employed in cotton production include cotton seeds, fertilizers, pesticides, fuel for field machinery, underground water, and electricity for water pumping.\" | Extra anchor: \"inputs employed in cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fertilizers",
+      "aliases": [
+        "fertilizers"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"The inputs employed in cotton production include cotton seeds, fertilizers, pesticides, fuel for field machinery\" | Extra anchor: \"elementary flows are quantified per kilogram\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Pesticides",
+      "aliases": [
+        "pesticides"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"The inputs employed in cotton production include cotton seeds, fertilizers, pesticides, fuel for field machinery\" | Extra anchor: \"cotton production include\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fuel for field machinery",
+      "aliases": [
+        "fuel for field machinery"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"fuel for field machinery, underground water, and electricity for water pumping\" | Extra anchor: \"inputs employed in cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Underground water",
+      "aliases": [
+        "underground water"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"underground water, and electricity for water pumping\" | Extra anchor: \"elementary flows are quantified per kilogram\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for water pumping",
+      "aliases": [
+        "electricity for water pumping"
+      ],
+      "locator": "Section 2.2.1.1 Cotton fiber production | Snippet: \"underground water, and electricity for water pumping\" | Extra anchor: \"inputs employed in cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cotton lint",
+      "aliases": [
+        "cotton lint"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"out of 1 kg of processed cotton fiber, 38% is obtained as cotton lint, 56% as cotton seeds\" | Extra anchor: \"co-product of cotton seeds is also produced\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cotton seeds (from ginning)",
+      "aliases": [
+        "cotton seeds"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"38% is obtained as cotton lint, 56% as cotton seeds, and 6% is waste\" | Extra anchor: \"co-product of cotton seeds is also produced\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Waste from cotton ginning",
+      "aliases": [
+        "waste"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"38% is obtained as cotton lint, 56% as cotton seeds, and 6% is waste\" | Extra anchor: \"per kilogram of processed cotton fiber\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water use in cotton ginning",
+      "aliases": [
+        "water use"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"includes the water use, electricity, liquefied petroleum gas, and packaging for the cotton lint\" | Extra anchor: \"data concerning the ginning processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity in cotton ginning",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"includes the water use, electricity, liquefied petroleum gas, and packaging for the cotton lint\" | Extra anchor: \"data concerning the ginning processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Liquefied petroleum gas in cotton ginning",
+      "aliases": [
+        "liquefied petroleum gas"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"includes the water use, electricity, liquefied petroleum gas, and packaging for the cotton lint\" | Extra anchor: \"per kilogram of processed cotton fiber\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Packaging for cotton lint",
+      "aliases": [
+        "packaging for the cotton lint"
+      ],
+      "locator": "Section 2.2.1.2 Cotton ginning | Snippet: \"liquefied petroleum gas, and packaging for the cotton lint\" | Extra anchor: \"data inventory for this process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity in cotton yarn production",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Section 2.2.2.1 Cotton yarn production | Snippet: \"inputs required for cotton yarn production which include electricity, wax, spools, packaging film, and water\" | Extra anchor: \"per kilogram of yarn\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wax for yarn production",
+      "aliases": [
+        "wax"
+      ],
+      "locator": "Section 2.2.2.1 Cotton yarn production | Snippet: \"include electricity, wax, spools, packaging film, and water\" | Extra anchor: \"inputs required for cotton yarn production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Spools for yarn production",
+      "aliases": [
+        "spools"
+      ],
+      "locator": "Section 2.2.2.1 Cotton yarn production | Snippet: \"include electricity, wax, spools, packaging film, and water\" | Extra anchor: \"per kilogram of yarn\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Packaging film for yarn production",
+      "aliases": [
+        "packaging film"
+      ],
+      "locator": "Section 2.2.2.1 Cotton yarn production | Snippet: \"include electricity, wax, spools, packaging film, and water\" | Extra anchor: \"inputs required for cotton yarn production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water use in yarn production",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Section 2.2.2.1 Cotton yarn production | Snippet: \"include electricity, wax, spools, packaging film, and water\" | Extra anchor: \"per kilogram of yarn\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water use in fabric and wet process",
+      "aliases": [
+        "water"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"these materials include water, packaging film as well as various chemicals like antifoam agents, detergents, lubricants, reactive dye, among others\" | Extra anchor: \"per kilogram of fabric\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Packaging film for fabric production",
+      "aliases": [
+        "packaging film"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"these materials include water, packaging film as well as various chemicals\" | Extra anchor: \"Table S15\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Antifoam agents",
+      "aliases": [
+        "antifoam agents"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"various chemicals like antifoam agents, detergents, lubricants, reactive dye, among others\" | Extra anchor: \"materials used for fabric and wet process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Detergents for wet process",
+      "aliases": [
+        "detergents"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"various chemicals like antifoam agents, detergents, lubricants, reactive dye\" | Extra anchor: \"per kilogram of fabric\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lubricants for wet process",
+      "aliases": [
+        "lubricants"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"various chemicals like antifoam agents, detergents, lubricants, reactive dye\" | Extra anchor: \"materials used for fabric and wet process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Reactive dye",
+      "aliases": [
+        "reactive dye"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"various chemicals like antifoam agents, detergents, lubricants, reactive dye, among others\" | Extra anchor: \"fabric and wet process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Liquefied petroleum gas for fabric and wet process",
+      "aliases": [
+        "liquefied petroleum gas"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"Data from the literature was obtained for the use of electricity and liquefied petroleum gas (Sandin et al., 2019).\" | Extra anchor: \"boilers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity in fabric and wet process",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Section 2.2.2.2 Fabric production and wet treatment | Snippet: \"Data from the literature was obtained for the use of electricity and liquefied petroleum gas\" | Extra anchor: \"fabric and wet process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity in cotton T-shirt confectioning",
+      "aliases": [
+        "electricity"
+      ],
+      "locator": "Section 2.2.2.3 Confection | Snippet: \"including information on electricity, sewing thread, packaging bags, confectioning templates, and corrugated boxes\" | Extra anchor: \"Company E supplied primary data\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sewing thread",
+      "aliases": [
+        "sewing thread"
+      ],
+      "locator": "Section 2.2.2.3 Confection | Snippet: \"including information on electricity, sewing thread, packaging bags, confectioning templates, and corrugated boxes\" | Extra anchor: \"cotton T-shirts were manufactured\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Packaging bags",
+      "aliases": [
+        "packaging bags"
+      ],
+      "locator": "Section 2.2.2.3 Confection | Snippet: \"including information on electricity, sewing thread, packaging bags, confectioning templates, and corrugated boxes\" | Extra anchor: \"Table S16\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Confectioning templates",
+      "aliases": [
+        "confectioning templates"
+      ],
+      "locator": "Section 2.2.2.3 Confection | Snippet: \"including information on electricity, sewing thread, packaging bags, confectioning templates, and corrugated boxes\" | Extra anchor: \"per functional unit\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Corrugated boxes",
+      "aliases": [
+        "corrugated boxes"
+      ],
+      "locator": "Section 2.2.2.3 Confection | Snippet: \"including information on electricity, sewing thread, packaging bags, confectioning templates, and corrugated boxes\" | Extra anchor: \"cotton T-shirt confectioning\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for warehouse and sales center",
+      "aliases": [
+        "electricity required for the sales center"
+      ],
+      "locator": "Section 2.2.3.1 Distribution and sales center | Snippet: \"The calculation of the electricity required for the sales center was determined by using data from various sources\" | Extra anchor: \"Table S17 contains the data inventory\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Passenger car transport for in-store purchases",
+      "aliases": [
+        "passenger car"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"It is assumed that local in-store purchases are made as follows: 62% by passenger car, 5% by van, and 33% by public transport\" | Extra anchor: \"transportation of the T-shirt from both physical stores\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Van transport for in-store purchases",
+      "aliases": [
+        "van"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"62% by passenger car, 5% by van, and 33% by public transport\" | Extra anchor: \"local in-store purchases\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Public transport for in-store purchases",
+      "aliases": [
+        "public transport"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"62% by passenger car, 5% by van, and 33% by public transport\" | Extra anchor: \"local in-store purchases\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Van transport for online sales distribution",
+      "aliases": [
+        "vans"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"For online sales, the distribution to the end consumers is conducted exclusively using vans\" | Extra anchor: \"Quantis, 2021\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Machine washing of T-shirt",
+      "aliases": [
+        "machine-washed"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"For cotton T-shirts, it was considered that 89% are machine-washed, 6% are hand-washed, and 5% are dry-cleaned\" | Extra anchor: \"washing techniques and temperature\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Hand washing of T-shirt",
+      "aliases": [
+        "hand-washed"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"89% are machine-washed, 6% are hand-washed, and 5% are dry-cleaned\" | Extra anchor: \"For cotton T-shirts, it was considered\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Dry cleaning of T-shirt",
+      "aliases": [
+        "dry-cleaned"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"89% are machine-washed, 6% are hand-washed, and 5% are dry-cleaned\" | Extra anchor: \"For cotton T-shirts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tumble drying of T-shirt",
+      "aliases": [
+        "tumble machine drying",
+        "tumble dryer"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"around 80% of washes in the United States involve tumble machine drying\" | Extra anchor: \"The data inventory for the use phase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ironing of T-shirt",
+      "aliases": [
+        "ironed"
+      ],
+      "locator": "Section 2.2.3.2 Use phase | Snippet: \"14% of T-shirts washed in the United States are ironed\" | Extra anchor: \"The ironing time was determined\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfilling of cotton T-shirt",
+      "aliases": [
+        "disposed of in landfills"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"approximately 69% are disposed of in landfills, 14% are recycled, and 17% are incinerated with energy recovery\" | Extra anchor: \"clothing and footwear waste products\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of cotton T-shirt",
+      "aliases": [
+        "recycled"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"approximately 69% are disposed of in landfills, 14% are recycled, and 17% are incinerated with energy recovery\" | Extra anchor: \"end-of-life scenario for the T-shirt\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Incineration with energy recovery of cotton T-shirt",
+      "aliases": [
+        "incinerated with energy recovery"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"14% are recycled, and 17% are incinerated with energy recovery\" | Extra anchor: \"end-of-life scenario for the T-shirt\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Disposal of plastic bag",
+      "aliases": [
+        "disposal scenarios for the plastic bag"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"the disposal scenarios for the plastic bag and the corrugated box were also developed using waste management data from EPA (2020)\" | Extra anchor: \"plastics and paper and paperboard\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Disposal of corrugated box",
+      "aliases": [
+        "disposal scenarios for the ... corrugated box"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"the disposal scenarios for the plastic bag and the corrugated box were also developed\" | Extra anchor: \"EPA (2020), specifically for plastics and paper and paperboard\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Energy credits from waste incineration",
+      "aliases": [
+        "energy credits from waste incineration"
+      ],
+      "locator": "Section 2.2.3.3 End-of-life | Snippet: \"Moreover, energy credits from waste incineration were included from the cotton T-shirt, corrugated box, and plastic bag.\" | Extra anchor: \"heat of combustion values for cotton, plastic, and corrugated boxes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water for irrigation of cotton fields",
+      "aliases": [
+        "water use for the irrigation of the cotton fields",
+        "irrigation"
+      ],
+      "locator": "Section 3.1.5 Water scarcity potential | Snippet: \"primarily as a result of the requirement for water in the irrigation of the cotton fields\" | Extra anchor: \"water use for the irrigation of the cotton fields\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "phosphoric acid"
+      ],
+      "locator": "Section 3.1.1 Acidification potential | Snippet: \"The production of phosphoric acid and ammonium sulphate contributes to 59% of these impacts\" | Extra anchor: \"use of fertilizers\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Ammonium sulphate",
+      "aliases": [
+        "ammonium sulphate"
+      ],
+      "locator": "Section 3.1.1 Acidification potential | Snippet: \"The production of phosphoric acid and ammonium sulphate contributes to 59% of these impacts\" | Extra anchor: \"use of fertilizers in cotton production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "sulfuric acid"
+      ],
+      "locator": "Section 3.1.1 Acidification potential | Snippet: \"primarily associated with sulfuric acid production for the manufacture of these fertilizers\" | Extra anchor: \"phosphoric acid and ammonium sulphate\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity from hard coal",
+      "aliases": [
+        "electricity production from hard coal"
+      ],
+      "locator": "Section 3.1.1 Acidification potential | Snippet: \"specifically because of electricity production from hard coal\" | Extra anchor: \"energy consumption in garment drying\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Lignite for energy production",
+      "aliases": [
+        "use of lignite for energy production"
+      ],
+      "locator": "Section 3.1.2 Eutrophication potential | Snippet: \"driven by the use of lignite for energy production\" | Extra anchor: \"drying of the garment in the use phase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Natural gas for energy production",
+      "aliases": [
+        "use of natural gas for energy production"
+      ],
+      "locator": "Section 3.1.3 Global warming potential | Snippet: \"which is based on the use of natural gas for energy production\" | Extra anchor: \"energy consumption for the drying processes\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Combustion of fuels in cotton production machinery",
+      "aliases": [
+        "combustion of fuels in the machinery during cotton production"
+      ],
+      "locator": "Section 3.1.3 Global warming potential | Snippet: \"Additionally, the combustion of fuels in the machinery during cotton production adds to the environmental burdens\" | Extra anchor: \"cotton production, contributing 35%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity from coal",
+      "aliases": [
+        "electricity generation from both hard coal and natural gas sources"
+      ],
+      "locator": "Section 3.1.4 Photochemical oxidant formation potential | Snippet: \"This is attributed to electricity generation from both hard coal and natural gas sources.\" | Extra anchor: \"drying process, constituting 33% of all impacts\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity from natural gas",
+      "aliases": [
+        "natural gas sources"
+      ],
+      "locator": "Section 3.1.4 Photochemical oxidant formation potential | Snippet: \"electricity generation from both hard coal and natural gas sources\" | Extra anchor: \"use of the cotton T-shirt, specifically during the drying process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water consumption for electricity generation",
+      "aliases": [
+        "consumption of water due to electricity generation"
+      ],
+      "locator": "Section 3.1.5 Water scarcity potential | Snippet: \"followed by the consumption of water due to electricity generation (6% of impacts)\" | Extra anchor: \"WSF category registered a total of 241.52 m3 eq.\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper5/paper.md",
+    "generated_at": "2026-02-07T21:11:15.848997",
+    "cache_path": "outputs/paper5/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

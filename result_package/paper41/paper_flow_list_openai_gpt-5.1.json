@@ -1,0 +1,293 @@
+{
+  "total_flows": 33,
+  "flows": [
+    {
+      "flow_name": "Molybdenum trioxide",
+      "aliases": [
+        "Molybdenum Trioxide",
+        "MoO3"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Pure Molybdenum Production' | Snippet: 'Molybdenum Trioxide (-1.50kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen gas",
+      "aliases": [
+        "Hydrogen Gas",
+        "Hydrogen gas (liquid)"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Pure Molybdenum Production' | Snippet: 'Hydrogen Gas (-1.26E-01kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity (at grid)",
+        "Electricity (for heat)",
+        "Electricity"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Electricity (at grid)' | Col: 'Quantity' | Snippet: '-1.4E6'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pure molybdenum metal",
+      "aliases": [
+        "Pure molybdenum metal"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Sputter Target Manufacture' | Snippet: 'Pure molybdenum metal (1kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Molybdenum sputtering target",
+      "aliases": [
+        "Molybdenum Sputtering Target"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Sputtering' | Snippet: 'Molybdenum Sputtering Target (-4.99kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Argon",
+      "aliases": [
+        "Argon"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Sputtering' | Snippet: 'Argon (-2.25E+01kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "Oxygen"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Sputtering' | Snippet: 'Oxygen (-3.50E-01kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Helium",
+      "aliases": [
+        "Helium"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: 'Sputtering' | Snippet: 'Helium (-2.47kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sputtered molybdenum",
+      "aliases": [
+        "Sputtered Molybdenum"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: right-hand output | Snippet: 'Sputtered Molybdenum (1kg, 9.73E+04kg for functional unit)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transport",
+      "aliases": [
+        "Transport"
+      ],
+      "locator": "Figure 3: Molybdenum back contact production process diagram | Box: purple output | Snippet: 'Transport'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Deionized water",
+      "aliases": [
+        "Deionized Water",
+        "De-ionized Water"
+      ],
+      "locator": "Figure 4: Graphite paint back contact process diagram | Box: 'Paint Production' | Snippet: 'Deionized Water (-1.09kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Natural flake graphite",
+      "aliases": [
+        "Natural Flake Graphite (from Asia)",
+        "Natural flake graphite"
+      ],
+      "locator": "Figure 4: Graphite paint back contact process diagram | Box: 'Paint Production' | Snippet: 'Natural Flake Graphite (from Asia) (-8.00E-01kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia"
+      ],
+      "locator": "Figure 4: Graphite paint back contact process diagram | Box: 'Paint Production' | Snippet: 'Ammonia (-1.10E-02kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Graphite paint",
+      "aliases": [
+        "Graphite Paint"
+      ],
+      "locator": "Figure 4: Graphite paint back contact process diagram | Box: 'Paint Deposition' | Snippet: 'Graphite Paint (2.20E-01kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Graphite painted sheet",
+      "aliases": [
+        "Graphite Painted Sheet"
+      ],
+      "locator": "Figure 4: Graphite paint back contact process diagram | Right-hand output box | Snippet: 'Graphite Painted Sheet (1m2, 1.90E+06 m2 for functional unit)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Hydrogen",
+      "aliases": [
+        "Hydrogen",
+        "Hydrogen gas (liquid)"
+      ],
+      "locator": "Figure 5: Graphene back contact production process | Column: 'Chemical Vapor Deposition' | Snippet: 'Hydrogen (-3.16E+03kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Methane",
+      "aliases": [
+        "Methane",
+        "Natural gas at plant (for methane)"
+      ],
+      "locator": "Figure 5: Graphene back contact production process | Column: 'Chemical Vapor Deposition' | Snippet: 'Methane (-3.71E+05m3)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper sheet",
+      "aliases": [
+        "Copper Sheet",
+        "Copper sheet"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Copper sheet' | Col: 'Quantity' | Snippet: '-1.4E4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PMMA membrane",
+      "aliases": [
+        "PMMA Membrane",
+        "Polymethylmethylcrylate (PMMA)"
+      ],
+      "locator": "Figure 5: Graphene back contact production process | Column: 'Copper Etching and Transfer' | Snippet: 'PMMA Membrane (-3.73E+00kg)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Iron(III) chloride",
+      "aliases": [
+        "Iron III Chloride",
+        "Iron (III) chloride"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Iron (III) chloride' | Col: 'Quantity' | Snippet: '-1.0E2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acetone",
+      "aliases": [
+        "Acetone"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Acetone' | Col: 'Quantity' | Snippet: '-1.0E2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Graphene",
+      "aliases": [
+        "Graphene",
+        "Graphene on copper"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Graphene' | Col: 'Quantity' | Snippet: '1.0' (Reference Flow)",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Unused gas to scrubber",
+      "aliases": [
+        "Unused gas (to scrubber)"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Unused gas (to scrubber)' | Col: 'Quantity' | Snippet: '2.6E5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste liquid to treatment",
+      "aliases": [
+        "Waste liquid to treatment"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'Waste liquid to treatment' | Col: 'Quantity' | Snippet: '1.5E4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "NF3",
+      "aliases": [
+        "NF3"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'NF3' | Col: 'Quantity' | Snippet: '2.8E-1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "SiF4",
+      "aliases": [
+        "SIF4",
+        "SiF4"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'SIF4' | Col: 'Quantity' | Snippet: '1.5E-1'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "F2",
+      "aliases": [
+        "F2"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'F2' | Col: 'Quantity' | Snippet: '1.6E-4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "HF",
+      "aliases": [
+        "HF"
+      ],
+      "locator": "Table 2 Life cycle inventory for graphene | Row: 'HF' | Col: 'Quantity' | Snippet: '1.1E-4'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transparent conductive oxide",
+      "aliases": [
+        "Transparent Conductive Oxide (TCO)"
+      ],
+      "locator": "Figure 1: CZTS photovoltaic devices make use of a Cu2ZnSn(S,Se)4 absorber layer on a Mo back contact | Layer label | Snippet: 'Transparent Conductive Oxide (TCO)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Front contact, indium tin oxide",
+      "aliases": [
+        "Front Contact (ITO, ZnO2)",
+        "ITO"
+      ],
+      "locator": "Figure 1: CZTS photovoltaic devices make use of a Cu2ZnSn(S,Se)4 absorber layer on a Mo back contact | Layer label | Snippet: 'Front Contact (ITO, ZnO2)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Buffer layer, cadmium sulfide",
+      "aliases": [
+        "Buffer Layer (Cd-S)",
+        "Cd-S"
+      ],
+      "locator": "Figure 1: CZTS photovoltaic devices make use of a Cu2ZnSn(S,Se)4 absorber layer on a Mo back contact | Layer label | Snippet: 'Buffer Layer (Cd-S)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Absorber layer, Cu2ZnSn(S,Se)4",
+      "aliases": [
+        "Absorber Layer (Cu2ZnSn(Se,S)4)",
+        "Cu2ZnSn(S,Se)4 absorber layer"
+      ],
+      "locator": "Figure 1: CZTS photovoltaic devices make use of a Cu2ZnSn(S,Se)4 absorber layer on a Mo back contact | Layer label | Snippet: 'Absorber Layer (Cu2ZnSn(Se,S)4)'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Substrate, glass steel or plastic",
+      "aliases": [
+        "Substrate (Glass, Steel or Plastic)",
+        "glass, steel, or plastic substrate"
+      ],
+      "locator": "Figure 1: CZTS photovoltaic devices make use of a Cu2ZnSn(S,Se)4 absorber layer on a Mo back contact | Bottom layer label | Snippet: 'Substrate (Glass, Steel or Plastic)'",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper41/paper.md",
+    "generated_at": "2026-03-01T13:23:44.284884",
+    "cache_path": "outputs/paper41/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

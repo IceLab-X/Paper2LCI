@@ -1,0 +1,370 @@
+{
+  "total_flows": 46,
+  "flows": [
+    {
+      "flow_name": "Warm water consumption",
+      "aliases": [
+        "Warm water cons., specific"
+      ],
+      "locator": "Table 1 Input data on building, climate conditions and installations in the house | Row: \"Warm water cons., specific\" | Col: \"Data\" / \"Unit\" | Snippet: \"20 kWh/m²/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Household electricity",
+      "aliases": [],
+      "locator": "Table 1 Input data on building, climate conditions and installations in the house | Row: \"Household electricity\" | Col: \"Data\" / \"Unit\" | Snippet: \"30 kWh/m²/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Building living area",
+      "aliases": [
+        "Building Living area"
+      ],
+      "locator": "Table 1 Input data on building, climate conditions and installations in the house | Row: \"Building Living area\" | Col: \"Data\" / \"Unit\" | Snippet: \"150,4 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Garage area",
+      "aliases": [
+        "Garage"
+      ],
+      "locator": "Table 1 Input data on building, climate conditions and installations in the house | Row: \"Garage\" | Col: \"Data\" / \"Unit\" | Snippet: \"30,0 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity from photovoltaic panels",
+      "aliases": [
+        "PV panels",
+        "Solar (PV) panels",
+        "Solar panel system",
+        "PV system (solar cells)"
+      ],
+      "locator": "Table 1 Input data on building, climate conditions and installations in the house | Row: \"PV panels\" | Col: \"Data\" / \"Unit\" | Snippet: \"5074 kWh/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete",
+      "aliases": [],
+      "locator": "Table 2 Data on materials | Row: \"Concrete\" | Col: \"Material\" | Snippet: \"Concrete 21.8 m³ 270.6/m³\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood framework",
+      "aliases": [
+        "Wood framework (internal + external)",
+        "Wood framework..."
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Wood framework (internal + external)\" | Col: \"Material\" | Snippet: \"Wood framework (internal + external) 23.4 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood panel facade",
+      "aliases": [
+        "Wood panel facade CLT (cross-laminated timber)",
+        "Wood panel facade CLT"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Wood panel facade CLT (cross-laminated timber)\" | Col: \"Material\" | Snippet: \"Wood panel facade CLT (cross-laminated timber)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cross-laminated timber",
+      "aliases": [
+        "CLT (cross-laminated timber)",
+        "CLT"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Wood panel facade CLT (cross-laminated timber)\" | Col: \"Material\" | Snippet: \"CLT (cross-laminated timber)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Thermo-wood external",
+      "aliases": [
+        "Thermo-wood external (heat treated wood)",
+        "Thermo-wood exter."
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Thermo-wood external (heat treated wood)\" | Col: \"Material\" | Snippet: \"Thermo-wood external (heat treated wood)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose insulation",
+      "aliases": [],
+      "locator": "Table 2 Data on materials | Row: \"Cellulose insulation\" | Col: \"Material\" | Snippet: \"Cellulose insulation 114.2 m² 1.5/m³\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood fiber insulation",
+      "aliases": [
+        "Wood fibre insulation",
+        "Wood fiber insulation..."
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Wood fiber insulation\" | Col: \"Material\" | Snippet: \"Wood fiber insulation 5.7 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Expanded polystyrene insulation",
+      "aliases": [
+        "Expanded Polystyrene (EPS) insulation",
+        "Expanded Polystyre..",
+        "EPS insulation"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Expanded Polystyrene (EPS) insulation\" | Col: \"Material\" | Snippet: \"Expanded Polystyrene (EPS) insulation 21.8 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Gypsum",
+      "aliases": [],
+      "locator": "Table 2 Data on materials | Row: \"Gypsum\" | Col: \"Material\" | Snippet: \"Gypsum 1306.2 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Internal floor covering",
+      "aliases": [
+        "Floor internal"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Floor internal\" | Col: \"Material\" | Snippet: \"Floor internal 132 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic details",
+      "aliases": [],
+      "locator": "Table 2 Data on materials | Row: \"Plastic details\" | Col: \"Material\" | Snippet: \"Plastic details 1521.8 m²\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Triple glazed windows",
+      "aliases": [
+        "Windows-triple glazed",
+        "Windows - triple glazed"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Windows-triple glazed\" | Col: \"Material\" | Snippet: \"Windows-triple glazed 25 pieces\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Doors",
+      "aliases": [],
+      "locator": "Table 2 Data on materials | Row: \"Doors\" | Col: \"Material\" | Snippet: \"Doors 15 pieces\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel roof",
+      "aliases": [
+        "Roof- steel",
+        "Roof steel"
+      ],
+      "locator": "Table 2 Data on materials | Row: \"Roof- steel\" | Col: \"Material\" | Snippet: \"Roof- steel\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose",
+      "aliases": [],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Cellulose\" | Col: \"Materials\" | Snippet: \"Cellulose Base case 1.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass wool",
+      "aliases": [],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Glass wool\" | Col: \"Materials\" | Snippet: \"Glass wool Highest 97.37\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Stone wool",
+      "aliases": [],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Stone wool\" | Col: \"Materials\" | Snippet: \"Stone wool Highest 356\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood",
+      "aliases": [],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Wood\" | Col: \"Materials\" | Snippet: \"Wood Base case 2.6\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Bricks",
+      "aliases": [],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Bricks\" | Col: \"Materials\" | Snippet: \"Bricks Highest 539.79\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Concrete (generic)",
+      "aliases": [
+        "Concrete (Table 3)"
+      ],
+      "locator": "Table 3 Variations in carbon dioxide emissions from different building materials | Row: \"Concrete\" | Col: \"Materials\" | Snippet: \"Concrete Highest 626.28\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solar panel system",
+      "aliases": [
+        "Solar (PV) panels",
+        "Solar panel system",
+        "Solar panels"
+      ],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Solar panel system\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Solar panel system 5.8 17\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pipes, polypropylene",
+      "aliases": [
+        "Pipes PP",
+        "Pipes (PP,PVC,copper)"
+      ],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Pipes (PP,PVC,copper)\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Pipes (PP,PVC,copper) 1.66\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pipes, polyvinyl chloride",
+      "aliases": [
+        "Pipes PVC",
+        "Pipes (PP,PVC,copper)"
+      ],
+      "locator": "Figure 5: Production stage of building materials including installations into consideration | Anchor: x-axis category label | Snippet: \"Pipes PVC\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Copper pipes",
+      "aliases": [
+        "copper pipes",
+        "Pipes (PP,PVC,copper)",
+        "copper pipes"
+      ],
+      "locator": "Figure 5: Production stage of building materials including installations into consideration | Anchor: x-axis category label | Snippet: \"copper pipes\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Water supply piping system",
+      "aliases": [],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Water supply piping system\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Water supply piping system 1.2 1.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Underfloor heating system",
+      "aliases": [],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Underfloor heating system\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Underfloor heating system 1.2 1.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric heat pump",
+      "aliases": [
+        "Electric heat pump (brinewater)",
+        "Ground source heat pump"
+      ],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Electric heat pump\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Electric heat pump 0.6 2.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ventilation system",
+      "aliases": [],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Ventilation system\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Ventilation system 0.62 0.62\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity cables",
+      "aliases": [
+        "electricity cables"
+      ],
+      "locator": "Table 4 Emissions share for production stage and replacement sub-stage of building installations | Row: \"Electricity cables\" | Col: \"Building installations [t CO2e]\" | Snippet: \"Electricity cables 0.47 0.47\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, Swedish mix (construction stage)",
+      "aliases": [
+        "Swedish electricity mix consumption",
+        "Energy use based on Swedish electricity mix"
+      ],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"The energy used during the construction stage of the house is the Swedish electricity mix consumption ... total amount is 49518 kWh\" | Extra anchor: \"49518 kWh\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Water consumption on construction site",
+      "aliases": [
+        "Water consumption utilized on-site"
+      ],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"Water consumption utilized on-site is 2 m³\" | Extra anchor: \"2 m³\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Mixed construction waste",
+      "aliases": [
+        "mixed waste",
+        "Mixed waste generated on the building site"
+      ],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"mixed waste generated on the building site... amounts 12 tons\" | Extra anchor: \"12 tons\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Construction sludge",
+      "aliases": [],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"construction sludge, gypsum waste, waste wood and mixed waste\" | Extra anchor: \"wastes discharged from the construction process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Gypsum waste",
+      "aliases": [],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"construction sludge, gypsum waste, waste wood and mixed waste\" | Extra anchor: \"wastes discharged from the construction process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood waste",
+      "aliases": [
+        "waste wood"
+      ],
+      "locator": "Section 4.2 Construction process stage | Snippet: \"construction sludge, gypsum waste, waste wood and mixed waste\" | Extra anchor: \"wastes discharged from the construction process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Operational water use",
+      "aliases": [
+        "Operational water use (B7)",
+        "water consumption during the operation of the building"
+      ],
+      "locator": "Section 4.3.1 Overall view | Snippet: \"Module (B7) incorporates water consumption during the operation of the building with a total impact of 6 t CO2e\" | Extra anchor: \"annual water consumption of 200 m³\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Domestic water consumption",
+      "aliases": [
+        "annual water consumption",
+        "total annual water consumption of 200 m³"
+      ],
+      "locator": "Section 4.3.1 Overall view | Snippet: \"total annual water consumption of 200 m³ obtained on the basis of official annual consumption per capita\" | Extra anchor: \"200 m³\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Specific energy use (purchased energy excluding household electricity)",
+      "aliases": [
+        "Specific energy use (bought energy excl. household/Atemp)"
+      ],
+      "locator": "Table 5 Data on energy use estimated in Swedish scenario | Row: \"Specific energy use (bought energy excl. household/Atemp)\" | Col: \"Value\" / \"Unit\" | Snippet: \"31,5 kWh/m²/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total energy demand including household electricity",
+      "aliases": [],
+      "locator": "Table 5 Data on energy use estimated in Swedish scenario | Row: \"Total energy demand including household electricity\" | Col: \"Value\" / \"Unit\" | Snippet: \"26331 kWh/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Total purchased electricity, net",
+      "aliases": [
+        "Total purchased energy (electricity), net"
+      ],
+      "locator": "Table 5 Data on energy use estimated in Swedish scenario | Row: \"Total purchased energy (electricity), net\" | Col: \"Value\" / \"Unit\" | Snippet: \"4695 kWh/y\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, Swedish mix (operational stage)",
+      "aliases": [
+        "energy use for the house was based on electricity alone",
+        "assumed emission level of 40 g CO2e/kWh according to the Swedish electricity mix"
+      ],
+      "locator": "Section 2.1 Energy simulations | Snippet: \"The energy use for the house was based on electricity alone with an assumed emission level of 40 g CO2e/kWh according to the Swedish electricity mix\" | Extra anchor: \"40 g CO2e/kWh\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper38/paper.md",
+    "generated_at": "2026-03-01T13:20:32.476802",
+    "cache_path": "outputs/paper38/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

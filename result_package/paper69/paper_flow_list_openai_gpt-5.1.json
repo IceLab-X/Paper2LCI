@@ -1,0 +1,291 @@
+{
+  "total_flows": 34,
+  "flows": [
+    {
+      "flow_name": "Ammonia",
+      "aliases": [
+        "Ammonia *",
+        "Ammonia 1"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Ammonia Production Unit\" / Row: \"Nitric Acid and Nitrate Fertilizers Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Ammonia *\" and Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Ammonia 1\" under \"Nitrate Fertilizer Production\" | Snippet: \"Ammonia 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitric acid",
+      "aliases": [
+        "Nitric Acid *",
+        "Nitric acid 1"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Nitric Acid and Nitrate Fertilizers Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Nitric Acid *\" and Table 2. Life cycle inventory data | Row: \"Nitric acid 1\" under \"Nitrate Fertilizer Production\" | Snippet: \"Nitric acid 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate fertilizers",
+      "aliases": [
+        "Nitrate Fertilizers"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Nitric Acid and Nitrate Fertilizers Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Nitrate Fertilizers\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Solution of ammonium nitrate",
+      "aliases": [
+        "Solution of Ammonium Nitrate *"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Nitric Acid and Nitrate Fertilizers Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Solution of Ammonium Nitrate *\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "Sulfuric Acid *",
+        "Sulfuric acid 1"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Sulfuric Acid Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Sulfuric Acid *\" and Table 2. Life cycle inventory data | Row: \"Sulfuric acid 1\" under \"Compound Fertilizer Production\" | Snippet: \"Sulfuric acid 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphoric acid",
+      "aliases": [
+        "Phosphoric Acid *",
+        "Phosphoric acid 1"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Phosphoric Acid Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Phosphoric Acid *\" and Table 2. Life cycle inventory data | Row: \"Phosphoric acid 1\" under \"Compound Fertilizer Production\" | Snippet: \"Phosphoric acid 1\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Compound fertilizers",
+      "aliases": [
+        "Compound Fertilizers (NP, PK, and NPK)",
+        "Compound fertilizers"
+      ],
+      "locator": "Table 1. Production units and final product quantities of fertilizer production industry (FPI) | Row: \"Compound Fertilizers Production Unit\" | Col: \"Final Product(s)\" | Snippet: \"Compound Fertilizers (NP,PK,and NPK)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows: \"Natural gas\" under \"Ammonia Production\" and under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Natural gas\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water",
+      "aliases": [
+        "Water"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Multiple rows labeled \"Water\" under \"Ammonia Production\", \"Nitric Acid Production\", \"Sulfuric Acid Production\", \"Phosphoric Acid Production\", and \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Multiple rows labeled \"Electricity\" under several production processes | Col: \"Raw Materials\" | Snippet: \"Electricity\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water, completely softened",
+      "aliases": [
+        "Water completely softened"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows under \"Nitric Acid Production\" and \"Sulfuric Acid Production\" | Col: \"Raw Materials\" | Snippet: \"Water completely softened\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfur",
+      "aliases": [
+        "Sulfur"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Sulfur\" under \"Sulfuric Acid Production\" | Col: \"Raw Materials\" | Snippet: \"Sulfur\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Limestone",
+      "aliases": [
+        "Limestone (lime,hydrated)",
+        "Limestone"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Limestone (lime,hydrated)\" under \"Sulfuric Acid Production\" and row \"Limestone\" under \"Nitrate Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Limestone (lime,hydrated)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diatomite",
+      "aliases": [
+        "Diatomite"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Diatomite\" under \"Sulfuric Acid Production\" | Col: \"Raw Materials\" | Snippet: \"Diatomite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Phosphate rock",
+      "aliases": [
+        "Phosphate rock"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Sulfuric acid 1 Phosphate rock\" under \"Phosphoric Acid Production\" | Col: \"Raw Materials\" | Snippet: \"Phosphate rock\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron sulphate",
+      "aliases": [
+        "Iron sulphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Iron sulphate\" under \"Phosphoric Acid Production\" | Col: \"Raw Materials\" | Snippet: \"Iron sulphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium sulphate",
+      "aliases": [
+        "Ammonium sulphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows: \"Ammonium sulphate\" under \"Nitrate Fertilizer Production\" and \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Ammonium sulphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coating powder",
+      "aliases": [
+        "Coating powder"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows: \"Coating powder\" under \"Nitrate Fertilizer Production\" and \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Coating powder\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ammonium nitrate",
+      "aliases": [
+        "Ammonium nitrate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows: \"Ammonium nitrate\" under \"Nitrate Fertilizer Production\" and \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Ammonium nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesite",
+      "aliases": [
+        "Magnesite"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Rows: \"Magnesite\" under \"Nitrate Fertilizer Production\" and \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Magnesite\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium ammonium nitrate",
+      "aliases": [
+        "Calcium ammonium nitrate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Calcium ammonium nitrate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Calcium ammonium nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium sulphate",
+      "aliases": [
+        "Potassium sulphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Potassium sulphate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Potassium sulphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium chloride",
+      "aliases": [
+        "Potassium chloride"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Potassium chloride\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Potassium chloride\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium nitrate",
+      "aliases": [
+        "Potassium nitrate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Potassium nitrate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Potassium nitrate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium phosphate",
+      "aliases": [
+        "Sodium phosphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Sodium phosphate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Sodium phosphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrogen fertilizer",
+      "aliases": [
+        "Nitrogen fertilizer"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Nitrogen fertilizer\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Nitrogen fertilizer\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc sulphate",
+      "aliases": [
+        "Zinc sulphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Zinc sulphate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Zinc sulphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium sulphate",
+      "aliases": [
+        "Magnesium sulphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Magnesium sulphate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Magnesium sulphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Boric acid",
+      "aliases": [
+        "Boric acid"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Boric acid\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Boric acid\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Quicklime",
+      "aliases": [
+        "Quicklime"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Quicklime\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Quicklime\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lime",
+      "aliases": [
+        "Lime"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Lime\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Lime\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Monoammonium phosphate",
+      "aliases": [
+        "Monoammonium phosphate"
+      ],
+      "locator": "Table 2. Life cycle inventory data for nitrate and compound fertilizer production | Row: \"Monoammonium\" / \"phosphate\" under \"Compound Fertilizer Production\" | Col: \"Raw Materials\" | Snippet: \"Monoammonium\" \"phosphate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nitrate fertilizers, final product",
+      "aliases": [
+        "Nitrate Fertilizers",
+        "nitrate fertilizers"
+      ],
+      "locator": "Section 2.1 Scope of the Study and Functional Unit | Snippet: \"253 kt of nitrate fertilizers\" | Extra anchor: \"functional unit set was the final production of fertilizers for one year\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Compound fertilizers, final product",
+      "aliases": [
+        "compound fertilizers"
+      ],
+      "locator": "Section 2.1 Scope of the Study and Functional Unit | Snippet: \"508 kt of compound fertilizers\" | Extra anchor: \"functional unit set was the final production of fertilizers for one year\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper69/paper.md",
+    "generated_at": "2026-03-07T01:00:03.809587",
+    "cache_path": "outputs/paper69/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

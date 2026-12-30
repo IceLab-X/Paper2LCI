@@ -1,0 +1,349 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 3,
+    "consistency": 5,
+    "accuracy": 2,
+    "traceability": 4
+  },
+  "total": 76.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood powder'",
+      "issue": "The flow 'Wood powder' (wood flour) appearing as a distinct input in Figure 1 and described in the text is not represented in the extracted tables; only the processing step 'Fine grinding' is listed.",
+      "paper_locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary + left-side box 'Wood Powder' + arrow from 'Fine grinding' to 'Wood Powder'",
+      "suggested_fix": "Add a separate flow row for 'Wood powder' (or map 'Fine grinding' explicitly as the production of wood powder) so that the material input itself is represented, with quantity traceable to Table 2 / text if available."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, wood powder'",
+      "issue": "The frozen list distinguishes a generic flow 'Transportation, wood powder'; the extracted table only has two directional subflows (outward and return) and does not include an aggregated or clearly aliased row for the overall transportation flow.",
+      "paper_locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: 'Transportation (wood powder) Input' / 'Outward route' and 'Transportation (wood powder)' / 'Return route' | Snippet: 'Transportation (wood powder） Input Outward route 2.94E-01 tkm'",
+      "suggested_fix": "Either add a parent flow 'Transportation, wood powder' that references the outward and return routes, or explicitly list aliases in the extracted table to show that the two directional rows together cover the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Polyethylene glycol'",
+      "issue": "The material flow 'Polyethylene glycol' (PEG) as a raw material is not directly represented; only a row named 'PEG' without explicit link to 'PEG production' is present, and no separate flow for PEG production from Figure 1 is included.",
+      "paper_locator": "Table 2 | Raw material procurement stage | Row '(wood powder) PEG production' | Snippet: 'PEG production Input 1.95E-01 kg'; Figure 1: left-side box 'PEG Production' feeding 'PEG'",
+      "suggested_fix": "Ensure a row explicitly named 'PEG production' or 'Polyethylene glycol' is included (or clearly alias the existing 'PEG' row) so that the raw material production flow from Figure 1/Table 2 is covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, polyethylene glycol'",
+      "issue": "The frozen list has a generic 'Transportation, polyethylene glycol' flow; the extracted table only lists 'Transportation (PEG), Outward only' without clarifying that this is the same flow, and no aggregate or alias is provided.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (PEG)' / 'Outward only' | Snippet: '2.57E-01 tkm'",
+      "suggested_fix": "Add an alias or parent row 'Transportation, polyethylene glycol' that clearly maps to 'Transportation (PEG), Outward only', or rename the existing row to match the frozen-list flow name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sulfuric acid'",
+      "issue": "The chemical material flow 'Sulfuric acid' (H2SO4) as a raw material is not directly represented; only process-specific consumption rows are present, and the upstream 'H2SO4 production' flow from Figure 1/Table 2 is not captured as such.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'H2SO4 production Input' | Snippet: 'H2SO4 production Input 8.53E-02 kg'; Figure 1: left-side box 'H2SO4 Production'",
+      "suggested_fix": "Add a distinct flow row for 'H2SO4 production' (or 'Sulfuric acid') with the inventory quantity from Table 2 so that the upstream chemical production flow is covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, sulfuric acid'",
+      "issue": "The generic flow 'Transportation, sulfuric acid' is not clearly represented; the extracted table has 'Transportation (H2SO4), Outward only' but no mapping to the frozen-list name.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (H2SO4)' / 'Outward only' | Snippet: '6.80E-02 tkm'",
+      "suggested_fix": "Rename or alias 'Transportation (H2SO4), Outward only' to 'Transportation, sulfuric acid' (or add a parent row) to show coverage of the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Sodium hydroxide'",
+      "issue": "The upstream material flow 'Sodium hydroxide' (NaOH production) is not represented as such; only the process input 'NaOH (48.5% W.B) (for Reprocessing)' is listed, omitting the raw material production flow from Table 2/Figure 1.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'NaOH Production Input' | Snippet: 'NaOH Production Input 1.66E-01 kg'; Figure 1: left-side box 'NaOH Production'",
+      "suggested_fix": "Add a separate flow row 'NaOH production' (or 'Sodium hydroxide') with the quantity from Table 2 to represent the upstream chemical production."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, sodium hydroxide'",
+      "issue": "The generic flow 'Transportation, sodium hydroxide' is not clearly mapped; the extracted table has 'Transportation (NaOH), Outward only' but no alias or parent flow name matching the frozen list.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (NaOH)' / 'Outward only' | Snippet: '1.71E-01 tkm'",
+      "suggested_fix": "Clarify that 'Transportation (NaOH), Outward only' corresponds to 'Transportation, sodium hydroxide' by renaming or adding an alias/aggregate row."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity'",
+      "issue": "The frozen list treats 'Electricity' as a single flow covering multiple process steps; the extracted table has several disaggregated electricity rows but no overarching electricity flow or alias that would obviously satisfy the generic frozen-list item.",
+      "paper_locator": "Table 2 | multiple rows labelled 'Electricity' (Reaction, Solid-liquid separation, pH adjustment, Washing and filtration, Drying, Reprocessing) | Snippet: 'Reaction Input Electricity 3.93E-01 kWh'",
+      "suggested_fix": "Either add a consolidated 'Electricity, plant' flow summing all process electricity, or explicitly document that the multiple electricity rows together cover the generic 'Electricity' flow in the frozen list."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Industrial water'",
+      "issue": "The frozen list includes a generic 'Industrial water' flow; the extracted table lists process-specific industrial water inputs but no generic or aggregated flow that clearly corresponds to the frozen-list item.",
+      "paper_locator": "Table 2 | Reaction / pH adjustment / Washing and filtration rows with 'Industrial water' inputs | Snippet: 'Reaction Input Industrial water 5.06E+00 kg'",
+      "suggested_fix": "Add a generic 'Industrial water' flow (or alias) referencing the process-specific rows, or provide an aggregated quantity if the paper allows summation."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Mixed solution B'",
+      "issue": "The frozen list has a distinct flow 'Mixed solution B'; in the extracted table, Mixed solution B appears only as an output of solid-liquid separation, but the row name is 'Mixed solution B (output of Solid-liquid separation)' which is acceptable; however, the frozen-list locator also includes the pulp quantity in the same row, and the mapping is not clearly documented.",
+      "paper_locator": "Table 2 | Solid-liquid separation | Output row 'Pulp Mixed solution B 2.59E+01 3.17E+00 kg kg'",
+      "suggested_fix": "Ensure that the existing 'Mixed solution B (output of Solid-liquid separation)' row is explicitly linked to the frozen-list flow (e.g., by matching the name exactly and citing the combined row with both Mixed solution B and Pulp)."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PEG-modified lignin, wet'",
+      "issue": "'PEG-modified lignin, wet' (61.5% W.B) is present in the extracted table, but the name slightly differs; to avoid ambiguity with the frozen list, the alias relationship is not documented.",
+      "paper_locator": "Table 2 | Washing and filtration | Output 'PEG-modified lignin (61.5% W.B) 2.47E+00 kg'",
+      "suggested_fix": "Confirm that the row 'PEG-modified lignin (61.5% W.B)' is intended to cover 'PEG-modified lignin, wet' and, if so, align the naming or add an alias note so coverage is explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PEG-modified lignin, dried product'",
+      "issue": "The frozen list includes 'PEG-modified lignin, dried product' (5% W.B); the extracted table has 'PEG-modified lignin (5% W.B)' but does not explicitly map it to the frozen-list name.",
+      "paper_locator": "Table 2 | Drying | Output 'PEG-modified lignin (5% W.B) 1.00E+00 kg'",
+      "suggested_fix": "Align the flow name with the frozen list (e.g., 'PEG-modified lignin, dried product (5% W.B)') or document the alias so that coverage is unambiguous."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, modified lignin'",
+      "issue": "The frozen list has 'Transportation, modified lignin' (transport of PEG-modified lignin to masterbatch plant) from Table 3/Figure 4; the extracted table includes 'Transportation (PEG-modified lignin), outward route' for both 20% and 50% cases, but no generic flow or alias is provided.",
+      "paper_locator": "Table 3 Inventory data for master batch manufacturing process | Inputs 'Transportation (PEG-modified lignin), outward route' for 20% and 50% cases; Figure 4 legend 'Transportation (Modified lignin)'",
+      "suggested_fix": "Add a generic flow 'Transportation, modified lignin' and map the two case-specific transportation rows to it, or rename one of the existing rows to match the frozen-list name."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nylon 6'",
+      "issue": "The frozen list includes 'Nylon 6' (nylon production); the extracted table has 'Nylon (PA6) (input to masterbatch, 20%/50%)' but does not include the upstream 'Nylon production' flow from Figure 1.",
+      "paper_locator": "Figure 1: bottom-left box 'Nylon Production' feeding 'Nylon'; Table 3 | Inputs 'Nylon (PA6)'",
+      "suggested_fix": "Add a separate flow 'Nylon production' (or 'Nylon 6 production') to represent the upstream resin production, or clarify in the rationale that the 'Nylon (PA6)' input row is intended to cover both material and its production burdens."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, nylon 6'",
+      "issue": "The frozen list has 'Transportation, nylon 6'; the extracted table includes 'Transportation (PA6), Outward route' for both 20% and 50% cases but does not provide a generic or aliased flow name matching the frozen list.",
+      "paper_locator": "Table 3 | Inputs 'Transportation (PA6), Outward route' (20% and 50% cases) | Snippet: '1.05E+00 tkm' and '6.58E-01 tkm'",
+      "suggested_fix": "Add a generic 'Transportation, nylon 6' flow or rename one of the existing transportation rows to match the frozen-list naming."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood powder production'",
+      "issue": "'Wood powder production' as a process-level flow from Figure 1 is not explicitly represented; only 'Fine grinding' is listed without the process label.",
+      "paper_locator": "Figure 1: left-side box 'Wood powder production'; Table 2 | Stage 'Raw material procurement' | Process 'Wood powder production' / Input 'Fine grinding'",
+      "suggested_fix": "Add a row named 'Wood powder production' (process) with the associated fine grinding quantity, or clarify in the rationale that 'Fine grinding' is the inventory for the 'Wood powder production' process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='PEG production'",
+      "issue": "The upstream process 'PEG production' from Figure 1 and Table 2 is not explicitly represented as such; the extracted table has a material row 'PEG' but not the process-level 'PEG production' flow.",
+      "paper_locator": "Figure 1: left-side box 'PEG Production'; Table 2 | Raw material procurement | Process '(wood powder) PEG production'",
+      "suggested_fix": "Add a flow row 'PEG production' (or rename 'PEG' to 'PEG production') with the quantity from Table 2 to match the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='H2SO4 production'",
+      "issue": "The process 'H2SO4 production' from Figure 1/Table 2 is not explicitly present; only consumption in downstream processes is listed.",
+      "paper_locator": "Figure 1: left-side box 'H2SO4 Production'; Table 2 | Raw material procurement | Row 'H2SO4 production Input 8.53E-02 kg'",
+      "suggested_fix": "Include a dedicated 'H2SO4 production' flow row with the inventory quantity from Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='NaOH production'",
+      "issue": "The upstream process 'NaOH production' is not explicitly represented; only NaOH consumption in reprocessing is listed.",
+      "paper_locator": "Figure 1: left-side box 'NaOH Production'; Table 2 | Raw material procurement | Row 'NaOH Production Input 1.66E-01 kg'",
+      "suggested_fix": "Add a 'NaOH production' flow row with the quantity from Table 2 to cover this upstream process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nylon production'",
+      "issue": "The upstream 'Nylon production' process from Figure 1 is not represented; only the material input 'Nylon (PA6)' to masterbatch is listed.",
+      "paper_locator": "Figure 1: bottom-left box 'Nylon Production' feeding 'Nylon'; Table 3 | Input 'Nylon (PA6)'",
+      "suggested_fix": "Add a 'Nylon production' flow row (or clarify that the 'Nylon (PA6)' input includes production burdens) to align with the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Drainage, disposal'",
+      "issue": "The combined flow 'Drainage, disposal' from Figure 1 is not represented; the extracted table has several drainage outputs but no explicit disposal or combined drainage-disposal flow.",
+      "paper_locator": "Figure 1: bottom of product manufacturing block, boxes 'Drainage' and 'Disposal' with arrows leaving the system",
+      "suggested_fix": "Add a flow row 'Drainage, disposal' (or separate 'Drainage' and 'Disposal' with clear mapping) to represent end-of-pipe wastewater/disposal as shown in Figure 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Extrusion forming'",
+      "issue": "The process 'Extrusion forming' in Figure 1 (twin-screw extrusion of masterbatch) is not explicitly represented as a flow; only electricity for the twin-screw extruder is listed.",
+      "paper_locator": "Figure 1: right-side box 'Extrusion Forming' between 'Transportation' and 'Master batch'; Table 3 | Note 'Twin-screw extruder' for electricity input",
+      "suggested_fix": "Add a process flow 'Extrusion forming' (or 'Twin-screw blended extrusion') with associated electricity input, or clearly state in the rationale that the electricity row represents the extrusion forming process."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Transportation, masterbatch'",
+      "issue": "The frozen list includes 'Transportation, masterbatch' from Figure 4 legend; the extracted tables do not contain any transportation flow for the masterbatch product itself.",
+      "paper_locator": "Figure 4: GHG emissions per kg masterbatch containing PEG-modified lignin | Legend entries 'Transportation (Modified lignin)' and 'Transportation (PA6)' but no explicit masterbatch transport in Table 3",
+      "suggested_fix": "Confirm whether masterbatch transportation is within the system boundary; if so, add a 'Transportation, masterbatch' flow with quantity estimated from the text/assumptions or clarify its exclusion."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, twin-screw extruder'",
+      "issue": "'Electricity, twin-screw extruder' is present in the extracted table as 'Electricity (for masterbatch, 20% content)' but the link to the frozen-list alias is not explicit.",
+      "paper_locator": "Table 3 | Input 'Electricity 3.99E-01 kWh Twin-screw extruder'",
+      "suggested_fix": "Rename the row to 'Electricity, twin-screw extruder' or document the alias so that it clearly covers the frozen-list flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biogenic carbon stored in PEG-modified lignin'",
+      "issue": "The frozen list includes a flow for 'Biogenic carbon stored in PEG-modified lignin'; no corresponding row is present in any extracted stage or unassigned table.",
+      "paper_locator": "Text section 'Biogenic carbon stored by PEG-modified lignin' | Snippet: 'The resulting biogenic carbon per kg of PEG-modified lignin was 1.6 kg-CO2'",
+      "suggested_fix": "Add an unassigned or beyond-boundary flow 'Biogenic carbon stored in PEG-modified lignin' with quantity 1.6 kg-CO2 per kg product, citing the text section as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, PEG-modified lignin'",
+      "issue": "The overall GHG emissions per kg PEG-modified lignin (0.85 kg-CO2e/kg) are not represented as a flow in any stage or unassigned table.",
+      "paper_locator": "Abstract and Results section 'GHG emissions from the life cycle of PEG-modified lignin' | Snippet: 'The resulting GHG emissions per kilogram of PEG-modified lignin in the commercial plant were 0.85 kg-CO2e/kg.'",
+      "suggested_fix": "Add an unassigned summary flow 'GHG emissions, PEG-modified lignin' with quantity 0.85 kg-CO2e/kg, referencing the results text."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, masterbatch 20% PEG-modified lignin'",
+      "issue": "The GHG emissions per kg of masterbatch containing 20% PEG-modified lignin (4.77 kg-CO2e/kg) are not captured as a flow.",
+      "paper_locator": "Conclusion section | Snippet: 'The GHG emissions of masterbatches containing 20% ... PEG-modified lignin were 4.77 kg·CO2e/kg'",
+      "suggested_fix": "Add an unassigned flow 'Greenhouse gas emissions, masterbatch 20% PEG-modified lignin' with the reported quantity and unit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, masterbatch 50% PEG-modified lignin'",
+      "issue": "The GHG emissions per kg of masterbatch containing 50% PEG-modified lignin (3.59 kg-CO2e/kg) are not represented as a flow.",
+      "paper_locator": "Conclusion section | Snippet: 'and 50% PEG-modified lignin were 3.59 kg-CO2e/kg, respectively.'",
+      "suggested_fix": "Add an unassigned flow 'Greenhouse gas emissions, masterbatch 50% PEG-modified lignin' with the reported quantity and unit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, nylon (PA6) masterbatch only'",
+      "issue": "The GHG emissions for the nylon-only masterbatch (5.56 kg-CO2e/kg) from Figure 4 are not included as a flow.",
+      "paper_locator": "Figure 4: bar 'Master batches for PA6 only' with label '5.56' and unit '[kg-CO2e/kg]'.",
+      "suggested_fix": "Add an unassigned flow 'Greenhouse gas emissions, nylon (PA6) masterbatch only' with quantity 5.56 kg-CO2e/kg, citing Figure 4 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, PEG-modified lignin bench plant'",
+      "issue": "The GHG emissions per kg PEG-modified lignin produced by the bench plant (5.64 kg-CO2e/kg) are not represented in the extracted tables.",
+      "paper_locator": "Discussion section 'Comparison of GHG emissions with PEG-modified lignin produced in a bench-scale plant' | Snippet: 'The GHG emissions per kg of the PEG-modified lignin produced by the bench plant were 5.64 kg-CO2e/kg'",
+      "suggested_fix": "Add an unassigned flow 'Greenhouse gas emissions, PEG-modified lignin bench plant' with the reported quantity and unit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Greenhouse gas emissions, PEG-modified lignin commercial-scale plant'",
+      "issue": "Although the inventory for the commercial-scale plant is detailed, the summary GHG emissions per kg (0.85 kg-CO2e/kg) are not included as a flow.",
+      "paper_locator": "Results section 'GHG emissions from the life cycle of PEG-modified lignin' | Snippet: 'The resulting GHG emissions per kilogram of PEG-modified lignin in the commercial plant were 0.85 kg-CO2e/kg.'",
+      "suggested_fix": "Add an unassigned flow 'Greenhouse gas emissions, PEG-modified lignin commercial-scale plant' with quantity 0.85 kg-CO2e/kg."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='H2SO4 (62% W.B)'",
+      "issue": "The extracted quantity 4.96E-01 kg for 'H2SO4 (62% W.B)' intentionally replaces the Table 2 value 8.53E-02 kg based on a recalculation; however, the paper does not state that the Table 2 value is erroneous or should be replaced by the sum of downstream uses, so this correction is not directly supported.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'H2SO4 production Input' value '8.53E-02 kg'; Table 2 | pH adjustment and Washing and filtration inputs '2.08E-01 kg' and '2.88E-01 kg'",
+      "suggested_fix": "Use the original Table 2 value 8.53E-02 kg for 'H2SO4 production' in the LCI table, and if a reconciled mass balance is desired, document it separately as a calculated check rather than overwriting the reported inventory."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (H2SO4), Outward only'",
+      "issue": "The extracted quantity 2.48E-01 tkm is recalculated from an adjusted H2SO4 mass and assumed 500 km distance, whereas Table 2 reports 6.80E-02 tkm; this diverges substantially from the published inventory.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (H2SO4) Input' value '6.80E-02 tkm'; Text 'Inventory of raw material procurement stage', paragraph 2: 'a uniform transportation distance of 500 km by a 4-ton truck was assumed.'",
+      "suggested_fix": "Retain the original 6.80E-02 tkm from Table 2 for the transportation flow, and if alternative calculations are explored, present them as separate scenario values rather than replacing the reported data."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='NaOH (48.5% W.B)'",
+      "issue": "The extracted quantity 3.27E-01 kg replaces the Table 2 'NaOH Production' value 1.66E-01 kg based solely on the reprocessing input; the paper does not indicate that the original value is incorrect.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'NaOH Production Input 1.66E-01 kg'; Table 2 | Reprocessing | Input 'NaOH (48.5% W.B) 3.27E-01 kg'",
+      "suggested_fix": "Use the reported 1.66E-01 kg for the upstream 'NaOH production' flow, and treat any discrepancy with process consumption as a separate mass-balance note rather than modifying the published inventory."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (NaOH), Outward only'",
+      "issue": "The extracted quantity 1.64E-01 tkm is recalculated from the adjusted NaOH mass and 500 km distance, whereas Table 2 reports 1.71E-01 tkm; this change is not justified by any correction note in the paper.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (NaOH) Input' value '1.71E-01 tkm'; Text 'Inventory of raw material procurement stage', paragraph 2: 'a uniform transportation distance of 500 km by a 4-ton truck was assumed.'",
+      "suggested_fix": "Adopt the original 1.71E-01 tkm value from Table 2 for the transportation flow, and if recalculated values are desired, present them separately with clear labeling as estimates."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (wood powder), Return route'",
+      "issue": "The extracted table leaves the quantity and unit blank, even though Table 2 clearly reports '9.87E-02 km'; the comment that this is 'not a standard LCI unit' does not justify omitting the reported value.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (wood powder)' / 'Return route' | Numerical value '9.87E-02' | Unit 'km'",
+      "suggested_fix": "Record the reported value 9.87E-02 km with unit 'km' (or, if desired, convert to tkm using the wood powder mass and document the conversion) rather than leaving the quantity empty."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Natural gas (for Reaction)'",
+      "issue": "The unit is changed from 'm' in Table 2 to 'm3' in the extracted table without explicit confirmation in the paper that the original unit is cubic metres; while likely, this is an interpretation rather than a stated correction.",
+      "paper_locator": "Table 2 | Production / Reaction | Input 'Natural gas' | Numerical value '1.33E-01' | Unit 'm'",
+      "suggested_fix": "Either keep the unit as 'm' to match Table 2, or, if interpreting as 'm3', explicitly note in the evidence/rationale that this is an assumption based on typical reporting practice rather than a direct statement in the paper."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Drainage (from Reaction)'",
+      "issue": "The unit is changed from 'kg m' in Table 2 to 'm3' in the extracted table; the paper does not clarify that the drainage is reported as volume, so this conversion is an assumption.",
+      "paper_locator": "Table 2 | Production / Reaction | Output 'Drainage' | Numerical value '3.33E-04' | Unit 'kg m'",
+      "suggested_fix": "Retain the original 'kg m' unit or, if converting to m3, provide a clear explanation (e.g., density assumption) and mark the value as an estimate rather than a direct transcription."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Drainage (from Washing and filtration)'",
+      "issue": "The unit is changed from 'kg m' in Table 2 to 'm3' without explicit support; this may misrepresent the original inventory format.",
+      "paper_locator": "Table 2 | Washing and filtration | Output 'Drainage' | Numerical value '3.60E-02' | Unit 'kg m'",
+      "suggested_fix": "Use the original 'kg m' unit or document any conversion to m3 as an assumption with supporting density information."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Drainage (from Reprocessing)'",
+      "issue": "The unit is changed from 'm' in Table 2 to 'm3' in the extracted table; the paper does not specify that this is a volume unit, so the change is interpretive.",
+      "paper_locator": "Table 2 | Reprocessing | Output 'Drainage' | Numerical value '1.84E-02' | Unit 'm'",
+      "suggested_fix": "Keep the unit as 'm' to match Table 2, or, if interpreting as 'm3', clearly mark this as an assumption and, if possible, justify it with context from the methods."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='H2SO4 (62% W.B)'",
+      "issue": "The quantification evidence relies on a derived calculation (sum of downstream uses) rather than directly citing the Table 2 'H2SO4 production' row; this makes it harder to trace back to the published inventory.",
+      "paper_locator": "Table 2 | Raw material procurement | 'H2SO4 production Input 8.53E-02 kg'; Table 2 | pH adjustment and Washing and filtration inputs",
+      "suggested_fix": "Change the evidence to reference the 'H2SO4 production' row in Table 2 as the primary source, and if a recalculated value is retained, clearly label it as 'calculated from Table 2 process inputs' with the formula."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (H2SO4), Outward only'",
+      "issue": "The evidence cites a recalculation using a 500 km assumption and a corrected mass, but does not reference the original Table 2 transportation row, making it difficult to reconcile with the published data.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (H2SO4) Input' | '6.80E-02 tkm'; Text 'Inventory of raw material procurement stage' paragraph on 500 km distance",
+      "suggested_fix": "Include the Table 2 transportation row as the primary evidence and, if presenting a recalculated value, provide both the original and recalculated numbers with explicit labeling and formula."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='NaOH (48.5% W.B)'",
+      "issue": "The evidence references only the reprocessing input row and not the 'NaOH Production' row in Table 2, obscuring the link to the upstream inventory that the frozen list is based on.",
+      "paper_locator": "Table 2 | Raw material procurement | 'NaOH Production Input 1.66E-01 kg'; Table 2 | Reprocessing | Input 'NaOH (48.5% W.B) 3.27E-01 kg'",
+      "suggested_fix": "Cite both the 'NaOH Production' row and the reprocessing input row, and clarify whether the extracted quantity is taken from one or is a reconciliation between them."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (NaOH), Outward only'",
+      "issue": "The evidence for the recalculated 1.64E-01 tkm value does not reference the original Table 2 transportation row, which reports 1.71E-01 tkm, making verification difficult.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (NaOH) Input' | '1.71E-01 tkm'",
+      "suggested_fix": "Include the original Table 2 row as part of the evidence and clearly distinguish between reported and recalculated values, with the formula and assumptions for the latter."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transportation (wood powder), Return route'",
+      "issue": "The evidence field explains why the quantity is left blank instead of pointing to the actual Table 2 row that reports 9.87E-02 km; this breaks the traceability chain.",
+      "paper_locator": "Table 2 | Raw material procurement | Row 'Transportation (wood powder)' / 'Return route' | '9.87E-02 km'",
+      "suggested_fix": "Update the evidence to directly cite the Table 2 row and record the reported value, optionally adding a note about unit concerns rather than omitting the quantity."
+    }
+  ],
+  "notes": "Groundedness score is high because every extracted flow concept is clearly grounded in Table 2, Table 3, or the text/figures; issues arise mainly from modified quantities and incomplete coverage of summary and upstream flows. Coverage is moderate (~40–50% of frozen-list flows are missing or only weakly mapped). Consistency of stage/module assignments is strong, as the author correctly distinguishes raw material procurement (A1/A2) from production (A3) and masterbatch manufacturing (also A1–A3). Accuracy is reduced by several deliberate corrections to Table 2 values and unit reinterpretations that are not explicitly supported by the paper. Traceability is generally good where values are transcribed directly, but weaker where recalculations are introduced without parallel citation of the original rows.",
+  "metadata": {
+    "paper_name": "paper76",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper76/refined_tables.md",
+    "paper_md_path": "outputs/paper76/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 118215,
+    "response_length": 30792,
+    "images_count": 5,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper76/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 42
+  }
+}

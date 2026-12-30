@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Veterinary products | Table 1, row "Veterinary products ($ expenditure year-1)", column "Category", cell text: "Chemicals" | A1 | 8651 | $ expenditure year-1 | Table 1, row "Veterinary products ($ expenditure year-1)", column "NSW (n = 34)", cell text: "8651". Unit from row "Veterinary products ($ expenditure year-1)". |
+| Veterinary products | Table 1, row "Veterinary products ($ expenditure year-1)", column "Category", cell text: "Chemicals" | A1 | 8424 | $ expenditure year-1 | Table 1, row "Veterinary products ($ expenditure year-1)", column "WA (n = 18)", cell text: "8424". Unit from row "Veterinary products ($ expenditure year-1)". |
+| Herbicides | Table 1, row "Herbicides ($ expenditure year-1)", column "Category", cell text: "Chemicals" | A1 | 391 | $ expenditure year-1 | Table 1, row "Herbicides ($ expenditure year-1)", column "NSW (n = 34)", cell text: "391". Unit from row "Herbicides ($ expenditure year-1)". |
+| Herbicides | Table 1, row "Herbicides ($ expenditure year-1)", column "Category", cell text: "Chemicals" | A1 | 2926 | $ expenditure year-1 | Table 1, row "Herbicides ($ expenditure year-1)", column "WA (n = 18)", cell text: "2926". Unit from row "Herbicides ($ expenditure year-1)". |
+| Occupation of cropland cultivated for grain or forage crop production | Section 2.1.2, paragraph 6: "Land occupation was determined using a disaggregated land inventory accounting for differences in land type using four categories: ... (ii) occupation of cropland cultivated for grain or forage crop production..." | A1 | | | not reported |

@@ -1,0 +1,21 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Fertilizers | Figure 1: IDEF diagrams of dried strawberries production..., input arrow labeled "Fertilizers" pointing to "Agricultural stages". | A1 | | | not reported |
+| Electricity | Figure 1: IDEF diagrams of dried strawberries production..., input arrow labeled "Electricity" pointing to "Agricultural stages". | A1 | | | not reported |
+| Stalks | Figure 1: IDEF diagrams of dried strawberries production..., output arrow labeled "Stalks" from "Washing and destemming". This may be part of the "Waste" flow in Table 2. | A3 | | | not reported |
+| Destemmed strawberries | Table 2, as an implied output from the "Destemming" phase. The input to the next phase "Osmotic treatment" is "Destemmed strawberries". | A3 | 2.85E+00 | kg | Table 2, row "Destemmed strawberries", column "Osmotic +freeze drying", value "2.85E+00". |
+| Water | Figure 1b: IDEF diagrams of dried strawberries production...osmotic pre-treatment + freeze drying scheme, output arrow labeled "Water" from "Osmotic dehydration". This may be represented as "Output Wastewater" in Table 2. | A3 | | | not reported |
+| Packaging materials | Figure 1: IDEF diagrams of dried strawberries production..., input arrow labeled "Packaging materials" pointing to "Packaging". | A3 | | | not reported |
+| Insecticide | Table 1, row "Agricultural stages", column "Characteristics and details", cell text: "Insecticide, pesticide and herbicide supply" | A1 | | | not reported |
+| Herbicide | Table 1, row "Agricultural stages", column "Characteristics and details", cell text: "Insecticide, pesticide and herbicide supply" | A1 | | | not reported |
+| Nitrogen | Table 1, row "Strawberries supply to facility", column "Characteristics and details", cell text: "Nitrogen and fertiliser supply" | A1 | | | not reported |
+| Electricity for refrigeration | Section 2.1, paragraph 1: "after harvesting and transportation by truck,were stored in a refrigerator at 5 °C" | A2 | | | not reported |
+| paper | Section 2.2, paragraph 2: "After the osmotic dehydration,strawberries were taken, blotted with paper and frozen" | A3 | | | not reported |
+| defected strawberries | Section 2.4, paragraph 1: "the organic wastes (stems, defected strawberries) were composted." | A3 | | | not reported |
+| Polyethylene to recycling | Section 2.4, paragraph 2: "for plastic materials, the 16 % was recycled" | C3 | 1.60E-03 | kg | Derived from: 1.00E-02 kg * 16%. Total polyethylene from Table 2, row "Polyethylene", column "Freeze drying", value "1.00E-02". Percentage from Section 2.4, paragraph 2: "for plastic materials, the 16 % was recycled". |
+| Polyethylene to energy recovery | Section 2.4, paragraph 2: "the 54 % was used for energy recovery" | C3 | 5.40E-03 | kg | Derived from: 1.00E-02 kg * 54%. Total polyethylene from Table 2, row "Polyethylene", column "Freeze drying", value "1.00E-02". Percentage from Section 2.4, paragraph 2: "the 54 % was used for energy recovery". |
+| Polyethylene to landfill | Section 2.4, paragraph 2: "and the 34 % was landfilled" | C4 | 3.40E-03 | kg | Derived from: 1.00E-02 kg * 34%. Total polyethylene from Table 2, row "Polyethylene", column "Freeze drying", value "1.00E-02". Percentage from Section 2.4, paragraph 2: "and the 34 % was landfilled". |
+| Cardboard to recycling | Section 2.4, paragraph 2: "for paper, the 73.1 % was recycled" | C3 | 2.82E-04 | kg | Derived from: 3.86E-04 kg * 73.1%. Total cardboard from Table 2, row "Cardboard", column "Freeze drying", value "3.86E-04". Percentage from Section 2.4, paragraph 2: "for paper, the 73.1 % was recycled". |
+| Cardboard to landfill | Section 2.4, paragraph 2: "and the 26.9 % was landfilled" | C4 | 1.04E-04 | kg | Derived from: 3.86E-04 kg * 26.9%. Total cardboard from Table 2, row "Cardboard", column "Freeze drying", value "3.86E-04". Percentage from Section 2.4, paragraph 2: "and the 26.9 % was landfilled". |

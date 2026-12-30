@@ -1,0 +1,97 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 92.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Total electricity'",
+      "issue": "The frozen-list flow 'Total electricity kWh 102.28' from Table 1 is not represented anywhere in the extracted tables, which only list process-level electricity flows.",
+      "paper_locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: 'Total electricity' | Cols: 'Unit' / 'Consumption' | Snippet: 'Total electricity kWh 102.28'",
+      "suggested_fix": "Add a Product Stage row for 'Total electricity' (Module A1-A3) with Quantity 102.28 kWh, citing Table 1 'Total electricity' row as quantification evidence, or explicitly state that total electricity is the sum of listed electricity rows and therefore not repeated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater from acid making'",
+      "issue": "The frozen-list flow 'Wastewater from acid making' (alias 'W3: Salty water') is conceptually present as 'W3 Salty water', but the extracted table does not include a generic wastewater-from-acid-making flow label that links to the process description in the text/figure.",
+      "paper_locator": "Figure 2: Primary gallium production processes from Bayer Liquor | UP4 box with output label 'W3: Salty water' | plus Section 2.2.3 Waste treatment snippet 'all wastewater streams (W1- W7)...'",
+      "suggested_fix": "Either (a) add an alias or note in the existing 'W3 Salty water' row clarifying that it represents 'Wastewater from acid making (W3)', or (b) add a separate row named 'Wastewater from acid making (W3 Salty water)' pointing to Figure 2 UP4 and Table 1 'W3 Salty water' as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater from purification (condensate water)'",
+      "issue": "The frozen-list flow 'Wastewater from purification (condensate water)' (alias 'W5: Condensate water') is represented as 'W5 condensate water' in the extracted table, but there is no explicit linkage to its role as purification wastewater as shown in Figure 2.",
+      "paper_locator": "Figure 2: Primary gallium production processes from Bayer Liquor | UP8 Purification box output 'W5: Condensate water' | plus Table 1 row 'W5 condensate water kg 32.25'",
+      "suggested_fix": "Clarify in the existing 'W5 condensate water' row name or rationale that it corresponds to 'Wastewater from purification (condensate water, W5)' so that the frozen-list flow is unambiguously covered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater from leaching and other processes'",
+      "issue": "The aggregated frozen-list flow 'Wastewater from leaching and other processes (W1–W7 wastewater streams)' described in Section 2.2.3 is not represented as an aggregated wastewater flow in the extracted tables; only individual W1–W7 streams are listed.",
+      "paper_locator": "Section 2.2.3 Waste treatment | Text: 'all wastewater streams (W1- W7) produced from the processes ... are collected and piped to the facility's onsite wastewater treatment plant'",
+      "suggested_fix": "Add an End-of-Life or Product-Stage row for 'Wastewater from leaching and other processes (W1–W7 combined)' with a qualitative or summed quantity if available, citing Section 2.2.3 and the individual W1–W7 rows as evidence, or document explicitly that wastewater is represented only via disaggregated W1–W7 flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gas waste'",
+      "issue": "The frozen-list flow 'Gas waste' shown in the system boundary (Figure 1) is not present in any extracted table row; only specific gas streams (G1, G2) are listed.",
+      "paper_locator": "Figure 1: System boundary of primary gallum production | Bottom red box inside system boundary labeled 'Gas waste'",
+      "suggested_fix": "Add an End-of-Life or Product-Stage row named 'Gas waste (aggregated)' with a qualitative quantity if no numeric data are available, citing Figure 1 and Section 2.2.3 for evidence, or clarify in notes that gas waste is represented only by specific flows G1 and G2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "The generic frozen-list flow 'Wastewater' from the system boundary diagram is not explicitly represented as an aggregated flow in the extracted tables; only specific wastewater streams W1–W7 are listed.",
+      "paper_locator": "Figure 1: System boundary of primary gallum production | Bottom red box inside system boundary labeled 'Wastewater'",
+      "suggested_fix": "Add an aggregated 'Wastewater (all streams W1–W7)' row, likely in Product Stage A1–A3 or End-of-Life C1–C4, with evidence from Figure 1 and Section 2.2.3, or explicitly state that wastewater is represented only via disaggregated W1–W7 flows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Solid waste'",
+      "issue": "The generic frozen-list flow 'Solid waste' from the system boundary (Figure 1) is not present as an aggregated flow in the extracted tables; only specific solid wastes S1, S2, S3 are listed.",
+      "paper_locator": "Figure 1: System boundary of primary gallum production | Bottom red box inside system boundary labeled 'Solid waste'",
+      "suggested_fix": "Add an aggregated 'Solid waste (S1–S3)' row in Product Stage A1–A3 or End-of-Life C1–C4, citing Figure 1 and Section 2.2.3, or clarify that solid waste is represented only by specific S1–S3 rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Gallium metal, 4N'",
+      "issue": "The final product flow 'Gallium metal, 4N' (Ga metal (99.99%)) is not included in the extracted tables, even though it appears in Table 1 as the final product row.",
+      "paper_locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: 'Final product Ga metal (99.99%)' | Cols: 'Material and energy' / 'Unit' / 'Waste' | Snippet: 'Ga metal (99.99%) kg 1'",
+      "suggested_fix": "Add a Product Stage output row for 'Ga metal (99.99%)' with Quantity 1 kg, Module A1-A3 (gate-to-gate product output), citing the final product row in Table 1 as quantification evidence."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Chelate resin'",
+      "issue": "The Chelate resin row has 'not reported' for quantity and unit, even though Table 1 specifies a unit 'kg' but omits the numeric consumption; the evidence field does not clearly explain that only the unit is available and the amount is missing in the source.",
+      "paper_locator": "Table 1 Life cycle inventory for 1 kg of primary gallium production | Row: 'Chelate resin' under 'UP2: resin adsorption' | Cols: 'Material and energy' / 'Unit' / 'Consumption Waste' | Snippet: 'Chelate resin kg' with empty consumption cell",
+      "suggested_fix": "Update the Quantification Evidence to explicitly state that Table 1 provides the unit 'kg' but no numeric consumption, and set Quantity to blank with Unit 'kg' (or mark as 'unknown'), clarifying that the source does not report the amount rather than leaving it entirely 'not reported'."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='36% HCl'",
+      "issue": "The 36% HCl row is marked 'not reported' for quantity and unit, but Table 1 lists an ecoinvent proxy 'market for hydrochloric acid, without water, in 30% solution state' without an explicit numeric consumption; the evidence field cites only Figure 2 and does not mention the Table 1 proxy entry, making verification harder.",
+      "paper_locator": "Figure 2: Primary gallium production processes from Bayer Liquor | UP10 Refining input '36% HCl' plus Table 1 (continued) under UP10: refining, row 'market for hydrochloric acid, without water, in 30% solution state'",
+      "suggested_fix": "Extend the Quantification Evidence to reference both Figure 2 (36% HCl input) and the UP10 hydrochloric acid proxy row in Table 1, and clarify that no numeric consumption is reported in the paper, so Quantity is left blank and Unit inferred qualitatively as kg solution."
+    }
+  ],
+  "notes": "Scoring rationale: \n- Groundedness=5: Every extracted flow corresponds to a concept explicitly present in Table 1, Figure 2, or the text (e.g., W6 electrolytic effluent, G1 acid mist, NaOH, steam, CaO, Bayer Liquor, etc.). No fabricated flows were found.\n- Coverage=4: Of 29 frozen-list flows, most are covered directly (Bayer Liquor, Electricity, S1, Chelating resin, Water, W2, 98% sulfuric acid, G1, W3, W1/Wastewater from adsorption, W4, Steam, CaO, NaOH, W5, S3, S2, W6, HCl, W7, wastewater aggregates via W1–W7). However, several frozen-list items are missing or only implicitly represented: Total electricity, generic Gas waste, Wastewater, Solid waste, aggregated wastewater from leaching and other processes, and the final product Ga metal (4N). This corresponds to a small but non-negligible fraction of flows.\n- Consistency=5: All flows are assigned to A1–A3 (Product Stage), which matches the gate-to-gate system boundary starting from Bayer Liquor treatment through refining (UP1–UP10). No A4–D activities are reported in the paper, so leaving other stage tables empty is appropriate.\n- Accuracy=5: Spot checks of quantities and units (e.g., Bayer Liquor 16.03 ton, S1 32.08 kg, W2 1.86 ton, 98% sulfuric acid 56 kg, W3 329 kg, G1 6.88E-4 kg, NaOH 44.84 and 44.16 kg summing to 89 kg, W4 1.25 ton, Steam 32.25 kg, CaO 2 kg, W5 32.25 kg, S3 2.4 kg, W6 263.3 kg, W7 0.018 kg, electricity values per UP) all match Table 1. Where quantities are not reported (Chelate resin, 36% HCl), the table correctly leaves them blank rather than inventing values.\n- Traceability=4: Most rows provide precise locators (Table 1 row names, units, and values; Figure 2 labels; Section 3.1 text for NaOH). A few entries could better explain missing quantities or reference all relevant evidence (Chelate resin, 36% HCl), but overall the inventory is straightforward to audit.",
+  "metadata": {
+    "paper_name": "paper46",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper46/refined_tables.md",
+    "paper_md_path": "outputs/paper46/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 129120,
+    "response_length": 9881,
+    "images_count": 6,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper46/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 29
+  }
+}

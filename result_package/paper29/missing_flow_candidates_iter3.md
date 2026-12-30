@@ -1,0 +1,8 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Coal | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Coal", segment "Waste Management" | C1-C4 | ~1 | % | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Coal", segment "Waste Management". The value is an approximate read-off of the contribution ratio from the stacked bar chart, representing a very small positive segment. |
+| Crude oil | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Crude oil", segment "Waste Management" | C1-C4 | ~1 | % | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Crude oil", segment "Waste Management". The value is an approximate read-off of the contribution ratio from the stacked bar chart. |
+| Natural gas | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Natural gas", segment "Waste Management" | C1-C4 | ~1 | % | Figure 1: Consumption of abiotic resources in life cycle of the computer color monitor, bar "Natural gas", segment "Waste Management". The value is an approximate read-off of the contribution ratio from the stacked bar chart. |
+| Halon 1301 | Section 2.2, paragraph 4: "All of the ozone layer depletion gases are released from electricity production...". This emission is linked to electricity use in the production phase, which is shown to contribute to ozone depletion in Figure 3. | A1-A3 | | | not reported |

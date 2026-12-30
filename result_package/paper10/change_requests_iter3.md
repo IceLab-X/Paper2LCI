@@ -1,0 +1,6 @@
+#### Change Requests
+
+| REQUEST_ID | ACTION | FLOW_NAME | TARGET | PATCH | EVIDENCE |
+| ---------- | ------ | --------- | ------ | ----- | -------- |
+| CR-001 | ADD | Capital goods | | DEST=Product Stage / A1 ; MODULE=A1 ; FLOW NAME=Capital goods ; MODULE ASSIGNMENT RATIONALE=Capital goods are listed as process considerations for the production of raw materials and fossil fuels (Table 4). The upstream supply of materials and fuels is assigned to module A1 per the LCA Taxonomy. ; QUANTITY= ; UNIT= ; QUANTIFICATION EVIDENCE=not reported | Table 4, row "Raw materials", column "Processes considered", snippet: "...and capital goods" AND Table 4, row "Fossil fuels", column "Processes considered", snippet: "...and capital goods requirement." |
+| CR-002 | MODIFY | Electricity | Product Stage ; Flow Name=Electricity ; Module=A3 ; snippet=The specific plant under analysis reached 81 kWh per t of cement. | SET=UNIT=kWh / t of cement | Section 3, paragraph 12: "The specific plant under analysis reached 81 kWh per t of cement." |

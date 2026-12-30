@@ -1,0 +1,15 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Green hardboard (finished product) | Section 2.2, paragraph 1: "In this paper, it is defined as 1 m³ of finished green hardboard (for interior applications)." | A1-A3 | 1 | m³ | Section 2.2, paragraph 1: "1 m³ of finished green hardboard" |
+| Steam (for HB manufacturing) | Section 2.3.4, paragraph 4: "all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass and is produced at the plant as described above." | A3 | | | not reported |
+| Hot oil (for HB manufacturing) | Section 2.3.4, paragraph 4: "all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass and is produced at the plant as described above." | A3 | | | not reported |
+| Hot gas (for HB manufacturing) | Section 2.3.4, paragraph 4: "all the thermal energy consumed in the HB manufacturing process (steam, hot oil and hot gas) is obtained from the biomass and is produced at the plant as described above." | A3 | | | not reported |
+| Emissions to soil | Figure 1: System boundaries and process chain under study., diagram element: "EMISSIONS to - AIR - SOIL - WATER" | A1-A3 | | | not reported |
+| Fuel oil | Section 3.3, paragraph 2: "Lignin based phenolic material production shows a small contribution (~3%) caused by the cogeneration unit where black liquor and fuel oil(used in the start-up of the boilers)are burnt to recover the cooking chemicals and to fulfill the steam requirements in the biorefinery." | A1-A3 | | | not reported |
+| Black liquor | Section 3.3, paragraph 2: "Lignin based phenolic material production shows a small contribution (~3%) caused by the cogeneration unit where black liquor and fuel oil(used in the start-up of the boilers)are burnt to recover the cooking chemicals and to fulfill the steam requirements in the biorefinery." | A1-A3 | | | not reported |
+| Biogenic CO2 (from biomass boilers) | Section 3.1, paragraph 2: "It is important to highlight that the combustion of biomass(wood waste）in biomass boilers to produce thermal energy requirements,gave rise to biogenic CO2 emissions." | A3 | | | not reported |
+| NOx (from biomass boilers) | Section 3.3, paragraph 1: "Specifically，on-site thermal energy production was the main hot spot (63% of total contributions) due to the emissions of NOx and SO2 from the biomass boilers." | A3 | | | not reported |
+| SO2 (from biomass boilers) | Section 3.3, paragraph 1: "Specifically，on-site thermal energy production was the main hot spot (63% of total contributions) due to the emissions of NOx and SO2 from the biomass boilers." | A3 | | | not reported |
+| NH4+ | Section 3.4, paragraph 2: "Airborne NOx emissions showed the greatest contribution to EP (~95%), followed by those of NH4+ and COD (~3%)." | A1-A3 | | | not reported |

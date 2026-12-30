@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Glass bottle, 85% recycled content'",
+      "issue": "The specific flow for the recycled-content portion of the glass bottle ('Bottle (85 % recycled content)', 636.4 g per litre) is not represented in any extracted table row, although the base glass bottle mass is included.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Bottle (85 % recycled content)' | Col: 'Amount per litre of beer' | Snippet: '636.4 g'",
+      "suggested_fix": "Add a Product Stage row (likely A1, as purchased packaging) for 'Bottle (85 % recycled content)' with quantity 636.4 g per litre and evidence pointing to Table 1, that row and column."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium can, 0.44 l'",
+      "issue": "The overall aluminium can packaging flow ('Aluminium cans (0.44 l)', 36 g per litre) is not explicitly listed in the extracted tables, only its subcomponents are partially represented.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Aluminium cans (0.44 1)' | Col: 'Amount per litre of beer' | Snippet: '36 g'",
+      "suggested_fix": "Add a Product Stage row (A1) for 'Aluminium cans (0.44 l)' with 36 g per litre, citing Table 1 as evidence, or clearly document that the can is fully decomposed into body and ends with consistent masses."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium can body, 48% recycled content'",
+      "issue": "The can body with 48% recycled content (29.9 g per litre) is not present in the extracted tables, though it is a distinct inventory item in the paper.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Can body (48 % recycled content)' | Col: 'Amount per litre of beer' | Snippet: '29.9 g'",
+      "suggested_fix": "Include a Product Stage row (A1) for 'Can body (48 % recycled content)' with 29.9 g per litre, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Aluminium can ends, virgin aluminium alloy'",
+      "issue": "The aluminium can ends made from 100% virgin aluminium alloy (6.1 g per litre) are not represented in the extracted tables.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Can ends (1oo % virgin aluminium alloy)' | Col: 'Amount per litre of beer' | Snippet: '6.1 g'",
+      "suggested_fix": "Add a Product Stage row (A1) for 'Can ends (100 % virgin aluminium alloy)' with 6.1 g per litre, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel can, 0.44 l'",
+      "issue": "The total steel can packaging flow ('Steel cans (0.44 l)', 76.0 g per litre) is not explicitly included in the extracted tables.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Steel cans (0.44 1)' | Col: 'Amount per litre of beer' | Snippet: '76.0 g'",
+      "suggested_fix": "Add a Product Stage row (A1) for 'Steel cans (0.44 l)' with 76.0 g per litre, or clearly decompose into body and ends with matching totals."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel can body, 62% recycled content'",
+      "issue": "The steel can body with 62% recycled content (69.9 g per litre) is not present in the extracted tables.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Can body (62 % recycled content)' | Col: 'Amount per litre of beer' | Snippet: '69.9 g'",
+      "suggested_fix": "Include a Product Stage row (A1) for 'Can body (62 % recycled content)' with 69.9 g per litre, citing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steel can ends, virgin aluminium alloy'",
+      "issue": "The steel can ends made from 100% virgin aluminium alloy (6.1 g per litre) are not represented in the extracted tables.",
+      "paper_locator": "Table 1 Inventory data for raw materials and packaging | Row: 'Can end (1oo % virgin aluminium alloy)' | Col: 'Amount per litre of beer' | Snippet: '6.1 g'",
+      "suggested_fix": "Add a Product Stage row (A1) for 'Can end (100 % virgin aluminium alloy)' with 6.1 g per litre, referencing Table 1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, UK grid, cans'",
+      "issue": "Electricity used for beer production and filling in cans (0.115 kWh per litre) is not included; only the bottles electricity is extracted.",
+      "paper_locator": "Table 2 Electricity and other utilities used for beer production and filling | Row: 'Electricity (cans)a' | Col: 'Amount per litre of beer' | Snippet: '0.115kWh'",
+      "suggested_fix": "Add a Product Stage row (A3) for 'Electricity (cans)' with 0.115 kWh per litre, citing Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for retail refrigeration, aluminium can'",
+      "issue": "Electricity consumption for retail refrigeration of aluminium cans (5.4 Wh/l-h) is not represented; only the glass bottle refrigeration electricity is included.",
+      "paper_locator": "Table 3 Electricity consumption during retail refrigeration | Row: 'Aluminium can' | Col: 'Electricity consumption per litre of beere (Wh/l-h)' | Snippet: '5.4'",
+      "suggested_fix": "Add a Use Stage row (B6) for 'Electricity (for retail refrigeration of aluminium cans)', converting 5.4 Wh/l-h over 24 h to Wh per litre, with evidence from Table 3 and Section 2.2.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for retail refrigeration, steel can'",
+      "issue": "Electricity consumption for retail refrigeration of steel cans (5.4 Wh/l-h) is not included in the extracted tables.",
+      "paper_locator": "Table 3 Electricity consumption during retail refrigeration | Row: 'Steel can' | Col: 'Electricity consumption per litre of beere (Wh/l-h)' | Snippet: '5.4'",
+      "suggested_fix": "Add a Use Stage row (B6) for 'Electricity (for retail refrigeration of steel cans)', using 5.4 Wh/l-h over 24 h, with evidence from Table 3 and Section 2.2.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Refrigerant R404A'",
+      "issue": "Refrigerant leakage for aluminium and steel cans (6 mg/l-day each) is not covered; only the glass bottle leakage is extracted.",
+      "paper_locator": "Table 4 Refrigerant leakage during retail refrigeration | Rows: 'Aluminium (0.44 1)', 'Steel (0.44 1)' | Col: 'Refrigerant losses per litre of beerc (mg/lday)' | Snippet: '6'",
+      "suggested_fix": "Add Use Stage rows (B6) for 'Refrigerant R404A leakage (from cooling aluminium cans)' and '... steel cans' with 6 mg per litre each, citing Table 4 and Section 2.2.4."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste aluminium can body'",
+      "issue": "The post-consumer waste flow for aluminium can body (17.3 g per litre) is not represented in the End-of-Life table.",
+      "paper_locator": "Table 5 Waste management | Row: 'Aluminium can (body)' | Col: 'Amount per litre of beer (g/l)' | Snippet: '17.3'",
+      "suggested_fix": "Add an End-of-Life Stage row (C3/C4, since 48% recycled and 52% landfilled) for 'Aluminium can (body)' with 17.3 g per litre, referencing Table 5 and its waste management option."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste aluminium can ends'",
+      "issue": "The waste flow for aluminium can ends (3.5 g per litre, 100% landfilled) is missing from the extracted End-of-Life table.",
+      "paper_locator": "Table 5 Waste management | Row: 'Aluminium can (ends)' | Col: 'Amount per litre of beer (g/l)' | Snippet: '3.5'",
+      "suggested_fix": "Add a C4 row for 'Aluminium can ends (waste)' with 3.5 g per litre, citing Table 5 and its waste management option."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste steel can body'",
+      "issue": "The waste flow for steel can body (26.8 g per litre, 62% recycled, 38% landfilled) is not included in the End-of-Life table.",
+      "paper_locator": "Table 5 Waste management | Row: 'Steel can (body)' | Col: 'Amount per litre of beer (g/l)' | Snippet: '26.8'",
+      "suggested_fix": "Add a C3/C4 row for 'Steel can body (waste)' with 26.8 g per litre, referencing Table 5 and its recycling/landfill split."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Waste steel can ends'",
+      "issue": "The waste flow for steel can ends (3.2 g per litre, 100% landfilled) is missing from the extracted End-of-Life table.",
+      "paper_locator": "Table 5 Waste management | Row: 'Steel can (ends)' | Col: 'Amount per litre of beer (g/l)' | Snippet: '3.2'",
+      "suggested_fix": "Add a C4 row for 'Steel can ends (waste)' with 3.2 g per litre, citing Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Road transport, 40 t truck'",
+      "issue": "The specific transport mode 'Truck (40 t)' for raw and auxiliary materials is not captured as a distinct flow; only a generic 'Transport of Raw and auxiliary materials' with distance is listed.",
+      "paper_locator": "Table 6 Transport modes and distances along the supply chain | Row: 'Raw and auxiliary materials' | Col: 'Transport mode' | Snippet: 'Truck (40 t)'",
+      "suggested_fix": "Either rename the A2 row to include the mode (e.g. 'Road transport, 40 t truck, raw and auxiliary materials') or add a separate flow explicitly referencing 'Truck (40 t)' as per Table 6."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Road transport, 32 t truck'",
+      "issue": "The specific 'Truck (32 t)' mode for packaging, beer to retailers, and waste packaging is not explicitly represented as a flow; only generic transport flows are listed.",
+      "paper_locator": "Table 6 Transport modes and distances along the supply chain | Rows: 'Packaging', 'Beer (to retailers)', 'Waste packaging' | Col: 'Transport mode' | Snippet: 'Truck (32 t)'",
+      "suggested_fix": "Clarify the transport flows by naming them 'Road transport, 32 t truck' for packaging, beer to retailers, and waste packaging, or add separate rows that explicitly include the truck type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Beer'",
+      "issue": "The product flow 'Beer' itself, as a manufactured output, is not explicitly listed in the Product Stage table, though it is central to the system and described in the text.",
+      "paper_locator": "Section 2.2.2 'Beer production and filling' | First paragraph | Snippet: 'The beer production process begins with malted barley being crushed...'",
+      "suggested_fix": "Add a Product Stage output flow 'Beer, at brewery gate' with functional unit 1 litre, referencing Section 2.2.2 and Figure 2 'Production and filling' box."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wastewater'",
+      "issue": "The wastewater treatment flow is not explicitly represented; only 'Effluents from brewery' as a mass is included without a corresponding 'Wastewater treatment' process flow.",
+      "paper_locator": "Figure 2: The life cycle of beer considered in this study | Waste management box | Anchor: 'Wastewater treatment' | Snippet: 'Wastewater'",
+      "suggested_fix": "Add an End-of-Life Stage row (C1–C4 or C3) for 'Wastewater treatment of brewery effluents', linking the 6997 g/l effluent mass to a wastewater treatment process, citing Figure 2 and Table 5."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity, UK grid'",
+      "issue": "A generic electricity supply flow 'Electricity (UK grid)' feeding production is not explicitly listed; only specific uses (bottles electricity) are present.",
+      "paper_locator": "Figure 2: The life cycle of beer considered in this study | Anchor: 'Electricity (UK grid)' input to 'Production and filling' | Snippet: 'Electricity (UK grid)'",
+      "suggested_fix": "Add a Product Stage row for 'Electricity, UK grid' as the background energy carrier supplying the on-site electricity uses, referencing Figure 2 and Table 2."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water'",
+      "issue": "A generic water input flow to production is not explicitly represented; only 'Water (process)' is listed, while Figure 2 shows a broader 'Water' input.",
+      "paper_locator": "Figure 2: The life cycle of beer considered in this study | Anchor: 'Water' input to 'Production and filling' | Snippet: 'Water'",
+      "suggested_fix": "Clarify whether 'Water (process)' fully represents the 'Water' input in Figure 2; if not, add a separate 'Water' input flow with appropriate quantity or explicitly state the equivalence in the rationale."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fuel for transport'",
+      "issue": "The generic 'Fuel' used for transport in Figure 2 is not explicitly represented as a flow (e.g., diesel consumption) in the extracted tables; only distances are given.",
+      "paper_locator": "Figure 2: The life cycle of beer considered in this study | Transport ovals | Anchor: 'Fuel' | Snippet: 'Fuel'",
+      "suggested_fix": "Add background flows for 'Diesel fuel for road transport' associated with the A2, A4, and C2 transport distances, citing Figure 2 and Section 2.2.6 where diesel cost and use are discussed."
+    }
+  ],
+  "notes": "Groundedness score is 5 because every extracted flow concept is clearly attested in the paper (tables, text, or Figure 2). Coverage is reduced mainly by missing packaging subcomponents, can-related refrigeration flows, several waste packaging flows, and some generic background flows from the frozen list. Module assignments and quantities closely match the source tables and narrative, and evidence fields are specific and reproducible, so Consistency, Accuracy, and Traceability are all high (5).",
+  "metadata": {
+    "paper_name": "paper102",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper102/refined_tables.md",
+    "paper_md_path": "outputs/paper102/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 133086,
+    "response_length": 13564,
+    "images_count": 14,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper102/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 43
+  }
+}

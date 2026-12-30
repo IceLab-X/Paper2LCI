@@ -1,0 +1,471 @@
+{
+  "total_flows": 59,
+  "flows": [
+    {
+      "flow_name": "Shampoo",
+      "aliases": [
+        "shampoo",
+        "9.5 g shampoo"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"reference flow, i.e., the amount of shampoo needed to fulfill the functional unit of one hair wash, was set to 9.5 g shampoo\" | Extra anchor: \"functional unit of one hair wash\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Deionized water",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Deionized water\" | Col: \"Composition\" / \"Raw Materials\" | Snippet: \"[70-80 w%]\" / \"tap water\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Propanediol",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Propanediol\" | Col: \"Function\" / \"Raw Materials\" | Snippet: \"humectant\" / \"maize\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coco-Glucoside",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Coco-Glucoside\" | Col: \"Function\" | Snippet: \"surfactant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disodium Cocoyl Glutamate",
+      "aliases": [
+        "(Di)Sodium Cocoyl Glutamate",
+        "Disodium-Cocoyl-Glutamate"
+      ],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"(Di)Sodium Cocoyl Glutamate\" | Col: \"Function\" | Snippet: \"surfactant\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium Cocoyl Glutamate",
+      "aliases": [
+        "Sodium-Cocoyl-Glutamate"
+      ],
+      "locator": "Table 3 Life cycle environmental impact contributions | Row: \"Sodium-Cocoyl-Glutamate\" | Col: multiple impact categories | Snippet: \"0.1%\" under Global Warming Potential",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glycerin",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Glycerin\" | Col: \"Function\" | Snippet: \"emollient, conditioning\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium PCA",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Sodium PCA\" | Col: \"Function\" | Snippet: \"conditioning\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium levulinate",
+      "aliases": [
+        "SodiumLevulinate"
+      ],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"SodiumLevulinate\" | Col: \"Function\" | Snippet: \"preservative\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Alcohol",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Alcohol\" | Col: \"Function\" | Snippet: \"preservative\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid",
+      "aliases": [
+        "Citric Acid"
+      ],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Citric Acid\" | Col: \"Function\" | Snippet: \"buffering\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Essential oils and plant extracts",
+      "aliases": [
+        "Essential oils and plan extracts",
+        "Essential oils"
+      ],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Essential oils and plan extracts\" | Col: \"Function\" | Snippet: \"perfuming\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "tap water consumption",
+        "tap water provision"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"tap water consumption of 15 L per hair wash was assumed\" | Extra anchor: \"heated up from 15 °C to 38 °C\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Maize",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Propanediol\" | Col: \"Raw Materials\" | Snippet: \"maize\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coconut",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Coco-Glucoside\" | Col: \"Raw Materials\" | Snippet: \"maize; coconut\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sugar beet",
+      "aliases": [
+        "sugar beet/wheat",
+        "sugar beet/soybean"
+      ],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"(Di)Sodium Cocoyl Glutamate\" and \"Glycerin\" | Col: \"Raw Materials\" | Snippet: \"sugar beet/wheat\" and \"maize/sugar beet/soybean\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wheat",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"(Di)Sodium Cocoyl Glutamate\" | Col: \"Raw Materials\" | Snippet: \"sugar beet/wheat\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Soybean",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Glycerin\" | Col: \"Raw Materials\" | Snippet: \"maize/sugar beet/soybean\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sugar cane",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Sodium PCA\" and \"Alcohol\" | Col: \"Raw Materials\" | Snippet: \"sugar cane\" and \"sugar cane/sugar beet\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cellulose",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"SodiumLevulinate\" | Col: \"Raw Materials\" | Snippet: \"cellulose\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oranges",
+      "aliases": [],
+      "locator": "Table 1 Main composition of investigated shampoo | Row: \"Essential oils and plan extracts\" | Col: \"Raw Materials\" | Snippet: \"oranges\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Brown glass",
+      "aliases": [
+        "bottle (500 mL) brown glass"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: \"Bottle (500 mL)\" | Col: \"Material\" | Snippet: \"brown glass\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene",
+      "aliases": [
+        "PE"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: \"Dispenser pump\" and \"Canister (25 L)\" | Col: \"Material\" | Snippet: \"PE/PP\" and \"PE\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polypropylene",
+      "aliases": [
+        "PP"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: \"Dispenser pump\" | Col: \"Material\" | Snippet: \"PE/PP\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard",
+      "aliases": [
+        "carton box",
+        "carton board"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Rows: \"Covering box\", \"Box (secondary packaging)\" | Col: \"Material\" | Snippet: \"cardboard\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Tinplate",
+      "aliases": [
+        "tinplate canister",
+        "tin"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: \"Canister (5 L)\" | Col: \"Material\" | Snippet: \"tinplate\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "PET",
+        "Stand-up pouch (500 mL) PET"
+      ],
+      "locator": "Table 2 Characteristics of four investigated packaging scenarios | Row: \"Stand-up pouch (500 mL)\" | Col: \"Material\" | Snippet: \"PET\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heating energy, oil",
+      "aliases": [
+        "heating, with oil",
+        "heat, from oil"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"0.26 MJ heating energy per FU based on oil\" | Extra anchor: \"manufacturing phase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, Swiss market mix",
+      "aliases": [
+        "electricity consumption 23.4 Wh per FU",
+        "Swiss market mix for electricity"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"23.4 Wh per FU based on the Swiss market mix for electricity\" | Extra anchor: \"manufacturing phase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heating energy, natural gas",
+      "aliases": [
+        "heating, with natural gas",
+        "heat, from natural gas"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"heating energy of 0.05 MJ per FU based on natural gas\" | Extra anchor: \"distribution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, hydropower-based mix",
+      "aliases": [
+        "electricity consumption of 2.2 Wh per FU using an electricity mix mainly based on hydropower"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"electricity consumption of 2.2 Wh per FU using an electricity mix mainly based on hydropower\" | Extra anchor: \"store\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport, trolley bus",
+      "aliases": [
+        "transport to the consumer's home by public transport (5 km with trolley bus)"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"transportation to the consumer's home was assumed to be undertaken by public transport (5 km with trolley bus)\" | Extra anchor: \"distribution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Warm water for rinsing containers",
+      "aliases": [
+        "rinsing of containers with warm water"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"rinsing of containers with warm water prior to the refill was considered\" | Extra anchor: \"water demand of 2 L and an energy demand of 0.3 MJ per kg refilled shampoo\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heating energy for rinsing containers",
+      "aliases": [
+        "energy demand of 0.3 MJ per kg refilled shampoo"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"energy demand of 0.3 MJ per kg refilled shampoo\" | Extra anchor: \"each container was rinsed twice with hot water heated up from 15 to 50 °C\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tap water for showering",
+      "aliases": [
+        "15 L water per hair wash"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"tap water consumption of 15 L per hair wash was assumed\" | Extra anchor: \"heated up from 15 °C to 38 °C\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heating energy for shower water",
+      "aliases": [
+        "energy demand of 1.6 MJ per FU for heating water"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"which resulted in an energy demand of 1.6 MJ per FU\" | Extra anchor: \"heated up from 15 °C to 38 °C with 90% energy efficiency\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, natural gas (use phase)",
+      "aliases": [
+        "natural gas heating in use phase"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"energy mix for heating water ... 49.9% natural gas\" | Extra anchor: \"use phase\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, oil (use phase)",
+      "aliases": [
+        "oil heating in use phase"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"27.2% oil\" | Extra anchor: \"energy mix for heating water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, district heating",
+      "aliases": [
+        "district heating in energy mix"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"15.8% district heating\" | Extra anchor: \"energy mix for heating water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, heat pump",
+      "aliases": [
+        "heat, using heat pump"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"6% heat pump\" | Extra anchor: \"energy mix for heating water\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, wood chips",
+      "aliases": [
+        "heating with wood",
+        "wood"
+      ],
+      "locator": "Section 3.1.5 Use Phase | Snippet: \"Heating with wood, which makes up only 0.1% of the assumed energy mix\" | Extra anchor: \"significant contributor to particulate matter and land use\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Heat, electricity",
+      "aliases": [
+        "electricity for heating water"
+      ],
+      "locator": "Table 4 Average energy mix for heating water | Row: \"Switzerland\" | Col: \"Electricity\" | Snippet: \"24.8%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat, solar",
+      "aliases": [
+        "solar energy for heating water"
+      ],
+      "locator": "Table 4 Average energy mix for heating water | Row: \"Switzerland\" | Col: \"Solar\" | Snippet: \"4.8%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "wastewater volume"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"all wastewater was assumed to be purified in a municipal wastewater treatment plant\" | Extra anchor: \"wastewater volume and the chemical composition of the shampoo\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wastewater treatment",
+      "aliases": [
+        "municipal wastewater treatment plant",
+        "WWTP"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"A large WWTP was modelled with an average capacity size of 233,000 per-capita-equivalents\" | Extra anchor: \"three stage wastewater treatment\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sewage sludge",
+      "aliases": [
+        "fermented sludge"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"The fermented sludge was assumed to be disposed via incineration\" | Extra anchor: \"sludge fermentation\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Sludge incineration",
+      "aliases": [
+        "incineration of fermented sludge"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"disposed via incineration\" | Extra anchor: \"fermented sludge\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Municipal solid waste incineration",
+      "aliases": [
+        "municipal solid waste incineration was applied to the non-recycled materials"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"Municipal solid waste incineration was applied to the non-recycled materials\" | Extra anchor: \"packaging end-of-life\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Glass recycling",
+      "aliases": [
+        "recycling of glass"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"recycling rates were considered: 94% for glass\" | Extra anchor: \"packaging end-of-life\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Cardboard recycling",
+      "aliases": [
+        "recycling of cardboard"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"82% for cardboard\" | Extra anchor: \"recycling rates\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Tinplate recycling",
+      "aliases": [
+        "recycling of tinplate"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"94% for tinplate\" | Extra anchor: \"recycling rates\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "CO2 emissions from packaging incineration",
+      "aliases": [
+        "CO2 from incineration of PE and PET"
+      ],
+      "locator": "Section 3.2 Comparison of Different Packaging and Refill Scenarios | Snippet: \"The incineration of PE and PET leads to considerable emissions of CO2\" | Extra anchor: \"packaging end-of-life of scenarios 3 and 4\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Orange oil",
+      "aliases": [],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"all essential oils were modelled in a combined way as orange oil\" | Extra anchor: \"principal fragrance of the shampoo\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Building, manufacturing",
+      "aliases": [
+        "manufacturing building",
+        "building, including offices"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"The building, including office spaces, was modelled\" | Extra anchor: \"cubature of 22.5 cm3 per FU\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Building, store",
+      "aliases": [
+        "shop building",
+        "store building"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"the building and energy demand of the store were derived\" | Extra anchor: \"cubature was 2.5 cm3 per FU\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport of ingredients to manufacturing site",
+      "aliases": [
+        "transport from the suppliers to the shampoo manufacturing site"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"The transport from the suppliers to the shampoo manufacturing site was modelled individually for each ingredient\" | Extra anchor: \"Google Maps\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport of packaging components to manufacturing site",
+      "aliases": [
+        "transport from the suppliers to the shampoo manufacturing site for packaging"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"Again, the transport from the suppliers to the shampoo manufacturing site was modelled individually for each component\" | Extra anchor: \"packaging scenarios\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Transport of packaged shampoo to store",
+      "aliases": [
+        "transportation distance of 18 km from the manufacturing site to the producer-owned store"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"transportation distance of 18 km from the manufacturing site to the producer-owned store was modelled\" | Extra anchor: \"distribution\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Shampoo loss during manufacturing",
+      "aliases": [
+        "shampoo loss of 2.5% during manufacturing"
+      ],
+      "locator": "Section 2.2 Data Collection and Life Cycle Inventory | Snippet: \"A shampoo loss of 2.5% during manufacturing was taken into account\" | Extra anchor: \"based on estimations by the producer\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper104/paper.md",
+    "generated_at": "2026-03-07T01:40:50.054325",
+    "cache_path": "outputs/paper104/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

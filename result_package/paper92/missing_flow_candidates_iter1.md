@@ -1,0 +1,29 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Positive cap | Table 1, row "Positive cap", column "Materials", cell text: "Stainless steel". This is a component listed in the bill of materials. | A1-A3 | 8.80E-01 | g | Table 1, row "Positive cap", column "Quantity (g)", cell text: "8.80E-01" |
+| Negative cap | Table 1, row "Negative cap", column "Materials", cell text: "Stainless steel". This is a component listed in the bill of materials. | A1-A3 | 7.67E-01 | g | Table 1, row "Negative cap", column "Quantity (g)", cell text: "7.67E-01" |
+| Spring | Table 1, row "Spring", column "Materials", cell text: "Stainless steel". This is a component listed in the bill of materials. | A1-A3 | 2.47E-01 | g | Table 1, row "Spring", column "Quantity (g)", cell text: "2.47E-01" |
+| Thin spacer | Table 1, row "Thin spacer", column "Materials", cell text: "Stainless steel". This is a component listed in the bill of materials. | A1-A3 | 7.38E-01 | g | Table 1, row "Thin spacer", column "Quantity (g)", cell text: "7.38E-01" |
+| Anode | Table 1, row "Anode", column "Materials", cell text: "Lithium-metal foil". This is a component listed in the bill of materials. | A1-A3 | 6.35E-02 | g | Table 1, row "Anode", column "Quantity (g)", cell text: "6.35E-02" |
+| Cathode | Table 1, rows 10-15, column "Materials". This is a component listed in the bill of materials. | A1-A3 | 1.85E-02 | g | Table 1, rows 10, 11, 12, 13, 15, column "Quantity (g)". Sum of solid material masses (NMP solvent excluded): 6.43E-03 + 2.76E-03 + 8.04E-04 + 8.04E-04 + 7.66E-03 = 1.8458E-02 g. |
+| Thick spacer | Table 1, row "Thick spacer", column "Materials", cell text: "Stainless steel". This is a component listed in the bill of materials. | A1-A3 | 1.59E+00 | g | Table 1, row "Thick spacer", column "Quantity (g)", cell text: "1.59E+00" |
+| LATP ISE (component) | Table 1, row "LATP ISE", column "Materials", cell text: "LATP". This is the main solid electrolyte component. | A1-A3 | 7.43E-01 | g | Table 1, row "LATP ISE", column "Quantity (g)", cell text: "7.43E-01" |
+| Ti(OC3H8)4 | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "Ti(OC3H8)4" | A1 | | | not reported |
+| NH4OH | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "NH4OH" | A1 | | | not reported |
+| De-ionized Water | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "De-ionized Water" | A1 | | | not reported |
+| Oxalic Acid | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "Oxalic Acid" | A1 | | | not reported |
+| Al(NO3)3.9H2O | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "Al(NO3)3.9H2O" | A1 | | | not reported |
+| (NH4)2HPO4 | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "(NH4)2HPO4" | A1 | | | not reported |
+| LiNO3 | Figure 2: Synthesis procedure of NASICON LATP ISE by “sol-gel” method, diagram input: "LiNO3" | A1 | | | not reported |
+| ethylene glycol | Section 3.1, paragraph 3: "To produce 1 kg of oxalic acid, it consumes 0.75 kg of ethylene glycol..." | A1 | | | not reported |
+| nitric acid | Section 3.1, paragraph 3: "...and 2.03 kg of nitric acid (without water, 50% solute state)." | A1 | | | not reported |
+| PP (separator) | Table 1, row "Separator", column "Materials", cell text: "PP". This flow is for the comparative LiPF6 cell. | A1-A3 | 2.67E-03 | g | Table 1, row "Separator", column "Quantity (g)", cell text: "2.67E-03" |
+| PE (separator) | Table 1, row 9 (labeled "Cathode" but context suggests it is part of the separator), column "Materials", cell text: "PE". This flow is for the comparative LiPF6 cell. | A1-A3 | 1.33E-03 | g | Table 1, row 9, column "Quantity (g)", cell text: "1.33E-03" |
+| LiPF6 | Table 1, row "LiPF6 EC/DMC-based liquid electrolyte", column "Materials", cell text: "LiPF6". This flow is for the comparative LiPF6 cell. | A1-A3 | 1.52E-02 | g | Table 1, row "LiPF6 EC/DMC-based liquid electrolyte", column "Quantity (g)", cell text: "1.52E-02" |
+| Ethylene carbonate (EC) | Table 1, row "Ethylene carbonate (EC)", column "Materials", cell text: "Ethylene carbonate (EC)". This flow is for the comparative LiPF6 cell. | A1-A3 | 6.60E-02 | g | Table 1, row "Ethylene carbonate (EC)", column "Quantity (g)", cell text: "6.60E-02" |
+| Dimethyl carbonate (DMC) | Table 1, row "Dimethyl carbonate (DMC)", column "Materials", cell text: "Dimethyl carbonate (DMC)". This flow is for the comparative LiPF6 cell. | A1-A3 | 5.35E-02 | g | Table 1, row "Dimethyl carbonate (DMC)", column "Quantity (g)", cell text: "5.35E-02" |
+| Total energy consumption (LiPF6 coin cell) | Table 1, row "Total energy consumption (LiPF6 coin cell)", column "Energy consumption (kWh)". This flow is for the comparative LiPF6 cell. | A3 | 9.25E-03 | kWh | Table 1, row "Total energy consumption (LiPF6 coin cell)", column "Energy consumption (kWh)", cell text: "9.25E-03" |
+| Electricity (ball milling and sintering) | Section 3.2, paragraph 3: "To prepare 1 kg of LATP thin-film electrolyte by tape casting method, additional 352 MJ of electricity is required for ball milling and sintering..." | A3 | 352 | MJ | Section 3.2, paragraph 3: "...additional 352 MJ of electricity is required...". Note: This value is reported per kg of LATP, not per functional unit. |
+| organic materials (tape casting) | Section 3.2, paragraph 3: "...and extra organic materials are needed to obtain LATP thin-film from LATP powder." | A1 | | | not reported |

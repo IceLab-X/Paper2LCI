@@ -1,0 +1,255 @@
+{
+  "total_flows": 30,
+  "flows": [
+    {
+      "flow_name": "Tap water",
+      "aliases": [
+        "Tap water"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Tap water\" | Col: \"Cleaning - Unit\" / \"Cultivation - Unit\" | Snippet: \"Tap water L 563\" and \"Tap water L 556\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium troclosene",
+      "aliases": [
+        "Sodium troclosene"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Sodium troclosene\" | Col: \"Cleaning - Unit\" | Snippet: \"Sodium troclosene g 10\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Citric acid",
+      "aliases": [
+        "Citric acid"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Citric acid\" | Col: \"Cleaning - Unit\" | Snippet: \"Citric acid g 3797\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium molybdate dihydrate",
+      "aliases": [
+        "Na2MoO4·2H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Na2MoO4·2H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"Na2MoO4·2H2O g 33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Calcium chloride dihydrate",
+      "aliases": [
+        "CaCl-2H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row containing \"CaCl-2H2O Na2EDTA·2H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"CaCl-2H2O Na2EDTA·2H2O g 167\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Disodium EDTA dihydrate",
+      "aliases": [
+        "Na2EDTA·2H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row containing \"CaCl-2H2O Na2EDTA·2H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"CaCl-2H2O Na2EDTA·2H2O g 167\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron(II) sulfate heptahydrate",
+      "aliases": [
+        "FeSO4-7HzO"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"FeSO4-7HzO\" | Col: \"Cultivation - Unit\" | Snippet: \"FeSO4-7HzO g 83\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium hydrogen phosphate",
+      "aliases": [
+        "K2HPO4"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"K2HPO4\" | Col: \"Cultivation - Unit\" | Snippet: \"K2HPO4 g 333\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium sulfate",
+      "aliases": [
+        "K2SO4"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"K2SO4\" | Col: \"Cultivation - Unit\" | Snippet: \"K2SO4 g 333\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Magnesium sulfate heptahydrate",
+      "aliases": [
+        "MgSO4-7H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"MgSO4-7H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"MgSO4-7H2O g 333\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Manganese(II) chloride tetrahydrate",
+      "aliases": [
+        "MnCl2-4H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"MnCl2-4H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"MnCl2-4H2O g 33\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium chloride",
+      "aliases": [
+        "NaCl"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"NaCl\" | Col: \"Cultivation - Unit\" | Snippet: \"NaCl g 333\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium bicarbonate",
+      "aliases": [
+        "NaHCO3"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"NaHCO3\" | Col: \"Cultivation - Unit\" | Snippet: \"NaHCO3 g 1667\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper(II) sulfate pentahydrate",
+      "aliases": [
+        "CuSO4-5H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"CuSO4-5H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"CuSO4-5H2O g 333\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Boric acid",
+      "aliases": [
+        "H3BO3"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"H3BO3\" | Col: \"Cultivation - Unit\" | Snippet: \"H3BO3 g 167\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc sulfate heptahydrate",
+      "aliases": [
+        "ZnSO4-7H2O"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"ZnSO4-7H2O\" | Col: \"Cultivation - Unit\" | Snippet: \"ZnSO4-7H2O g 167\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air for pumping and agitation",
+      "aliases": [
+        "Air for pumping&agitation"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Air for pumping&agitation\" | Cols: \"Cleaning - Unit\" and \"Cultivation - Unit\" | Snippet: \"Air for pumping&agitation m3 22\" and \"m3 2672\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Carbon dioxide",
+      "aliases": [
+        "CO2, kg",
+        "CO2"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"CO2, kg\" | Col: \"Cultivation - Value\" | Snippet: \"CO2, kg 2.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PMMA for photobioreactor",
+      "aliases": [
+        "PMMA for PBR"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"PMMA for PBR\" | Col: \"Cultivation - Unit\" | Snippet: \"PMMA for PBR g 810\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for pumping and agitation",
+      "aliases": [
+        "Pumping&Agitation"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Pumping&Agitation\" | Cols: \"Cleaning - Unit\" and \"Cultivation - Unit\" | Snippet: \"Pumping&Agitation kWh 2\" and \"infrastructure Pumping&Agitation kWh 115\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for lighting",
+      "aliases": [
+        "Lighting"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Lighting\" | Col: \"Cultivation - Unit\" | Snippet: \"Lighting kWh 40\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for thermoregulation",
+      "aliases": [
+        "Thermoregulation"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Thermoregulation\" | Col: \"Cultivation - Unit\" | Snippet: \"Thermoregulation kWh 217\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for centrifugation",
+      "aliases": [
+        "Centrifugation"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Row: \"Centrifugation\" | Col: \"Harvesting - Unit\" | Snippet: \"Centrifugation kWh 1.4\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "Wastewater"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Rows: \"Wastewater\" under Cleaning, Cultivation, Harvesting outputs | Snippet: \"Wastewater L 563\" and \"Wastewater L 495\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air",
+      "aliases": [
+        "Air"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Output section, Cleaning | Snippet: \"Air m3 22\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Residual chemicals in wastewater",
+      "aliases": [
+        "Residual chemicals",
+        "Residual chemicalsg"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Output rows: \"Residual chemicals\" and \"Residual chemicalsg\" | Snippet: \"Residual chemicals g N.A.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [
+        "02",
+        "O2"
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Output row: \"02\" | Col: \"Cultivation - Unit\" | Snippet: \"02 kg 2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste plastic material",
+      "aliases": [
+        "Waste plastic mat."
+      ],
+      "locator": "Table 2: Life Cycle Inventory of the analysed full scale PBRs plant producing Chlorella vulgaris | Output row: \"Waste plastic mat.\" | Col: \"Cultivation - Unit\" | Snippet: \"Waste plastic mat. g 810\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Algal suspension at 2 gDW L-1",
+      "aliases": [
+        "Algal suspension 2 gDW L−1"
+      ],
+      "locator": "Figure 1: Cultivation of Chlorella vulgaris in the industrial-scale plant at the Plastica Alfa facility | Anchor: process flow from CULTIVATION to HARVESTING | Snippet: \"Algal suspension 2 gDW L−1\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Algal suspension at 200 gDW L-1",
+      "aliases": [
+        "Algal suspension 200 gDW L−1"
+      ],
+      "locator": "Figure 1: Cultivation of Chlorella vulgaris in the industrial-scale plant at the Plastica Alfa facility | Anchor: output of HARVESTING (centrifugation) | Snippet: \"Algal suspension 200 gDW L−1\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper98/paper.md",
+    "generated_at": "2026-03-07T01:36:21.471994",
+    "cache_path": "outputs/paper98/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

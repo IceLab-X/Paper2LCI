@@ -1,0 +1,7 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| BoP components | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system., diagram element: box labeled "BoP components" inside "BoP manufacturing". This component assembly is not listed as a flow in the Preliminary Tables. | A1-A3 | 8.1 | kg | Derived from Table 1, section "BoP", sum of "Value" column: 3.7 + 1.5 + 1.1 + 0.8 + 0.75 + 0.25 = 8.1 kg. Evidence for each term is Table 1, rows "Steel product" through "Polypropylene granulate (PP)" under the "BoP" section. |
+| PEMFC Stack | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system., diagram element: "PEMFC stack manufacturing" block. This represents the initial manufactured component, which is missing as an explicit flow from the A1-A3 stage in the Preliminary Tables. | A1-A3 | 1 | unit | The study is for a single 1 kWe PEMFC system, which requires one initial stack. The quantity is implicitly 1 unit, consistent with the "PEMFC Stack replacement" flows in module B4 which are also quantified in 'unit'. |
+| Emissions and waste (manufacturing) | Figure 6: Cradle to the gate LCA study for 1 kW PEMFC system., diagram element: arrow labeled "Emissions and waste" pointing away from the "Manufacturing phase" box. | A1-A3 | | | not reported |

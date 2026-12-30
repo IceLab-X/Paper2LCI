@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 5
+  },
+  "total": 100.0,
+  "critique_list": [],
+  "notes": "All 24 frozen-list flows are clearly represented in the extracted tables, either directly by name or via unambiguous aliases, with correct quantities and units where reported. Stage/module assignments follow the Universal LCA Taxonomy and the paper’s own boundary descriptions (e.g., undifferentiated product stage as A1–A3, inbound vs outbound transport, recovery vs disposal vs beyond-boundary electricity credits). Evidence fields consistently point to specific tables, rows, units, or text sections, making verification straightforward. No hallucinated flows were identified; every extracted flow concept is attested in the paper text, tables, or figures.",
+  "metadata": {
+    "paper_name": "paper15",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper15/refined_tables.md",
+    "paper_md_path": "outputs/paper15/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 141763,
+    "response_length": 790,
+    "images_count": 9,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper15/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 24
+  }
+}

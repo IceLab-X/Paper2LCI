@@ -1,0 +1,11 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Anode | `Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell", segment corresponding to "Anode"` | A1-A3 | 221.17 | g | `Derived from figure read-off and text. Section 4.1, paragraph 1: "The battery cell has a mass of 650.5 g"; Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell" shows Anode as 34% of total cell mass. Calculation: 650.5 g * 0.34 = 221.17 g.` |
+| Cathode | `Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell", segment corresponding to "Cathode"` | A1-A3 | 286.22 | g | `Derived from figure read-off and text. Section 4.1, paragraph 1: "The battery cell has a mass of 650.5 g"; Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell" shows Cathode as 44% of total cell mass. Calculation: 650.5 g * 0.44 = 286.22 g.` |
+| Housing & tabs | `Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell", segment label: "Housing & tabs 5%"` | A1-A3 | 32.53 | g | `Derived from figure read-off and text. Section 4.1, paragraph 1: "The battery cell has a mass of 650.5 g"; Figure 7: Weight distribution of the baseline battery cell., bar chart "Cell" shows "Housing & tabs" as 5% of total cell mass. Calculation: 650.5 g * 0.05 = 32.525 g.` |
+| Water vapor | `Implied emission from the drying process described in Table 1, row "Anode coating and drying", which removes the solvent added in "Anode dry and wet mixing".` | A3 | 82.3 | g | `Derived from solvent input mass. Table 1, row "Anode dry and wet mixing", column "Weight [g]", cell value for "Water": "82.3". This mass is assumed to be fully evaporated during the drying process.` |
+| Formation gases | `Section 4.1, paragraph 2: "...after which the cell is sealed and degassed."` | A3 | | | `not reported` |
+| Water | `Table 2, row "Water-based cathode coating", column "Adapt material inputs", cell text: "Exchange NMP with water for the cathode"` | A1 | | | `not reported` |
+| NMC811 | `Table 2, row "Material change to NMC811", column "Adapt material inputs", cell text: "CAM change to NMC811"` | A1 | | | `not reported` |

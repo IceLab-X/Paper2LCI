@@ -1,0 +1,9 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Potential of hydrogen | Table 1 (continued), row "o Potential of hydrogen", column "Value", cell text: "9.36E-08" | A1-A3 | 9.36E-08 | kg | Table 1 (continued), row "o Potential of hydrogen", column "Value", cell text: "9.36E-08"; column "Unit", cell text: "kg" |
+| Transportation, sawdust | Section 2.2, paragraph 4: "The sawdust calculation included transportation from the initial location (33 km) to the processing plant." | A2 | 33 | km | Section 2.2, paragraph 4: "The sawdust calculation included transportation from the initial location (33 km) to the processing plant." |
+| Transportation, tapioca | Section 2.2, paragraph 4: "In addition, the distances between the raw materials, such as tapioca( (5 km) ... and the MyleaTM factory are included in the LCA calculations." | A2 | 5 | km | Section 2.2, paragraph 4: "tapioca( (5 km)" |
+| Transportation, pollard | Section 2.2, paragraph 4: "In addition, the distances between the raw materials, such as ... pollard (35 km) ... and the MyleaTM factory are included in the LCA calculations." | A2 | 35 | km | Section 2.2, paragraph 4: "pollard (35 km)" |
+| Transportation, calcium carbonate | Section 2.2, paragraph 4: "In addition, the distances between the raw materials, such as ... calcium carbonate (35 km), and the MyleaTM factory are included in the LCA calculations." | A2 | 35 | km | Section 2.2, paragraph 4: "calcium carbonate (35 km)" |

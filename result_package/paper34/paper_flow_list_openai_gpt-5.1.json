@@ -1,0 +1,94 @@
+{
+  "total_flows": 13,
+  "flows": [
+    {
+      "flow_name": "HDPE bottles",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"HDPE bottles\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"HDPE bottles 26.2\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "HDPE rigids (bottle lid)",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"HDPE rigids (bottle lid)\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"HDPE rigids (bottle lid) 1.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium (seal)",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Aluminium (seal)\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"Aluminium (seal) 0.2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LDPE film (label)",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"LDPE film (label)\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"LDPE film (label) 0.8 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PE manufacture",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"PE manufacture\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"PE manufacture 28.5 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium manufacture",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Aluminium manufacture\" | Col: \"Material/process\" and \"Amount\" | Snippet: \"Aluminium manufacture 0.2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, refrigerated lorry",
+      "aliases": [
+        "Transport,refrigerated lorry"
+      ],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Transport,refrigerated lorry\" | Col: \"Amount\" and \"Unit\" | Snippet: \"Transport,refrigerated lorry 4.3 kgkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Municipal waste collection service",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Municipal waste collection service\" | Col: \"Amount\" and \"Unit\" | Snippet: \"Municipal waste collection service 4.3 kgkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycling - Mixed Recycling Facility",
+      "aliases": [
+        "Recycling-MixedRecyclingFacility"
+      ],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Recycling-MixedRecyclingFacility\" | Col: \"Amount\" and \"Unit\" | Snippet: \"Recycling-MixedRecyclingFacility 12.2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PE recycling process",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"PE recycling process\" | Col: \"Amount\" and \"Unit\" | Snippet: \"PE recycling process 11.9 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium recycling process",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"Aluminium recycling process\" | Col: \"Amount\" and \"Unit\" | Snippet: \"Aluminium recycling process 0.2 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PE incineration",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"PE incineration\" | Col: \"Amount\" and \"Unit\" | Snippet: \"PE incineration 11.3 g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PE landfill",
+      "aliases": [],
+      "locator": "Table 1 Cradle-to-grave life cycle inventory coefficients for the functional unit | Row: \"PE landfill\" | Col: \"Amount\" and \"Unit\" | Snippet: \"PE landfill 5.3 g\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper34/paper.md",
+    "generated_at": "2026-03-01T13:17:44.163528",
+    "cache_path": "outputs/paper34/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

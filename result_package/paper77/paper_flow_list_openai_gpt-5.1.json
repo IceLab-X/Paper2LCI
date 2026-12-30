@@ -1,0 +1,292 @@
+{
+  "total_flows": 40,
+  "flows": [
+    {
+      "flow_name": "Sodium carbonate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Sodium carbonate\" | Col: \"Input types and data referred to 1kg of crystal glass packed (functional unit)\" / \"kg\" | Snippet: \"Sodium carbonate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium carbonate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Potassium carbonate\" | Col: \"kg\" | Snippet: \"Potassium carbonate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lead oxide",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Lead oxide\" | Col: \"kg\" | Snippet: \"Lead oxide ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sand",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Sand\" | Col: \"kg\" | Snippet: \"Sand ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Antimony trioxide",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Antimony trioxide\" | Col: \"kg\" | Snippet: \"Antimony trioxide ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Barium carbonate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Barium carbonate\" | Col: \"kg\" | Snippet: \"Barium carbonate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium antimoniate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Sodium antimoniate\" | Col: \"kg\" | Snippet: \"Sodium antimoniate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lithium carbonate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Lithium carbonate\" | Col: \"kg\" | Snippet: \"Lithium carbonate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Potassium nitrate",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Potassium nitrate\" | Col: \"kg\" | Snippet: \"Potassium nitrate ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, cargo boat",
+      "aliases": [
+        "By cargo boat"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Transport processes\" / \"By cargo boat\" | Col: \"kg·km\" | Snippet: \"By cargo boat 7.14E+02 kg·km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, goods train",
+      "aliases": [
+        "By goods train"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Transport processes\" / \"By goods train\" | Col: \"kg·km\" | Snippet: \"By goods train 2.14E+02 kg·km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, truck",
+      "aliases": [
+        "By truck"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Transport processes\" / \"By truck\" | Col: \"kg·km\" | Snippet: \"By truck 8.37E+02 kg·km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electric power",
+      "aliases": [
+        "Electric power (MJ)",
+        "Power consump."
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Electric power\" under \"Mixing of raw materials\" | Col: \"MJ\" | Snippet: \"Electric power 7.22E-01 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystalware scrap (recovered)",
+      "aliases": [
+        "Crystalware scrap (recovered)"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Crystalware scrap (recovered)\" | Col: \"%\" | Snippet: \"Crystalware scrap (recovered) 36.7 %\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mixed product",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Melting furnace\" | Row: \"Mixed product\" | Col: \"kg\" | Snippet: \"Mixed product 3.55E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Refractory material",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Melting furnace\" | Row: \"Refractory material\" | Col: \"kg\" | Snippet: \"Refractory material 5.35E-02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Melting furnace\" | Row: \"Natural gas\" | Col: \"MJ\" | Snippet: \"Natural gas 2.05E+00 MJ\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystal forming output",
+      "aliases": [
+        "Crystal forming"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Crystal forming\" (under Manufacturing stage) | Col: \"kg\" | Snippet: \"Crystal forming ... kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Oxygen",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Crystal forming\" | Row: \"Oxygen\" | Col: \"kg\" | Snippet: \"Oxygen 1.06E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption, cutting",
+      "aliases": [
+        "Water consump."
+      ],
+      "locator": "Table 1 Company system features | Row: \"Water consump.\" under \"Cutting\" | Col: \"Estimated consumption rate\" | Snippet: \"Water consump. 0.01 m³/piece treated\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption, polishing",
+      "aliases": [
+        "Water consump."
+      ],
+      "locator": "Table 1 Company system features | Row: \"Water consump.\" under \"Polishing\" | Col: \"Estimated consumption rate\" | Snippet: \"Water consump. 0.03 m³/piece treated\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption, cutting and polishing",
+      "aliases": [
+        "Water consumption"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Row: \"Water consumption Acid Polishing\" | Col: \"kg\" | Snippet: \"Water consumption 1.03E+01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Hydrogen fluoride",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Acid Polishing\" | Row: \"Hydrogen fluoride\" | Col: reference column | Snippet: \"Hydrogen fluoride (European Commission 2006a; McCulloch and Lindley 2003)\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulphuric acid",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Acid Polishing\" | Row: \"Sulphuric acid\" | Col: \"kg\" | Snippet: \"Sulphuric acid 1.12E-01 4.71E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyurethane",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Packing processes\" | Row: \"Polyurethane\" | Col: \"kg\" | Snippet: \"Polyurethane 8.93E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pallet",
+      "aliases": [
+        "Pallet (number of pieces)"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Packing processes\" | Row: \"Pallet (number of pieces)\" | Col: \"Pcs.\" | Snippet: \"Pallet (number of pieces) 3.86E-04 Pcs.\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cardboard and carton",
+      "aliases": [
+        "Cardboard/carton"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Packing processes\" | Row: \"Cardboard/carton\" | Col: \"kg\" | Snippet: \"Cardboard/carton 3.80E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Packing processes\" | Row: \"Plastic\" | Col: \"kg\" | Snippet: \"Plastic 5.70E-02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystalware packed",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Use stage\" | Row: \"Crystalware packed\" | Col: \"kg\" | Snippet: \"Crystalware packed ... 1.00E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport, plane",
+      "aliases": [
+        "By plane"
+      ],
+      "locator": "Table 2 Life cycle inventory table | Section: \"Distribution processes\" | Row: \"By plane\" | Col: \"kg·km\" | Snippet: \"By plane 1.05E+03 kg·km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystal scrap from consumers",
+      "aliases": [
+        "Crystal scrap by consumers"
+      ],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Crystal scrap\" / \"by consumers\" | Col: \"kg\" | Snippet: \"Crystal scrap by consumers 0.05 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystal scrap from manufacturing",
+      "aliases": [
+        "Crystal scrap by manufacturing"
+      ],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Crystal scrap\" / \"by manufacturing\" | Col: \"kg\" | Snippet: \"Crystal scrap by manufacturing 1.38E+01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Dustbags",
+      "aliases": [
+        "Dustbags (in processes 1 and 2)"
+      ],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Dustbags (in processes 1 and 2)\" | Col: \"kg\" | Snippet: \"Dustbags (in processes 1 and 2) 6.13E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Waste water from polishing",
+      "aliases": [
+        "Waste water (in process 6)"
+      ],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Waste water (in process 6)\" | Col: \"kg\" | Snippet: \"Waste water (in process 6) 2.57E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood pallet scrap",
+      "aliases": [
+        "Wood (pallet)"
+      ],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Wood (pallet)\" | Col: \"kg\" | Snippet: \"Wood (pallet) 3.28E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyurethane scrap",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Polyurethane scrap\" | Col: \"kg\" | Snippet: \"Polyurethane scrap 8.93E-03 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Paper and board scrap",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Paper and board scrap\" | Col: \"kg\" | Snippet: \"Paper and board scrap 3.80E+01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Plastic scrap",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory table (continued) | Row: \"Plastic scrap\" | Col: \"kg\" | Snippet: \"Plastic scrap 5.70E-02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Crystal scrap",
+      "aliases": [
+        "Crystal scrap (output flow)"
+      ],
+      "locator": "Figure 1: Life cycle and relative flows diagram of the crystal glass production | Anchor: box labeled \"Crystal scrap\" between manufacturing and use stages | Snippet: \"Crystal scrap (37%: for recovery / 63%: for disposal)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "1 kg of crystal glass product",
+      "aliases": [
+        "1 kg of Crystal glass",
+        "1kg of crystal glass packed (functional unit)"
+      ],
+      "locator": "Figure 1: Life cycle and relative flows diagram of the crystal glass production | Anchor: box at end of manufacturing labeled \"1 kg of Crystal glass\" | Snippet: \"1 kg of Crystal glass\"",
+      "source_type": "figure"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper77/paper.md",
+    "generated_at": "2026-03-07T01:12:04.538992",
+    "cache_path": "outputs/paper77/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

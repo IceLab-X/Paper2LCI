@@ -1,0 +1,377 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 4,
+    "consistency": 5,
+    "accuracy": 4,
+    "traceability": 4
+  },
+  "total": 88.0,
+  "critique_list": [
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coal'",
+      "issue": "The generic fuel flow 'Coal' appearing as an input/stream in the systems (e.g. coal to gasification/combustion units) is not explicitly represented as a flow in any extracted table, only its upstream mining/transport and feedstock mass are listed.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: streams into gasification/combustion units | Snippet: arrows labelled 'Biomass/Coal' and 'Coal'",
+      "suggested_fix": "Add at least one explicit flow row for coal input to the power plant (e.g. 'Coal feed to gasification/combustion') with appropriate stage (A3) and quantity derived from Table 2 feedstock input and LHV, or document why it is intentionally omitted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass'",
+      "issue": "The generic biomass fuel stream into the fuel reactor/gasification/combustion units is not explicitly listed as a flow; only derived items such as 'Feedstock Input' and upstream wood harvesting/processing are present.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: inputs to fuel reactor/combustion unit | Snippet: arrows labelled 'Biomass' and 'Biomass/Coal'",
+      "suggested_fix": "Include an explicit biomass feed flow (e.g. 'Biomass to fuel reactor') in A3 with quantity per MWh based on Table 2 feedstock input and biomass LHV, or clarify in notes that feedstock input rows already represent this flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood'",
+      "issue": "'Wood' as the harvested raw material is discussed in the LCI text but not clearly represented as a distinct flow separate from pellets and harvesting/transport energy; only aggregated 'Wood Harvesting and Transport' energy/CO2 are listed.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory | Snippet: 'Woody biomass is initially harvested and often chipped' and 'wood harvesting and transport'",
+      "suggested_fix": "Add a qualitative or quantitative flow for 'Wood (harvested biomass)' in A1–A3, or explicitly link existing 'Wood Harvesting and Transport' rows to this component in the evidence field."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood pellets'",
+      "issue": "The specific material 'Wood pellets' is used throughout the supply chain description and Table 3 but does not appear as a distinct material flow; only energy/cost/emission factors for pellet handling and transport are listed.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory | Snippet: 'pellets are transported via rail for 149 km' and Table 3 rows 'Wood pellets transport to port (by rail)' etc.",
+      "suggested_fix": "Introduce at least one explicit 'Wood pellets' material flow (e.g. mass per MWh) in A1–A3 or A2, referencing Table 2 feedstock input and Table 3 transport factors, or clarify that pellet mass is implicitly covered by feedstock input rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Iron ore'",
+      "issue": "Iron ore as a raw material is mentioned and its mining/transport factors are given, but there is no explicit material flow row for 'Iron ore' itself; only 'Energy for Iron-ore Mining/Transport' and CO2 emissions are included.",
+      "paper_locator": "Section 2.2 Life Cycle Inventory | Snippet: 'the supply chain process for iron ores is essentially iron mining and transport' and Table 3 rows 'Iron mining' and 'Iron Transport (200 - 300km)'",
+      "suggested_fix": "Add a material flow for 'Iron ore' (e.g. kg or t per MWh) in A1–A3, with quantity derived from plant design assumptions or clearly state in notes that only upstream burdens are modelled without explicit mass flow."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Syngas'",
+      "issue": "Syngas is a key intermediate product in the process diagrams but is not represented as a flow in the extracted tables; only feedstock input and power consumption are quantified.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: streams between gasification/fuel reactor and combined cycle | Snippet: arrows labelled 'Syngas'",
+      "suggested_fix": "Add at least a qualitative syngas flow (e.g. 'Syngas to combined cycle') in A3, or document that syngas is not inventoried because the functional unit is electricity only."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity'",
+      "issue": "Electricity as the functional output is central to the system but is not explicitly listed as a product flow in any stage table; only plant power consumption and net power are used in calculations.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combined cycle/steam turbine | Snippet: dashed arrows labelled 'Electricity'",
+      "suggested_fix": "Include an explicit product flow 'Electricity, net' in A3 (or as a separate product section) with quantity 1 MWh per functional unit, referencing Table 2 net power and the LCA functional unit definition."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Flue gas'",
+      "issue": "Flue gas is shown as an output in the system diagrams but is not represented as a flow; only its CO2 component is inventoried.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combined cycle/combustion unit | Snippet: arrows labelled 'Flue gas'",
+      "suggested_fix": "Add a qualitative flue gas flow (or at least note its omission) in A3, or justify in documentation that only CO2 emissions are tracked for this study."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Air'",
+      "issue": "Air input to reactors/combustion units is depicted but not inventoried as a flow in the tables.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: inputs to air reactor, ASU, combustion unit | Snippet: arrows labelled 'Air'",
+      "suggested_fix": "Either add an 'Air' input flow in A3 (qualitative or quantitative) or explicitly state that air is excluded from the LCI because only associated energy/emissions are considered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen'",
+      "issue": "Nitrogen (N2) from the ASU is shown as an output but only one generic 'N2' row is present without quantity; however, the frozen list expects the N2 stream itself to be covered, so the qualitative row partially covers it but lacks any quantification.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from ASU | Snippet: stream labelled 'N2'",
+      "suggested_fix": "Augment the existing 'N2' A3 row with a calculated or at least estimated quantity per MWh based on ASU design, or clearly mark it as qualitative-only while confirming that it corresponds to the ASU N2 stream."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Ash'",
+      "issue": "Ash appears in several combined labels (Ash/H2S, Ash/H2S/CO2, Ash/H2S/NOx) but there is no separate ash-only flow; the frozen list treats ash as a distinct flow.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from gasification/combustion units | Snippet: labels 'Ash/H2S/CO2' and 'Ash/H2S/NOx'",
+      "suggested_fix": "Add a dedicated 'Ash' waste flow in A3 (even if unquantified) referencing the same figure, or clarify that ash is included within the composite waste streams and cannot be separated."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen sulfide'",
+      "issue": "H2S is only present inside composite flows (Ash/H2S, Ash/H2S/CO2, Ash/H2S/NOx) and not as a distinct emission flow as implied by the frozen list.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from gasification/combustion units | Snippet: labels 'Ash/H2S/CO2' and 'Ash/H2S/NOx'",
+      "suggested_fix": "Either add a separate 'Hydrogen sulfide (H2S)' emission flow in A3 with a note that it is part of the composite waste stream, or explicitly state that H2S is aggregated and not separately quantified."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Nitrogen oxides'",
+      "issue": "NOx appears only in the composite 'Ash/H2S/NOx' flow; there is no explicit NOx emission flow as listed in the frozen reference.",
+      "paper_locator": "Figure 1: Simple flow diagram of the different power generation systems | Anchor: outputs from combustion units | Snippet: label 'Ash/H2S/NOx'",
+      "suggested_fix": "Introduce a 'Nitrogen oxides (NOx)' emission flow in A3 (even qualitative) referencing the same figure, or document that NOx is not separately inventoried beyond the composite waste stream."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Water'",
+      "issue": "Water (H2O) is mentioned as a combustion/gasification product but is not represented as a flow in any stage table.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'producing CO2 and H2O, whereas gasification is the partial combustion'",
+      "suggested_fix": "Add a qualitative 'Water (H2O) from combustion/gasification' emission flow in A3, or justify its exclusion from the LCI scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Carbon monoxide'",
+      "issue": "CO is described as a main component of syngas but is not inventoried as a separate flow.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'to produce CO and H2 (syngas)'",
+      "suggested_fix": "Add a qualitative 'Carbon monoxide (CO) in syngas' flow in A3, or clarify that syngas composition is outside the LCI scope."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Hydrogen'",
+      "issue": "Hydrogen (H2) is also a key syngas component but is not listed as a flow.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'to produce CO and H2 (syngas)'",
+      "suggested_fix": "Include a qualitative 'Hydrogen (H2) in syngas' flow in A3, or explain that only aggregated syngas is considered."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Methane'",
+      "issue": "Methane (CH4) is mentioned as a minor syngas component but is not represented in the extracted tables.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'with some CH4, CO2 and H2O'",
+      "suggested_fix": "Add a qualitative 'Methane (CH4) in syngas' flow in A3, or state that minor syngas components are not inventoried individually."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Oxygen'",
+      "issue": "Oxygen (O2) is discussed as a gasifying agent and in the ASU, but there is no explicit O2 flow in the tables.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'using air or enriched O2 air with steam as the gasifying agent'",
+      "suggested_fix": "Add an 'Oxygen (O2) from ASU' input flow in A3, or clarify that O2 is not tracked separately from air/energy use."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Steam'",
+      "issue": "Steam is mentioned as part of the gasifying medium but is not inventoried as a flow.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'air or enriched O2 air with steam as the gasifying agent'",
+      "suggested_fix": "Include a qualitative 'Steam for gasification' input flow in A3, or document that steam use is embedded in energy balances and not separately listed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Tar'",
+      "issue": "Tar formation and cracking are discussed as important aspects of gasification, but no tar flow (formation or removal) appears in the extracted tables.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'The high amount of tar formed in conventional gasification'",
+      "suggested_fix": "Add a qualitative 'Tar formation' or 'Tar to treatment' flow in A3, or explicitly state that tar is not included in the LCI because only energy/CO2/cost are assessed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Lattice oxygen in metal oxide oxygen carrier'",
+      "issue": "The oxygen carrier (MexOy) is central to BCLGCC but only an 'Iron-based oxygen carrier' row without quantity is present; the frozen list expects the lattice oxygen/OC concept to be covered, which is only partially satisfied.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'lattice oxygen in the form of a metal oxide (MexOy) as the oxidizing agent'",
+      "suggested_fix": "Clarify in the existing 'Iron-based oxygen carrier' row that it represents the lattice oxygen carrier, and if possible add a rough inventory (e.g. kg OC in circulation per MWh) or explicitly mark it as qualitative."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass pellets'",
+      "issue": "'Biomass pellets' as a specific term is used in the goal & scope but does not appear as a distinct flow; only generic 'wood pellets' handling/transport and feedstock input are listed.",
+      "paper_locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: 'The biomass pellets will be supplied from a pellet manufacturer in America'",
+      "suggested_fix": "Add a 'Biomass pellets' material flow (possibly as an alias of wood pellets) in A1–A3 with a clear link to Table 2 feedstock input and Table 3 pellet-related rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Bituminous coal'",
+      "issue": "Bituminous coal is specified as the coal type but the extracted tables only use generic 'Coal' in mining/transport and feedstock input; the specific bituminous coal flow is not named.",
+      "paper_locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: 'bituminous coal is domestically mined in the UK'",
+      "suggested_fix": "Rename or annotate at least one coal-related flow (e.g. 'Feedstock Input (CIGCC)') to 'Bituminous coal' in the flow name or alias field to reflect the specific fuel type."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass pellets transport by rail'",
+      "issue": "Although several A2 rows represent 'Transport to Port (by rail)' and 'Transport to port (by rail) (BDC ...)', none explicitly reference the Table 3 factor 'Transport to port (by rail) - 145 km' or use the alias 'Wood pellets transport to port (by rail)'; coverage is partial but not clearly tied to the LCI parameter.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Transport to port (by rail) - 145 km' and 'Wood pellets transport to port (by rail)' | Snippet: 'MJ/MWh(biomass)' and 'kgCO2/t km'",
+      "suggested_fix": "In at least one A2 'Transport to Port' row, explicitly cite Table 3 'Transport to port (by rail)' as quantification evidence and, if possible, add a separate flow named 'Biomass pellets transport by rail' using the Table 3 factors."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass pellets ocean transport by ship'",
+      "issue": "Ocean shipping energy/CO2 for pellets is represented (e.g. 'Shipping' rows), but none explicitly reference the Table 3 'Ocean Transport - 7500 km' factor or use the alias 'Wood pellets ocean transport'.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Ocean Transport - 7500 km' and 'Wood pellets ocean transport' | Snippet: '0.03 MJ/t km' and '0.004 kgCO2/t km'",
+      "suggested_fix": "Add a dedicated flow 'Biomass pellets ocean transport by ship' in A2 with evidence pointing to Table 3 'Ocean Transport - 7500 km', or update an existing 'Shipping' row to clearly reference this LCI parameter."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass pellets transport by truck'",
+      "issue": "Truck transport to the power plant is represented (e.g. 'Transport to Powerplant (Truck)'), but no row explicitly links to the Table 3 'Transport to power plant (by truck) - 50 km' factor or uses the alias 'Wood pellets transport to power plant (by truck)'.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Transport to power plant (by truck) - 50 km' and 'Wood pellets transport to power plant (by truck)' | Snippet: '2.3 MJ/t km' and '0.12 kgCO2/t km'",
+      "suggested_fix": "Reference Table 3 'Transport to power plant (by truck)' in at least one A2 truck transport row and, if needed, add a separate flow named 'Biomass pellets transport by truck' to clearly cover this LCI item."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coal transport by rail'",
+      "issue": "Coal transport energy and CO2 are represented via 'Coal Transport' rows, but none explicitly cite the Table 3 'Coal Transport (100 km)' factor or use the alias 'Coal transport (by rail)'.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Coal Transport (100 km)' and 'Coal transport (by rail)' | Snippet: '0.281 MJ/t km' and '0.0830 kg/t km'",
+      "suggested_fix": "Update at least one 'Coal Transport' A2 row to reference Table 3 'Coal Transport (100 km)' as quantification evidence and note that it is by rail, aligning with the frozen alias."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Iron ore transport'",
+      "issue": "Iron ore transport energy is represented ('Energy for Iron-ore Transport'), but there is no explicit flow that directly cites the Table 3 'Iron Transport (200 - 300km)' factor as a transport activity, only as energy/emission factors.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Iron Transport (200 - 300km)' | Snippet: '20.9 MJ/t km' and '1.3 kgCO2/t ore'",
+      "suggested_fix": "Add a transport flow 'Iron ore transport' in A2 (or A1–A3) with evidence pointing to Table 3 'Iron Transport (200 - 300km)', or annotate existing iron-ore transport energy/CO2 rows to explicitly reference this LCI parameter."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coal mining and washing'",
+      "issue": "Coal mining and washing are covered via several energy/CO2 flows, but none explicitly reference the Table 3 'Coal mining and washing' LCI row; the frozen list expects that specific parameter to be traceably represented.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Coal mining and washing' | Snippet: '1.8 MJ/kg' and '49.74 kg/t'",
+      "suggested_fix": "In at least one A1 'Coal mining and washing' energy/CO2 row, add Table 3 'Coal mining and washing' as quantification evidence to clearly link to the LCI data."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood harvesting and transport'",
+      "issue": "Wood harvesting and transport energy is represented in several 'Wood Harvesting and Transport' rows, but none explicitly cite the Table 3 'Wood Harvesting & Transport' LCI row; coverage is implicit but not clearly tied to the frozen-list locator.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Wood Harvesting & Transport' and 'Wood production harvest and transport' | Snippet: '9.9 MJ/MWh(biomass)' and '1.6 kgCO2/t'",
+      "suggested_fix": "Add Table 3 'Wood Harvesting & Transport' as quantification evidence to the corresponding A1–A3 rows so the link to the LCI parameter is explicit."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood processing in pellet plant'",
+      "issue": "Drying and pelletization/wood processing energy and CO2 are represented, but no row explicitly references the Table 3 'Wood Processing'/'Wood processing in pellet plant' LCI row as evidence.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Wood Processing' and 'Wood processing in pellet plant' | Snippet: '573.3 MJ/MWh(biomass)' and '12.2 kgCO2/MWh(biomass)'",
+      "suggested_fix": "For at least one 'Drying and Pelletization' or 'Wood Processing' A1 row, add Table 3 'Wood Processing' as quantification evidence to clearly cover this LCI item."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Pellet handling and storage'",
+      "issue": "Pellet handling and storage energy is represented (e.g. 'Pellet Handling & Storage at Port'), but the link to Table 3 'Pellet Handling & Storage' is only mentioned in rationale for a subset of rows; the frozen list expects this specific LCI parameter to be clearly covered.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Pellet Handling & Storage' and 'Handling and storage' | Snippet: '3.8 MJ/MWh(biomass)' and '0.28 kgCO2/MWh(biomass)'",
+      "suggested_fix": "Ensure that at least one pellet handling/storage flow explicitly cites Table 3 'Pellet Handling & Storage' for both energy and CO2, and consider adding a separate CO2 emission row if needed."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Iron ore mining'",
+      "issue": "Iron mining energy and CO2 are represented, but the extracted rows do not explicitly reference the Table 3 'Iron mining' LCI row; the frozen list expects that specific parameter to be traceably covered.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Iron mining' (energy) and 'Iron mining' (CO2) | Snippet: '124.4 MJ/t' and '9.8 kgCO2/t ore'",
+      "suggested_fix": "Add Table 3 'Iron mining' as quantification evidence to the 'Energy for Iron-ore Mining' and corresponding CO2 rows, or create explicit iron mining flows that reference this table."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 capture energy use'",
+      "issue": "CO2 capture energy is represented for some plants (e.g. 'CO2 capture (BDC CCS)', 'CO2 capture (PCC CCS)'), but there is no explicit link to the Table 3 'CO2 Capture' row where the unit is 'Calculated'.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2 Capture' | Snippet: 'Unit: Calculated' under Energy Consumption",
+      "suggested_fix": "In the CO2 capture energy rows, add Table 3 'CO2 Capture' as supporting evidence and briefly describe the calculation method or reference the equations used in Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 compression for storage'",
+      "issue": "CO2 compression energy and fugitive emissions are represented, but the extracted tables do not clearly distinguish or reference both Table 3 rows 'CO2 storage (Injection compression)' and 'CO2 compression (fugitive CO2 emission compressor)' as required by the frozen list.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2 storage (Injection compression)' and 'CO2 compression (fugitive CO2 emission compressor)' | Snippet: '7 kWh/t CO2' and '23.2 tCO2/MW/yr'",
+      "suggested_fix": "Ensure that one energy flow explicitly covers 'CO2 compression for storage' with evidence from 'CO2 storage (Injection compression)', and that fugitive emission flows reference 'CO2 compression (fugitive CO2 emission compressor)'."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 pipeline transport'",
+      "issue": "CO2 transport energy and fugitive emissions are represented (C2 flows), but there is no explicit energy flow that cites the Table 3 'CO2transport' 2.4 kWh/t CO2 factor; only the fugitive emission factor is used in calculations.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2transport' and 'CO2 transport (fugitive CO2 emissions pipeline)' | Snippet: '2.4 kWh/t CO2' and '2.32 tCO2/km/yr'",
+      "suggested_fix": "Add an explicit 'Electricity for CO2 transport' flow in C2 using the 2.4 kWh/t CO2 factor from Table 3, or annotate existing CO2 transport energy rows to reference this parameter."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Fugitive CO2 emissions from storage'",
+      "issue": "Fugitive CO2 from storage is represented for PCC CCS via a Figure 12-based estimate, but there is no flow that directly references the Table 3 'Fugitive CO2 emission from CO2 storage' factor 7.01 kgCO2/tCO2.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Fugitive CO2 emission from CO2 storage' | Snippet: '7.01 kgCO2/tCO2'",
+      "suggested_fix": "Add a C4 flow 'Fugitive CO2 emission from storage' with quantity derived from the 7.01 kgCO2/tCO2 factor and plant-specific stored CO2, citing Table 3 as evidence."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for CO2 storage'",
+      "issue": "Energy for CO2 storage is represented for several plants (e.g. 'CO2 storage (energy for) ...'), but none explicitly reference the Table 3 'CO2 storage (Injection compression)' 7 kWh/t CO2 factor as the basis.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2 storage (Injection compression)' | Snippet: '7 kWh/t CO2'",
+      "suggested_fix": "In each 'CO2 storage (energy for)' C4 row, add Table 3 'CO2 storage (Injection compression)' as quantification evidence and, if necessary, show the conversion from kWh/t CO2 to MJ/MWh."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Electricity for CO2 transport'",
+      "issue": "No explicit energy flow uses the Table 3 'CO2transport' 2.4 kWh/t CO2 factor; only fugitive emissions from the pipeline are calculated.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2transport' | Snippet: '2.4 kWh/t CO2'",
+      "suggested_fix": "Create a 'Electricity for CO2 transport' C2 flow with quantity based on 2.4 kWh/t CO2 and stored CO2 mass, or document why this energy use is omitted."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Biomass lower heating value'",
+      "issue": "Biomass LHV is used implicitly in several calculations (e.g. converting MJ/MWh(biomass)), but there is no explicit parameter row for 'Biomass lower heating value'.",
+      "paper_locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: 'with the lower heating value (LHV) equal to 18.7 MJ.kg−1'",
+      "suggested_fix": "Add a parameter/flow row (possibly in a metadata or A1–A3 section) for 'Biomass lower heating value' with value 18.7 MJ/kg, referencing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Coal lower heating value'",
+      "issue": "Coal LHV is similarly used but not explicitly listed as a flow/parameter in the extracted tables.",
+      "paper_locator": "Section 2.1 Goal & Scope, Calculation Method | Snippet: 'with the lower heating value (LHV) equal to 24.61 MJ.kg−1'",
+      "suggested_fix": "Add a 'Coal lower heating value' parameter row with 24.61 MJ/kg, referencing Section 2.1."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood harvesting and transport cost'",
+      "issue": "Costs for wood harvesting and transport are important LCI items but are not explicitly represented as separate cost flows; only aggregated cost distributions from Figures 9–11 are used.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Wood production harvest and transport' | Col: Cost | Snippet: '10.97 £/MWh(biomass)'",
+      "suggested_fix": "Add cost flows for 'Wood harvesting and transport cost' in A1–A3 using the 10.97 £/MWh(biomass) factor from Table 3, or explicitly reference this table in existing cost rows."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Wood processing cost'",
+      "issue": "Wood processing cost from Table 3 is not explicitly linked to any cost flow; only overall cost distributions are shown.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Wood processing in pellet plant' | Col: Cost | Snippet: '8.47 £/MWh(biomass)'",
+      "suggested_fix": "Introduce a cost flow 'Wood processing in pellet plant cost' with value 8.47 £/MWh(biomass), citing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Loading port handling and storage of biomass'",
+      "issue": "Loading port handling and storage cost is not clearly represented as a separate cost flow; only generic 'Handling and storage at port' energy flows are present.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Loading port handling and storage' | Col: Cost | Snippet: '4.5 £/t'",
+      "suggested_fix": "Add a cost flow 'Loading port handling and storage of biomass' in A2 with cost 4.5 £/t, referencing Table 3."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='Receiving port handling and storage of biomass'",
+      "issue": "Receiving port handling and storage cost is not explicitly represented; the extracted tables do not show a corresponding cost flow.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'Receiving port handling and storage' | Col: Cost | Snippet: '4.5 £/t CO2' (used as handling/storage cost)",
+      "suggested_fix": "Add a cost flow 'Receiving port handling and storage of biomass' in A2 with cost 4.5 £/t, citing Table 3 and clarifying the unit interpretation."
+    },
+    {
+      "dimension": "coverage",
+      "table_row_identifier": "MISSING | Flow Name='CO2 transport and storage cost'",
+      "issue": "CO2 transport & storage cost from Table 3 is not explicitly linked to any cost flow; only total cost distributions are shown in Figures 9–11.",
+      "paper_locator": "Table 3. Life cycle inventory data for the life cycle analysis | Row: 'CO2 transport & storage' | Col: Cost | Snippet: '25.275 £/tCO2'",
+      "suggested_fix": "Add a cost flow 'CO2 transport and storage cost' in C2/C4 with value 25.275 £/tCO2, referencing Table 3, or annotate existing CCS cost segments to show they are derived from this factor."
+    },
+    {
+      "dimension": "accuracy",
+      "table_row_identifier": "Product Stage | Flow Name='Iron-based oxygen carrier'",
+      "issue": "The quantity and unit fields are left blank even though the paper discusses iron-based oxygen carriers and their role; while no explicit mass per MWh is given, the row could at least be marked as qualitative or parameter-type to avoid implying missing numeric data.",
+      "paper_locator": "Section 1 Introduction | Snippet: 'this article will focus on iron-based oxygen carriers.'",
+      "suggested_fix": "Set the unit to 'qualitative' or similar and note in the rationale that no quantitative inventory is provided in the paper, to avoid the impression of an incomplete numeric extraction."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Receiving at Port and Handling'",
+      "issue": "The row has no quantity/unit and the quantification evidence is 'not reported'; while the process appears in Figure 3/4, the lack of a precise locator (e.g. which diagram, any numeric label) makes it hard to verify.",
+      "paper_locator": "Figure 3: Life cycle energy input distribution for a BCLGCC power plant w/o (A) and with (B) CCS | Anchor: process box 'Receiving at Port and Handling'",
+      "suggested_fix": "Update the evidence to explicitly reference Figure 3A/B and state that no numeric value is provided in the figure, marking the flow as qualitative-only."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "End-of-Life Stage | Flow Name='CO2 transport (BDC CCS)'",
+      "issue": "The quantity is a read-off estimate from Figure 12, but the evidence does not specify which bar segment (position/colour) is used; this makes independent verification more difficult.",
+      "paper_locator": "Figure 12: Comparing life cycle energy-CO2 emission-cost input of eight power plants | Anchor: top chart 'Life cycle energy input (MJ/MWh)' | Snippet: bar 'BDC (CCS)', legend 'CO2 transport'",
+      "suggested_fix": "Augment the evidence with the colour/legend code and approximate segment height relative to axis ticks, and explicitly label the value as '~20 MJ/MWh estimated from segment height'."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Unassigned Flow | Flow Name='CO2, from CO2 compression and transport (PCC CCS)'",
+      "issue": "The combined flow is taken from Figure 12 but the evidence does not clarify how much of the segment corresponds to compression vs transport, nor does it reference any supporting text; this limits reproducibility.",
+      "paper_locator": "Figure 12: Comparing life cycle energy-CO2 emission-cost input of eight power plants | Anchor: middle chart 'Life cycle CO2 emission (kg/MWh)' | Snippet: bar 'PCC (CCS)', legend 'CO2 compression and transport'",
+      "suggested_fix": "Clarify in the evidence that the entire legend segment is treated as a single combined flow and provide more precise visual cues (segment order, colour, approximate height) to support the ~10 kg/MWh estimate."
+    }
+  ],
+  "notes": "Overall, the extracted tables are rich and well-aligned with the paper’s figures and tables. Most numeric values match the diagrams or are clearly marked as estimates from Figure 12. Coverage gaps mainly concern generic or qualitative flows (syngas, air, water, gas species) and several LCI parameters from Table 3 that are used implicitly but not explicitly referenced in the evidence fields. Module assignments follow the Universal LCA Taxonomy and the paper’s cradle-to-grave boundary consistently, including appropriate use of aggregated modules (A1–A3, C2, C4) and an 'Unassigned' section for inseparable combined flows.",
+  "metadata": {
+    "paper_name": "paper67",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper67/refined_tables.md",
+    "paper_md_path": "outputs/paper67/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 222145,
+    "response_length": 33163,
+    "images_count": 14,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper67/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 47
+  }
+}

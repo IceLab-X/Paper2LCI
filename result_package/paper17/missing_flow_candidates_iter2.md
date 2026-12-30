@@ -1,0 +1,26 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --- | --- | --- | --- | --- | --- |
+| Membrane | Figure 2: PEMFC vehicle components and hierarchy., component box: "Membrane". This is a sub-component of the MEA. The Preliminary Tables list "Catalyzed membrane" but not the base membrane as a separate component. | A1-A3 | | | not reported |
+| Coolant gaskets | Figure 2: PEMFC vehicle components and hierarchy., component box: "Coolant gaskets". This is a component of the PEMFC cell. The Preliminary Tables list a more generic "Gasket". | A1-A3 | | | not reported |
+| Reduction agent (for carbon pretreatment) | Figure 3: Pt on carbon support production process (Battelle, 2013)., input arrow to "Base preparation" process box with label: "Reduction agent 4g". | A3 | 7680 | g | Figure 3: Pt on carbon support production process (Battelle, 2013)., input arrow to "Base preparation" process box with label: "Reduction agent 4g". This value is per g of Pt/C. Total Pt/C mass is 1920 g, derived from total Pt mass (768 g, from Table 2) and Pt weight fraction (40%, from Section 2.3.1.4, paragraph 4). Calculation: 4 * (768 / 0.4) = 7680. |
+| FC management system | Section 3.2, paragraph 2: "...contribution, which comes instead from the BOP, powertrain and the FC management system." Also depicted as "FCMS" in Figure 5. | A1-A3 | | | not reported |
+| Polyacrylonitrile (PAN) | Section 2.3.1.3, paragraph 2: "A carbon fibre production process was not available in the GaBi datasets (GaBi, 2015), so a process based on polyacrylonitrile (PAN) as a precursor was modelled in this study." | A1 | | | not reported |
+| Sodium bicarbonate solution | Section 2.3.1.4, paragraph 4: "At this point, the pH of the reaction mixture, still at ~70-100°C and stirring, is adjusted using a sodium bicarbonate solution..." | A1 | | | not reported |
+| Hydrogen (for catalyst treatment) | Section 2.3.1.4, paragraph 5: "Finally, the catalyst is treated in a tube furnace at 150-200C under 10% hydrogen in nitrogen." | A3 | | | not reported |
+| Nitrogen (for catalyst treatment) | Section 2.3.1.4, paragraph 5: "Finally, the catalyst is treated in a tube furnace at 150-200C under 10% hydrogen in nitrogen." | A3 | | | not reported |
+| DI water (for catalyst ink) | Section 2.3.1.4, paragraph 6: "...wet catalyst solution composed of...6.5 wt% DI water..." | A3 | | | not reported |
+| Nafion DE-521 solution | Section 2.3.1.4, paragraph 6: "...wet catalyst solution composed of...72 wt% Nafion DE-521 solution..." | A1 | | | not reported |
+| Methyl ethyl ketone peroxide | Section 2.3.1.6, paragraph 4: "Flexible graphite foil is assumed to be composed of...1 wt% methyl ethyl ketone peroxide (Carlson et al., 2005)." | A1 | | | not reported |
+| Tie rods | Section 2.3.1.7, paragraph 2: "End plates are the components that, together with tie rods, clamp the fuel cells together in the form of a stack (Millichamp et al., 2015)." | A1-A3 | | | not reported |
+| Air filtration | Section 2.3.1.8, paragraph 1: "The air management system includes air filtration and a compressor expander module (CEM) for air supply." | A1-A3 | | | not reported |
+| Compressor expander module (CEM) | Section 2.3.1.8, paragraph 1: "The air management system includes air filtration and a compressor expander module (CEM) for air supply." | A1-A3 | | | not reported |
+| Enthalpy wheel humidifier | Section 2.3.1.8, paragraph 1: "The water management system includes an enthalpy wheel humidifier for cathode air and a membrane humidifier for anode hydrogen." | A1-A3 | | | not reported |
+| Membrane humidifier | Section 2.3.1.8, paragraph 1: "The water management system includes an enthalpy wheel humidifier for cathode air and a membrane humidifier for anode hydrogen." | A1-A3 | | | not reported |
+| High-temperature radiators | Section 2.3.1.8, paragraph 1: "The thermal management system includes high-temperature radiators and a high-temperature coolant pump." | A1-A3 | | | not reported |
+| High-temperature coolant pump | Section 2.3.1.8, paragraph 1: "The thermal management system includes high-temperature radiators and a high-temperature coolant pump." | A1-A3 | | | not reported |
+| Hydrogen recirculation blower | Section 2.3.1.8, paragraph 1: "The fuel management system includes a hydrogen recirculation blower and ejectors." | A1-A3 | | | not reported |
+| Ejectors | Section 2.3.1.8, paragraph 1: "The fuel management system includes a hydrogen recirculation blower and ejectors." | A1-A3 | | | not reported |
+| High density polyethylene (HDPE) liner | Section 2.3.1.9, paragraph 5: "The second model assumed a carbon fiber-resin (CF) composite-wrapped single tank system, with a high density polyethylene (HDPE) liner (i.e., Type IV tanks)..." | A1-A3 | | | not reported |
+| Aluminium liner | Section 2.3.1.9, paragraph 5: "Then an additional analysis of an aluminium lined (i.e., Type III) tanks was also conducted..." | A1-A3 | | | not reported |

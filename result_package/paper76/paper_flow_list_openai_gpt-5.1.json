@@ -1,0 +1,368 @@
+{
+  "total_flows": 42,
+  "flows": [
+    {
+      "flow_name": "Wood powder",
+      "aliases": [
+        "Wood flour",
+        "Wood powder (8% W.B.)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Wood powder production\" / \"Fine grinding\" | Col: \"Numerical value Unit Note\" | Snippet: \"Fine grinding 2.94E+00 kg By-product wood is turned into wood powder\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, wood powder",
+      "aliases": [
+        "Transportation (wood powder)",
+        "Transportation (wood powder), Outward route",
+        "Transportation (wood powder）"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Transportation (wood powder) Input\" / \"Outward route\" | Col: \"Numerical value Unit\" | Snippet: \"Outward route 2.94E-01 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation distance, wood powder, return route",
+      "aliases": [
+        "Transportation (wood powder) Return route"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Transportation (wood powder)\" / \"Return route\" | Col: \"Numerical value Unit\" | Snippet: \"Return route 9.87E-02 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene glycol",
+      "aliases": [
+        "PEG",
+        "PEG (dry)",
+        "PEG production"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"PEG production\" | Col: \"Numerical value Unit\" | Snippet: \"PEG production Input 1.95E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, polyethylene glycol",
+      "aliases": [
+        "Transportation (PEG)",
+        "Transportation (PEG), Outward only"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Transportation (PEG)\" / \"Outward only\" | Col: \"Numerical value Unit\" | Snippet: \"Outward only 2.57E-01 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sulfuric acid",
+      "aliases": [
+        "H2SO4",
+        "H2SO4 production",
+        "H2SO4 (62% W.B)",
+        "HSO4 (62% W.B)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"H2SO4 production\" | Col: \"Numerical value Unit\" | Snippet: \"H2SO4 production Input 8.53E-02 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, sulfuric acid",
+      "aliases": [
+        "Transportation (H2SO4)",
+        "Transportation (H2SO4), Outward only"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Transportation (H2SO4)\" / \"Outward only\" | Col: \"Numerical value Unit\" | Snippet: \"Outward only 6.80E-02 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sodium hydroxide",
+      "aliases": [
+        "NaOH",
+        "NaOH Production",
+        "NaOH (48.5% W.B)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"NaOH Production\" | Col: \"Numerical value Unit\" | Snippet: \"NaOH Production Input 1.66E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, sodium hydroxide",
+      "aliases": [
+        "Transportation (NaOH)",
+        "Transportation (NaOH), Outward only"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Transportation (NaOH)\" / \"Outward only\" | Col: \"Numerical value Unit\" | Snippet: \"Outward only 1.71E-01 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled chemical agents",
+      "aliases": [
+        "Recycled chemical agents (PEG 73.4%, Other residues 26.6%)",
+        "PEG-containing recycled chemicals"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reaction\" / \"Recycled chemical agents\" | Col: \"Numerical value Unit Note\" | Snippet: \"Recycled chemical agents 4.79E+00 kg PEG 73.4%, Other residues 26.6%\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity",
+      "aliases": [
+        "Electricity consumption",
+        "Electricity (Reaction)",
+        "Electricity (Solid-liquid separation)",
+        "Electricity (pH adjustment)",
+        "Electricity (Washing and filtration)",
+        "Electricity (Drying)",
+        "Electricity (Reprocessing)",
+        "Electricity, plant"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Multiple rows with label \"Electricity\" (Reaction, Solid-liquid separation, pH adjustment, Washing and filtration, Drying, Reprocessing) | Col: \"Numerical value Unit\" | Snippet: \"Reaction Input Electricity 3.93E-01 kWh\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural gas",
+      "aliases": [
+        "Natural gas (Reaction)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reaction\" / \"Natural gas\" | Col: \"Numerical value Unit\" | Snippet: \"Input Natural gas 1.33E-01 m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Industrial water",
+      "aliases": [
+        "Industrial water (Reaction)",
+        "Industrial water (pH adjustment)",
+        "Industrial water (Washing and filtration)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reaction\" / \"Industrial water\" | Col: \"Numerical value Unit\" | Snippet: \"Input Industrial water 5.06E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mixed solution A",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reaction\" / \"Output Mixed solution A\" | Col: \"Numerical value Unit\" | Snippet: \"Output Mixed solution A 2.91E+01\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Drainage",
+      "aliases": [
+        "Drainage (Reaction)",
+        "Drainage (Washing and filtration)",
+        "Drainage (Reprocessing)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reaction\" / \"Output Drainage\" | Col: \"Numerical value Unit\" | Snippet: \"Output Drainage 3.33E-04 kg m\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mixed solution B",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Solid-liquid separation\" / \"Output Mixed solution B\" | Col: \"Numerical value Unit\" | Snippet: \"Output Pulp Mixed solution B 2.59E+01 3.17E+00 kg kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pulp",
+      "aliases": [
+        "By-product pulp"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Solid-liquid separation\" / \"Output Pulp\" | Col: \"Numerical value Unit Note\" | Snippet: \"Output Pulp ... 3.17E+00 kg Pulp 48.4%,Water 35.7%, PEG13.8%,etc\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Mixed solution C",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"pH adjustment\" / \"Output Mixed solution C\" | Col: \"Numerical value Unit\" | Snippet: \"Output 2.69E+01 kg\" (following \"Input Mixed solution C 2.69E+01 kg\")",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PEG-modified lignin, wet",
+      "aliases": [
+        "PEG-modified lignin (61.5% W.B)",
+        "PEG-modified lignin (61.5% W.B) 2.47E+00 kg"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Washing and filtration\" / \"Output PEG-modified lignin (61.5% W.B)\" | Col: \"Numerical value Unit\" | Snippet: \"Output PEG-modified lignin (61.5% W.B) 2.47E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Supernatant",
+      "aliases": [
+        "Supernatant (to the reclamation process)"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Washing and filtration\" / \"Output Supernatant\" | Col: \"Numerical value Unit Note\" | Snippet: \"Output ... Supernatant 2.39E+01 kg To the reclamation process\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "PEG-modified lignin, dried product",
+      "aliases": [
+        "PEG-modified lignin (5% W.B)",
+        "PEG-modified lignin (5% W.B) 1.00E+00 kg"
+      ],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Drying\" / \"PEG-modified lignin (5% W.B)\" | Col: \"Numerical value Unit\" | Snippet: \"Electricity PEG-modified lignin (5% W.B) 1.23E-01 1.00E+00 kWh kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "By-product salt",
+      "aliases": [],
+      "locator": "Table 2 Life cycle inventory data per kg of PEG-modified lignin produced at the commercial-scale plant | Row: \"Reprocessing\" / \"Output By-product salt\" | Col: \"Numerical value Unit\" | Snippet: \"Output By-product salt 1.75E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, modified lignin",
+      "aliases": [
+        "Transportation (PEG-modified lignin)",
+        "Transportation (Modified lignin)"
+      ],
+      "locator": "Table 3 Inventory data for master batch manufacturing process | Row: \"Transportation (PEG-modified lignin), outward route\" (20% case) | Col: \"Numerical value Unit\" | Snippet: \"Transportation (PEG-modified lignin),outward route2.63E-01 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Nylon 6",
+      "aliases": [
+        "Nylon (PA6)",
+        "PA6",
+        "Nylon production"
+      ],
+      "locator": "Table 3 Inventory data for master batch manufacturing process | Row: \"Nylon (PA6)\" (20% case) | Col: \"Numerical value Unit\" | Snippet: \"Input Nylon (PA6) 8.00E-01 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transportation, nylon 6",
+      "aliases": [
+        "Transportation (PA6)",
+        "Transportation (PA6), Outward route"
+      ],
+      "locator": "Table 3 Inventory data for master batch manufacturing process | Row: \"Transportation (PA6),Outward route\" (20% case) | Col: \"Numerical value Unit\" | Snippet: \"Transportation (PA6),Outward route 1.05E+00 tkm\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Masterbatch",
+      "aliases": [
+        "Master batch",
+        "Masterbatch containing PEG-modified lignin and nylon (PA6)"
+      ],
+      "locator": "Table 3 Inventory data for master batch manufacturing process | Row: \"Output Masterbatch\" (20% case) | Col: \"Numerical value Unit\" | Snippet: \"Output Masterbatch 1.00E+00 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wood powder production",
+      "aliases": [
+        "Wood powder production process"
+      ],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: left-side box \"Wood powder production\" | Snippet: \"Wood powder production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "PEG production",
+      "aliases": [],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: left-side box \"PEG Production\" | Snippet: \"PEG Production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "H2SO4 production",
+      "aliases": [],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: left-side box \"H2SO4 Production\" | Snippet: \"H2SO4 Production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "NaOH production",
+      "aliases": [],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: left-side box \"NaOH Production\" | Snippet: \"NaOH Production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Nylon production",
+      "aliases": [],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: bottom-left box \"Nylon Production\" | Snippet: \"Nylon Production\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Drainage, disposal",
+      "aliases": [
+        "Drainage and disposal"
+      ],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: bottom of product manufacturing block \"Drainage\" and \"Disposal\" | Snippet: \"Drainage\" \"Disposal\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Extrusion forming",
+      "aliases": [
+        "Extrusion Forming",
+        "Twin-screw blended extrusion with underwater cutting"
+      ],
+      "locator": "Figure 1: Lifecycleflowdiagramof PEG-modifedligninandsystem boundary | Anchor: right-side box \"Extrusion Forming\" | Snippet: \"Extrusion Forming\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Transportation, masterbatch",
+      "aliases": [
+        "Transportation (PA6 only masterbatch)",
+        "Transportation (Modified lignin masterbatch)"
+      ],
+      "locator": "Figure 4: GHG emissions per kg masterbatch containing PEG-modified lignin | Anchor: legend entry \"Transportation (PA6)\" and \"Transportation (Modified lignin)\" | Snippet: \"Transportation (Modified lignin)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity, twin-screw extruder",
+      "aliases": [
+        "Electricity (Twin-screw extruder)",
+        "Electricity in the twin-screw extruder"
+      ],
+      "locator": "Table 3 Inventory data for master batch manufacturing process | Row: \"Electricity\" (20% case) | Col: \"Numerical value Unit Note\" | Snippet: \"Electricity 3.99E-01 kWh Twin-screw extruder\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Biogenic carbon stored in PEG-modified lignin",
+      "aliases": [
+        "Biogenic carbon per kg of PEG-modified lignin"
+      ],
+      "locator": "Heading: \"Biogenic carbon stored by PEG-modified lignin\" | Snippet: \"The resulting biogenic carbon per kg of PEG-modified lignin was 1.6 kg-CO2\" | Extra anchor: \"lignin carbon content is estimated to be approximately 60–65%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, PEG-modified lignin",
+      "aliases": [
+        "GHG emissions of PEG-modified lignin",
+        "kg-CO2e/kg PEG-modified lignin"
+      ],
+      "locator": "Abstract | Snippet: \"The GHG emissions of the PEG-modified lignin were 0.85 kg-CO2e/kg.\" | Extra anchor: \"from the raw material procurement stage to the production stage\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, masterbatch 20% PEG-modified lignin",
+      "aliases": [
+        "GHG emissions of masterbatches containing 20% PEG-modified lignin"
+      ],
+      "locator": "Conclusion | Snippet: \"The GHG emissions of masterbatches containing 20% ... PEG-modified lignin were 4.77 kg·CO2e/kg\" | Extra anchor: \"master batch in which PEG-modified lignin was substituted\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, masterbatch 50% PEG-modified lignin",
+      "aliases": [
+        "GHG emissions of masterbatches containing 50% PEG-modified lignin"
+      ],
+      "locator": "Conclusion | Snippet: \"and 50% PEG-modified lignin were 3.59 kg-CO2e/kg, respectively.\" | Extra anchor: \"These reduced GHG emissions by approximately 14% and 36%\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, nylon (PA6) masterbatch only",
+      "aliases": [
+        "Master batches for PA6 only GHG emissions"
+      ],
+      "locator": "Figure 4: GHG emissions per kg masterbatch containing PEG-modified lignin | Anchor: bar \"Master batches for PA6 only\" | Snippet: red label \"5.56\" with unit \"kg-CO2e/kg\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, PEG-modified lignin bench plant",
+      "aliases": [
+        "GHG emissions per kg of PEG-modified lignin produced by the bench plant"
+      ],
+      "locator": "Discussion section \"Comparison of GHG emissions with PEG-modified lignin produced in a bench-scale plant\" | Snippet: \"The GHG emissions per kg of the PEG-modified lignin produced by the bench plant were 5.64 kg-CO2e/kg\" | Extra anchor: \"bench-scale plant\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Greenhouse gas emissions, PEG-modified lignin commercial-scale plant",
+      "aliases": [
+        "GHG emissions per kg of PEG-modified lignin in the commercial plant"
+      ],
+      "locator": "Results section \"GHG emissions from the life cycle of PEG-modified lignin\" | Snippet: \"The resulting GHG emissions per kilogram of PEG-modified lignin in the commercial plant were 0.85 kg-CO2e/kg.\" | Extra anchor: \"allocated between PEG-modified lignin and pulp\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper76/paper.md",
+    "generated_at": "2026-03-07T01:10:06.018545",
+    "cache_path": "outputs/paper76/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

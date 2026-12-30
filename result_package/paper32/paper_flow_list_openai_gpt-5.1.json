@@ -1,0 +1,182 @@
+{
+  "total_flows": 18,
+  "flows": [
+    {
+      "flow_name": "PET waste",
+      "aliases": [
+        "PET waste",
+        "1 t waste PET",
+        "1 metric ton (t) of PET waste"
+      ],
+      "locator": "Heading: \"3.1. Goal and scope\" | Snippet: \"The functional unit is 1 metric ton (t) of PET waste\" | Extra anchor: \"The term“PET waste\" refers to the PET bottle only\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "PET granulate",
+      "aliases": [
+        "PET granulate",
+        "PET granules",
+        "thermoplastic resins",
+        "0.026 t PET granulate"
+      ],
+      "locator": "Figure 1: System boundary for base scenario (S1) | Anchor: right-side product output box | Snippet: \"0.026 t PET granulate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Diesel fuel",
+      "aliases": [
+        "diesel fuel for collection and transportation trucks and process equipment"
+      ],
+      "locator": "Heading: \"3.2.System boundaries\" | Snippet: \"diesel fuel for collection and transportation trucks and process equipment\" | Extra anchor: \"inputs to the system are: material flows\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity, medium voltage",
+      "aliases": [
+        "Electricity*,conveyor belt",
+        "Electricity*,1 press",
+        "Electricity*,baling",
+        "Electricity*,auxiliary conveyor belt",
+        "Electricity is medium voltage"
+      ],
+      "locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET). | Row: \"Electricity*,conveyor belt\" | Col: \"Input\" | Snippet: \"Electricity*,conveyor belt\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Heat",
+      "aliases": [
+        "heat for process operations",
+        "heat utilized for PET production from PET waste",
+        "heat used in the incineration facility"
+      ],
+      "locator": "Heading: \"3.2.System boundaries\" | Snippet: \"energy flows, such as electricity and heat for process operations\" | Extra anchor: \"heat utilized for PET production from PET waste came from burning wood chips\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Steel wire drawing for bales",
+      "aliases": [
+        "Steel wire drawing, for bales"
+      ],
+      "locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET). | Row: \"Steel wire drawing, for bales\" | Col: \"Input\" | Snippet: \"Steel wire drawing, for bales\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Liquefied petroleum gas",
+      "aliases": [
+        "Fork-lift fuel LPG",
+        "LPG stands for Liquefied Petroleum Gas"
+      ],
+      "locator": "Table 2 Energy consumption and material inputs for a recycling facility in Bauru (per t waste PET). | Row: \"Fork-lift fuel LPG\" | Col: \"Input\" | Snippet: \"Fork-lift fuel LPG\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Leachate",
+      "aliases": [
+        "Leachate",
+        "0.071 L leachate/kg PET landfilled",
+        "0.0232 L leachate/kg sludge landfilled"
+      ],
+      "locator": "Figure 1: System boundary for base scenario (S1) | Anchor: arrows from Landfill1 and Landfill2 | Snippet: \"Leachate\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Sludge",
+      "aliases": [
+        "Sludge",
+        "1.07E-4 kg sludge/kg PET landfilled",
+        "0.509 kg sludge/m3 WW",
+        "sludge, composted"
+      ],
+      "locator": "Figure 1: System boundary for base scenario (S1) | Anchor: arrow from WWTP1 to Composting | Snippet: \"Sludge\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Wastewater",
+      "aliases": [
+        "WW",
+        "6.37E-3 m3 WW/kg granulate PET",
+        "Waste water"
+      ],
+      "locator": "Figure 1: System boundary for base scenario (S1) | Anchor: arrow from Repurposing facility to WWTP2 via Sewer grid | Snippet: \"Waste water\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Electricity from incineration",
+      "aliases": [
+        "electricity generated during incineration of PET waste",
+        "overall electricity generation efficiency of 28.6%"
+      ],
+      "locator": "Heading: \"3.3. Scenarios description\" | Snippet: \"The energy generated during incineration of PET was estimated... electricity and heat generation efficiencies\" | Extra anchor: \"electricity generated during incineration of PET waste\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Landfill gas",
+      "aliases": [
+        "Landfill gas (LFG)"
+      ],
+      "locator": "Heading: \"3.2.System boundaries\" | Snippet: \"Landfill gas (LFG) is captured and flared\" | Extra anchor: \"no energy recovery was assumed\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Slags and residues from incineration",
+      "aliases": [
+        "Slags and residues produced during incineration"
+      ],
+      "locator": "Heading: \"3.3. Scenarios description\" | Snippet: \"The slags and residues produced during incineration were assumed to be landfilled\" | Extra anchor: \"with no leachate production\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "NaOH",
+      "aliases": [
+        "NaOH used in the PET cleaning process",
+        "washing chemicals (NaOH, H2SO4)"
+      ],
+      "locator": "Heading: \"5.2. Ozone depletion\" | Snippet: \"due to the production of NaOH,which is used in the PET cleaning process\" | Extra anchor: \"washing chemicals (NaOH, H2SO4)\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "H2SO4",
+      "aliases": [
+        "H2SO4",
+        "washing chemicals (NaOH, H2SO4)"
+      ],
+      "locator": "Heading: \"5.3.Terrestrial acidification and freshwater eutrophication\" | Snippet: \"which includes heat utilization and washing chemicals (NaOH, H2SO4)\" | Extra anchor: \"operation in the recycling industries\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Fossil-based PET",
+      "aliases": [
+        "fossil-based PET granulate",
+        "fossil-based PET production",
+        "virgin PET",
+        "fossil-based PET resins"
+      ],
+      "locator": "Heading: \"3.2.System boundaries\" | Snippet: \"replacement of fossil-based PET granulate (by the esterification of ethylene glycol and terephthalic acid process)\" | Extra anchor: \"avoided emissions from the fossil-based production of PET\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Wood chips",
+      "aliases": [
+        "burning wood chips"
+      ],
+      "locator": "Heading: \"3.5. Life cycle inventory\" | Snippet: \"heat utilized for PET production from PET waste came from burning wood chips\" | Extra anchor: \"All energy related data was an average energy data for Brazil\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "PET bales",
+      "aliases": [
+        "bales",
+        "recycled PET bales from sorting cooperatives to recycling facility"
+      ],
+      "locator": "Heading: \"3.2.System boundaries\" | Snippet: \"The bales are then bought by recycling companies\" | Extra anchor: \"recycled PET bales from sorting cooperatives to recycling facility\"",
+      "source_type": "text"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper32/paper.md",
+    "generated_at": "2026-03-01T15:10:38.034254",
+    "cache_path": "outputs/paper32/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

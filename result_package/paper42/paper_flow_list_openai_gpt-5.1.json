@@ -1,0 +1,245 @@
+{
+  "total_flows": 27,
+  "flows": [
+    {
+      "flow_name": "Electricity for fume cupboard ventilation",
+      "aliases": [
+        "Fume cupboard for ventilation[42]"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Fume cupboard for ventilation[42]\" | Col: \"Amount\" | Snippet: \"240W\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for curing oven",
+      "aliases": [
+        "Electrical oven for curingc"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Electrical oven for curingc\" | Col: \"Amount\" | Snippet: \"1.34 kW\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for drone propeller use",
+      "aliases": [
+        "Propeller consumption during drone flight (based on weight)"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Propeller consumption during drone flight (based on weight)\" | Col: \"Amount\" | Snippet: \"9.6kW\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity for assisted healing",
+      "aliases": [
+        "Assisted healingc"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Assisted healingc\" | Col: \"Amount\" | Snippet: \"4.17 kW\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Toluene",
+      "aliases": [
+        "Toluene,liquida,b",
+        "Toluene"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Toluene,liquida,b\" | Col: \"Amount\" | Snippet: \"29.2g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aromatic polyester polyols",
+      "aliases": [
+        "Aromatic Polyester polyolsaV (Polyester polyols)b",
+        "Aromatic polyester polyolsv"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Aromatic Polyester polyolsaV (Polyester polyols)b\" | Col: \"Amount\" | Snippet: \"9.33g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Methylenediphenyl diisocyanate",
+      "aliases": [
+        "Methylenediphenyl diisocyanate (MDI)/EU-27aV(1,6-Hexamethylene Diisocyanate Homopolymer (HDIH))b",
+        "Methylenediphenyl diisocyanate (MDI)/EU-27\""
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Methylenediphenyl diisocyanate (MDI)/EU-27aV(1,6-Hexamethylene Diisocyanate Homopolymer (HDIH))b\" | Col: \"Amount\" | Snippet: \"4.54g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polybutadiene",
+      "aliases": [
+        "PolybutadieneaV(Trade secret ingredients)b",
+        "Polybutadiene\""
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"PolybutadieneaV(Trade secret ingredients)b\" | Col: \"Amount\" | Snippet: \"3.63g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Butane-1,4-diol",
+      "aliases": [
+        "Butane-1,4-diola (2-Methoxy-1-Methylethyl Acetate (PGMEA))b",
+        "Butane-1,4-diol"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Butane-1,4-diola (2-Methoxy-1-Methylethyl Acetate (PGMEA))b\" | Col: \"Amount\" | Snippet: \"2.59g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Butyl acetate",
+      "aliases": [
+        "Butyl acetatea (N-Butyl Acetate)b",
+        "Butyl acetate"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Butyl acetatea (N-Butyl Acetate)b\" | Col: \"Amount\" | Snippet: \"1.94g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Xylene",
+      "aliases": [
+        "Xylenea (1,2,4-trimethylbenze)b",
+        "Xylene"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Xylenea (1,2,4-trimethylbenze)b\" | Col: \"Amount\" | Snippet: \"0.65g\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Glass fibre reinforced polyamide",
+      "aliases": [
+        "Glass fibre reinforced polyamidea (trade secret ingredients)b"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Glass fibre reinforced polyamidea (trade secret ingredients)b\" | Col: \"Amount\" | Snippet: \"1.7 kg\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport of propeller blades to coating facility by lorry",
+      "aliases": [
+        "Propeller blades to coating facility by lorryc"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Propeller blades to coating facility by lorryc\" | Col: \"Amount\" | Snippet: \"200 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Air transport of coating materials from JFK to Manchester",
+      "aliases": [
+        "Coating materials to coating facility byairplane (JFK to MAN)c"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Coating materials to coating facility byairplane (JFK to MAN)c\" | Col: \"Amount\" | Snippet: \"5360km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transport of coating materials and self-healing propeller blades by lorry",
+      "aliases": [
+        "Coating materials to/from airport by lorry Self-healing propeller blades to customer/retail by lorryc"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Coating materials to/from airport by lorry Self-healing propeller blades to customer/retail by lorryc\" | Col: \"Amount\" | Snippet: \"100 km\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Drone propeller blade",
+      "aliases": [
+        "propeller blades",
+        "propeller blade",
+        "drone propeller blade"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"assisted self-healing drone propeller blade was chosen\" | Extra anchor: \"each weighing approximately 85 g\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Self-healing polyurethane coating",
+      "aliases": [
+        "polyurethane based self-healing polymer coating",
+        "NANOMYTE@ MEND 2ooO coating",
+        "self-healing coating"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"polyurethane based self-healing polymer coating manufactured by NEI Corporation\" | Extra anchor: \"NANOMYTE@ MEND 2ooO\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for coating process ventilation",
+      "aliases": [
+        "air extraction system",
+        "fume cupboard extraction fan"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"small-sized fume cupboard extraction fan with a nominal power of 0.37 kW\" | Extra anchor: \"power consumption was therefore calculated to be 12 W for the 2 min\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for curing in laboratory oven",
+      "aliases": [
+        "laboratory oven",
+        "energy consumption of 1 kWh",
+        "67Wh per propeller blade during the curing process"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"medium-sized laboratory oven with a volume of 100 litres,with an energy consumption of 1 kWh\" | Extra anchor: \"67Wh per propeller blade during the curing process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for drone battery use",
+      "aliases": [
+        "battery energy 174.6 Wh",
+        "power of 174.6W"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"drone's battery specifications of power of 174.6W\" | Extra anchor: \"maximum flight time of 24 min\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Electricity for fan heater used in assisted healing",
+      "aliases": [
+        "commercial electric fan heater with a rated power of 1 kWh for 30 s"
+      ],
+      "locator": "Heading: \"Life cycle assessment example\" | Snippet: \"commercial electric fan heater with a rated power of 1 kWh for 3O s\" | Extra anchor: \"equating to a total of 4.17 kW electricity consumption for the healing process\"",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Waste treatment of propeller blades in England",
+      "aliases": [
+        "Waste treatment (England)"
+      ],
+      "locator": "Figure 4: ea | Anchor: \"Waste treatment (England)\" | Snippet: \"Waste treatment (England)\"",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Coating volume",
+      "aliases": [
+        "Coating volume (cm³)"
+      ],
+      "locator": "Table 3 Calculation results for coating weigh. | Row: \"Coating volume (cm³)\" | Col: \"Coating volume (cm³)\" | Snippet: \"12.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Coating weight per propeller",
+      "aliases": [
+        "Coating weight per propeller (g)"
+      ],
+      "locator": "Table 3 Calculation results for coating weigh. | Row: \"Coating weight per propeller (g)\" | Col: \"Coating weight per propeller (g)\" | Snippet: \"14\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Adjusted coating weight per propeller",
+      "aliases": [
+        "Adjusted coating weight (g)"
+      ],
+      "locator": "Table 3 Calculation results for coating weigh. | Row: \"Adjusted coating weight (g)\" | Col: \"Adjusted coating weight (g)\" | Snippet: \"17.5\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water consumption",
+      "aliases": [
+        "Water consumption (m³)",
+        "Water consumption (m)"
+      ],
+      "locator": "Table 2 Charactrisatioacttegfdegopldesiaatiogarif | Row: \"Water consumption (m)\" | Col: \"Impact category\" | Snippet: \"Water consumption\"",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Injection moulding of propeller blades",
+      "aliases": [
+        "Injection mouldinga",
+        "Injection moulding"
+      ],
+      "locator": "Table 1 Lifecycleeattabcsaedldst | Row: \"Injection mouldinga\" | Col: \"Category\" | Snippet: \"Electrical energy\"",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper42/paper.md",
+    "generated_at": "2026-03-01T13:24:33.583411",
+    "cache_path": "outputs/paper42/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

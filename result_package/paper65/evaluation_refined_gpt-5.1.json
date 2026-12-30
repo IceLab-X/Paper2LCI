@@ -1,0 +1,62 @@
+{
+  "scores": {
+    "groundedness": 5,
+    "coverage": 5,
+    "consistency": 5,
+    "accuracy": 5,
+    "traceability": 4
+  },
+  "total": 96.0,
+  "critique_list": [
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Natural gas'",
+      "issue": "The row 'Natural gas' has no quantity, unit, or specific evidence beyond Figure 1’s generic 'Energy Resources (electricity, natural gas etc.)' label. It is unclear whether any natural gas is actually used in the modeled inventory, making the flow difficult to verify.",
+      "paper_locator": "Figure 1: System boundary for formulation 1 | Left-hand box 'Energy Resources (electricity, natural gas etc.)'",
+      "suggested_fix": "Either (a) provide a clear statement in the evidence that no quantitative natural gas use is reported and set quantity to 'not reported', or (b) remove the 'Natural gas' flow if the paper does not quantify or explicitly model it, keeping only the generic 'Energy resources' conceptual input."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Additives (for TPS)'",
+      "issue": "The 'Additives (for TPS)' flow is based solely on the system boundary figure text 'Thermoplastic starch production from starch and additives (35%)'. No table or text provides quantities or specific additive types, so the flow is conceptually attested but not easily verifiable as an LCI item.",
+      "paper_locator": "Figure 1: System boundary for formulation 1 | Input box 'Thermoplastic starch production from starch and additives (35%)'",
+      "suggested_fix": "Keep the flow but explicitly mark quantity and unit as 'not reported' and state in the evidence that no quantitative data are provided in the paper beyond the qualitative mention in Figure 1."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Additives (for PLA)'",
+      "issue": "Similarly, 'Additives (for PLA)' is inferred from Figure 2 ('Polylactic acid (PLA), additives (70%)') without any quantitative data or further description in tables or text, limiting traceability.",
+      "paper_locator": "Figure 2: System boundary for formulation 2 | Input box 'Polylactic acid (PLA), additives (70%)'",
+      "suggested_fix": "Clarify in the evidence that this flow is conceptual only, with quantity/unit 'not reported', and reference Figure 2 explicitly so reviewers can locate the source."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Volatile organic compounds (VOCs) (from biocomposite manufacture)'",
+      "issue": "The VOC flow correctly cites Section 4.3, which states that VOC emissions were not tracked. However, the 'Quantification Evidence' field is left as 'not reported' without explicitly pointing to this text, making it less straightforward for a reviewer to confirm why the quantity is missing.",
+      "paper_locator": "Section 4.3 Uncertainty surrounding missing data and scale of manufacture | Snippet: 'processing emissions (i.e. volatile organic compounds or VOCs) from biocomposite manufacture had not been tracked; this data was not available for this LCA.'",
+      "suggested_fix": "Update the quantification evidence to explicitly quote Section 4.3 and state that VOC emissions exist conceptually but are unquantified, with quantity set to 'not reported' and unit 'kg'."
+    },
+    {
+      "dimension": "traceability",
+      "table_row_identifier": "Product Stage | Flow Name='Transport, truck, Maize starch' and 'Transport, truck, Glycerin'",
+      "issue": "Both transport rows lack quantities and units, and the evidence only mentions the distance from Table 4. Without specifying whether the intended unit is 'km' or 'kg*km' and without mass, it is difficult to reconstruct or verify the intended inventory entries.",
+      "paper_locator": "Table 4 Raw material and waste transportation distances | Rows 'Maize starch' and 'Glycerin' | Col 'Distance' | Snippets: 'Maize starch – km – 10'; 'Glycerin – km – 10'",
+      "suggested_fix": "Specify the intended unit (e.g., 'km' if only distance is modeled, or 'kg*km' if combined with mass) and clearly state that mass is not reported in the paper; include Table 3 TPS composition as contextual evidence if any assumptions are made."
+    }
+  ],
+  "notes": "Groundedness: All flows in the extracted tables are grounded in the paper (tables, figures, or text), so groundedness score is 5.\n\nConsistency: Module assignments are reasonable,so consistency is scored 5.\n\nAccuracy: Where quantities and units are provided, they match the paper tables and straightforward calculations (e.g., kg*km products). No clear numerical errors were found, so accuracy is 5.\n\nTraceability: Most rows cite specific tables/figures/sections with enough detail to locate the data. A few conceptual flows (additives, natural gas, VOCs, some transports) lack precise quantitative evidence or clear unit specification, so traceability is 4.",
+  "metadata": {
+    "paper_name": "paper65",
+    "tables_type": "refined",
+    "tables_path": "outputs/paper65/refined_tables.md",
+    "paper_md_path": "outputs/paper65/paper.md",
+    "model": "gpt-5.1",
+    "prompt_length": 107631,
+    "response_length": 17645,
+    "images_count": 4,
+    "use_frozen_flow_list": true,
+    "paper_flow_list_path": "outputs/paper65/paper_flow_list_openai_gpt-5.1.json",
+    "paper_flow_list_model": "gpt-5.1",
+    "paper_flow_list_count": 20
+  }
+}

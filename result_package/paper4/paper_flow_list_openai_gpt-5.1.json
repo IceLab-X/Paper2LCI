@@ -1,0 +1,670 @@
+{
+  "total_flows": 80,
+  "flows": [
+    {
+      "flow_name": "Stainless steel",
+      "aliases": [
+        "Stainless steel"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Main-frame' | Col: 'Material' | Snippet: 'Stainless steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Iron",
+      "aliases": [
+        "Iron"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Shade-frame' | Col: 'Material' | Snippet: 'Iron'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Parchment",
+      "aliases": [
+        "Parchment"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Shade' | Col: 'Material' | Snippet: 'Parchment'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyvinyl chloride",
+      "aliases": [
+        "PVC",
+        "Polyvinylchloride, suspension polymerized"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Cable (3.2 m) – Jacket' | Col: 'Material' | Snippet: 'PVC'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper",
+      "aliases": [
+        "Copper"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Cable (3.2 m) – Wire' | Col: 'Material' | Snippet: 'Copper'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Acrylonitrile butadiene styrene copolymer",
+      "aliases": [
+        "ABS",
+        "Acrylonitrile-butadiene-styrene copolymer"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Plug – Housing' | Col: 'Material' | Snippet: 'ABS'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Cast iron",
+      "aliases": [
+        "Cast iron"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Lamp frame – Iron' | Col: 'Material' | Snippet: 'Cast iron'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Pig iron",
+      "aliases": [
+        "Pig iron"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Base' | Col: 'Material' | Snippet: 'Pig iron'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Copper concentrate",
+      "aliases": [
+        "Copper concentrate"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'Switch – Metal components' | Col: 'Material' | Snippet: 'Copper concentrate'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium alloy AlMg3",
+      "aliases": [
+        "Aluminum alloy, AlMg3"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Aluminum external case' | Col: 'Material' | Snippet: 'Aluminum alloy, AlMg3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polyethylene terephthalate",
+      "aliases": [
+        "PET",
+        "Polyethylene terephthalate, granulate, bottle grade",
+        "Polyethylene terephthalate, granulate, amorphous"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Light diffuser' | Col: 'Material' | Snippet: 'PET'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed wiring board, surface mounted, Pb free",
+      "aliases": [
+        "Printed Circuit Board (PCB)",
+        "Printed wiring board, surface mounted, unspecified, Pb free"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Printed Circuit Board (PCB)' | Col: 'Ecoinvent material' | Snippet: 'Printed wiring board, surface mounted, unspecified, Pb free'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Transformer, low voltage use",
+      "aliases": [
+        "LED power supply",
+        "Transformer, low voltage use"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – LED power supply' | Col: 'Ecoinvent material' | Snippet: 'Transformer, low voltage use'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Capacitor, electrolyte type",
+      "aliases": [
+        "Capacitor, electrolyte type, <2 cm height"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' (first occurrence) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, electrolyte type, <2 cm height'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Capacitor, film type",
+      "aliases": [
+        "Capacitor, film type, for through-hole mounting"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' (film type) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, film type, for through-hole mounting'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Capacitor, tantalum type",
+      "aliases": [
+        "Capacitor, tantalum-, for through-hole mounting"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Capacitor' (tantalum) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, tantalum-, for through-hole mounting'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inductor, ring core choke type",
+      "aliases": [
+        "Inductor, ring core choke type"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Inductors' | Col: 'Ecoinvent material' | Snippet: 'Inductor, ring core choke type'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resistor, metal film type, through-hole mounting",
+      "aliases": [
+        "Resistor, metal film type, through-hole mounting"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – Resistor' | Col: 'Ecoinvent material' | Snippet: 'Resistor, metal film type, through-hole mounting'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light emitting diode",
+      "aliases": [
+        "LED",
+        "Light emitting diode"
+      ],
+      "locator": "Appendix | Table 'Luminaire L1 bill of materials' | Row: 'LED lamp – LED' | Col: 'Ecoinvent material' | Snippet: 'Light emitting diode'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Recycled polyethylene terephthalate",
+      "aliases": [
+        "PET - 100% Recycled"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Housing – LED module' | Col: 'Ecoinvent material' | Snippet: 'Polyethylene terephthalate, granulate, amorphous ... 100% Recycled'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polymethyl methacrylate",
+      "aliases": [
+        "PMMA",
+        "Polymethyl methacrylate, sheet"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Reflector' | Col: 'Material' | Snippet: 'PMMA'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Polycarbonate",
+      "aliases": [
+        "PC",
+        "Polycarbonate"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Housing' | Col: 'Material' | Snippet: 'PC'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Printed wiring board, through-hole mounted, Pb free",
+      "aliases": [
+        "Printed Circuit Board (PCB)",
+        "Printed wiring board, through-hole mounted, unspecified, Pb free"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Printed Circuit Board (PCB)' | Col: 'Ecoinvent material' | Snippet: 'Printed wiring board, through-hole mounted, unspecified, Pb free'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Capacitor, auxiliaries and energy use",
+      "aliases": [
+        "Capacitor, auxiliaries and energy use"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Capacitor' (auxiliaries) | Col: 'Ecoinvent material' | Snippet: 'Capacitor, auxiliaries and energy use'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Resistor, surface-mounted",
+      "aliases": [
+        "Resistor, surface-mounted"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Resistor' | Col: 'Ecoinvent material' | Snippet: 'Resistor, surface-mounted'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inductor, auxiliaries and energy use",
+      "aliases": [
+        "Inductor, auxiliaries and energy use"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Inductor' | Col: 'Ecoinvent material' | Snippet: 'Inductor, auxiliaries and energy use'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Diode, glass, through-hole mounting",
+      "aliases": [
+        "Diode, glass, for through-hole mounting"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Diode' | Col: 'Ecoinvent material' | Snippet: 'Diode, glass, for through-hole mounting'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Integrated circuit, logic type",
+      "aliases": [
+        "Integrated circuit, logic type"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Circuit – Integrated circuit' | Col: 'Ecoinvent material' | Snippet: 'Integrated circuit, logic type'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Electricity, use of luminaires",
+      "aliases": [
+        "electricity consumed by the luminaire",
+        "power consumption of luminaire"
+      ],
+      "locator": "Section 3.1 Base case | Snippet: 'electricity consumed by the luminaire during the use stage' and Table 1 row 'Power consumption of luminaire (W)'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Truck transport, >32 metric tons",
+      "aliases": [
+        "Transport, freight, lorry >32 metric tons, EURO5"
+      ],
+      "locator": "Appendix | Table 'Transport and end of life processes for luminaires L1 and L2' | Row: 'Truck – transport' | Col: 'Ecoinvent process' | Snippet: 'Transport, freight, lorry >32 metric tons, EURO5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Lorry transport, 3.5–7.5 metric tons",
+      "aliases": [
+        "Transport, freight, lorry 3.5–7.5 metric ton, EURO5"
+      ],
+      "locator": "Appendix | Table 'Transport and end of life processes for luminaires L1 and L2' | Row: 'Lorry – transport' | Col: 'Ecoinvent process' | Snippet: 'Transport, freight, lorry 3.5–7.5 metric ton, EURO5'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Household municipal solid waste",
+      "aliases": [
+        "household municipal waste process",
+        "Waste (Waste scenario) {NL}| treatment of waste"
+      ],
+      "locator": "Section 2.4.4 End of life | Snippet: 'household municipal waste process is followed' and Appendix table 'Transport and end of life processes' row 'Waste disposal scenario – Netherlands'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Recycling of luminaire materials",
+      "aliases": [
+        "recycling centre",
+        "recycling scenario"
+      ],
+      "locator": "Section 2.4.4 End of life | Snippet: 'luminaire is taken to a recycling centre where it is recycled. It is assumed that 80% of the luminaire is recycled'",
+      "source_type": "text"
+    },
+    {
+      "flow_name": "Laser machining, metal",
+      "aliases": [
+        "Laser machining, metal, with CO2-laser, 2000W power"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Main-frame – Laser machining' | Col: 'Ecoinvent process' | Snippet: 'Laser machining, metal, with CO2-laser, 2000W power'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Steel drilling, conventional",
+      "aliases": [
+        "Steel removed by drilling, conventional"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Main-frame – Drilling' | Col: 'Ecoinvent process' | Snippet: 'steel drilling, conventional'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Arc welding, steel",
+      "aliases": [
+        "Welding, arc, steel"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Shade-frame – Welding' | Col: 'Ecoinvent process' | Snippet: 'Welding, arc, steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Powder coating, steel",
+      "aliases": [
+        "Powder coat, steel"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Shade-frame – Coating' | Col: 'Ecoinvent process' | Snippet: 'powder coating, steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Extrusion, plastic pipes",
+      "aliases": [
+        "Extrusion, plastic pipes"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Cable – Jacket – Extrusion' | Col: 'Ecoinvent process' | Snippet: 'Extrusion, plastic pipes'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Zinc coating, pieces",
+      "aliases": [
+        "Zinc coat, pieces",
+        "Zinc plating"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Cable – Wire – Zinc plating' | Col: 'Ecoinvent process' | Snippet: 'Zinc coat, pieces'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Injection moulding of plastics",
+      "aliases": [
+        "Injection moulding"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Plug – Housing – Injection moulding' | Col: 'Ecoinvent process' | Snippet: 'Injection moulding'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Impact extrusion of steel, hot",
+      "aliases": [
+        "Impact extrusion of steel, hot, 1 strokes"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Plug – Metal component – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of steel, hot, 1 strokes'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Impact extrusion of steel, cold",
+      "aliases": [
+        "Impact extrusion of steel, cold, 2 strokes",
+        "Impact extrusion of steel, cold, 3 strokes"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'Lamp frame – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of steel, cold, 2 strokes'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Impact extrusion of aluminium",
+      "aliases": [
+        "Impact extrusion of aluminum, deformation stroke",
+        "Impact extrusion of aluminum, 3 strokes"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Aluminum external case – Impact extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of aluminum, deformation stroke'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Blow moulding of plastics",
+      "aliases": [
+        "Blow moulding"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Light diffuser – Blow moulding' | Col: 'Ecoinvent process' | Snippet: 'Blow moulding'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Wire drawing, steel",
+      "aliases": [
+        "Wire drawing, steel"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L1' | Row: 'LED lamp – Screws – Wire drawing' | Col: 'Ecoinvent process' | Snippet: 'Wire drawing, steel'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Aluminium milling, small parts",
+      "aliases": [
+        "Aluminum removed by milling, small parts",
+        "aluminum milling, small parts"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Heat sink – Milling' | Col: 'Ecoinvent process' | Snippet: 'Aluminum removed by milling, small parts'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Sheet rolling, aluminium",
+      "aliases": [
+        "Sheet rolling, aluminum"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Base – Sheet rolling' | Col: 'Ecoinvent process' | Snippet: 'Sheet rolling, aluminum'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Impact extrusion of aluminium, deformation stroke",
+      "aliases": [
+        "Impact extrusion of aluminum, deformation stroke"
+      ],
+      "locator": "Appendix | Table 'Manufacturing processes for luminaire L2' | Row: 'Pole – Extrusion' | Col: 'Ecoinvent process' | Snippet: 'Impact extrusion of aluminum, deformation stroke'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Inductor, ring core choke type",
+      "aliases": [
+        "Inductor, ring core choke type"
+      ],
+      "locator": "Appendix | Table 'Luminaire L2 bill of materials' | Row: 'Driver – Inductor' (ring core) | Col: 'Ecoinvent material' | Snippet: 'Inductor, ring core choke type'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Agricultural land occupation",
+      "aliases": [
+        "Agricultural land occupation (m2a)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Agricultural land occupation' | Col: 'Unit' | Snippet: 'm2a'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Urban land occupation",
+      "aliases": [
+        "Urban land occupation (m2a)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Urban land occupation' | Col: 'Unit' | Snippet: 'm2a'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Natural land transformation",
+      "aliases": [
+        "Natural land transformation (m2)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Natural land transformation' | Col: 'Unit' | Snippet: 'm2'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Water depletion",
+      "aliases": [
+        "Water depletion (m3)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Water depletion' | Col: 'Unit' | Snippet: 'm3'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Metal depletion",
+      "aliases": [
+        "Metal depletion (kg Fe eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Metal depletion' | Col: 'Unit' | Snippet: 'kg Fe eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Fossil depletion",
+      "aliases": [
+        "Fossil depletion (kg oil eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Fossil depletion' | Col: 'Unit' | Snippet: 'kg oil eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Climate change emissions",
+      "aliases": [
+        "Climate change (kg CO2 eq)",
+        "CO2"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Climate change' | Col: 'Unit' | Snippet: 'kg CO2 eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ozone depletion substances",
+      "aliases": [
+        "Ozone depletion (kg CFC-11 eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Ozone depletion' | Col: 'Unit' | Snippet: 'kg CFC-11 eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Terrestrial acidifying emissions",
+      "aliases": [
+        "Terrestrial acidification (kg SO2 eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Terrestrial acidification' | Col: 'Unit' | Snippet: 'kg SO2 eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freshwater eutrophying emissions",
+      "aliases": [
+        "Freshwater eutrophication (kg P eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Freshwater eutrophication' | Col: 'Unit' | Snippet: 'kg P eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Marine eutrophying emissions",
+      "aliases": [
+        "Marine eutrophication (kg N eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Marine eutrophication' | Col: 'Unit' | Snippet: 'kg N eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Human toxic substances",
+      "aliases": [
+        "Human toxicity (kg 1,4-DB eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Human toxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Photochemical oxidant precursors",
+      "aliases": [
+        "Photochemical oxidant formation (kg NMVOC)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Photochemical oxidant formation' | Col: 'Unit' | Snippet: 'kg NMVOC'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Particulate matter precursors",
+      "aliases": [
+        "Particulate matter formation (kg PM10 eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Particulate matter formation' | Col: 'Unit' | Snippet: 'kg PM10 eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Ionising radiation",
+      "aliases": [
+        "Ionising radiation (kBq U235 eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Ionising radiation' | Col: 'Unit' | Snippet: 'kBq U235 eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Terrestrial ecotoxic substances",
+      "aliases": [
+        "Terrestrial ecotoxicity (kg 1,4-DB eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Terrestrial ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Freshwater ecotoxic substances",
+      "aliases": [
+        "Freshwater ecotoxicity (kg 1,4-DB eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Freshwater ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Marine ecotoxic substances",
+      "aliases": [
+        "Marine ecotoxicity (kg 1,4-DB eq)"
+      ],
+      "locator": "Table 3. Total and life cycle stage environmental impact | Row: 'Marine ecotoxicity' | Col: 'Unit' | Snippet: 'kg 1,4-DB eq'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Raw materials extraction and processing",
+      "aliases": [
+        "Raw materials extraction and processing"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: top box 'Raw materials extraction and processing' | Snippet: 'Raw materials extraction and processing'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycled materials sourcing",
+      "aliases": [
+        "Recycled materials sourcing"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: top box 'Recycled materials sourcing' | Snippet: 'Recycled materials sourcing'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Materials shaping",
+      "aliases": [
+        "Materials shaping"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: box 'Materials shaping' | Snippet: 'Materials shaping'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Materials coating",
+      "aliases": [
+        "Materials coating"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: box 'Materials coating' | Snippet: 'Materials coating'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Assembly components",
+      "aliases": [
+        "Assembly components"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: box 'Assembly components' | Snippet: 'Assembly components'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Waste scenario",
+      "aliases": [
+        "Waste scenario"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: end-of-life box 'Waste scenario' | Snippet: 'Waste scenario'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Recycling scenario",
+      "aliases": [
+        "Recycling scenario"
+      ],
+      "locator": "Figure 2: System boundaries | Anchor: end-of-life box 'Recycling scenario' | Snippet: 'Recycling scenario'",
+      "source_type": "figure"
+    },
+    {
+      "flow_name": "Luminous flux of luminaire",
+      "aliases": [
+        "Luminous flux of luminaire (lm)"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Luminous flux of luminaire (lm)' | Snippet: 'Luminous flux of luminaire (lm)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Illuminance on luminaire base",
+      "aliases": [
+        "Illuminance (lx) on luminaire's base"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Illuminance (lx) on luminaire's base' | Snippet: 'Illuminance (lx) on luminaire's base'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Luminous flux of light source",
+      "aliases": [
+        "Luminous flux of light source (lm)"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Luminous flux of light source (lm)' | Snippet: 'Luminous flux of light source (lm)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "Light source useful life",
+      "aliases": [
+        "Light source useful life (h)"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source useful life (h)' | Snippet: 'Light source useful life (h)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LED bulb",
+      "aliases": [
+        "LED bulb: E-Core GLS 6W (neutral white)"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source' | Col: 'L1' | Snippet: 'LED bulb: E-Core GLS 6W (neutral white)'",
+      "source_type": "table"
+    },
+    {
+      "flow_name": "LED module",
+      "aliases": [
+        "LED: CitiLED – CLL010-0305A1-50KL1A1"
+      ],
+      "locator": "Table 1. Technical specifications of luminaires L1 and L2 | Row: 'Light source' | Col: 'L2' | Snippet: 'LED: CitiLED – CLL010-0305A1-50KL1A1'",
+      "source_type": "table"
+    }
+  ],
+  "metadata": {
+    "provider": "openai",
+    "model": "gpt-5.1",
+    "paper_md_path": "outputs/paper4/paper.md",
+    "generated_at": "2026-02-07T21:07:34.376577",
+    "cache_path": "outputs/paper4/paper_flow_list_openai_gpt-5.1.json"
+  }
+}

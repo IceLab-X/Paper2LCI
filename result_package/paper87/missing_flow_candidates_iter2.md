@@ -1,0 +1,33 @@
+#### Missing Flow Candidates
+
+| FLOW NAME | SOURCE LOCATION | SUGGESTED MODULE | QUANTITY | UNIT | QUANTIFICATION EVIDENCE |
+| --------- | --------------- | ---------------- | -------- | ---- | ----------------------- |
+| Waste collection | Figure 4: LCA boundaries of H2 production from (a) biogas reforming [44] and (b) agricultural residue gasification [45]., diagram element (a): "Waste collection" | A1–A3 | | | not reported |
+| Unspecified material | Table 2, row below "High-impact polystyrene", column "Amount", cell value: "0.95"; column "Unit", cell value: "g" | A1–A3 | 0.95 | g | Table 2, row below "High-impact polystyrene", column "Amount", cell value: "0.95"; column "Unit", cell value: "g" |
+| Alumina | Table 3, row "Alumina" under "WGS and Purification", column "Amount", cell value is blank, but the following row has a value. This might be the intended value for Alumina. | A1–A3 | 2.13 | mg | Table 3, row below "Alumina" under "WGS and Purification", column "Amount", cell value: "2.13"; column "Unit", cell value: "mg" |
+| C (graphite) | Section 1, paragraph 10: "Carbon formation reactions: During the process, a specific side reaction contributes to the creation of coke." and Equations (5), (6), (7). | A1–A3 | | | not reported |
+| Spent catalysts | Section 2, paragraph 2: "Component materials, including steel, concrete, and catalysts, are managed through end-of-life pathways, such as landfiling, recycling, or incineration..." | C1–C4 | | | not reported |
+| Rice husk | Table 4, row "Rice husk", column "Component", cell text: "Rice husk" | A1–A3 | 1.54 | kg | Table 4, row "Rice husk", column "Amount", cell value: "1.54"; column "Unit", cell value: "kg" |
+| Diesel | Table 4, row "Diesel", column "Component", cell text: "Diesel" | A1–A3 | 2.6E-05 | kg | Table 4, row "Diesel", column "Amount", cell value: "2.6 ×10-5"; column "Unit", cell value: "kg" |
+| Water | Table 4, row "Water", column "Component", cell text: "Water" | A1–A3 | 0.254 | kg | Table 4, row "Water", column "Amount", cell value: "0.254"; column "Unit", cell value: "kg" |
+| De-ionized water | Table 4, row "De-ionized water", column "Component", cell text: "De-ionized water" | A1–A3 | 0.209 | kg | Table 4, row "De-ionized water", column "Amount", cell value: "0.209"; column "Unit", cell value: "kg" |
+| Zinc oxide | Table 4, row "Zinc oxide", column "Component", cell text: "Zinc oxide" | A1–A3 | 1.61E-04 | kg | Table 4, row "Zinc oxide", column "Amount", cell value: "1.61 × 10-4"; column "Unit", cell value: "kg" |
+| Cu foam | Table 4, row "Cu foam", column "Component", cell text: "Cu foam" | A1–A3 | 2.97E-07 | P | Table 4, row "Cu foam", column "Amount", cell value: "2.97 × 10-7"; column "Unit", cell value: "P" |
+| Heat and power cogeneration unit | Table 4, row "Heat and power cogeneration unit", column "Component", cell text: "Heat and power cogeneration unit" | A1–A3 | 4.21E-08 | P | Table 4, row "Heat and power cogeneration unit", column "Amount", cell value: "4.21 × 10-8"; column "Unit", cell value: "P" |
+| Electricity | Table 4, row "Electricity", column "Component", cell text: "Electricity" | A1–A3 | 0.19 | kWh | Table 4, row "Electricity", column "Amount", cell value: "0.19"; column "Unit", cell value: "kWh" |
+| Olivine | Table 4, row "Olivine", column "Component", cell text: "Olivine" | A1–A3 | 2.70E-05 | kg | Table 4, row "Olivine", column "Amount", cell value: "2.7 × 10-5"; column "Unit", cell value: "kg" |
+| Solid manure | Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process., legend item: "Solid manure" | A1–A3 | | | not reported |
+| N fertilizer | Figure 6: Environmental impacts for 1 kg of H2 production by the gasification process., legend item: "N fertilizer" | A1–A3 | | | not reported |
+| Air | Figure 4: LCA boundaries of H2 production from (a) biogas reforming [44] and (b) agricultural residue gasification [45]., diagram element (b), arrow pointing to "Gasification": "Air" | A1–A3 | | | not reported |
+| Hydrogen | Table 4, row "Hydrogen", column "Component", cell text: "Hydrogen" | A1–A3 | 1 | kg | Table 4, row "Hydrogen", column "Amount", cell value: "1"; column "Unit", cell value: "kg" |
+| Nitrogen oxide | Table 4, row "Nitrogen oxide", column "Component", cell text: "Nitrogen oxide" | A1–A3 | 1.00E-09 | kg | Table 4, row "Nitrogen oxide", column "Amount", cell value: "1×10-9"; column "Unit", cell value: "kg" |
+| Methane | Table 4, row "Methane", column "Component", cell text: "Methane" | A1–A3 | 1.70E-08 | kg | Table 4, row "Methane", column "Amount", cell value: "1.7 × 10-8"; column "Unit", cell value: "kg" |
+| Carbon dioxide, biogenic | Table 4, row "Carbon dioxide, biogenic", column "Component", cell text: "Carbon dioxide, biogenic" | A1–A3 | 0.16 | kg | Table 4, row "Carbon dioxide, biogenic", column "Amount", cell value: "0.16"; column "Unit", cell value: "kg" |
+| Water (emission to air) | Table 4, row "Water", column "Component", cell text: "Water" | A1–A3 | 0.15 | kg | Table 4, row "Water", column "Amount", cell value: "0.15"; column "Unit", cell value: "kg" |
+| Sulfur dioxide | Table 4, row "Sulfur dioxide", column "Component", cell text: "Sulfur dioxide" | A1–A3 | 2.00E-06 | kg | Table 4, row "Sulfur dioxide", column "Amount", cell value: "2 ×10-6"; column "Unit", cell value: "kg" |
+| Wastewater | Table 4, row "Wastewater", column "Component", cell text: "Wastewater" | A1–A3 | 0.05 | kg | Table 4, row "Wastewater", column "Amount", cell value: "0.05"; column "Unit", cell value: "kg" |
+| Ash | Table 4, row "Ash", column "Component", cell text: "Ash" | A1–A3 | 1.60E-03 | kg | Table 4, row "Ash", column "Amount", cell value: "1.6 ×10-3"; column "Unit", cell value: "kg" |
+| Olivine (solid waste) | Table 4, row "Olivine", column "Component", cell text: "Olivine" | A1–A3 | 2.70E-04 | kg | Table 4, row "Olivine", column "Amount", cell value: "2.7 × 10-4"; column "Unit", cell value: "kg" |
+| Insulation | Table 4, row "Insulation", column "Component", cell text: "Insulation" | A1–A3 | 5.00E-08 | kg | Table 4, row "Insulation", column "Amount", cell value: "0.5 × 10-7"; column "Unit", cell value: "kg" |
+| Hydrogen sulfide | Table 4, row "Hydrogen sulfide", column "Component", cell text: "Hydrogen sulfide" | A1–A3 | 5.00E-05 | kg | Table 4, row "Hydrogen sulfide", column "Amount", cell value: "5 ×10-5"; column "Unit", cell value: "kg" |
+| Electricity (avoided) | Table 4, row "Electricity", column "Component", cell text: "Electricity" | D | 0.26 | kWh | Table 4, row "Electricity" under "Avoided Product", column "Amount", cell value: "0.26"; column "Unit", cell value: "kWh" |
