@@ -167,7 +167,7 @@ Recompute the benchmark scores from the released files (no API key or extra pack
 python summarize_benchmark_scores.py
 ```
 
-Browse the reconstructed inventories online: [Paper2LCI web interface](https://paper2lci.wxingphd.workers.dev).
+Browse the reconstructed inventories online: [Paper2LCI web interface](https://paper2lci.agentnetzero.com).
 
 ---
 
