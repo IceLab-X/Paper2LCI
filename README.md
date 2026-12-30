@@ -51,7 +51,7 @@ Paper2LCI runs end-to-end automatically across 6 stages:
 **Requirements:** Python 3.9+
 
 ```bash
-git clone https://github.com/IceLab-JCIE/Paper2LCI.git
+git clone https://github.com/IceLab-X/Paper2LCI.git
 cd Paper2LCI/pipeline
 pip install -r requirements.txt
 ```
