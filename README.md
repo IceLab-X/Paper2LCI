@@ -167,6 +167,12 @@ Recompute the benchmark scores from the released files (no API key or extra pack
 python summarize_benchmark_scores.py
 ```
 
+Recompute the life cycle module coverage of the 41 cradle-to-grave papers (needs `pip install openpyxl`):
+
+```bash
+python summarize_module_coverage.py
+```
+
 Browse the reconstructed inventories online: [Paper2LCI web interface](https://paper2lci.agentnetzero.com).
 
 ---
